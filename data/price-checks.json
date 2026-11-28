@@ -3980,6 +3980,40 @@
         }
       ],
       "requests": 15
+    },
+    {
+      "checkedAt": "2026-11-28T23:35:32.845Z",
+      "checked": 149,
+      "unchanged": 147,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07KXQX3S3",
+          "title": "SANDISK 128GB microSD Card, Super Mario Super Mushroom Edition | Officially Licensed for Nintendo-Switch, UHS-I, Up to 100MB/s Read Speeds - SDSQXAO-128G-GNCZN",
+          "url": "https://www.amazon.com/dp/B07KXQX3S3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 49.11,
+          "newPrice": 35.99,
+          "oldPercentOff": 24,
+          "newPercentOff": 45,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DP2PJCHR",
+          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
+          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 133.96,
+          "newPrice": 130.96,
+          "oldPercentOff": 21,
+          "newPercentOff": 23,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 15
     }
   ]
 }
