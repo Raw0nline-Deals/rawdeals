@@ -2,6 +2,377 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0BSBXLYXW",
+      "title": "Logitech G Yeti Orb Condenser RGB USB Gaming Microphone - Black | LIGHTSYNC, Cardioid, for streaming, plug and play for PC/Mac",
+      "image": "https://m.media-amazon.com/images/I/31X9klcxzhL._SL500_.jpg",
+      "price": 39.99,
+      "percentOff": 43,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BSBXLYXW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "expires": "2026-12-01",
+      "features": [
+        "It’s That Easy: The Logitech G Yeti Orb is a premium RGB gaming microphone with LIGHTSYNC that delivers best-in-class audio performance and ease of use via a simple USB connection",
+        "LIGHTSYNC RGB Lights: RGB logo and status light work with LIGHTSYNC in G HUB to enable custom illumination effects and adapt to your play for a more immersive gaming experience"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0H9LFPVYK",
+      "title": "HUISEFOR Halloween Blender Cover for Kitchen Countertop Funny Ghost Small Appliance Dust Cover Kitchen Decor Food Processor Protector with Handle Blender Protection Accessories",
+      "image": "https://m.media-amazon.com/images/I/41KZjMcBmCL._SL500_.jpg",
+      "price": 4.99,
+      "percentOff": 62,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0H9LFPVYK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 12.99,
+      "features": [
+        "Size: 15.9 x 9.4 x 7.2 inches, our dust cover fits most standard blenders. (Please note: Package contains only 1 cover, please measure the size of the blender before purchasing.)",
+        "Material: Made of high quality 600D polyester, durable washable fabric, easy to wipe and clean. Protects the blender from dust, liquids and splashes of grease."
+      ]
+    },
+    {
+      "id": "B00OV7UKDU",
+      "title": "SAFAVIEH Greek Key Table Lamp Set of 2, 29\" LIT4305A-SET2 | Metal Base, Fabric Shade, 2-Piece Set, On/Off Switch, E26 Base, Bulb Included, nightstand, console table, Assembly Required",
+      "image": "https://m.media-amazon.com/images/I/21mD2e-E9+L._SL500_.jpg",
+      "price": 75.29,
+      "percentOff": 50,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B00OV7UKDU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 149.99,
+      "features": [
+        "[TABLE LAMP]: SAFAVIEH's Greek Key table lamp is a 29\" bedside lamp for a bedroom, bedside or living room, under a fabric shade.",
+        "[METAL & FABRIC CONSTRUCTION]: The body is metal, in a gold finish, seated on a spider fitter and harp."
+      ]
+    },
+    {
+      "id": "B00YXO5UKY",
+      "title": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5, Xbox, PC | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Removable Mic, 40mm Speakers, In-Line Controls, Lightweight, Black Blue",
+      "image": "https://m.media-amazon.com/images/I/31jw+FO9orL._SL500_.jpg",
+      "price": 19.88,
+      "percentOff": 29,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B00YXO5UKY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.99,
+      "features": [
+        "Lightweight & Comfortable – Play for hours in complete comfort.",
+        "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0G86TCCQS",
+      "title": "Ninja UltraCrush Pro Kitchen System, 1500W, 72oz Blender, Silver, BP401 | Total Crushing Tech, smoothies, ice crush and chopping. 72-oz blender, 8-cup processor & 18-oz to-go cup. 1500W.",
+      "image": "https://m.media-amazon.com/images/I/41gQPYF139L._SL500_.jpg",
+      "price": 129.99,
+      "percentOff": 41,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0G86TCCQS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 219.99,
+      "features": [
+        "2 HORSEPOWER MOTOR: Delivers 1500W of professional grade power for smooth, consistent results every time.",
+        "CRUSH ICE TO SNOW: Blast through frozen ingredients with ultra-powerful performance in the XL 72-oz.* Pitcher with Total Crushing Technology. Great for making resort-style frozen drinks, smoothies & more. (*64-oz. max liquid capacity)."
+      ]
+    },
+    {
+      "id": "B00K8DYSKM",
+      "title": "Safavieh Lighting Collection Mercurio Double Gourd Blue and White Table Lamp, Set of 2",
+      "image": "https://m.media-amazon.com/images/I/31T2EBthQiL._SL500_.jpg",
+      "price": 87.18,
+      "percentOff": 28,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B00K8DYSKM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 120.68,
+      "expires": "2026-12-10",
+      "features": [
+        "[TABLE LAMP]: SAFAVIEH's Mercurio table lamp is a 28.5\" bedside lamp for a bedroom, bedside or living room, under a fabric shade.",
+        "[GLASS & FABRIC CONSTRUCTION]: The body is glass, in a chrome finish, seated on a spider fitter and harp."
+      ]
+    },
+    {
+      "id": "B01FHOWYA2",
+      "title": "Ninja Fit Compact Personal Blender, 700W, (2) 16oz Cups, QB3001SS | 700-watt base blends smoothies, shakes & frozen drinks. (2) 16-oz to-go cups w/ spout lids. Dishwasher safe.",
+      "image": "https://m.media-amazon.com/images/I/411QH+wcBPL._SL500_.jpg",
+      "price": 44.99,
+      "percentOff": 36,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B01FHOWYA2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "features": [
+        "PULSE TECHNOLOGY POWER: The powerful 700-watt push-to-blend motor base powers through everything in the cup for the best of Ninja blending as a smoothie maker, milkshake mixer, and more",
+        "NUTRIENT EXTRACTION* DRINKS: Unlock hidden vitamins and nutrients from whole fruits and veggies, blending even the portions that are usually discarded for a nutritious drink"
+      ]
+    },
+    {
+      "id": "B093PX6C5H",
+      "title": "WSYEAR Birthday Gifts for Daughter from Dad,to My Daughter Gifts from Dad- Table Lamp Best Father Daughter Valentines Day Mothers Day Graduation Gifts for Grown Daughter",
+      "image": "https://m.media-amazon.com/images/I/516t6bpbO0L._SL500_.jpg",
+      "price": 14.99,
+      "percentOff": 25,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B093PX6C5H?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "A Heartfelt Message for Your Daughter​​: Celebrate gifts for daughter or any special occasion with this beautifully crafted lamp. The warm - lit shade features a touching message from dad to daughter, expressing love, pride, and a constant presence. It's a timeless reminder of your deep - seated aff",
+        "Personalized Touch for a Memorable Gift​​: Ideal for both first - time moms and those who have been nurturing for years. This personalized lamp allows you to convey your unique feelings. Whether it's a birthday, Mother's Day, or just because, it's a gift that will be cherished for a lifetime."
+      ]
+    },
+    {
+      "id": "B0BLWCJSC3",
+      "title": "Vitamix 5-Speed Immersion Blender 3-Piece Bundle, Stainless Steel/Black | 5-Speed Control, One-handed Operation, Stainless Blades, Whisk & Storage Case Included, 5-Foot Cord, Blend in Any Container",
+      "image": "https://m.media-amazon.com/images/I/31aqiJyymOL._SL500_.jpg",
+      "price": 129.95,
+      "percentOff": 35,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0BLWCJSC3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199.95,
+      "expires": "2026-12-01",
+      "features": [
+        "Included: 5-Speed Immersion Blender with Whisk Attachment and Storage Case, everything you need for pureeing, whipping, whisking, and storage",
+        "625-Watt Motor: Immersion hand blender features a robust 625-watt motor and five speed settings"
+      ]
+    },
+    {
+      "id": "B07TC5V7HH",
+      "title": "JONATHAN Y Ana Arched Metal Table Lamp 26\" Marble Base, Brass Gold/White | Modern Glam Task Lighting, LED Bulb Included, Silk Wrapped Cord, In-Line Switch, UL Listed, Downward Directional",
+      "image": "https://m.media-amazon.com/images/I/31i-mRW43JL._SL500_.jpg",
+      "price": 68.97,
+      "percentOff": 20,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B07TC5V7HH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 86,
+      "features": [
+        "QUALITY CONSTRUCTION: JONATHAN Y table lamps designed to illuminate your home, stylish addition to any room; included LED bulbs and our lamps fit standard light bulbs too! ETL Listed and meets 120-volt UL standards for safety and quality",
+        "ENERGY-SAVING LED BULBS INCLUDED: Our sturdy LED bulbs will still last multiple years; high-quality LED bulbs are an energy-saving upgrade over standard incandescent bulbs"
+      ]
+    },
+    {
+      "id": "B0H2JXW8LY",
+      "title": "Ninja CrushBOSS 2-in-1 Blender & Tumbler, 1850PW, Onyx, LB301BK | Ninja's most powerful & intelligent blender duo. 1850PW + SmartMenu for chef-level blends & on-the-go with BlendBOSS Tumbler.",
+      "image": "https://m.media-amazon.com/images/I/41oGMeNkX1L._SL500_.jpg",
+      "price": 149.99,
+      "percentOff": 35,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0H2JXW8LY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 229.99,
+      "expires": "2026-12-06",
+      "features": [
+        "72-OZ XL PITCHER: The curved, square bottom design eliminates dead zones, stacks ingredients to promote even blending, and ensures nothing is left unblended.",
+        "26-OZ NINJA BLENDBOSS TUMBLER: With the cupholder-friendly Ninja BlendBoss Tumbler, your favorite blended drinks can be enjoyed on-the-go."
+      ]
+    },
+    {
+      "id": "B08MV9FM8G",
+      "title": "Robe Factory LLC STAR WARS Darth Vader LED Light | Desk Lamp | Night Light | 24 Inches",
+      "image": "https://m.media-amazon.com/images/I/215kuQPGp+L._SL500_.jpg",
+      "price": 38.96,
+      "percentOff": 20,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B08MV9FM8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 48.99,
+      "features": [
+        "Set the Mood: Show off your love of Star Wars with this Darth Vader Lightsaber LED Lamp. This fun LED light is perfect for adding a geeky flair to your home decor.",
+        "Authentic Design: This standing lamp is shaped like Darth Vader's iconic red lightsaber. Measuring approximately 24-inches tall with a 5-inch diameter base, this well-designed piece of Star Wars decor is a great home accessory for fans of all ages."
+      ]
+    },
+    {
+      "id": "B0HGBN7GW5",
+      "title": "Ninja TotalCrush Professional Blender with Auto-iQ, Onyx, IQ601BK | Ninja's next-gen TotalCrush Blender delivers powerful, effortless crushing for smoothies & frozen drinks",
+      "image": "https://m.media-amazon.com/images/I/31RnomM7IaL._SL500_.jpg",
+      "price": 79.99,
+      "percentOff": 33,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0HGBN7GW5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 119.99,
+      "expires": "2026-12-06",
+      "features": [
+        "MORE POWERFUL PERFORMANCE & ENHANCED DESIGN: The Ninja TotalCrush Professional Blender features an elevated design and more powerful performance* than Ninja’s original Professional Blender (*vs. BL610 based on operating wattage rating).",
+        "15+ YEARS OF NINJA TOTAL CRUSHING POWER: Ninja’s Total Crushing Blades and 1400 peak watts of power deliver expertly crushed ice, smoothies, frozen drinks, sauces, dips, and more."
+      ]
+    },
+    {
+      "id": "B0GGXL9TD6",
+      "title": "BOHMR 3 Globe Turkish Mosaic Lamp, 23\" Handmade Moroccan Table Lamp, Purple | Large Tiffany Style Stained Glass Lamp for Living Room Bedroom Decor, Unique Antique Boho Night Light Fixture with 3 Bulbs",
+      "image": "https://m.media-amazon.com/images/I/51L8T-PHFNL._SL500_.jpg",
+      "price": 79.99,
+      "percentOff": 20,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0GGXL9TD6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "expires": "2026-12-01",
+      "features": [
+        "【100% Handcrafted in Turkey with Ancient Techniques】Each BOHMR 3 Globes turkish mosaic table lamp is a unique piece of art, meticulously crafted by skilled artisans using centuries-old Turkish mosaic techniques. The process involves hand-cutting and arranging colorful glass pieces, applying plaster,",
+        "【Premium Materials & Exquisite Craftsmanship】Built with superior durability, the tiffany style lamp features a robust metal structure. Its surface is polished and electroplated with copper for a higher gloss and an authentic antique bronze finish. The mosaic globes are made from high-quality, vividl"
+      ]
+    },
+    {
+      "id": "B08559K7CN",
+      "title": "Ninja Professional Plus Kitchen System, 1400WP, Auto-iQ, Grey, BN801 | 5 functions for smoothies, chopping & dough with Auto-iQ. 72-oz blender pitcher, 64-oz processor, (2) 24-oz cups.",
+      "image": "https://m.media-amazon.com/images/I/41Ey0+EAYBL._SL500_.jpg",
+      "price": 149.98,
+      "percentOff": 32,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B08559K7CN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 219.99,
+      "expires": "2026-12-06",
+      "features": [
+        "POWERFUL CRUSHING: Ninja Total Crushing Blades give you perfectly crushed ice for your smoothies and frozen drinks with 1400 peak watts of professional power.",
+        "FOOD PROCESSING: The 8-cup Precision Processor Bowl provides precision processing for even chopping and smooth purees."
+      ]
+    },
+    {
+      "id": "B0HFTH226D",
+      "title": "Ninja Nutri Power Blender, 24oz, 110PW, Auto iQ, Blue, BQ401BL | Powerful Ninja blending power with 1100 peak watt motor, (2) 24 oz cups allow for on the go convenience, (2) Auto-iQ presets",
+      "image": "https://m.media-amazon.com/images/I/31qvsALfZNL._SL500_.jpg",
+      "price": 74.99,
+      "percentOff": 32,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0HFTH226D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 109.99,
+      "expires": "2026-12-06",
+      "features": [
+        "POWERFUL BLENDING PERFORMANCE: 1100-peak-watt motor powers through tough ingredients and pulverizes ice to snow in seconds for creamy frozen drinks, smoothies, sauces, and more",
+        "AUTO-IQ ONE-TOUCH PRESETS: 2 Auto-iQ preset programs combine unique timed pulsing, blending, and pausing patterns for one-touch smoothies and crushed ice without guesswork"
+      ]
+    },
+    {
+      "id": "B08C1DJNR2",
+      "title": "Ninja Foodi Personal Blender and Smoothie Maker, 1200PW, SS101 | smartTORQUE motor, Smooth nutrient extractor, (2) 24-oz cups. Dishwasher safe.",
+      "image": "https://m.media-amazon.com/images/I/41W-JMkciGS._SL500_.jpg",
+      "price": 89.95,
+      "percentOff": 31,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B08C1DJNR2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 129.99,
+      "expires": "2026-12-06",
+      "features": [
+        "THICK SMOOTHIE BOWLS: 14-oz. Smoothie Bowl Maker with built-in tamper blends and powers through frozen foods with less liquid for perfectly thick bowls, nut butters, and blender ice cream",
+        "SMOOTH NUTRIENT EXTRACTION*: 24-oz. Cup with better breakdown delivers smoother extractions, smoothies, and frozen drinks (vs. BL480), unlocking vitamins and nutrients from whole fruits and vegetables"
+      ]
+    },
+    {
+      "id": "B0033WTB3E",
+      "title": "Blendtec 75oz FourSide Jar, 32oz Blending Capacity, Clear | Four-Sided Replacement Blender Jar with Blunt Blade Technology; Compatible with All Blendtec Blenders, Includes Vented Lid",
+      "image": "https://m.media-amazon.com/images/I/41qrCYPNARL._SL500_.jpg",
+      "price": 83.97,
+      "percentOff": 30,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0033WTB3E?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 119.95,
+      "features": [
+        "Kitchen Accessories: Grind grains, heat soup, or blend small amounts with this multi-use blender jar",
+        "Easy Access: Add ingredients for drinks, smoothies, shakes, or a cocktail without removing lid"
+      ]
+    },
+    {
+      "id": "B0033WTB3O",
+      "title": "Blendtec 90oz WildSide Jar, 36oz Blending Capacity, Clear | Five-Sided BPA Free Blender Jar with Blunt Safety Blade, Compatible with All Blendtec Blenders",
+      "image": "https://m.media-amazon.com/images/I/41EisYw7VLL._SL500_.jpg",
+      "price": 97.97,
+      "percentOff": 30,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0033WTB3O?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 139.95,
+      "features": [
+        "Patented fifth side allows for bigger, faster blends",
+        "Ergonomic design and light weight makes easier pouring."
+      ]
+    },
+    {
+      "id": "B005PODTUY",
+      "title": "Oster Blender 6 Cup Glass Jar, Black Lid",
+      "image": "https://m.media-amazon.com/images/I/41ljWhLYjKL._SL500_.jpg",
+      "price": 24.2,
+      "percentOff": 27,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B005PODTUY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-11-29",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 32.99,
+      "features": [
+        "REFRESH YOUR BLENDER: 3-piece blender jar refresher kit gives you the additional jar you need if replacing an old one, or if you are entertaining large groups",
+        "INCLUDES: One 6-cup glass jar, 1 lid, and 1 filler cap"
+      ]
+    },
+    {
       "id": "B0HGR4SDYC",
       "title": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr, White | Bluetooth 6.0 Gaming Headphones with Noise Canceling Mic, 7.1 Virtual Surround, Great for Fortnite & Call of Duty/FPS Gamers",
       "image": "https://m.media-amazon.com/images/I/41Hm7ZSHbRL._SL500_.jpg",
@@ -19,8 +390,7 @@
         "Zero-Latency Audio for Competitive Edge: Dominate your matches with the AOC wireless gaming headset. Featuring ultra-fast 2.4GHz lossless technology (≤20ms latency), this ps5 headset ensures your audio is always perfectly synced with the action. Tuned 50mm drivers deliver clear gaming sound for foot",
         "Crystal-Clear Squad Communication: Coordinate strategies flawlessly using the detachable, omni-directional noise-canceling microphone. Whether you are gaming in a lively dorm room or a busy living room, this ps5 headset wireless filters out background distractions, transmitting your voice with absol"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0BJDPZ4FB",
@@ -253,8 +623,7 @@
       "features": [
         "Up to 15m wireless range: Removing the boundaries of wires, the 2.4 GHz wireless signal provides a range of up to 15m",
         "Cross-platform connectivity: With our new USB transmitter, you can easily connect cross-platform between console and PC; separately sold console-specific USB transmitters allow for cross-console compatibility using the same headset"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0DYFXFC5Y",
@@ -411,8 +780,7 @@
         "TRIFORCE TITANIUM 50 MM DRIVERS — Our cutting-edge proprietary design divides the driver into 3 parts for the individual tuning of highs, mids, and lows—producing brighter, clearer audio with richer highs and more powerful lows",
         "HYPERCLEAR CARDIOID MIC — An improved pickup pattern ensures more voice and less noise as it tapers off towards the mic’s back and sides, with the sweet spot easily placed at the mouth because of the mic’s bendable design"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0CX8MT2M2",
@@ -472,8 +840,7 @@
         "(●ↀωↀ●)✧7.1 VIRTUAL SURROUND SOUND - Immerse yourself in a captivating gaming experience with our pink gaming headset featuring a built-in USB audio sound chip and a 40mm high-resolution driver. It delivers a wide range of frequencies, allowing you to detect even the subtlest in-game sounds.",
         "(●ↀωↀ●)✧TUNED FOR ENDLESS COMFORT - Designed for ultimate comfort, this cat headphone features large size leather earmuffs, an adjustable headband, and a 360° rotating microphone. Its skin-friendly and lightweight design ensures long-lasting comfort, making it perfect for gaming, conversations, and"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B07MVZQXRZ",
@@ -808,8 +1175,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0772KK55L",
@@ -868,8 +1234,7 @@
         "TRIFORCE 40 MM DRIVERS — Razer patented 3-part driver design pushes out exceptional highs, mids and lows that doesn’t muddy, providing a more dynamic listening experience for deeper immersion",
         "RETRACTABLE HYPERCLEAR CARDIOID MIC — The improved pickup pattern in the microphone ensures more voice and less noise, while its retractable design allows for optimal positioning or protection when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0DZX63NRN",
@@ -928,8 +1293,7 @@
         "IMMERSIVE, 7.1 SURROUND SOUND — Heighten awareness with accurate positional audio that lets you pinpoint intuitively where every sound is coming from (only available on Windows 10 64-bit)",
         "TRIFORCE 50MM DRIVERS — Cutting-edge proprietary design that divides the driver into 3 parts for the individual tuning of highs, mids, and lows —producing brighter, clearer audio with richer highs and more powerful lows"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0DP2PJCHR",
@@ -988,8 +1352,7 @@
         "Gradient RGB Symphony Lights: Cyclic and gradient RGB lights, in line with your live broadcast aesthetics. Bring you an immersive gaming experience and awaken all your senses. There's also a palpable sense of security, and when the COCONISE microphone is muted, the RGB lights go off to let you know",
         "Practical and convenient function: It is equipped with a one-button mute touch sensor. When you want to close the microphone, you only need to touch it lightly to mute the sound, and the RGB light will go out to inform you that the microphone has been successfully closed. Equipped with a rotary cont"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0F2KYX5BJ",
@@ -1619,26 +1982,6 @@
       "lastChecked": "2026-11-29T02:51:29.839Z"
     },
     {
-      "id": "B0H944NBMW",
-      "title": "Smart Watch for Women, 1.32'' AMOLED Clear Screen, Fitness Tracker | New Lightweight Women’s Smart Watch, Answer/Make Calls, Fitness Tracker with Heart Rate/Sleep/Step Counter,Gift for her, Pink",
-      "image": "https://m.media-amazon.com/images/I/41Vo91NVsHL._SL500_.jpg",
-      "price": 34.99,
-      "percentOff": 65,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0H944NBMW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "expires": "2026-11-28",
-      "features": [
-        "Ultra Thin & Super Lightweight Round Design: Tailored specifically for female wrist aesthetics, our 2026 upgraded women smart watch adopts an ultra-thin slim body and super lightweight design, completely different from those bulky and thick traditional smartwatches, bringing zero-burden all-day wear",
-        "Bluetooth Call & Message Notification: Equipped with upgraded Bluetooth 5.3 chip, this round smartwatch supports stable Bluetooth call function, enabling you to make and answer phone calls directly on the watch without holding your mobile phone, freeing your hands during driving, cooking, working an"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
       "id": "B0FXQXRYV1",
       "title": "Boy Swimming Trunks with Compress 10-12 Yellow Waffle Running Board Shorts | Boys Built-in Shorts With Pockets,Breathable Fabric,Sun protection Everyday Shorts",
       "image": "https://m.media-amazon.com/images/I/51VqhV+ZQuL._SL500_.jpg",
@@ -1833,8 +2176,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B01BDI89SW",
@@ -2070,47 +2412,6 @@
       "lastChecked": "2026-11-29T02:51:29.839Z"
     },
     {
-      "id": "B0HNZRZ14Y",
-      "title": "AOC Bluetooth Gaming Headset with Mic for PC, PS5/4, Nintendo Switch- Red | USB-C & Bluetooth 5.4 & 2.4GHz Gaming Headphones with Noise Canceling Mic, 7.1 Virtual Surround, 20ms Latency, 45H, RGB",
-      "image": "https://m.media-amazon.com/images/I/41AbvoHvIHL._SL500_.jpg",
-      "price": 42.74,
-      "percentOff": 29,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HNZRZ14Y?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 59.99,
-      "expires": "2026-12-01",
-      "features": [
-        "【Dual-Mode Wireless with Ultra-Low Latency】Enjoy both 2.4 GHz and Bluetooth 5.4 connectivity with a guaranteed maximum latency of 20 ms. Whether you’re on devices, you get rock-solid audio synchronization for split-second reactions.",
-        "【4-in-1 Universal Connectivity】AOC PS5 Headset is equipped with USB-A, Type-C, Bluetooth 5.4, and 3.5 mm wired modes, this single gaming headset wireless plugs into consoles, mobile devices, and more—eliminating the need for multiple adapters or extra purchases. * Bluetooth modes are incompatible wi"
-      ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0035BTQ06",
-      "title": "Scott Shop Towels Original, 55 Towels/Roll, 12 Rolls/Case",
-      "image": "https://m.media-amazon.com/images/I/41lQiJAHiGL._SL500_.jpg",
-      "price": 31.53,
-      "percentOff": 43,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0035BTQ06?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 54.99,
-      "expires": "2026-12-01",
-      "features": [
-        "55 Towels/Roll; 12 Rolls of Scott Shop Towels Original/Case; 660 Towels/Case; Original Blue Shop Towels; 9.4\"x11\" sheets",
-        "These multi-purpose blue shop towels are designed for cleaning up grease, absorbing liquids, oils and spills in automotive repair shops and garages"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
       "id": "B07MWQBMDR",
       "title": "Apogee Hype Mic - USB Microphone with Analog Compression for Capturing Vocals and Instruments, Streaming, Podcasting, and Gaming",
       "image": "https://m.media-amazon.com/images/I/411gMxKJt4L._SL500_.jpg",
@@ -2118,7 +2419,7 @@
       "percentOff": 63,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B07MWQBMDR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
+      "added": "2026-11-29",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2126,265 +2427,7 @@
       "features": [
         "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
         "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0788MGJ31",
-      "title": "BLUE PANDA Rainbow Paper Napkins - 2-Ply Absorbent Pastel Party Napkins for Rainbow Birthday Events - 6.5 x 6.5 in Folded - Pack of 150",
-      "image": "https://m.media-amazon.com/images/I/41dKMcQ7PYL._SL500_.jpg",
-      "price": 11.19,
-      "percentOff": 41,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0788MGJ31?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 18.99,
-      "expires": "2026-12-01",
-      "features": [
-        "Vibrant Party Napkins: Elevate your event with BLUE PANDA's Rainbow Style Paper Napkins, perfect for adding a splash of color to any occasion. Designed with both aesthetics and practicality in mind, these napkins are a staple for rainbow birthday parties",
-        "Ensure Clean Surfaces: Protect your tables with these highly absorbent napkins that efficiently handle spills from milk, juice, or soda. Their 2-ply construction ensures durability, making them ideal for any pastel party decorations"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0085MIONU",
-      "title": "Melissa & Doug Search and Find Beneath The Waves Floor Puzzle (48 pcs, Over 4 feet Long) - FSC Certified",
-      "image": "https://m.media-amazon.com/images/I/41yZPaXkVpL._SL500_.jpg",
-      "price": 8.49,
-      "percentOff": 50,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0085MIONU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.99,
-      "features": [
-        "Piece together 48 extra-thick cardboard pieces to create a 4-foot-long puzzle and to reveal a stunning underwater scene filled with ocean life.",
-        "Completed puzzle features search-and-find activity and identification guide."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0FNNDBY9X",
-      "title": "Vanity Fair Everyday Paper Napkins, 2-Ply White Napkin, 400 Count | Soft and absorbent disposable napkins, 2-ply dinner napkins for mealtime; single-use for easy cleanup; classic white napkins",
-      "image": "https://m.media-amazon.com/images/I/417TAkadL+L._SL500_.jpg",
-      "price": 7.65,
-      "percentOff": 31,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0FNNDBY9X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 11.1,
-      "expires": "2026-12-01",
-      "features": [
-        "Vanity Fair Everyday disposable napkins feature a smooth, cloth like texture",
-        "Casual 2-ply paper napkins add a classic, stylish look to your table"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0DQYR6X8R",
-      "title": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
-      "image": "https://m.media-amazon.com/images/I/51FgIkrPypL._SL500_.jpg",
-      "price": 6.99,
-      "percentOff": 28,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0DQYR6X8R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.69,
-      "features": [
-        "Pack contains 2 Triple Rolls of white Bounty Select-A-Size Paper Towels",
-        "2 Triple Rolls = 6 Regular Rolls"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B08T9FZ1SX",
-      "title": "Ravensburger - Gardener's Getaway - 300 Piece Large Format Jigsaw Puzzle - Bright and Vivid Gardener's Dream with Gnomes & More - Frameable - Premium Quality - Puzzles for Adults",
-      "image": "https://m.media-amazon.com/images/I/51tqNkSMKIL._SL500_.jpg",
-      "price": 20.99,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B08T9FZ1SX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 26.31,
-      "expires": "2026-12-01",
-      "features": [
-        "Charming Garden Retreat: Piece together a peaceful potting shed surrounded by blooming flowers, curious hens, bluebirds, and a watchful gnome - ideal for garden lovers, cozy cottage fans, and anyone seeking a relaxing 300-piece puzzle-piecing escape.",
-        "Crafted with Glare-Free Premium Materials: These adult-level puzzles use thick, durable cardboard and linen-structured paper for a seamless fit and glare-free finish. Each puzzle piece is uniquely shaped to ensure frustration-free piecing."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B07PTZGML4",
-      "title": "Crisky Napkins Mr and Mrs Gold Cocktail Beverage Dessert for Wedding Shower Engagement Party Decorations, Cake Table Decor Supplies. 100 Pcs, 3-Ply",
-      "image": "https://m.media-amazon.com/images/I/31v7iLXNe4L._SL500_.jpg",
-      "price": 11.19,
-      "percentOff": 25,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B07PTZGML4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 14.99,
-      "expires": "2026-12-01",
-      "features": [
-        "100-Count Cocktail, beverage, appetizer, or dessert size napkins, 3-Ply",
-        "SIZE: 4.9-inch when folded. Real foil design that shines in the light. Food safe."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0CPM8TQRG",
-      "title": "Ravensburger Police on Patrol 150 XXL Piece Jigsaw Puzzle for Kids - Every Piece is Unique, Pieces Fit Together Perfectly",
-      "image": "https://m.media-amazon.com/images/I/51k-UndxHdL._SL500_.jpg",
-      "price": 11.89,
-      "percentOff": 30,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0CPM8TQRG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.99,
-      "expires": "2026-12-01",
-      "features": [
-        "[About This 150pc Puzzle] No need to chase your child to settle down with a quiet activity — just give them a “Police on Patrol” jigsaw puzzle for hours of skill-building fun!",
-        "[Designed for Kids Ages 7+] Ravensburger kids puzzles have large, durable pieces little hands can easily hold for lots of repeat amusement."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0FLFR269F",
-      "title": "Charmin Ultra Soft Toilet Paper, 6 Mega Rolls = 24 Regular Rolls",
-      "image": "https://m.media-amazon.com/images/I/51sVM-tel0L._SL500_.jpg",
-      "price": 7.99,
-      "percentOff": 20,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0FLFR269F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.99,
-      "features": [
-        "6 MEGA ROLLS OF TOILET PAPER: Each roll features 208 sheets, equivalent to 24 regular rolls, ensuring your toilet paper supply lasts longer.",
-        "ENHANCED TEAR TECHNOLOGY: Features wavy edges for smoother, easier tears compared to ordinary squares, outperforming leading 1-ply bargain brands for a better wipe experience."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0GHPYH331",
-      "title": "Buffalo Games Aimee Stewart, Vintage USA Travel, 1000 Piece Jigsaw Puzzle | Christmas Break, Poster Included, USA-Made Option, Interlocking Pieces, Vintage Puzzle, Patriotic Puzzles, Adult Jigsaws",
-      "image": "https://m.media-amazon.com/images/I/61XfgiElyhL._SL500_.jpg",
-      "price": 13.29,
-      "percentOff": 30,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0GHPYH331?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 18.99,
-      "expires": "2026-12-01",
-      "features": [
-        "Effortless Assembly Guide: Buffalo Games' \"Aimee Stewart - Vintage USA Travel\" 1000 Piece Jigsaw Puzzle includes a full-color reference poster to make your puzzling journey manageable and engaging. This holiday season, dive into a 1000 piece puzzle experience with vibrant art",
-        "Proud USA Craftsmanship: Value a USA-made puzzle, crafted with precision for quality. Ideal for adult puzzle enthusiasts who appreciate domestically made products, adding a touch of local pride to your jigsaw puzzle assembly"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0GKC5M5NP",
-      "title": "Buffalo Games Charles Wysocki Roll Call with a Bang 300 Piece Jigsaw Puzzle | Oversized Easy-Grip Pieces, Full-Color Poster, Tight Snap Fit, Fall Puzzle, 100% Recycled Fibers",
-      "image": "https://m.media-amazon.com/images/I/51vnosl9YVL._SL500_.jpg",
-      "price": 10.92,
-      "percentOff": 27,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0GKC5M5NP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 14.99,
-      "expires": "2026-12-01",
-      "features": [
-        "Effortless Assembly Experience: Dive into the Buffalo Games Charles Wysocki \"Roll Call with a Bang\" 300-piece jigsaw puzzle, featuring oversized, easy-to-grip pieces. Enjoy a relaxing Christmas break with pieces that make assembly smooth and satisfying",
-        "Visual Guide Included: Enhance your puzzling journey with a full-color bonus poster that saves you from searching for a separate guide. This is an excellent choice for adults into Halloween jigsaw puzzles or fall puzzles 300 pieces"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0F1DJXRBQ",
-      "title": "Wooden Puzzles for Adults, Cactus Flower 200 Piece Unique Shaped Puzzle, Creative Wooden Jigsaw Puzzle Gift, Family Game, Wall Art Decor, 11 x 15 Inch",
-      "image": "https://m.media-amazon.com/images/I/51GGZvq69uL._SL500_.jpg",
-      "price": 12.79,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0F1DJXRBQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 15.99,
-      "expires": "2026-12-01",
-      "features": [
-        "THICKEST & STRONGEST - 5mm Thick, Our Premium Wooden Jigsaw Puzzles Dominate the Market with Unmatched Durability – 50% Thicker Than Others for Ultimate Sturdiness",
-        "UNIQUE SHAPED WOODEN PUZZLE FOR ADULTS & KIDS - Crafted in a mesmerizing cactus flower design, this irregular-shaped wooden jigsaw puzzle combines nature-inspired art with hand-painted vibrancy. Its mysterious patterns and whimsy pieces deliver an engaging challenge for ages 6+ while doubling as stu"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0F9FW71PK",
-      "title": "Ruikiyart Wooden Bunny Puzzles for Adults,Rabbit Wood Puzzles for Kids | Unique Rabbit Wooden Jigsaw Puzzles For Adults,Creative Bunny Gifts,Home Decoration,500Pieces,16.4\"x15.3\"",
-      "image": "https://m.media-amazon.com/images/I/512TH5eVOOL._SL500_.jpg",
-      "price": 25.59,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0F9FW71PK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 31.99,
-      "expires": "2026-12-01",
-      "features": [
-        "Unique Rabbit Wooden Puzzles:Different from traditional puzzles,our Ruikiyart wooden puzzles are cut into unique shapes, with some pieces funny animals and plants,the thickness of the wood is 5mm,it is thicker than other factory,So in the process of assembling,the pattern will not loosen and break o",
-        "Fun Challenging Bunny Puzzle:The cute bunny climbing on flower branch,the design is bright and vivid,attract the attention of puzzle lovers.the product assembly process is full of fun and challenges, and there is a sense of achievement after the assembly is completed"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
-    },
-    {
-      "id": "B0H28FC3GK",
-      "title": "1000 Piece Puzzle for Adults, Colorful Botanical Fantasy Garden with Birds | Premium Matte Finish, Thick Blue Cardboard, Fun and Challenging Jigsaw Puzzles for Nature Lovers",
-      "image": "https://m.media-amazon.com/images/I/51LCQSap-gL._SL500_.jpg",
-      "price": 12.74,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0H28FC3GK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-22",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 15.99,
-      "expires": "2026-12-01",
-      "features": [
-        "【Intricate Botanical Fantasy Artwork】This 1000 piece puzzle for adults showcases the enchanting \"Garden of Whimsy\" design featuring a vibrant, densely detailed fantasy garden scene. The illustration bursts with colorful flowers, charming miniature houses, exotic birds, citrus fruits, mushrooms, and",
-        "【Premium Quality & Rich Detail】Crafted from high-quality, thick, and durable blue cardboard, these puzzles for adults ensure exceptional longevity. The precision-cut pieces provide a perfect interlocking fit with minimal dust. The matte anti-glare surface protects your eyes while you enjoy puzzles f"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0CKLS8P2Q",
@@ -2401,8 +2444,7 @@
       "features": [
         "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
         "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0HLL8FK69",
@@ -2422,8 +2464,7 @@
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B07JG9JB29",
@@ -2442,8 +2483,7 @@
         "Maximum compatible headphone dimensions (inside): 8.6 x 8.2 x 2.3 inches. Compatible with wired/wireless headphones.",
         "Compatible with SteelSeries ARCTIS 7+ DESTINY 2: LIGHTFALL EDITION, Arctis Nova 7/7P/7X Wireless Gen 2, Arctis Nova Pro Wireless X, Arctis Nova Pro Wireless, Arctis Nova 1P, Arctis Nova 1X, Arctis Nova 1, Arctis Nova 3, Arctis Nova 7P Wireless, Arctis Nova 7X Wireless, Arctis Nova Elite case."
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0BSBVPWCV",
@@ -2461,8 +2501,7 @@
       "features": [
         "The Quintessential Gaming Mic: The Yeti Studio gaming microphone reinvents the traditional dynamic XLR microphone with advanced tech and a gamer-first design for a pro-quality gaming experience",
         "ClearAmp Active Preamp Inside: Built-in ClearAmp technology delivers +25dB additional gain for exceptional audio sound quality for your audience - no external mic booster required"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B081415GCS",
@@ -2482,8 +2521,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B07PSCCC78",
@@ -2503,8 +2541,7 @@
         "Precisely Clear Audio - Enjoy the real clear and lossless sound quality with 7.1 Surround-Sound technology, creating a field of immersion wherever in game field, listening to alive concert or in a chat room. The 53mm drivers offer a wider frequency range, richer sound fields, higher definition and e",
         "Adjustable & Comfortable - Its free-adjustable headband with lightweight robust made steel frame will free your head from extra burdens when gaming or listening to music. The finest leatherette with premium memory foam filler enables your ear to breathe and keep them dry and cool. No need to worry,"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0CN493YHF",
@@ -2524,8 +2561,7 @@
         "Superior Sound Quality: Capture crystal-clear audio with PD200X USB dynamic microphone. The built-in dynamic mic capsule helps you to capture deep lows, delicate highs, and crisp mid-tones. Ultra-wide frequency response of 40Hz-16kHz presents a warm and smooth sound. Cardioid polar pattern reduces u",
         "Advanced Software Control: MAONO Link software takes your audio customization to the next level, allowing you to adjust various parameters and optimize your sound effortlessly setting the perfect vocal tone. And you can turn on/off the RGB light or switch in 9 different colors, also supports EQ, lim"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0C5DCRRN7",
@@ -2545,8 +2581,7 @@
         "【7.1PRO Surround Sound】Equipped with a 50mm dynamic driver and advanced 2.4GHz lossless technology, this ps5 headset delivers enhanced audio clarity and precise spatial awareness. The 7.1 surround sound creates lifelike 3D soundscapes, allowing you to hear critical details like enemy footsteps or di",
         "【20ms Ultra-Low Latency Headset】Experience flawless audio-video sync with <20ms latency – faster and more stable. Ideal for competitive games, this wireless gaming headset ensures ultra-smooth performance without lag or interference. Smart power management prevents boot issues by auto-resetting when"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0BJ72M77L",
@@ -2566,8 +2601,7 @@
         "STEREO SOUND QUALITY: Built-in 40 mm high fidelity speakers, which can produce rich sound quality, vivid sound field, high sound clarity and sound shock feeling.",
         "MULTI-PLATFORM COMPATIBLE (3.5mm PLUG): The headset is compatible with Xbox one/ Xbox one X/S controller, Nintendo switch, PS4, PS5, PC, laptop, smartphone and other devices that has 3.5mm jack."
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0C46CS37H",
@@ -2587,8 +2621,7 @@
         "Gaming Voice Experience — Hear Clearly. Win Together：The DGM20S gaming microphone upgrades your gaming voice experience with focused voice pickup designed for team communication. One-click noise reduction helps reduce unwanted background distractions, while the cardioid pickup pattern captures your",
         "Customize Your Gaming Setup: The USB mic for pc create a battle station that matches your style with controllable RGB lighting effects. Choose your favorite colors and lighting modes for gaming, streaming, or content creation—or turn the lights off for a clean look."
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0BV4F17CS",
@@ -2627,8 +2660,7 @@
       "features": [
         "ONE MICROPHONE IS ENOUGH: Ideal for Studio Recording, Home Recording, Podcasting and Live Streaming. The PD400X podcast dynamic microphone is loved and trusted by customer all over the world, proofed by kickstarter, digital journal and more professional media",
         "PERFECT VOICE IN IMPERFECT ROOM: The podcast microphone combination of dynamic capsule and cardioid polar pattern. Have confidence that your streaming microphone will reject any unwanted background noise for perfect recordings in imperfect rooms"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0D458QDVN",
@@ -2647,8 +2679,7 @@
       "features": [
         "[Authentic Sound Integrity] Experience natural sound reproduction with the podcast microphone with boom arm, preserving audio without distortion. The XLR dynamic microphone boasts a SPL of 120dB-handling extreme instrument sound pressure and sharp transients—delivering original and consistent record",
         "[Flexible Connectivity Options] Equipped with both USB and XLR connections, recording studio microphone kit offers versatility to suit your streaming/gaming needs. Seamlessly transition between plug-and-play USB convenience or enhanced XLR connectivity, providing flexibility and studio-grade sound r"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0FY2R5R8X",
@@ -2666,8 +2697,7 @@
       "features": [
         "Enhanced Anti-Theft Protection - Our parcel delivery box is equipped with a precision-engineered anti-theft device, featuring a one-way delivery system and a sturdy internal baffle to provide extra protection from porch pirates, ensuring that your packages stay safe.",
         "Spacious Storage Capacity - With its generous dimensions, our package delivery box can hold multiple parcels. Say goodbye to missed deliveries and enjoy a more convenient way to manage your shipments."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0BTCT7BJP",
@@ -2685,8 +2715,7 @@
       "features": [
         "【Linear & Circular Movement】 NEEWER SD001 is an articulating manual camera dolly that moves in straight lines or circles for sliding and panning shots. By adjusting the wheels at -45°/+45°, you can control the panoramic areas to shoot subjects of various sizes with your mirrorless cameras, mini camc",
         "【Smooth & Quiet Wheels】 Padded with soft rubber rings, the wheels move quietly and smoothly on the floor, table, and camera slider for a noise free video recording environment. Not suitable for telephoto lenses"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B09XF23WY2",
@@ -2704,8 +2733,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0FLKC5JN4",
@@ -2723,8 +2751,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B09Q2ZZGH2",
@@ -2744,8 +2771,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0BXSXPG7K",
@@ -2763,8 +2789,7 @@
       "features": [
         "Custom Three-Capsule Array: Produces clear, powerful, broadcast-quality sound for YouTube, game streaming, podcasting, Zoom calls and music.",
         "Blue VOICE Software: Craft the perfect broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples. Advanced Blue VOICE is compatible with Yeti, Yeti Nano and Yeti X. To access Blue VOICE, please download Logitech’s free G HUB software."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B07Y1C6GDS",
@@ -2783,8 +2808,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for recording vocals, podcasts and Skype. Studio microphone for recording vocals is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B09BNMJM2C",
@@ -2802,8 +2826,7 @@
       "features": [
         "[Original Voice Reproduction] Featuring a 16-bit/48kHz sampling rate, this USB dynamic microphone significantly enhances vocal intelligibility and authentic voice reproduction. The K658 delivers clear, resonant vocals that make your voice stand out on stream or podcast. Designed for streaming, its c",
         "[Function Mic Keys] Tap the top of this gaming microphone to mute instantly. No loud clicks, no fumbling for buttons. Never worry about someone walking into your room during a live stream again. The built-in LED indicator shows your mute status at a glance. The large gain knob lets you adjust microp"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0FP1TRW4L",
@@ -2822,8 +2845,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2842,8 +2864,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -2862,8 +2883,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      "priority": true
     },
     {
       "id": "B002VA464S",
@@ -2901,8 +2921,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0BF976MJY",
@@ -2919,8 +2938,7 @@
       "features": [
         "【MULTIPLE COLOR TEMPERATURE & ADJUSTABLE BRIGHTNESS】There are 3 Color temperatures (2800K, 4800K & 6500K) which offer different lighting atmosphere; This Studio Light is equipped with 356 Led beads which offers a stable and ample output of 15W. Features a high CRI of 97+ for precise color rendering.",
         "【LIGHT PANEL & POWER CABLE】The 10” (25.5 cm) x 7.8” (19.8 cm) LED light panel with compact design allows you to carry around conveniently with durable storage bag. Thickened light shell works a diffusion, making the lighting more softer. Ideal USB port for powering the device with 5V, 2A DC wall cha"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     },
     {
       "id": "B0GYF7PRYR",
@@ -2937,8 +2955,7 @@
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 2700K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-11-29T02:51:29.839Z"
+      ]
     }
   ]
 }
