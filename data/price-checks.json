@@ -4182,6 +4182,51 @@
         }
       ],
       "requests": 16
+    },
+    {
+      "checkedAt": "2026-11-29T23:39:32.058Z",
+      "checked": 151,
+      "unchanged": 148,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0H2K3RD7C",
+          "title": "EA Sports Madden NFL 27 - Standard Edition PS5 |Disc I VideoGame",
+          "url": "https://www.amazon.com/dp/B0H2K3RD7C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.95,
+          "newPrice": null,
+          "oldPercentOff": 57,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B09KMH22T4",
+          "title": "adidas Kids Grand Court 2.0 Tennis Shoe - Unisex-Child Sneakers",
+          "url": "https://www.amazon.com/dp/B09KMH22T4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 37.68,
+          "newPrice": 37.84,
+          "oldPercentOff": 31,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BSBVPWCV",
+          "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
+          "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 282.97,
+          "newPrice": 280,
+          "oldPercentOff": 26,
+          "newPercentOff": 26,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 16
     }
   ]
 }
