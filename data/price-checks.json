@@ -4014,6 +4014,29 @@
         }
       ],
       "requests": 15
+    },
+    {
+      "checkedAt": "2026-11-29T02:51:29.839Z",
+      "checked": 149,
+      "unchanged": 148,
+      "updated": 1,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07KXQX3S3",
+          "title": "SANDISK 128GB microSD Card, Super Mario Super Mushroom Edition | Officially Licensed for Nintendo-Switch, UHS-I, Up to 100MB/s Read Speeds - SDSQXAO-128G-GNCZN",
+          "url": "https://www.amazon.com/dp/B07KXQX3S3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 35.99,
+          "newPrice": 49.11,
+          "oldPercentOff": 45,
+          "newPercentOff": 24,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 15
     }
   ]
 }
