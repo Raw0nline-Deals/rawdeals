@@ -4126,6 +4126,62 @@
         }
       ],
       "requests": 16
+    },
+    {
+      "checkedAt": "2026-11-29T20:39:56.192Z",
+      "checked": 151,
+      "unchanged": 147,
+      "updated": 4,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B08MV9FM8G",
+          "title": "Robe Factory LLC STAR WARS Darth Vader LED Light | Desk Lamp | Night Light | 24 Inches",
+          "url": "https://www.amazon.com/dp/B08MV9FM8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 39.13,
+          "newPrice": 38.96,
+          "oldPercentOff": 20,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07KXQX3S3",
+          "title": "SANDISK 128GB microSD Card, Super Mario Super Mushroom Edition | Officially Licensed for Nintendo-Switch, UHS-I, Up to 100MB/s Read Speeds - SDSQXAO-128G-GNCZN",
+          "url": "https://www.amazon.com/dp/B07KXQX3S3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 49.11,
+          "newPrice": 35.99,
+          "oldPercentOff": 24,
+          "newPercentOff": 45,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DP2PJCHR",
+          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
+          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 134.99,
+          "newPrice": 130.96,
+          "oldPercentOff": 21,
+          "newPercentOff": 23,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BSBVPWCV",
+          "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
+          "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 281.29,
+          "newPrice": 282.97,
+          "oldPercentOff": 26,
+          "newPercentOff": 26,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 16
     }
   ]
 }
