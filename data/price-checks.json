@@ -4037,6 +4037,95 @@
         }
       ],
       "requests": 15
+    },
+    {
+      "checkedAt": "2026-11-29T17:39:41.008Z",
+      "checked": 153,
+      "unchanged": 146,
+      "updated": 5,
+      "removed": 1,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B08MV9FM8G",
+          "title": "Robe Factory LLC STAR WARS Darth Vader LED Light | Desk Lamp | Night Light | 24 Inches",
+          "url": "https://www.amazon.com/dp/B08MV9FM8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 38.96,
+          "newPrice": 39.13,
+          "oldPercentOff": 20,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B06Y5K5BP9",
+          "title": "DTOL DS Lite Charger Replacement for Nintendo DS Lite, AC Adapter (100-240v) 2 Pack",
+          "url": "https://www.amazon.com/dp/B06Y5K5BP9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 7.99,
+          "newPrice": 9.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0DDPYQTXR",
+          "title": "Cutluxe Butcher Knife Set, Brisket, Breaking & Boning Knife for Meat | BBQ Carving & Slicing Blades, Ultra Sharp German Steel, Full Tang Ergonomic Handles – Grilling Gift",
+          "url": "https://www.amazon.com/dp/B0DDPYQTXR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 69.99,
+          "newPrice": 68.99,
+          "oldPercentOff": 48,
+          "newPercentOff": 49,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DP2PJCHR",
+          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
+          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 130.96,
+          "newPrice": 134.99,
+          "oldPercentOff": 23,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B01LXCDPPK",
+          "title": "Logitech C922x HD Pro PC Webcam, Full HD 1080p/30fps or 720p/60fps Video, HD Light Correction, Works with Microsoft Teams, Google Meet, Zoom, Nintendo Switch 2’s new GameChat mode, Mac/Tablet- Black",
+          "url": "https://www.amazon.com/dp/B01LXCDPPK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 74.99,
+          "newPrice": null,
+          "oldPercentOff": 38,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B09KMH22T4",
+          "title": "adidas Kids Grand Court 2.0 Tennis Shoe - Unisex-Child Sneakers",
+          "url": "https://www.amazon.com/dp/B09KMH22T4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 37.63,
+          "newPrice": 37.68,
+          "oldPercentOff": 32,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B01GH0ZJMU",
+          "title": "Columbia Youth Boys' Backcast Short, Breathable, UPF 50 Sun Protection",
+          "url": "https://www.amazon.com/dp/B01GH0ZJMU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 15.84,
+          "newPrice": 15.85,
+          "oldPercentOff": 37,
+          "newPercentOff": 37,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 16
     }
   ]
 }
