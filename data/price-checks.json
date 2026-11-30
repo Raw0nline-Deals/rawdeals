@@ -4261,6 +4261,150 @@
         }
       ],
       "requests": 15
+    },
+    {
+      "checkedAt": "2026-11-30T17:59:01.878Z",
+      "checked": 156,
+      "unchanged": 144,
+      "updated": 7,
+      "removed": 3,
+      "unavailable": 2,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0HDXCKNZ7",
+          "title": "Bedsure Ultra Soft Dog Blanket for Small Dogs Puppy Kitten, 3-Pack 23\"x16\" | Cute Paw Print Washable Fuzzy Flannel Fleece Throw Blanket,Cozy Dog Bed Crate Cover,New Indoor Cat Supply Gift Accessory Pink",
+          "url": "https://www.amazon.com/dp/B0HDXCKNZ7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 7.99,
+          "newPrice": 6.99,
+          "oldPercentOff": 43,
+          "newPercentOff": 50,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0B3Y28N87",
+          "title": "Prada Paradoxe by Prada for Women 3.0 oz Eau de Parfum Spray Rechargeable",
+          "url": "https://www.amazon.com/dp/B0B3Y28N87?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 123.86,
+          "newPrice": 122.99,
+          "oldPercentOff": 31,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00OV7UKDU",
+          "title": "SAFAVIEH Greek Key Table Lamp Set of 2, 29\" LIT4305A-SET2 | Metal Base, Fabric Shade, 2-Piece Set, On/Off Switch, E26 Base, Bulb Included, nightstand, console table, Assembly Required",
+          "url": "https://www.amazon.com/dp/B00OV7UKDU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 75.29,
+          "newPrice": 145.57,
+          "oldPercentOff": 50,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0BLWCJSC3",
+          "title": "Vitamix 5-Speed Immersion Blender 3-Piece Bundle, Stainless Steel/Black | 5-Speed Control, One-handed Operation, Stainless Blades, Whisk & Storage Case Included, 5-Foot Cord, Blend in Any Container",
+          "url": "https://www.amazon.com/dp/B0BLWCJSC3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 129.95,
+          "newPrice": 189.95,
+          "oldPercentOff": 35,
+          "newPercentOff": 5,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B005PODTUY",
+          "title": "Oster Blender 6 Cup Glass Jar, Black Lid",
+          "url": "https://www.amazon.com/dp/B005PODTUY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 24.2,
+          "newPrice": 25.37,
+          "oldPercentOff": 27,
+          "newPercentOff": 23,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GTTSM956",
+          "title": "Fintoriel Kitchen Cooking Tongs Set, 9\" & 12\", Green, 2 Pack | Built-in Stand & Dishwasher Safe; Heat Resistant up to 600°F; Perfect for Grilling, BBQ, Salad & Frying.",
+          "url": "https://www.amazon.com/dp/B0GTTSM956?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 6.99,
+          "newPrice": 6.99,
+          "oldPercentOff": 46,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CT559B2P",
+          "title": "PowerA Protection Case for Nintendo Switch/OLED/Lite - Peely, Protective, Gaming, Console Case, Accessories, Storage, Officially licensed",
+          "url": "https://www.amazon.com/dp/B0CT559B2P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 18.16,
+          "newPrice": 18.17,
+          "oldPercentOff": 21,
+          "newPercentOff": 21,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B08L34CXG3",
+          "title": "NBCP Controller Holder, Game Controller Rack Headset Stand for Xbox Series X S/Xbox one / PS5 / PS4 / NS/PC/Headset, Aluminum Metal Mount Universal Organizer for Video Game Accessories",
+          "url": "https://www.amazon.com/dp/B08L34CXG3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 22.39,
+          "newPrice": 20.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DP2PJCHR",
+          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
+          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 130.96,
+          "newPrice": 134.98,
+          "oldPercentOff": 23,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CTJ6GQGZ",
+          "title": "Shure MV7+ USB-C & XLR Podcast Dynamic Microphone - White | USB-C and XLR dynamic mic with LED touch panel, auto level and pop filter for podcasting, streaming and recording",
+          "url": "https://www.amazon.com/dp/B0CTJ6GQGZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 225,
+          "newPrice": 225,
+          "oldPercentOff": 25,
+          "newPercentOff": 25,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0HDSMB23G",
+          "title": "Smart Watches for Women, 1.27\" HD Fitness Watch for iPhone Samsung Android | Answer/Make Calls, 120+ Sport Modes Fitness Tracker with Heart Rate/Sleep/Stress Monitor, 3ATM Waterproof, 2 Bands Smartwatch",
+          "url": "https://www.amazon.com/dp/B0HDSMB23G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 46.54,
+          "newPrice": 46.54,
+          "oldPercentOff": 53,
+          "newPercentOff": 5,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B01GH0ZJMU",
+          "title": "Columbia Youth Boys' Backcast Short, Breathable, UPF 50 Sun Protection",
+          "url": "https://www.amazon.com/dp/B01GH0ZJMU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 15.85,
+          "newPrice": 14.99,
+          "oldPercentOff": 37,
+          "newPercentOff": 40,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 16
     }
   ]
 }
