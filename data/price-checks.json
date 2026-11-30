@@ -4450,6 +4450,51 @@
         }
       ],
       "requests": 16
+    },
+    {
+      "checkedAt": "2026-11-30T23:54:51.706Z",
+      "checked": 150,
+      "unchanged": 147,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0FYB45MM9",
+          "title": "Belkin USB-C Hub 7-Port 4K HDMI SD MicroSD 100W PD for Neo MacBook & More | HDMI 2.0 display support, SD and MicroSD card slots, compatible with Neo MacBook, iPad Pro, and Chromebook",
+          "url": "https://www.amazon.com/dp/B0FYB45MM9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 24.99,
+          "newPrice": 19.99,
+          "oldPercentOff": 29,
+          "newPercentOff": 0,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B01GH0ZJMU",
+          "title": "Columbia Youth Boys' Backcast Short, Breathable, UPF 50 Sun Protection",
+          "url": "https://www.amazon.com/dp/B01GH0ZJMU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.99,
+          "newPrice": 14.54,
+          "oldPercentOff": 40,
+          "newPercentOff": 42,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BSBVPWCV",
+          "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
+          "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 277.81,
+          "newPrice": 277.7,
+          "oldPercentOff": 27,
+          "newPercentOff": 27,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 15
     }
   ]
 }
