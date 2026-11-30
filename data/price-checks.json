@@ -4405,6 +4405,51 @@
         }
       ],
       "requests": 16
+    },
+    {
+      "checkedAt": "2026-11-30T20:36:48.469Z",
+      "checked": 151,
+      "unchanged": 148,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B005PODTUY",
+          "title": "Oster Blender 6 Cup Glass Jar, Black Lid",
+          "url": "https://www.amazon.com/dp/B005PODTUY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 25.37,
+          "newPrice": 25.37,
+          "oldPercentOff": 23,
+          "newPercentOff": 23,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0DP2PJCHR",
+          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
+          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 134.98,
+          "newPrice": 132.95,
+          "oldPercentOff": 21,
+          "newPercentOff": 22,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BSBVPWCV",
+          "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
+          "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 280,
+          "newPrice": 277.81,
+          "oldPercentOff": 26,
+          "newPercentOff": 27,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 16
     }
   ]
 }
