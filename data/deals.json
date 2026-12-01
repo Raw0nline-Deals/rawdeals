@@ -2,11 +2,376 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0CXH14PPD",
+      "title": "Razer BlackShark V2 X Wired PlayStation Gaming Headset, Black | 50mm Drivers, Cardioid Mic, Lightweight, Comfortable Noise Isolating Earcups, For PS5, Xbox Series X, PC, Switch, 3.5 mm Jack",
+      "image": "https://m.media-amazon.com/images/I/411600kNesL._SL500_.jpg",
+      "price": 28.99,
+      "percentOff": 42,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0CXH14PPD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "features": [
+        "TRIFORCE TITANIUM 50 MM DRIVERS — Our cutting-edge proprietary design divides the driver into 3 parts for the individual tuning of highs, mids, and lows—producing brighter, clearer audio with richer highs and more powerful lows",
+        "HYPERCLEAR CARDIOID MIC — An improved pickup pattern ensures more voice and less noise as it tapers off towards the mic’s back and sides, with the sweet spot easily placed at the mouth because of the mic’s bendable design"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0HB5PVL52",
+      "title": "Sanwuta 30 Pcs Halloween Crayon Dog Bandanas Bulk, Pet Costume Scarves | Colorful Crayon-shaped Pet Scarves for Halloween Parties, Groomers, Shelters, Classroom Events, Photos and Group Giveaways.",
+      "image": "https://m.media-amazon.com/images/I/51XnMvK3GiL._SL500_.jpg",
+      "price": 4.99,
+      "percentOff": 67,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0HB5PVL52?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "features": [
+        "30 Pack Halloween Crayon Dog Bandanas: includes 30 triangle dog bandanas in 6 bright crayon colors, with 5 pieces of each color; The bulk pack is ideal for multiple dogs, pet grooming salons, animal shelters, classrooms, pet boutiques, Halloween events and family celebrations",
+        "Fun Halloween Crayon Theme: designed to resemble oversized colorful crayons, these colorful bandanas feature six classic crayon-inspired colors that create a playful Halloween costume look; Perfectly for classroom Halloween parties, pet parades and themed photo shoots"
+      ]
+    },
+    {
+      "id": "B000R9AKYU",
+      "title": "Mountain Dew Soda, 12 Fl Oz Cans (Pack of 12)",
+      "image": "https://m.media-amazon.com/images/I/51pCsmOFYxL._SL500_.jpg",
+      "price": 8.97,
+      "percentOff": 40,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B000R9AKYU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.9,
+      "features": [
+        "Includes 12 (12 fl oz) cans of Mountain Dew Soda Pop, Original",
+        "MTN DEW exhilarates and quenches with its one of a kind taste"
+      ]
+    },
+    {
+      "id": "B0HKS8TCPG",
+      "title": "MRSDY Gaming Microphone for PC, USB Condenser Mic with AI Noise Reduction | Mute, Gain, Headphone Jack, RGB, Pop Filter, Shock Mount, Clear Sound, Suitable for PS4, PS5, Mac, Computer, Podcasting",
+      "image": "https://m.media-amazon.com/images/I/41c1ymHGsTL._SL500_.jpg",
+      "price": 23.98,
+      "percentOff": 27,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HKS8TCPG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 32.99,
+      "expires": "2026-12-15",
+      "features": [
+        "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
+        "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0F5WQ7JXF",
+      "title": "Pai Sence Fall Dog Bandanas Bulk for Small Dogs Sewn Edges 18\" 30Pcs S | Hemmed Dog Bandanas for Dogs Polyester Small Dog Bandana Bulk for Pets Groomer Dog Scarves Scarfs Party Grooming",
+      "image": "https://m.media-amazon.com/images/I/61-9jO7cU3L._SL500_.jpg",
+      "price": 14.98,
+      "percentOff": 40,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0F5WQ7JXF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.98,
+      "features": [
+        "Small dog bandana size:About 18.8 x 13.3 x 13.3 inch, suitable for most small dogs and cats doggies puppies kittens rabbits,please measure the size of your cutie and leave room to tie knot before buying",
+        "Fall dog bandanas materials:polyester,breathable and soft reversible;hemming seam edge stitching,sturdy and durable;can folded,easy to store and carry;can adjust the length according pet neck circumference"
+      ]
+    },
+    {
+      "id": "B095Q98Z97",
+      "title": "CELSIUS Sparkling Tropical Vibe, Functional Essential Energy Drink 12 Fl Oz (Pack of 12)",
+      "image": "https://m.media-amazon.com/images/I/51rislPV0tL._SL500_.jpg",
+      "price": 13.03,
+      "percentOff": 35,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B095Q98Z97?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.98,
+      "features": [
+        "Functional, Essential Energy with 200mg Caffeine to help you LIVE FIT",
+        "Made with Premium, Proven Ingredients and 7 Essential Vitamins"
+      ]
+    },
+    {
+      "id": "B0HKFQSNFQ",
+      "title": "BENGOO 60H Wireless Gaming Headset with RGB Lights for PS5 PS4 PC | 7.1 Surround Sound, Noise Cancelling Mic, Bluetooth 5.3, Memory Foam Ear Cushions, Compatible with Switch Mac",
+      "image": "https://m.media-amazon.com/images/I/41cl8hA+KNL._SL500_.jpg",
+      "price": 29.97,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HKFQSNFQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "expires": "2026-12-15",
+      "features": [
+        "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
+        "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0FK49MC3R",
+      "title": "Sanwuta 100 Pcs Halloween Dog Bandanas Bulk Collar Bows Small Medium Large | 50 Triangle Scarves 50 Bow Ties, Adjustable pets Costume Set, Soft Attachment Fabric, Holiday Parties Grooming accessory",
+      "image": "https://m.media-amazon.com/images/I/61yL5AXwElL._SL500_.jpg",
+      "price": 25.99,
+      "percentOff": 35,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0FK49MC3R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "Dog Bandana Tie Set: a total of 100 sets of packaging, you will receive 50 pieces Halloween dog bandanas (50 patterns, 1 each), 50 Halloween dog bow ties (50 patterns, 1 each), sufficient quantity and various designs to meet your dogs' Halloween party decoration and daily needs, suitable for sharing",
+        "Halloween Style: these dog bandanas and bow tie sets are designed with classic Halloween patterns, such as Pumpkin and other related elements, etc., with bright colors and stylish designs, make your pets impressive in the crowd"
+      ]
+    },
+    {
+      "id": "B09MSJ34R2",
+      "title": "CELSIUS Sparkling Mango Passionfruit, Functional Essential Energy Drink 12 Fl Oz (Pack of 12)",
+      "image": "https://m.media-amazon.com/images/I/418EwMw83UL._SL500_.jpg",
+      "price": 13.97,
+      "percentOff": 30,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B09MSJ34R2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.98,
+      "features": [
+        "Functional, Essential Energy with 200mg Caffeine to help you LIVE FIT",
+        "Made with Premium, Proven Ingredients and 7 Essential Vitamins"
+      ]
+    },
+    {
+      "id": "B0BZBZK4DS",
+      "title": "Logitech G Yeti GX Dynamic RGB Gaming/Podcast USB Microphone - Black | Blue VO!CE microphone for pc with smart audio lock, G HUB Control, supercardioid, USB plug and play on PC/Mac",
+      "image": "https://m.media-amazon.com/images/I/311ldsDAJtL._SL500_.jpg",
+      "price": 89.99,
+      "percentOff": 47,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BZBZK4DS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 169.99,
+      "features": [
+        "Be Dynamic: The Yeti GX is a premium RGB gaming mic powered by LIGHTSYNC, with a custom dynamic capsule and advanced software that deliver serious audio performance via USB",
+        "Dynamic Mic Capsule: Designed specifically for gamers, this microphone for gaming offers a broadcast-style dynamic mic capsule which uses a supercardioid pattern that ignores key clicks to focus on your voice"
+      ]
+    },
+    {
+      "id": "B0HQZ9Y8KP",
+      "title": "Magic Brush Glove Pet Hair, 2 Pack Removal Tool for Dogs and Cats (Blue) | Electrostatic Magic Brush, Reusable, for Furniture, Clothes and Car Seats, Grooming or Cleaning Needs",
+      "image": "https://m.media-amazon.com/images/I/41D2pheN3JL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 33,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0HQZ9Y8KP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "VERSATILE HAIR REMOVAL: Magic Brush Glove effectively removes pet hair from clothes, couches, car seats and carpets with its powerful electrostatic design that attracts and traps loose fur with just a simple wipe",
+        "COMFORTABLE DESIGN: Features a skin-friendly, breathable inner lining that prevents hand fatigue and sweating during extended grooming or cleaning sessions, ensuring maximum comfort for the user"
+      ]
+    },
+    {
+      "id": "B0F3PCQCXR",
+      "title": "Red Bull Sugarfree Energy Drink, White Peach, Peach Edition | contains caffeine, taurine, B-vitamins, sweeteners, and water, 12 fl oz, 24 cans (6 packs of 4)",
+      "image": "https://m.media-amazon.com/images/I/51DSr9HMjGL._SL500_.jpg",
+      "price": 44.72,
+      "percentOff": 30,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0F3PCQCXR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 63.88,
+      "features": [
+        "Enjoy a burst of White Peach in the Red Bull Summer Edition; Features taurine, an amino acid, plus four essential B-group vitamins B3, B6, B12 and B5, which contribute to normal energy-yielding metabolism"
+      ]
+    },
+    {
+      "id": "B0GS6QMG1R",
+      "title": "Pyle Dynamic USB/XLR Microphone for Podcasting, Streaming & Gaming, Cardioid Recording Mic with RGB Lighting, Mute Button, Zero-Latency Monitoring, Volume Control & Desktop Stand (PDMIC7B)",
+      "image": "https://m.media-amazon.com/images/I/31bsleRD+LL._SL500_.jpg",
+      "price": 45.99,
+      "percentOff": 22,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0GS6QMG1R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 58.99,
+      "features": [
+        "STUDIO SOUND CLARITY - Record clean, rich audio with this studio microphone built for creators. The dynamic core and cardioid pickup reduce room noise for crisp voiceovers. A perfect podcast microphone for streaming, interviews, and daily content",
+        "USB-C + XLR READY - Switch setups easily with dual connections: use it as a usbc microphone for plug-and-play recording, or as an xlr microphone for mixers and interfaces. This podcast mic supports home creators and pro studios with easy setup"
+      ]
+    },
+    {
+      "id": "B0FK49L47R",
+      "title": "Sanwuta 50 Pcs Halloween Dog Bandanas Bulk Charm Collar Bow Ties Pet | Adjustable Triangle Scarf for Small Medium Large Dogs, Pumpkin Ghost themed, Party Holiday grooming costume accessory",
+      "image": "https://m.media-amazon.com/images/I/61OK-q+VauL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 29,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0FK49L47R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.99,
+      "features": [
+        "Dog Bandana Tie Set: a total of 50 sets of packaging, you will receive 25 pieces Halloween dog bandanas (25 patterns, 1 each), 25 Halloween dog bow ties (25 patterns, 1 each), sufficient quantity and various designs to meet your dogs' Halloween party decoration and daily needs, suitable for sharing",
+        "Halloween Style: these dog bandanas and bow tie sets are designed with classic Halloween patterns, such as Pumpkin Corn Candy and other related elements, etc., with bright colors and stylish designs, make your pets more charming and impressive"
+      ]
+    },
+    {
+      "id": "B001E14104",
+      "title": "Red Bull Sugarfree Energy Drink | contains caffeine, taurine, B-vitamins, sweeteners, and water, 8.4 fl oz, pack of 24 cans",
+      "image": "https://m.media-amazon.com/images/I/41stNV4ytkL._SL500_.jpg",
+      "price": 31.3,
+      "percentOff": 20,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B001E14104?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 38.99,
+      "features": [
+        "The sugar free version of the original energy drink that gives you wiiings, Red Bull Sugar Free features taurine, an amino acid, plus four essential B-group vitamins B3, B6, B12 and B5, which contribute to normal energy-yielding metabolism",
+        "Each 8.4 fl oz can contains just 10 calories, 80mg of caffeine which helps to increase alertness, and no sugar"
+      ]
+    },
+    {
+      "id": "B0FCYHZWZ7",
+      "title": "CMOCIIY Plug & Play USB Computer Microphone, Flexible Gooseneck & Mute Button LED – Desktop Microphone for Gaming, YouTube, Streaming, Compatible with Windows/Mac (1.8m /6ft)",
+      "image": "https://m.media-amazon.com/images/I/3189ofG8RWL._SL500_.jpg",
+      "price": 11.19,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FCYHZWZ7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 13.99,
+      "expires": "2026-12-09",
+      "features": [
+        "Crystal-Clear Sound: This computer microphone features exceptional 360-degree omni-directional audio pickup, capturing your voice with clarity and natural tone within the optimal 6-12 inch range. And with windproof fluffy caps, the microphone can reduce the breaking noise generated by the spray and",
+        "Plug-and-Play, Easy To Use: No drivers or software, simply plug this usb microphone into your PC to be game-ready in seconds for gaming, streaming, or chatting. microphone for computer desktop for video recording is for windows and mac compatible. ( not a speaker.)"
+      ]
+    },
+    {
+      "id": "B0759Z4XZD",
+      "title": "Weaver Leather Livestock Wide Range Brush, Silver/Purple",
+      "image": "https://m.media-amazon.com/images/I/513-hAY7wPL._SL500_.jpg",
+      "price": 29.75,
+      "percentOff": 24,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0759Z4XZD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.19,
+      "features": [
+        "Strong, long-lasting bristles glide through hair to lift and separate",
+        "Round, barrel-shaped head is ideal for working around various angles and curves of the calf's body"
+      ]
+    },
+    {
+      "id": "B0H6JGMPQN",
+      "title": "Sweetude 100 Pcs Fall Dog Collar Flowers Charms Bulk Pet Collar, Fall Style | Autumn Thanksgiving Holiday, Dog Accessories Grooming Supplies, Puppy Bows Slides Attachment for Small Medium Large Dog Cat",
+      "image": "https://m.media-amazon.com/images/I/610+Li7LQsL._SL500_.jpg",
+      "price": 28.95,
+      "percentOff": 24,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0H6JGMPQN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 37.99,
+      "features": [
+        "Abundant Quantity: receive 100 pieces of fall dog collar flowers bulk in 50 unique styles, ensuring a vast selection of fall flower charms to meet your dog's daily styling and replacement needs for any occasion",
+        "Universal Fit: measuring approximately 3.15 inches ( 8 cm) in diameter with a 1.18-inch ( 3 cm) elastic band, these dog collar flowers bulk suit most small, medium, and large dogs and cats; Measure your fall's neck for a secure fit"
+      ]
+    },
+    {
+      "id": "B0B72Q41SB",
+      "title": "Maitys 80 Pcs Thanksgiving Dog Bows Halloween Bow Ties for Dogs Collar | Pet Bow Ties, Orange Turkey Pattern, for Small Medium Dogs and Cats, Holiday Party Grooming Accessories",
+      "image": "https://m.media-amazon.com/images/I/61Dus8wtSLL._SL500_.jpg",
+      "price": 25.99,
+      "percentOff": 21,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0B72Q41SB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 32.99,
+      "features": [
+        "You Will Get: the package contains 80 pieces of fall dog bows in different patterns and orange colors, sufficient quantity and various styles can meet your pet's dressing needs, you can give your pet different wearings in fall, autumn, or thanksgiving",
+        "Fall Elements: the dog grooming bows bulk fall are designed with various fall&thanksgiving elements, including maple leaf, turkey, pumpkin, flowers, etc., creating a strong fall&thanksgiving atmosphere"
+      ]
+    },
+    {
+      "id": "B0HKF7BVX5",
+      "title": "Huhumy 100 Pcs Christmas Plaid Dog Bandanas Bulk Plaid Bandanas for Dogs | Red and Green Christmas Dog Bandanas Bulk, Plaid Xmas Grooming Bandanas for Medium Large Dogs, Plaid Pet Triangle Scarf Decor",
+      "image": "https://m.media-amazon.com/images/I/61jiQwXzP2L._SL500_.jpg",
+      "price": 39.99,
+      "percentOff": 20,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0HKF7BVX5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "features": [
+        "Value Pack: you will receive 100 pieces Christmas plaid dog bandanas, constructed with adequate quantity and styles, each style comes with 1 piece, can meet your various demands or replacements of your lovely pet dogs, making it easy to dress up your furry friend in style, or can be applied as a gif",
+        "Xmas Dog Bandana: our plaid bandanas for dog are featured with classic color of red and green, printed on classic plaid elements, eye catching and attractive, adding a tough of mystery of Xmas party; A wonderful Christmas themed accessory for your dogs, which can make your puppy rock a trendy and ad"
+      ]
+    },
+    {
       "id": "B0BFJS31G8",
       "title": "Razer BlackShark V2 X Gaming Headset, 50mm Drivers, Quartz Pink | Cardioid Mic, Memory Foam Cushion, Lightweight- Comfortable, Noise Isolating Earcups, For PC, PS4, PS5, Switch",
       "image": "https://m.media-amazon.com/images/I/41eXlB8qstL._SL500_.jpg",
-      "price": 32.99,
-      "percentOff": 45,
+      "price": 34.99,
+      "percentOff": 42,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0BFJS31G8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-11-30",
@@ -14,13 +379,11 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 59.99,
-      "expires": "2026-12-01",
       "features": [
         "ADVANCED PASSIVE NOISE CANCELLATION — sturdy closed earcups fully cover ears to prevent noise from leaking into the headset, with its cushions providing a closer seal for more sound isolation.",
         "7.1 SURROUND SOUND FOR POSITIONAL AUDIO — Outfitted with custom-tuned 50 mm drivers, capable of software-enabled surround sound. Only available on Windows 10 64-bit"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0FGY1HZQY",
@@ -409,13 +772,11 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 69.99,
-      "expires": "2026-12-01",
       "features": [
         "It’s That Easy: The Logitech G Yeti Orb is a premium RGB gaming microphone with LIGHTSYNC that delivers best-in-class audio performance and ease of use via a simple USB connection",
         "LIGHTSYNC RGB Lights: RGB logo and status light work with LIGHTSYNC in G HUB to enable custom illumination effects and adapt to your play for a more immersive gaming experience"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0H9LFPVYK",
@@ -453,8 +814,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0G86TCCQS",
@@ -1008,8 +1368,8 @@
       "id": "B0CXGTGPZQ",
       "title": "Razer BlackShark V2 X Xbox Gaming Headset, 3.5mm Audio Jack, Black | 50mm Drivers, Cardioid Mic, Lightweight, Comfortable Noise Isolating Earcups, for Xbox Series X, Series S, PS5, PC, Switch",
       "image": "https://m.media-amazon.com/images/I/417tvL0BQeL._SL500_.jpg",
-      "price": 29.99,
-      "percentOff": 40,
+      "price": 39.99,
+      "percentOff": 20,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0CXGTGPZQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-11-27",
@@ -1017,13 +1377,11 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 49.99,
-      "expires": "2026-12-01",
       "features": [
         "TRIFORCE TITANIUM 50 MM DRIVERS — Our cutting-edge proprietary design divides the driver into 3 parts for the individual tuning of highs, mids, and lows—producing brighter, clearer audio with richer highs and more powerful lows",
         "HYPERCLEAR CARDIOID MIC — An improved pickup pattern ensures more voice and less noise as it tapers off towards the mic’s back and sides, with the sweet spot easily placed at the mouth because of the mic’s bendable design"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0CX8MT2M2",
@@ -1063,27 +1421,6 @@
         "BUTCHER KNIFE SET OF 3: Includes a 12\" brisket knife, a 10\" breaking cimeter knife, and a 6\" boning knife for meat cutting. The perfect BBQ knife set for any pitmaster.",
         "VERSATILE BBQ KNIFE SET: breaking down primals with the breaking knife, trimming fat or filleting with the deboning knife, portioning briskets with the slicing knife. The right meat cutting knife for each job."
       ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B07C4Y1XM5",
-      "title": "SOMIC G951pink Gaming Headset for PC, PS4, PS5, Laptop, Cat Ear Headphone USB Gaming Headphones with Mic Noise Cancelling, LED Light, 7.1 Virtual Surround Sound for Girls, Women",
-      "image": "https://m.media-amazon.com/images/I/41etRAyYVrL._SL500_.jpg",
-      "price": 41.59,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B07C4Y1XM5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-27",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 51.99,
-      "expires": "2026-12-01",
-      "features": [
-        "(●ↀωↀ●)✧7.1 VIRTUAL SURROUND SOUND - Immerse yourself in a captivating gaming experience with our pink gaming headset featuring a built-in USB audio sound chip and a 40mm high-resolution driver. It delivers a wide range of frequencies, allowing you to detect even the subtlest in-game sounds.",
-        "(●ↀωↀ●)✧TUNED FOR ENDLESS COMFORT - Designed for ultimate comfort, this cat headphone features large size leather earmuffs, an adjustable headband, and a 360° rotating microphone. Its skin-friendly and lightweight design ensures long-lasting comfort, making it perfect for gaming, conversations, and"
-      ],
-      "priority": true,
       "lastChecked": "2026-12-01T03:56:22.379Z"
     },
     {
@@ -1414,13 +1751,11 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 79.99,
-      "expires": "2026-12-01",
       "features": [
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0772KK55L",
@@ -1465,8 +1800,8 @@
       "id": "B0D9ZQTZ8N",
       "title": "Razer Kraken V4 X Wired USB-C & Type A Gaming Headset, Black | Cardioid Mic, Memory Foam Cushions, Chroma RGB Lighting, For PC, Mac, PS5, Nintendo Switch 2",
       "image": "https://m.media-amazon.com/images/I/41OruI80JAL._SL500_.jpg",
-      "price": 49.99,
-      "percentOff": 38,
+      "price": 57.59,
+      "percentOff": 28,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0D9ZQTZ8N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-11-26",
@@ -1474,13 +1809,11 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 79.99,
-      "expires": "2026-12-01",
       "features": [
         "TRIFORCE 40 MM DRIVERS — Razer patented 3-part driver design pushes out exceptional highs, mids and lows that doesn’t muddy, providing a more dynamic listening experience for deeper immersion",
         "RETRACTABLE HYPERCLEAR CARDIOID MIC — The improved pickup pattern in the microphone ensures more voice and less noise, while its retractable design allows for optimal positioning or protection when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0DZX63NRN",
@@ -1526,8 +1859,8 @@
       "id": "B09PZG4R17",
       "title": "Razer BlackShark V2 X Gaming Headset for PC, 3.5mm Audio Jack, White | 50mm Drivers, Cardioid Mic, Memory Foam Cushion, Lightweight- Comfortable, Noise Isolating Earcups, For Mac, PS4, PS5, Switch",
       "image": "https://m.media-amazon.com/images/I/41tUFcXMOKL._SL500_.jpg",
-      "price": 38.28,
-      "percentOff": 36,
+      "price": 39.99,
+      "percentOff": 33,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B09PZG4R17?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-11-26",
@@ -1539,8 +1872,7 @@
         "IMMERSIVE, 7.1 SURROUND SOUND — Heighten awareness with accurate positional audio that lets you pinpoint intuitively where every sound is coming from (only available on Windows 10 64-bit)",
         "TRIFORCE 50MM DRIVERS — Cutting-edge proprietary design that divides the driver into 3 parts for the individual tuning of highs, mids, and lows —producing brighter, clearer audio with richer highs and more powerful lows"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0DP2PJCHR",
@@ -2072,263 +2404,6 @@
       "lastChecked": "2026-12-01T03:56:22.379Z"
     },
     {
-      "id": "B01MXL3EOU",
-      "title": "FIFINE K669 Rose Red USB Microphone, Condenser Podcast Mic for Recording | PC Desk Microphone with Volume Knob Control, Metal Tripod Stand, USB Cable for Online Meeting, Streaming, Video Conferencing",
-      "image": "https://m.media-amazon.com/images/I/413769mg1rL._SL500_.jpg",
-      "price": 23.99,
-      "percentOff": 31,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B01MXL3EOU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 34.99,
-      "expires": "2026-12-01",
-      "features": [
-        "[Clear Audio Recording] With a frequency response of 20 Hz to 20 kHz and a signal-to-noise ratio of up to 78 dB, this USB microphone delivers consistently high-definition sound whether you're recording or in a meeting. Cardioid pickup pattern of podcast mic effectively reduces ambient noise from you",
-        "[Volume Knob Control] The volume knob on the condenser microphone lets you easily adjust the input level (turn left to decrease volume, turn right to increase volume, and turn fully left to mute). This intuitive knob eliminates the hassle of adjusting computer or sound card settings, making it simpl"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0H7886JGQ",
-      "title": "Alpine Swiss Walter Mens Golf Shorts 8.5” Inseam Hybrid Dress Shorts Lightweight Quick Dry Chino Shorts Casual BLK 32",
-      "image": "https://m.media-amazon.com/images/I/31BmcfIVzZL._SL500_.jpg",
-      "price": 23.99,
-      "percentOff": 52,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0H7886JGQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 50,
-      "expires": "2026-12-01",
-      "features": [
-        "PREMIUM HYBRID PERFORMANCE: The Walter shorts deliver the sharp, tailored look of high-end cotton chinos with the secret comfort of athletic wear. Crafted from a premium 185 GSM blend of 79% Nylon and 21% Spandex, this lightweight, moisture-wicking fabric features a deep matte finish that looks 100%",
-        "HIDDEN FLEX-WAISTBAND: Get a perfectly tailored, flat-front look with zero compromise on comfort. We built a premium, wide 1.75-inch elastic backing into the waist that provides the hidden stretch and all-day comfort of your favorite lounge shorts. The specialized interior waistband lining also prov"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0HLFB7KHB",
-      "title": "Kids Smart Watch with 32 Puzzle Games, Camera & Video Recording/Flashlight | 1.75\" Touch Screen with Music Player, Pedometer, Alarm Clock,Stopwatch, Smart Watches for Kids Ages 4-12",
-      "image": "https://m.media-amazon.com/images/I/51n29dtaRlL._SL500_.jpg",
-      "price": 25.99,
-      "percentOff": 80,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HLFB7KHB?tag=eddie060-20",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 129.95,
-      "expires": "2026-12-01",
-      "features": [
-        "【Easy to Use for Kids】Kids Smart Watch for Ages 4-12 – Designed with a 1.75\" TFT full-touch HD screen and an all-in-one design. No Wi-Fi, No SIM card, and No App download required. Just turn it on and it's ready to use. Kids can operate it independently with ease, giving parents peace of mind. The w",
-        "【32 Puzzle Games】This fun kids smartwatch comes loaded with 32 brain-boosting games that perfectly blend learning with play. Each game helps develop logical thinking, reaction time, and problem-solving skills while sparking creativity. Plus, unlike traditional watches, it includes a parent control f"
-      ],
-      "checkoutDiscount": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B00NN8FM7C",
-      "title": "Kind Healthy Grains Granola, Peanut Butter Clusters, Gluten Free, Healthy Snack Mix, 10g Protein, 11oz, 6 Count",
-      "image": "https://m.media-amazon.com/images/I/51kC4abDAYL._SL500_.jpg",
-      "price": 24.82,
-      "percentOff": 22,
-      "category": "Food",
-      "url": "https://www.amazon.com/dp/B00NN8FM7C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 31.99,
-      "features": [
-        "Six 11 oz bags of KIND HEALTHY GRAINS Granola, Peanut Butter Clusters Protein",
-        "Gluten free snacks made with five super grains - oats, buckwheat, millet, amaranth and quinoa"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0D16JX7FJ",
-      "title": "Under Armour Men's Freedom Tech Big Flag Logo Shorts, 001 Black, LG",
-      "image": "https://m.media-amazon.com/images/I/3100opyHKCL._SL500_.jpg",
-      "price": 21,
-      "percentOff": 36,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0D16JX7FJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 33,
-      "features": [
-        "Regular Fit: Classic, right-down-the-middle fit: not too tight, not too loose.",
-        "UA Tech fabric is quick-drying, ultra-soft & has a more natural feel"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0FXQXRYV1",
-      "title": "Boy Swimming Trunks with Compress 10-12 Yellow Waffle Running Board Shorts | Boys Built-in Shorts With Pockets,Breathable Fabric,Sun protection Everyday Shorts",
-      "image": "https://m.media-amazon.com/images/I/51VqhV+ZQuL._SL500_.jpg",
-      "price": 14.99,
-      "percentOff": 25,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0FXQXRYV1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.99,
-      "expires": "2026-12-01",
-      "features": [
-        "Made to Daily Life: Our kids boards shorts are made to long useful. Swimming suits are quick dry. And drawstring not only looks stylish, but won’t easily loosen.",
-        "Comfortable Compress Liner: Our boys swim shorts use elasticity black compression layers. Bathing suits lining and ultra-soft, breathable and lightweight fabric to ensure boys comfort."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0HPRZDZ53",
-      "title": "Fitness Tracker, Smart Watch for Women Men with 24/7 Heart Rate/Blood Pressure/Blood Oxygen Monitor,Sleep Tracker,Step & Calorie Counter, IP68 Waterproof Fitness Watches Compatible with Android&iPhone",
-      "image": "https://m.media-amazon.com/images/I/41BFipQ3y8L._SL500_.jpg",
-      "price": 39.99,
-      "percentOff": 60,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HPRZDZ53?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "expires": "2026-12-01",
-      "features": [
-        "【Health & Lifestyle Management】Stay on top of your health with 24/7 real-time tracking of heart rate, blood oxygen, and sleep patterns. Get in-depth sleep analysis and personalized reports to improve your sleep quality. Additional smart features include weather updates, hydration and sedentary remin",
-        "【1.47\" Touchscreen & 200+ Dials】Enjoy a crystal-clear 1.47-inch TFT display with brilliant clarity and responsive touch control. The GloryFit app offers over 200 stylish watch faces, plus the option to upload your own photo for a personalized look. This feature-rich display seamlessly combines advan"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0CT39LH7W",
-      "title": "Aueyan Mens Swim Trunks with Compression Liner Funny Swimming Trunks for Men Duck Beach Shorts Men's Swimwear 5 Inch Inseam Board Shorts Fun Graphic Swimsuit Young Man Teens Boys Swimsuit,Large",
-      "image": "https://m.media-amazon.com/images/I/41GDpQblF4L._SL500_.jpg",
-      "price": 22.39,
-      "percentOff": 20,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0CT39LH7W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 27.99,
-      "expires": "2026-12-01",
-      "features": [
-        "Mens Swim Trunks with COMPRESSION LINER: 2 in 1 mens swimsuit trunks with built in boxer brief liner,which has stretch,supportive to keep everything in place. The liner help keep sand out and prevent chafing,so comfortable for all day long wear,which is different from traditional mesh lining.",
-        "4 POCKETS: Men's swim trunks with pockets: 2 side zipper pockets,1 back pocket,1 pocket on leg of compression liner,total four pockets. It is very convenient for you to take the small items,phone,keys or cards etc,put them to the zippered pockets,or any other as you like."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0HHRY28DB",
-      "title": "Smart Watch for Women, 1.27\" HD Fitness Watch(Answer/Make Calls), 2 Bands | Compatible iPhone/Samsung/Android, 120+ Sport Modes smartwatch with heart rate, sleep tracker & step counter, 3ATM Waterproof",
-      "image": "https://m.media-amazon.com/images/I/513DZmSS-qL._SL500_.jpg",
-      "price": 45.59,
-      "percentOff": 24,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HHRY28DB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 59.99,
-      "expires": "2026-12-01",
-      "features": [
-        "【Calls & Message Notifications】Direct Bluetooth 5.3 calling—make and answer calls right from your wrist via the built-in speaker. Stay updated with real-time SMS and app alerts (Facebook, WhatsApp, Instagram) . (Note: Text reply not supported)",
-        "【24/7 Health & Sleep Monitor】Tensky smartwatch with 24/7 heart rate and sleep monitoring. Tracks deep, light, and REM sleep stages synced via the VeryFit App."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0HPF7VVR9",
-      "title": "QISUKUS Smart Watch Built-in Alexa, Answer & Make Calls, 1.83\" Fitness Watch IP68 Waterproof, Heart Rate, Sleep & Stress Monitor, Step Counter Smartwatch for Women Men, Compatible with Android iOS",
-      "image": "https://m.media-amazon.com/images/I/41VZM6ayk4L._SL500_.jpg",
-      "price": 45.99,
-      "percentOff": 54,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HPF7VVR9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "features": [
-        "[Built-in Alexa & Hands-free Calling] This smart watch features built-in Alexa for convenient hands-free control. Tap the screen or press the button to activate Alexa to set alarms, play music, check weather and operate smart home devices. It supports making and receiving calls directly on your wris",
-        "[24/7 All-Round Health Monitoring] Monitor your real-time heart rate, SpO2, stress level and sleep quality around the clock. It provides breathing exercises to relieve stress and detailed sleep analysis. Additional practical functions include menstrual cycle tracking, water intake reminders and sede"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0GKP754VG",
-      "title": "westwolf Swim Trunks for Little Boy Kid Swim Shorts Compress Baseball Bathing Suits Size 8-9",
-      "image": "https://m.media-amazon.com/images/I/51BUFhENmAL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 20,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0GKP754VG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.99,
-      "expires": "2026-12-01",
-      "features": [
-        "Made to Daily Life: Our kids boards shorts are made to long useful. Swimming suits are quick dry. And drawstring not only looks stylish, but won’t easily loosen.",
-        "Comfortable Compress Liner: Our boys swim shorts use elasticity black compression layers. Bathing suits lining and ultra-soft, breathable and lightweight fabric to ensure boys comfort."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B01GH0ZJMU",
-      "title": "Columbia Youth Boys' Backcast Short, Breathable, UPF 50 Sun Protection",
-      "image": "https://m.media-amazon.com/images/I/41UyvDFSltL._SL500_.jpg",
-      "price": 14.54,
-      "percentOff": 42,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B01GH0ZJMU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 25,
-      "features": [
-        "ADVANCED TECHNOLOGY: Columbia Youth Boys' PFG Backcast Short features our signature UPF 50 fabric for protection against harmful UVA and UVB rays and skin damage.",
-        "HANDY FEATURES: These boys' fishing shorts feature two side pockets to keep your little one's small items."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0HR7WKLLR",
-      "title": "Smart Watch for Women Android/iPhone: Fitness Tracker Smart Watches Rose Gold IP68 Waterproof Bluetooth Calls Answer&Make 1.85\" Smartwatch Activity Pedometer Heart Rate SpO2 Monitor 120+ Sports Model",
-      "image": "https://m.media-amazon.com/images/I/51CxjC9lrnL._SL500_.jpg",
-      "price": 26.39,
-      "percentOff": 20,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HR7WKLLR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 32.99,
-      "expires": "2026-12-01",
-      "features": [
-        "Bluetooth Calling and Message Notifications Smartwatch for Women: The smart watch with text and call womens watches features speaker and microphone, enabling you to answer make and reject calls on ladies watch. When you receive calls, texts, or SNS notifications (Facebook, WhatsApp, etc.), the smart",
-        "All-Day Heart Rate Monitor Watch & Sleep Monitoring Rose Gold Watches: The fitness watches for women sports watch features advanced sport optical sensors and cutting-edge measurement technology to track your heart rate, smartwatch for teenagers fitness tracker watch for women helping you gain insigh"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
       "id": "B0C74GYW3J",
       "title": "FIFINE AmpliGame AM8T XLR/USB Gaming Microphone Set, Dynamic PC Mic | Streaming RGB Mic Kit with Boom Arm Stand, Mute Button, Headphones Jack, for Podcasting Recording Vocal Voice-Over",
       "image": "https://m.media-amazon.com/images/I/41rKkw3TT2L._SL500_.jpg",
@@ -2364,8 +2439,7 @@
       "features": [
         "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
         "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      ]
     },
     {
       "id": "B0CKLS8P2Q",
@@ -2382,15 +2456,14 @@
       "features": [
         "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
         "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      ]
     },
     {
       "id": "B0HLL8FK69",
       "title": "Ordtop 2.4GHz Wireless Gaming Headset for PS5/PS4/PC/Switch, 45H RGB Lights | Gaming Headphones with ENC Mic, 7.1 Surround Sound, 40mm Drivers, <20ms Low Latency, 276g Lightweight, Memory Foam 2026",
       "image": "https://m.media-amazon.com/images/I/41krrTHUUuL._SL500_.jpg",
-      "price": 39.99,
-      "percentOff": 60,
+      "price": 49.99,
+      "percentOff": 50,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0HLL8FK69?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-11-28",
@@ -2398,13 +2471,11 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 99.99,
-      "expires": "2026-12-01",
       "features": [
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B07JG9JB29",
@@ -2423,8 +2494,7 @@
         "Maximum compatible headphone dimensions (inside): 8.6 x 8.2 x 2.3 inches. Compatible with wired/wireless headphones.",
         "Compatible with SteelSeries ARCTIS 7+ DESTINY 2: LIGHTFALL EDITION, Arctis Nova 7/7P/7X Wireless Gen 2, Arctis Nova Pro Wireless X, Arctis Nova Pro Wireless, Arctis Nova 1P, Arctis Nova 1X, Arctis Nova 1, Arctis Nova 3, Arctis Nova 7P Wireless, Arctis Nova 7X Wireless, Arctis Nova Elite case."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0BSBVPWCV",
@@ -2458,13 +2528,12 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 129.99,
-      "expires": "2026-12-01",
+      "expires": "2026-12-14",
       "features": [
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B07PSCCC78",
@@ -2525,27 +2594,6 @@
       "features": [
         "【7.1PRO Surround Sound】Equipped with a 50mm dynamic driver and advanced 2.4GHz lossless technology, this ps5 headset delivers enhanced audio clarity and precise spatial awareness. The 7.1 surround sound creates lifelike 3D soundscapes, allowing you to hear critical details like enemy footsteps or di",
         "【20ms Ultra-Low Latency Headset】Experience flawless audio-video sync with <20ms latency – faster and more stable. Ideal for competitive games, this wireless gaming headset ensures ultra-smooth performance without lag or interference. Smart power management prevents boot issues by auto-resetting when"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0BJ72M77L",
-      "title": "SOMIC G951S Green Gaming Headset with Microphone for PS4, PS5, Xbox One, PC, Cat Ear Headphones Over Ear with in-Line Mic Control, Stereo Sound for Girls, Woman",
-      "image": "https://m.media-amazon.com/images/I/418LJsjWB8L._SL500_.jpg",
-      "price": 31.99,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0BJ72M77L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-26",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "expires": "2026-12-01",
-      "features": [
-        "STEREO SOUND QUALITY: Built-in 40 mm high fidelity speakers, which can produce rich sound quality, vivid sound field, high sound clarity and sound shock feeling.",
-        "MULTI-PLATFORM COMPATIBLE (3.5mm PLUG): The headset is compatible with Xbox one/ Xbox one X/S controller, Nintendo switch, PS4, PS5, PC, laptop, smartphone and other devices that has 3.5mm jack."
       ],
       "priority": true,
       "lastChecked": "2026-12-01T03:56:22.379Z"
@@ -2632,80 +2680,21 @@
       "lastChecked": "2026-12-01T03:56:22.379Z"
     },
     {
-      "id": "B0FY2R5R8X",
-      "title": "LHBGO Package Delivery Box with Sign, Lockable & Weatherproof Anti-Theft Parcel Delivery Box for Porch, Curbside, Patio，Black",
-      "image": "https://m.media-amazon.com/images/I/41STLqUJgiL._SL500_.jpg",
-      "price": 135.99,
-      "originalPrice": 159.99,
-      "percentOff": 15,
-      "category": "Home",
-      "url": "https://www.amazon.com/dp/B0FY2R5R8X?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-11-26",
-      "expires": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "features": [
-        "Enhanced Anti-Theft Protection - Our parcel delivery box is equipped with a precision-engineered anti-theft device, featuring a one-way delivery system and a sturdy internal baffle to provide extra protection from porch pirates, ensuring that your packages stay safe.",
-        "Spacious Storage Capacity - With its generous dimensions, our package delivery box can hold multiple parcels. Say goodbye to missed deliveries and enjoy a more convenient way to manage your shipments."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0BTCT7BJP",
-      "title": "NEEWER Camera Slider Dolly with Ball Head & Phone Clamp, 4 Wheeled, SD001 | Tabletop Dolly, Manual Skater, 360° Panorama, Compatible with DSLR Camera Video Camcorder GoPro iPhone Android Smartphone",
-      "image": "https://m.media-amazon.com/images/I/41H+bKeq7rL._SL500_.jpg",
-      "price": 33.44,
-      "originalPrice": 41.8,
-      "percentOff": 20,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0BTCT7BJP?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-11-26",
-      "expires": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "features": [
-        "【Linear & Circular Movement】 NEEWER SD001 is an articulating manual camera dolly that moves in straight lines or circles for sliding and panning shots. By adjusting the wheels at -45°/+45°, you can control the panoramic areas to shoot subjects of various sizes with your mirrorless cameras, mini camc",
-        "【Smooth & Quiet Wheels】 Padded with soft rubber rings, the wheels move quietly and smoothly on the floor, table, and camera slider for a noise free video recording environment. Not suitable for telephoto lenses"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
       "id": "B09XF23WY2",
       "title": "Lepro Clip on Desk Lamp, LED Reading Light with Clamp, 460LM 5W, Black | 3 Color Modes 10 Brightness, Dimmable, USB Small Desk Light with Gooseneck Swing Arm for Nail, Home Office and Dorm",
       "image": "https://m.media-amazon.com/images/I/31n1Qsepg+L._SL500_.jpg",
-      "price": 15.33,
+      "price": 17.54,
       "originalPrice": 18.99,
-      "percentOff": 19,
+      "percentOff": 8,
       "category": "Home",
       "url": "https://www.amazon.com/dp/B09XF23WY2?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
       "added": "2026-11-26",
-      "expires": "2026-12-01",
       "sample": false,
       "source": "api",
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
-      "id": "B0FLKC5JN4",
-      "title": "CMF BY Nothing Headphone Pro Active Noise Canceling Wireless Headphones Bluetooth 5.4 Over The Ear Headset, 50H ANC Playtime, Bass&Treble Slider, Custom EQ&Spatial Audio, Hi-Res LDAC, Light Grey",
-      "image": "https://m.media-amazon.com/images/I/31r72RmI-rL._SL500_.jpg",
-      "price": 49,
-      "originalPrice": 79,
-      "percentOff": 38,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0FLKC5JN4?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-11-26",
-      "expires": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "features": [
-        "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
-        "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      ]
     },
     {
       "id": "B09Q2ZZGH2",
@@ -2744,8 +2733,7 @@
       "features": [
         "Custom Three-Capsule Array: Produces clear, powerful, broadcast-quality sound for YouTube, game streaming, podcasting, Zoom calls and music.",
         "Blue VOICE Software: Craft the perfect broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples. Advanced Blue VOICE is compatible with Yeti, Yeti Nano and Yeti X. To access Blue VOICE, please download Logitech’s free G HUB software."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      ]
     },
     {
       "id": "B07Y1C6GDS",
@@ -2803,8 +2791,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2823,8 +2810,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -2843,8 +2829,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      "priority": true
     },
     {
       "id": "B002VA464S",
@@ -2867,42 +2852,21 @@
       "lastChecked": "2026-12-01T03:56:22.379Z"
     },
     {
-      "id": "B0GX5XQG45",
-      "title": "ROCOCO Easy Handle Meat Cleaver - Effort Saving Chef Knife | Unique Laser Dasmascus Texture, Kitchen, BBQ, Birthday Gifts Men Women",
-      "image": "https://m.media-amazon.com/images/I/51DnnHv8-ML._SL500_.jpg",
-      "price": 27.99,
-      "originalPrice": 40.44,
-      "percentOff": 31,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0GX5XQG45?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-11-25",
-      "expires": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "features": [
-        "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
-        "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
-    },
-    {
       "id": "B0BF976MJY",
       "title": "2-Pack LED Video Light Kit, NiceVeedi Studio Light, 2800-6500K Dimmable Photography Lighting Kit with Tripod Stand&Phone Holder, 73\" Stream Light for Video Recording, Game Streaming, YouTube",
       "image": "https://m.media-amazon.com/images/I/416LIaAUumL._SL500_.jpg",
-      "price": 39.99,
+      "price": 45.59,
       "originalPrice": 49.99,
-      "percentOff": 20,
+      "percentOff": 9,
       "category": "Tech",
       "url": "https://www.amazon.com/dp/B0BF976MJY?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
       "added": "2026-11-25",
-      "expires": "2026-12-01",
       "sample": false,
       "source": "api",
       "features": [
         "【MULTIPLE COLOR TEMPERATURE & ADJUSTABLE BRIGHTNESS】There are 3 Color temperatures (2800K, 4800K & 6500K) which offer different lighting atmosphere; This Studio Light is equipped with 356 Led beads which offers a stable and ample output of 15W. Features a high CRI of 97+ for precise color rendering.",
         "【LIGHT PANEL & POWER CABLE】The 10” (25.5 cm) x 7.8” (19.8 cm) LED light panel with compact design allows you to carry around conveniently with durable storage bag. Thickened light shell works a diffusion, making the lighting more softer. Ideal USB port for powering the device with 5V, 2A DC wall cha"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+      ]
     },
     {
       "id": "B0GYF7PRYR",
@@ -2918,9 +2882,8 @@
       "source": "api",
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
-        "【Powerful Video Light】Features with 2700K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-01T03:56:22.379Z"
+        "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
+      ]
     }
   ]
 }
