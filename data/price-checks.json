@@ -5311,6 +5311,73 @@
         }
       ],
       "requests": 15
+    },
+    {
+      "checkedAt": "2026-12-01T21:46:31.357Z",
+      "checked": 95,
+      "unchanged": 90,
+      "updated": 3,
+      "removed": 1,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0B3Y28N87",
+          "title": "Prada Paradoxe by Prada for Women 3.0 oz Eau de Parfum Spray Rechargeable",
+          "url": "https://www.amazon.com/dp/B0B3Y28N87?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 122.95,
+          "newPrice": 122.99,
+          "oldPercentOff": 32,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0772KK55L",
+          "title": "Nike Women's Air Max Torch 4, Pure Platinum/Black-Cool Grey-Wolf Grey, 8",
+          "url": "https://www.amazon.com/dp/B0772KK55L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 68.86,
+          "newPrice": 68.88,
+          "oldPercentOff": 31,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D9ZQTZ8N",
+          "title": "Razer Kraken V4 X Wired USB-C & Type A Gaming Headset, Black | Cardioid Mic, Memory Foam Cushions, Chroma RGB Lighting, For PC, Mac, PS5, Nintendo Switch 2",
+          "url": "https://www.amazon.com/dp/B0D9ZQTZ8N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 57.59,
+          "newPrice": 59.99,
+          "oldPercentOff": 28,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09KMH22T4",
+          "title": "adidas Kids Grand Court 2.0 Tennis Shoe - Unisex-Child Sneakers",
+          "url": "https://www.amazon.com/dp/B09KMH22T4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 37.84,
+          "newPrice": 55,
+          "oldPercentOff": 31,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0HLL8FK69",
+          "title": "Ordtop 2.4GHz Wireless Gaming Headset for PS5/PS4/PC/Switch, 45H RGB Lights | Gaming Headphones with ENC Mic, 7.1 Surround Sound, 40mm Drivers, <20ms Low Latency, 276g Lightweight, Memory Foam 2026",
+          "url": "https://www.amazon.com/dp/B0HLL8FK69?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 49.99,
+          "newPrice": 49.99,
+          "oldPercentOff": 50,
+          "newPercentOff": 50,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        }
+      ],
+      "requests": 10
     }
   ]
 }
