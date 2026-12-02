@@ -5412,6 +5412,40 @@
         }
       ],
       "requests": 10
+    },
+    {
+      "checkedAt": "2026-12-02T04:15:49.742Z",
+      "checked": 92,
+      "unchanged": 90,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0B3Y28N87",
+          "title": "Prada Paradoxe by Prada for Women 3.0 oz Eau de Parfum Spray Rechargeable",
+          "url": "https://www.amazon.com/dp/B0B3Y28N87?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 122.96,
+          "newPrice": 118.4,
+          "oldPercentOff": 32,
+          "newPercentOff": 34,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BSBXLYXW",
+          "title": "Logitech G Yeti Orb Condenser RGB USB Gaming Microphone - Black | LIGHTSYNC, Cardioid, for streaming, plug and play for PC/Mac",
+          "url": "https://www.amazon.com/dp/B0BSBXLYXW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 39.99,
+          "newPrice": 54.99,
+          "oldPercentOff": 43,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 10
     }
   ]
 }
