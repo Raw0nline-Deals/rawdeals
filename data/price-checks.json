@@ -5446,6 +5446,128 @@
         }
       ],
       "requests": 10
+    },
+    {
+      "checkedAt": "2026-12-02T18:44:38.747Z",
+      "checked": 91,
+      "unchanged": 81,
+      "updated": 3,
+      "removed": 6,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B00QIT9NDW",
+          "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+          "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.29,
+          "newPrice": 4.48,
+          "oldPercentOff": 28,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HB5PVL52",
+          "title": "Sanwuta 30 Pcs Halloween Crayon Dog Bandanas Bulk, Pet Costume Scarves | Colorful Crayon-shaped Pet Scarves for Halloween Parties, Groomers, Shelters, Classroom Events, Photos and Group Giveaways.",
+          "url": "https://www.amazon.com/dp/B0HB5PVL52?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.99,
+          "newPrice": 4.99,
+          "oldPercentOff": 67,
+          "newPercentOff": 67,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B09MSJ34R2",
+          "title": "CELSIUS Sparkling Mango Passionfruit, Functional Essential Energy Drink 12 Fl Oz (Pack of 12)",
+          "url": "https://www.amazon.com/dp/B09MSJ34R2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 13.97,
+          "newPrice": 23.49,
+          "oldPercentOff": 30,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0F3PCQCXR",
+          "title": "Red Bull Sugarfree Energy Drink, White Peach, Peach Edition | contains caffeine, taurine, B-vitamins, sweeteners, and water, 12 fl oz, 24 cans (6 packs of 4)",
+          "url": "https://www.amazon.com/dp/B0F3PCQCXR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 44.72,
+          "newPrice": 68.88,
+          "oldPercentOff": 30,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0B3Y28N87",
+          "title": "Prada Paradoxe by Prada for Women 3.0 oz Eau de Parfum Spray Rechargeable",
+          "url": "https://www.amazon.com/dp/B0B3Y28N87?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 118.4,
+          "newPrice": 122.99,
+          "oldPercentOff": 34,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09NS6LLR7",
+          "title": "Blue Zoca Waterproof Blanket for Car, SUV Cargo & Pets | Leakproof Reversible Fleece Throw, Machine Washable Dog Blanket for Couch, Bed, Travel & Accidents | Travel Size 65x50, Black",
+          "url": "https://www.amazon.com/dp/B09NS6LLR7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 52.49,
+          "newPrice": 69.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0BSBXLYXW",
+          "title": "Logitech G Yeti Orb Condenser RGB USB Gaming Microphone - Black | LIGHTSYNC, Cardioid, for streaming, plug and play for PC/Mac",
+          "url": "https://www.amazon.com/dp/B0BSBXLYXW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 54.99,
+          "newPrice": 69.99,
+          "oldPercentOff": 21,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B01FHOWYA2",
+          "title": "Ninja Fit Compact Personal Blender, 700W, (2) 16oz Cups, QB3001SS | 700-watt base blends smoothies, shakes & frozen drinks. (2) 16-oz to-go cups w/ spout lids. Dishwasher safe.",
+          "url": "https://www.amazon.com/dp/B01FHOWYA2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 44.99,
+          "newPrice": 42.29,
+          "oldPercentOff": 36,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B093PX6C5H",
+          "title": "WSYEAR Birthday Gifts for Daughter from Dad,to My Daughter Gifts from Dad- Table Lamp Best Father Daughter Valentines Day Mothers Day Graduation Gifts for Grown Daughter",
+          "url": "https://www.amazon.com/dp/B093PX6C5H?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.99,
+          "newPrice": 19.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0DP2PJCHR",
+          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
+          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 132.95,
+          "newPrice": 130.96,
+          "oldPercentOff": 22,
+          "newPercentOff": 23,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 10
     }
   ]
 }
