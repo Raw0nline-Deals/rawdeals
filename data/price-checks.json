@@ -5647,6 +5647,84 @@
         }
       ],
       "requests": 9
+    },
+    {
+      "checkedAt": "2026-12-03T04:31:12.649Z",
+      "checked": 83,
+      "unchanged": 77,
+      "updated": 4,
+      "removed": 1,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07K1FVM4S",
+          "title": "Versace Eros Flame for Men 3.4 oz Eau de Parfum Spray",
+          "url": "https://www.amazon.com/dp/B07K1FVM4S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 69.99,
+          "newPrice": 69.98,
+          "oldPercentOff": 53,
+          "newPercentOff": 53,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B08RTFMJQ9",
+          "title": "ELEMIS Pro-Collagen Marine Moisture Essence, Hydrates & Plumps Skin, 100ml | Pro-Collagen marine moisture essence. Hydrating essence for smoother plumper skin and a youthful glow.",
+          "url": "https://www.amazon.com/dp/B08RTFMJQ9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 71.25,
+          "newPrice": 95,
+          "oldPercentOff": 28,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0B3Y28N87",
+          "title": "Prada Paradoxe by Prada for Women 3.0 oz Eau de Parfum Spray Rechargeable",
+          "url": "https://www.amazon.com/dp/B0B3Y28N87?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 129.8,
+          "newPrice": 130.59,
+          "oldPercentOff": 28,
+          "newPercentOff": 27,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0BV32YNQT",
+          "title": "Resident Evil 6 HD PS4 (PS4) [video game]",
+          "url": "https://www.amazon.com/dp/B0BV32YNQT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 21.48,
+          "newPrice": 21.4,
+          "oldPercentOff": 28,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0772KK55L",
+          "title": "Nike Women's Air Max Torch 4, Pure Platinum/Black-Cool Grey-Wolf Grey, 8",
+          "url": "https://www.amazon.com/dp/B0772KK55L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 68.88,
+          "newPrice": 69.01,
+          "oldPercentOff": 31,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DP2PJCHR",
+          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
+          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 134.99,
+          "newPrice": 130.96,
+          "oldPercentOff": 21,
+          "newPercentOff": 23,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 9
     }
   ]
 }
