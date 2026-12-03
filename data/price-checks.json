@@ -5725,6 +5725,172 @@
         }
       ],
       "requests": 9
+    },
+    {
+      "checkedAt": "2026-12-03T18:46:56.893Z",
+      "checked": 95,
+      "unchanged": 81,
+      "updated": 7,
+      "removed": 4,
+      "unavailable": 3,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07TN3C2HD",
+          "title": "Cheez-It Cheese Crackers, Baked Snack Crackers, Lunch Snacks, Original (40 Packs)",
+          "url": "https://www.amazon.com/dp/B07TN3C2HD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 13,
+          "newPrice": 12.99,
+          "oldPercentOff": 28,
+          "newPercentOff": 28,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07PBXRJ7G",
+          "title": "Melissa & Doug Dust Sweep Mop 6-Piece Wooden Cleaning Toy Set | 6 Pcs, Cleaning Pretend Play, Wooden Broom, Mop, Duster, Dustpan, Brush, Toy Storage Stand, Preschool Toys for Kids, Ages 3+",
+          "url": "https://www.amazon.com/dp/B07PBXRJ7G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.59,
+          "newPrice": null,
+          "oldPercentOff": 44,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B08R4GRB2N",
+          "title": "Starbucks by Nespresso Vertuo, Blonde Roast Espresso, 50-count | Blonde Roast Coffee Espresso Pods",
+          "url": "https://www.amazon.com/dp/B08R4GRB2N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 49.99,
+          "newPrice": 64,
+          "oldPercentOff": 23,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0DRW6Q453",
+          "title": "LEGO Friends Friendship Road-Trip Travel Car Toy - Buildable Storytelling Playset with Pretend Play Toys and Puppy Figurine - Fun Birthday Gift Idea for Girls & Boys, Ages 6+ - 42659",
+          "url": "https://www.amazon.com/dp/B0DRW6Q453?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 11.99,
+          "newPrice": 15.95,
+          "oldPercentOff": 40,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HLL8FK69",
+          "title": "Ordtop 2.4GHz Wireless Gaming Headset for PS5/PS4/PC/Switch, 45H RGB Lights | Gaming Headphones with ENC Mic, 7.1 Surround Sound, 40mm Drivers, <20ms Low Latency, 276g Lightweight, Memory Foam 2026",
+          "url": "https://www.amazon.com/dp/B0HLL8FK69?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 49.99,
+          "newPrice": 49.99,
+          "oldPercentOff": 50,
+          "newPercentOff": 50,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B07K1FVM4S",
+          "title": "Versace Eros Flame for Men 3.4 oz Eau de Parfum Spray",
+          "url": "https://www.amazon.com/dp/B07K1FVM4S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 69.98,
+          "newPrice": 69.99,
+          "oldPercentOff": 53,
+          "newPercentOff": 53,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CQKNQ62N",
+          "title": "CloroxPro Pine-Sol Multi-Surface Cleaner, Original Pine, 80 fl. oz. | Professional Strength Clorox All Purpose Cleaner, Tackles Allergens, Odor, Dirt, Grime and Grease, Home and Commercial Use",
+          "url": "https://www.amazon.com/dp/B0CQKNQ62N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 11.84,
+          "newPrice": 11.28,
+          "oldPercentOff": 39,
+          "newPercentOff": 42,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00QIT9NDW",
+          "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+          "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.27,
+          "newPrice": 4.29,
+          "oldPercentOff": 29,
+          "newPercentOff": 28,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B08RZ54JL6",
+          "title": "Manhattan Toy Playdate Friends Alex Machine Washable and Dryer Safe 14 Inch Doll with Mini Bear Stuffed Animal",
+          "url": "https://www.amazon.com/dp/B08RZ54JL6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 27.89,
+          "newPrice": 27.86,
+          "oldPercentOff": 30,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B095Q98Z97",
+          "title": "CELSIUS Sparkling Tropical Vibe, Functional Essential Energy Drink 12 Fl Oz (Pack of 12)",
+          "url": "https://www.amazon.com/dp/B095Q98Z97?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 13.03,
+          "newPrice": 19.98,
+          "oldPercentOff": 35,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0759Z4XZD",
+          "title": "Weaver Leather Livestock Wide Range Brush, Silver/Purple",
+          "url": "https://www.amazon.com/dp/B0759Z4XZD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.75,
+          "newPrice": 39.19,
+          "oldPercentOff": 24,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B07TC5V7HH",
+          "title": "JONATHAN Y Ana Arched Metal Table Lamp 26\" Marble Base, Brass Gold/White | Modern Glam Task Lighting, LED Bulb Included, Silk Wrapped Cord, In-Line Switch, UL Listed, Downward Directional",
+          "url": "https://www.amazon.com/dp/B07TC5V7HH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 68.97,
+          "newPrice": 79.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 7,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0BV32YNQT",
+          "title": "Resident Evil 6 HD PS4 (PS4) [video game]",
+          "url": "https://www.amazon.com/dp/B0BV32YNQT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 21.4,
+          "newPrice": 21.4,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0F69R7LLR",
+          "title": "PowerA Slim Case for Nintendo Switch 2 - Dark Heather Grey, Officially Licensed, Protective Case, Holds 10 Game Cards, Padded Screen Protector, Built-in Play Stand",
+          "url": "https://www.amazon.com/dp/B0F69R7LLR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 13.99,
+          "newPrice": 14.49,
+          "oldPercentOff": 30,
+          "newPercentOff": 28,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 10
     }
   ]
 }
