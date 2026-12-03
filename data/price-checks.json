@@ -5891,6 +5891,40 @@
         }
       ],
       "requests": 10
+    },
+    {
+      "checkedAt": "2026-12-03T21:42:42.678Z",
+      "checked": 88,
+      "unchanged": 86,
+      "updated": 0,
+      "removed": 2,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07TN3C2HD",
+          "title": "Cheez-It Cheese Crackers, Baked Snack Crackers, Lunch Snacks, Original (40 Packs)",
+          "url": "https://www.amazon.com/dp/B07TN3C2HD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 12.99,
+          "newPrice": 14.5,
+          "oldPercentOff": 28,
+          "newPercentOff": 19,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B07JG9JB29",
+          "title": "Geekria Shield Gaming Headset Case for Lay Flat Over-Ear Headphones, Replacement Hard Shell Travel Carrying Bag with Cable Storage, Compatible with SteelSeries, Logitech, JBL (Dark Grey)",
+          "url": "https://www.amazon.com/dp/B07JG9JB29?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 21.52,
+          "newPrice": 26.9,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        }
+      ],
+      "requests": 9
     }
   ]
 }
