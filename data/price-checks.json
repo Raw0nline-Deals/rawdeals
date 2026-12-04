@@ -5948,6 +5948,51 @@
         }
       ],
       "requests": 9
+    },
+    {
+      "checkedAt": "2026-12-04T03:39:43.175Z",
+      "checked": 86,
+      "unchanged": 83,
+      "updated": 2,
+      "removed": 1,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0G21ST3PN",
+          "title": "Squishmallows Original 12in Drake the Blue Vampire Bat with Red Bow Tie – Official Jazwares Halloween Plush (Medium-Sized)",
+          "url": "https://www.amazon.com/dp/B0G21ST3PN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 11.77,
+          "newPrice": 11.18,
+          "oldPercentOff": 31,
+          "newPercentOff": 34,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B08RZ54JL6",
+          "title": "Manhattan Toy Playdate Friends Alex Machine Washable and Dryer Safe 14 Inch Doll with Mini Bear Stuffed Animal",
+          "url": "https://www.amazon.com/dp/B08RZ54JL6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 27.86,
+          "newPrice": 27.89,
+          "oldPercentOff": 30,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BF976MJY",
+          "title": "2-Pack LED Video Light Kit, NiceVeedi Studio Light, 2800-6500K Dimmable Photography Lighting Kit with Tripod Stand&Phone Holder, 73\" Stream Light for Video Recording, Game Streaming, YouTube",
+          "url": "https://www.amazon.com/dp/B0BF976MJY?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+          "oldPrice": 45.59,
+          "newPrice": 52.99,
+          "oldPercentOff": 9,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        }
+      ],
+      "requests": 9
     }
   ]
 }
