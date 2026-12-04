@@ -5993,6 +5993,40 @@
         }
       ],
       "requests": 9
+    },
+    {
+      "checkedAt": "2026-12-04T17:50:12.482Z",
+      "checked": 97,
+      "unchanged": 95,
+      "updated": 1,
+      "removed": 1,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B009LHWL0U",
+          "title": "Café Bustelo Ground Coffee, Dark Roast, 16-Ounce Brick (Pack of 12)",
+          "url": "https://www.amazon.com/dp/B009LHWL0U?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 71.52,
+          "newPrice": 75.6,
+          "oldPercentOff": 33,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09RZJH7QV",
+          "title": "Sanpellegrino Crafted Soda Italiana, Grapefruit , 24 Pack | Rooted in Italian heritage, this Italian soda is made with real fruit juice for an authentic, refreshing taste.",
+          "url": "https://www.amazon.com/dp/B09RZJH7QV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.76,
+          "newPrice": 28.12,
+          "oldPercentOff": 30,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        }
+      ],
+      "requests": 10
     }
   ]
 }
