@@ -5925,6 +5925,29 @@
         }
       ],
       "requests": 9
+    },
+    {
+      "checkedAt": "2026-12-04T01:10:15.402Z",
+      "checked": 86,
+      "unchanged": 85,
+      "updated": 1,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B000R9AKYU",
+          "title": "Mountain Dew Soda, 12 Fl Oz Cans (Pack of 12)",
+          "url": "https://www.amazon.com/dp/B000R9AKYU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 8.97,
+          "newPrice": 8.97,
+          "oldPercentOff": 40,
+          "newPercentOff": 40,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 9
     }
   ]
 }
