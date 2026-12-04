@@ -2,6 +2,389 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0BF976MJY",
+      "title": "2-Pack LED Video Light Kit, NiceVeedi Studio Light, 2800-6500K Dimmable Photography Lighting Kit with Tripod Stand&Phone Holder, 73\" Stream Light for Video Recording, Game Streaming, YouTube",
+      "image": "https://m.media-amazon.com/images/I/416LIaAUumL._SL500_.jpg",
+      "price": 45.59,
+      "originalPrice": 49.99,
+      "percentOff": 9,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0BF976MJY?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "【MULTIPLE COLOR TEMPERATURE & ADJUSTABLE BRIGHTNESS】There are 3 Color temperatures (2800K, 4800K & 6500K) which offer different lighting atmosphere; This Studio Light is equipped with 356 Led beads which offers a stable and ample output of 15W. Features a high CRI of 97+ for precise color rendering.",
+        "【LIGHT PANEL & POWER CABLE】The 10” (25.5 cm) x 7.8” (19.8 cm) LED light panel with compact design allows you to carry around conveniently with durable storage bag. Thickened light shell works a diffusion, making the lighting more softer. Ideal USB port for powering the device with 5V, 2A DC wall cha"
+      ]
+    },
+    {
+      "id": "B0HND21RYR",
+      "title": "MAILANGSHI USB/XLR Dynamic Gaming Microphone, 192 kHz/32-bit,All-Metal | Podcast Mic and Streaming Microphone for PC/Mac, 95 dB SNR, 128 dB Max SPL, Headphone Monitoring, Tap-to-Mute, RGB",
+      "image": "https://m.media-amazon.com/images/I/314iD3uDskL._SL500_.jpg",
+      "price": 34.99,
+      "percentOff": 56,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HND21RYR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.99,
+      "features": [
+        "[Capture the Detail in Your Voice]--Give your recordings the nuance of your natural voice, from spoken commentary to sung vocals. Whether you're choosing a podcast microphone or recording voice-overs, this dynamic microphone offers up to 192 kHz/32-bit USB recording, a 95 dB signal-to-noise ratio an",
+        "[Put Your Voice Front and Center]--Keep your gaming microphone 2–6 in (5–15 cm) from your mouth and speak into the top. Close placement helps your voice stand out relative to keyboard, mouse and room sounds, while the adjustable bracket lets you find a comfortable speaking angle for long games and l"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0035BTQ06",
+      "title": "Scott Shop Towels Original, 55 Towels/Roll, 12 Rolls/Case",
+      "image": "https://m.media-amazon.com/images/I/41lQiJAHiGL._SL500_.jpg",
+      "price": 34.8,
+      "percentOff": 37,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0035BTQ06?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 54.99,
+      "features": [
+        "55 Towels/Roll; 12 Rolls of Scott Shop Towels Original/Case; 660 Towels/Case; Original Blue Shop Towels; 9.4\"x11\" sheets",
+        "These multi-purpose blue shop towels are designed for cleaning up grease, absorbing liquids, oils and spills in automotive repair shops and garages"
+      ]
+    },
+    {
+      "id": "B01IHOV8ME",
+      "title": "Asmodee Ticket to Ride Rails & Sails Board Game - Train Route-Building Strategy Game, Family Fun for Kids & Adults, Ages 10+, 2-5 Players, 90-120 Minute Playtime",
+      "image": "https://m.media-amazon.com/images/I/51375MyKNwL._SL500_.jpg",
+      "price": 49.49,
+      "percentOff": 45,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B01IHOV8ME?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 89.99,
+      "features": [
+        "CROSS CONTINENTS AND OCEANS: Embark on a global adventure where railroad tracks bridge countries and seas are no longer obstacles.",
+        "COMBINE TRAINS AND SHIPS: Collect cards of various types, including Trains and Ships, to claim railway and sea routes on a double-sided board featuring the world map and Great Lakes of North America."
+      ]
+    },
+    {
+      "id": "B0025W9A5C",
+      "title": "Nature Valley Crunchy Oats N Honey Granola Bars, 60 ct | Whole Grain Oats & Real Honey, 22g Whole Grain per Serving, No Artificial Flavors, Colors, or High Fructose Corn Syrup",
+      "image": "https://m.media-amazon.com/images/I/51Oz8SNo83L._SL500_.jpg",
+      "price": 9.69,
+      "percentOff": 25,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B0025W9A5C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 12.89,
+      "features": [
+        "CRUNCHY GRANOLA BARS: Nature Valley Crunchy Oats 'n Honey Granola Bars combine delicious whole-grain oats with real honey for a breakfast snack or on-the-go treat",
+        "BREAKFAST SNACK: Wholesome snacks with 22g of whole grain per serving (at least 48g recommended daily)"
+      ]
+    },
+    {
+      "id": "B0FDPM6DWH",
+      "title": "Razer BlackShark V3 X HyperSpeed Wireless PS5 Gaming Headset, Black | 50mm Drivers, Cardioid Mic, 2.4 GHz, Bluetooth, Works with PC, Mac, Nintendo Switch, Smartphone, 70 Hr Battery",
+      "image": "https://m.media-amazon.com/images/I/41SrlIYAGUL._SL500_.jpg",
+      "price": 69.99,
+      "percentOff": 30,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FDPM6DWH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
+        "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0DQYR6X8R",
+      "title": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
+      "image": "https://m.media-amazon.com/images/I/51FgIkrPypL._SL500_.jpg",
+      "price": 6.97,
+      "percentOff": 28,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0DQYR6X8R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.69,
+      "features": [
+        "Pack contains 2 Triple Rolls of white Bounty Select-A-Size Paper Towels",
+        "2 Triple Rolls = 6 Regular Rolls"
+      ]
+    },
+    {
+      "id": "B00IZEUFIA",
+      "title": "Asmodee Splendor Gem Trading Strategy Board Game, 2-4 Players | For game nights, build a gem trading engine, Just 3 actions keeps turns quick to learn, Rewards timing and long-term planning",
+      "image": "https://m.media-amazon.com/images/I/514SLEmpC7L._SL500_.jpg",
+      "price": 22.39,
+      "percentOff": 44,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B00IZEUFIA?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "ENGINE-BUILDING GAMEPLAY: Collect gem tokens, purchase development cards, and attract noble patrons as you build an economic engine and race to 15 prestige points in this strategy board game.",
+        "QUICK TO LEARN: With three possible actions per turn and clear token values, Splendor is easy to teach while still offering meaningful choices around timing, reservations, and long-term planning."
+      ]
+    },
+    {
+      "id": "B01B395DDA",
+      "title": "Love Crunch Dark Chocolate & Peanut Butter Granola, 11.5 oz (Pack of 1) | Fair Trade Italian Dark Chocolate, 13g Whole Grains, Premium Organic Granola, Non-GMO, Vegan, Family Owned Company",
+      "image": "https://m.media-amazon.com/images/I/41IYwwTqobL._SL500_.jpg",
+      "price": 4.97,
+      "percentOff": 23,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B01B395DDA?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 6.47,
+      "features": [
+        "Contains: 1 Pouch of Love Crunch Dark Chocolate & Peanut Butter Granola, 11.5 ounces",
+        "The chocolate chunks, roasted peanuts and great hearty crunch is the perfect blend for a go getter’s morning. If you’re a peanut butter kind of person, we’ve found the perfect match for your taste buds."
+      ]
+    },
+    {
+      "id": "B0FFXZ9XQ4",
+      "title": "Logitech G Astro A20 X Multi-Platform Wireless Gaming Headset - Black | Multi-platform, for PS5, Xbox, PC, Switch 1 & 2, PLAYSYNC audio switcher, 48 kHz mic, ps5 headset - Black",
+      "image": "https://m.media-amazon.com/images/I/41rcvSELqOL._SL500_.jpg",
+      "price": 139.99,
+      "percentOff": 22,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FFXZ9XQ4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 179.99,
+      "expires": "2026-12-07",
+      "features": [
+        "These lightweight gaming headphones, weighing under 300 g, are designed for exceptional comfort with their ultra-light, class-leading build",
+        "The 48 kHz high-resolution microphone on this HD gaming headset with mic features Blue VO!CE customization for crystal-clear sound and personalized audio settings"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0FNNDBY9X",
+      "title": "Vanity Fair Everyday Paper Napkins, 2-Ply White Napkin, 400 Count | Soft and absorbent disposable napkins, 2-ply dinner napkins for mealtime; single-use for easy cleanup; classic white napkins",
+      "image": "https://m.media-amazon.com/images/I/417TAkadL+L._SL500_.jpg",
+      "price": 8.62,
+      "percentOff": 22,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0FNNDBY9X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 11.1,
+      "features": [
+        "Vanity Fair Everyday disposable napkins feature a smooth, cloth like texture",
+        "Casual 2-ply paper napkins add a classic, stylish look to your table"
+      ]
+    },
+    {
+      "id": "B00000IV35",
+      "title": "Five Crowns Rummy Style Card Game for Kids and Adults, Family Game Night | Unique Twist on Classic Rummy, Travel Games, Holiday Game, Playing Cards, Award-Winning, Holiday Gift",
+      "image": "https://m.media-amazon.com/images/I/51LOnrPPuoL._SL500_.jpg",
+      "price": 9.99,
+      "percentOff": 33,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B00000IV35?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "features": [
+        "FAMILY CARD GAME: It’s a unique twist on the classic rummy card game. A fifth suit of stars makes Five Crowns even more exciting than other family card games",
+        "EASY TO LEARN GAME: Make books and runs, knowing when to play your cards. But tread carefully! Rotating wild cards can change your luck in an instant"
+      ]
+    },
+    {
+      "id": "B00COQZDUU",
+      "title": "Kind Healthy Grains Granola, Cinnamon Oat Clusters with Flax Seeds, Gluten Free, Healthy Snack Mix, 6g Protein, 11oz, 1 Count",
+      "image": "https://m.media-amazon.com/images/I/41KBbMPw8oL._SL500_.jpg",
+      "price": 4.15,
+      "percentOff": 20,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B00COQZDUU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 5.19,
+      "features": [
+        "One 11 oz bag of KIND HEALTHY GRAINS Granola, Cinnamon Oat Granola with Flax Seeds",
+        "Gluten free snacks made with five super grains - oats, buckwheat, millet, amaranth and quinoa"
+      ]
+    },
+    {
+      "id": "B0G12K3GD6",
+      "title": "Logitech G325 LIGHTSPEED Wireless Gaming Headset - White | All-day comfort, built-in mic with noise reduction, 24-bit audio, 24+ hr battery life, for PC, bluetooth",
+      "image": "https://m.media-amazon.com/images/I/41EWJ6NIMHL._SL500_.jpg",
+      "price": 63.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0G12K3GD6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.99,
+      "features": [
+        "Ultra-plush comfort: This lightweight over the ear headphones gaming headset (212 g) delivers all-day comfort with dual-layer memory foam ear cups and soft knit headband for long gaming sessions",
+        "24+ hour battery life, durable design: Wireless headphones that last up to an entire day’s worth of play from a single charge, so you can get in longer gaming sessions wherever the day takes you*"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B09M5XF6JV",
+      "title": "Kleenex Ultra Soft Facial Tissues, 4 Cube Boxes, 60 Tissues per Box",
+      "image": "https://m.media-amazon.com/images/I/51WjkqqI65L._SL500_.jpg",
+      "price": 5.88,
+      "percentOff": 21,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B09M5XF6JV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 7.49,
+      "features": [
+        "WHAT'S INCLUDED — 4 cube boxes of Kleenex Ultra Soft Facial Tissues, 3-Ply, 60 tissues per box (240 tissues total)",
+        "ALLERGIST APPROVED — Our tissues are hypoallergenic, dermatologist tested, and allergist approved"
+      ]
+    },
+    {
+      "id": "B0H3P49H94",
+      "title": "HANFEIZI Mahjong Mat, Egyptian Style, 33x33 Inch, 3mm Thick, in Clear Tube | Foldable, Quiet, Waterproof & Non-Slip, Printed Rules, Crease-Free Rolled Packaging, Includes Carry Bag",
+      "image": "https://m.media-amazon.com/images/I/51wdOPimksL._SL500_.jpg",
+      "price": 35.99,
+      "percentOff": 28,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0H3P49H94?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.98,
+      "expires": "2026-12-16",
+      "features": [
+        "IDEAL SIZE: This mahjong mat for table measures approx. 33\" x 33\", providing a spacious surface with ample room for mahjong, playing cards, dominoes and other games, perfect for multiplayer fun.",
+        "NON-SLIP & NOISE REDUCING: This mah jongg mat features an anti-slip textured premium neoprene base that grips tables securely, preventing scratches, while the 0.12-inch-thick (3 mm) cushioning layer effectively reduces clatter from mahjong tile collisions by 70%."
+      ]
+    },
+    {
+      "id": "B0CCYXX839",
+      "title": "Puffs Plus Lotion with Vicks Facial Tissues, 4 Cubes, 48 Tissues per Box (192 Tissues)",
+      "image": "https://m.media-amazon.com/images/I/41RZyVQqJPL._SL500_.jpg",
+      "price": 5.99,
+      "percentOff": 20,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0CCYXX839?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 7.49,
+      "features": [
+        "CUBE PACK CONVENIENCE: This pack includes 4 Cube Boxes of Puffs Plus Lotion with the Scent of Vicks facial tissues, each containing 48 tissues, providing an essential supply for your household needs.",
+        "GENTLE ON SKIN: Dermatologist tested, Puffs Plus Lotion with the Scent of Vicks facial tissues are designed to be gentle on sensitive skin, offering comfort without irritation during allergy or cold season."
+      ]
+    },
+    {
+      "id": "B0CP4GMJPF",
+      "title": "Dutch Blitz: Purple Expansion Pack - Use Alone Or w/ Original Deck to Play w/ 2-4 Players, 4 New Card Colors, Fast Paced Fun, Card Game, Ages 8+",
+      "image": "https://m.media-amazon.com/images/I/41hEXlpb1CL._SL500_.jpg",
+      "price": 9.79,
+      "percentOff": 25,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0CP4GMJPF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 12.99,
+      "features": [
+        "BRACE YOURSELF for “Double Dutch” gameplay that’s faster, more engaging, and crazier than ever! Dutch Blitz is a highly interactive, highly energetic, family-friendly card game that will test your skills, smarts and speed.",
+        "STAND-ALONE OR COMBINE: Can be played just with this deck or combined with other decks. It’s the ultimate upgrade with new colors and symbols! Allows up to 8 players when combined with original Dutch Blitz."
+      ]
+    },
+    {
+      "id": "B0D4C1S1Q3",
+      "title": "Asmodee Star Wars: The Deckbuilding Game: The Clone Wars Edition | Intense Galactic Battle Card Game, Strategy Game for Kids and Adults, Ages 12+, 2 Players, 30 Mins",
+      "image": "https://m.media-amazon.com/images/I/51j0nBH9QTL._SL500_.jpg",
+      "price": 30.39,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0D4C1S1Q3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 37.99,
+      "features": [
+        "IMMERSIVE CLONE WARS EXPERIENCE: Dive into the epic conflict between the Galactic Republic and the Separatist Confederacy with this standalone edition of Star Wars: The Deckbuilding Game.",
+        "STRATEGIC DECKBUILDING MECHANICS: Enhance your gameplay with strategic deckbuilding elements. Start with a basic deck and expand your powers by acquiring new cards, battling to destroy your opponent’s bases."
+      ]
+    },
+    {
+      "id": "B0DNNDDQG8",
+      "title": "Asmodee Marvel Champions The Card Game Silk Hero Pack | Cooperative Superhero Strategy Game for Kids & Adults, Ages 14+, 1-4 Players, 45-90 Min Playtime",
+      "image": "https://m.media-amazon.com/images/I/51G02jg-LlL._SL500_.jpg",
+      "price": 15.19,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0DNNDDQG8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 18.99,
+      "features": [
+        "PLAY AS SILK, THE SPIDER-HEROINE – Take on the role of Cindy Moon, the web-slinging journalist turned superhero, and adapt to any battle with her quick reflexes and enhanced senses​.",
+        "READY-TO-PLAY PROTECTION DECK – Includes a 40-card pre-built Protection deck, allowing you to jump right into the action while focusing on avoiding damage and counterattacks."
+      ]
+    },
+    {
+      "id": "B0FHF7WPSH",
+      "title": "Bicycle Disney Cats and Dogs Playing Cards Lady Tramp Chesire 1 Deck | Disney dogs in black suits cats in red, Ensemble card back with Dalmatians Lady and Tramp and Cheshire Cat",
+      "image": "https://m.media-amazon.com/images/I/41bAtkNdsqL._SL500_.jpg",
+      "price": 7.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0FHF7WPSH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-04",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.99,
+      "features": [
+        "FEATURES BELOVED DISNEY PETS - Disney dogs fill the black suits, while Disney cats control the reds! With an adorable ensemble card back featuring Dalmatians, Lady and the Tramp, Max, Cheshire Cat, and more; you may need to bring a bag of treats to your next game night!",
+        "CUTE, CUSTOM DESIGN - Find cute pawprints, toys, and bones found throughout the deck!"
+      ]
+    },
+    {
       "id": "B0HQND62HV",
       "title": "AOC Wired Gaming Headset for PS5, Xbox Series X|S & Xbox One, PC, Blue | Clear Mic & Stereo Bass, 79in Cable, in-Line Controls, 7.3oz Lightweight, 3.5mm Splitter",
       "image": "https://m.media-amazon.com/images/I/41RQa1RF-OL._SL500_.jpg",
@@ -18,8 +401,7 @@
         "Immersive 3D Surround Sound: This headset for xbox lets you hear every detail, from subtle footsteps to massive explosions. Equipped with high-precision 40mm magnetic neodymium drivers, this gaming headset for xbox delivers strong bass and crisp audio. The 3D spatial sound and ambient noise isolatio",
         "7.3oz/207g Weight for All-Day Comfort: Weighing only 7.3 ounces (0.45 lbs), this headset for PS5 reduces head pressure and neck strain during continuous daily use. This gaming headphones feature a fully adjustable headbeam and soft, breathable synthetic leather earmuffs. The sweat-resistant, dirt-re"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B01M3PPSQG",
@@ -341,8 +723,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     },
     {
       "id": "B07K1FVM4S",
@@ -494,8 +875,7 @@
       "features": [
         "Custom Blue Condenser Capsule - Delivers Blue’s legendary broadcast sound quality with depth and clarity",
         "Modern, Crystal-Clear Sound - Pristine, highly versatile sound that makes every detail of your performance come to life"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     },
     {
       "id": "B00QIT9NDW",
@@ -631,26 +1011,6 @@
       "lastChecked": "2026-12-04T03:39:43.175Z"
     },
     {
-      "id": "B0CHZQKJ1T",
-      "title": "Disney Store Official Kermit The Frog Plush - The Muppets Show Collectible Stuffed Animal with Embroidered Features & Detailed Plush Sculpting - Disney Toys for Muppets Fans, 18 inches",
-      "image": "https://m.media-amazon.com/images/I/31spsOQwx1L._SL500_.jpg",
-      "price": 22,
-      "percentOff": 27,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0CHZQKJ1T?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "expires": "2026-12-03",
-      "features": [
-        "Muppet Show Star: Bring home the iconic Kermit the Frog! This 18-inch plush captures the essence of Kermit, the heart and soul of The Muppets, with his familiar wide-eyed expression and classic felt collar, this frog plush is must buy Muppets merch.",
-        "Embroidered Features: Our Kermit plush boasts detailed Plush sculpting & embroidered features that bring the beloved Muppet to life. It's not just any frog toy; it's a Disney gift hat's perfect for cuddling or collecting. A must-have plushie!"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
-    },
-    {
       "id": "B08S2RYKVR",
       "title": "Club Mocchi Mocchi- Kirby Plush - Kirby and Friend Heart Plushie - Squishy Toys - Collectible Cute Stuffed Animals - Gaming Gifts and Game Room Decor - Video Game Collectibles - 15 Inch",
       "image": "https://m.media-amazon.com/images/I/41+oYHPzvLL._SL500_.jpg",
@@ -726,8 +1086,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B0F5WQ7JXF",
@@ -766,8 +1125,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B0FK49MC3R",
@@ -804,8 +1162,7 @@
       "features": [
         "Be Dynamic: The Yeti GX is a premium RGB gaming mic powered by LIGHTSYNC, with a custom dynamic capsule and advanced software that deliver serious audio performance via USB",
         "Dynamic Mic Capsule: Designed specifically for gamers, this microphone for gaming offers a broadcast-style dynamic mic capsule which uses a supercardioid pattern that ignores key clicks to focus on your voice"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     },
     {
       "id": "B0HQZ9Y8KP",
@@ -842,8 +1199,7 @@
       "features": [
         "STUDIO SOUND CLARITY - Record clean, rich audio with this studio microphone built for creators. The dynamic core and cardioid pickup reduce room noise for crisp voiceovers. A perfect podcast microphone for streaming, interviews, and daily content",
         "USB-C + XLR READY - Switch setups easily with dual connections: use it as a usbc microphone for plug-and-play recording, or as an xlr microphone for mixers and interfaces. This podcast mic supports home creators and pro studios with easy setup"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     },
     {
       "id": "B0FK49L47R",
@@ -881,8 +1237,7 @@
       "features": [
         "Crystal-Clear Sound: This computer microphone features exceptional 360-degree omni-directional audio pickup, capturing your voice with clarity and natural tone within the optimal 6-12 inch range. And with windproof fluffy caps, the microphone can reduce the breaking noise generated by the spray and",
         "Plug-and-Play, Easy To Use: No drivers or software, simply plug this usb microphone into your PC to be game-ready in seconds for gaming, streaming, or chatting. microphone for computer desktop for video recording is for windows and mac compatible. ( not a speaker.)"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     },
     {
       "id": "B0H6JGMPQN",
@@ -958,8 +1313,7 @@
         "ADVANCED PASSIVE NOISE CANCELLATION — sturdy closed earcups fully cover ears to prevent noise from leaking into the headset, with its cushions providing a closer seal for more sound isolation.",
         "7.1 SURROUND SOUND FOR POSITIONAL AUDIO — Outfitted with custom-tuned 50 mm drivers, capable of software-enabled surround sound. Only available on Windows 10 64-bit"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B0FGY1HZQY",
@@ -997,26 +1351,6 @@
       "features": [
         "Cuddler Bed & Blanket in One: Attached pet blanket creates a den-like retreat for cats and small dogs who like to burrow up in cozy cave-like comfort; 24in bed is perfect for pets up to 25lbs",
         "Round Donut Shape Calms & Soothes: Raised bolsters support your pet's head/neck and create a sense of security for deeper, more comfortable sleep"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
-    },
-    {
-      "id": "B0G3ZKB8MM",
-      "title": "Disney Store Official Cars Beach Towel with Lightning McQueen Screen Art on Topside - Measures 29\" x 58\" - Soft & Absorbent for Pool or Beach - Disney Gift & Bath Towels for Kids Who Love Cars Films",
-      "image": "https://m.media-amazon.com/images/I/41oD14vQKkL._SL500_.jpg",
-      "price": 12.99,
-      "percentOff": 35,
-      "category": "Home",
-      "url": "https://www.amazon.com/dp/B0G3ZKB8MM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-30",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.99,
-      "expires": "2026-12-03",
-      "features": [
-        "Lightning McQueen Towel: This Disney kids towel is designed with a terry underside to absorb water from a day at the pool or beach, & it has a playful design on the topside making it an ideal gift for little ones who love Disney & Pixar's Cars!",
-        "Soft & Absorbent Disney Cars Towel: This plush & absorbent beach towel features your favorite character from Cars! Lightning McQueen will help your little one race to dry up after a fun day spent at the beach or pool, making it the perfect swim towel."
       ],
       "lastChecked": "2026-12-04T03:39:43.175Z"
     },
@@ -1075,8 +1409,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B0G86TCCQS",
@@ -1275,142 +1608,6 @@
       "lastChecked": "2026-12-04T03:39:43.175Z"
     },
     {
-      "id": "B0CXGTGPZQ",
-      "title": "Razer BlackShark V2 X Xbox Gaming Headset, 3.5mm Audio Jack, Black | 50mm Drivers, Cardioid Mic, Lightweight, Comfortable Noise Isolating Earcups, for Xbox Series X, Series S, PS5, PC, Switch",
-      "image": "https://m.media-amazon.com/images/I/417tvL0BQeL._SL500_.jpg",
-      "price": 39.99,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0CXGTGPZQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-27",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "features": [
-        "TRIFORCE TITANIUM 50 MM DRIVERS — Our cutting-edge proprietary design divides the driver into 3 parts for the individual tuning of highs, mids, and lows—producing brighter, clearer audio with richer highs and more powerful lows",
-        "HYPERCLEAR CARDIOID MIC — An improved pickup pattern ensures more voice and less noise as it tapers off towards the mic’s back and sides, with the sweet spot easily placed at the mouth because of the mic’s bendable design"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
-    },
-    {
-      "id": "B07MVZQXRZ",
-      "title": "Fender Professional Instrument Cable, Guitar Cable, Anti-Kink, 10ft, Black | Electric guitar cable, stage-ready, anti-kinking design, durable connectors, low noise, live performance, 10 foot",
-      "image": "https://m.media-amazon.com/images/I/413wvF-RcAL._SL500_.jpg",
-      "price": 18.99,
-      "percentOff": 37,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B07MVZQXRZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-27",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "One 10 foot Fender Instrument Cable guitar cords to use as electric guitar cord or amp cable with other instruments",
-        "Quality Fender Cable - Engineered to avoid twisting, kinking, and any \"physical memory,\" these instrument cables have resilient 95% oxygen-free spiral shielding that is flexible and aids in eliminating handling noise"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
-    },
-    {
-      "id": "B0F69R7LLR",
-      "title": "PowerA Slim Case for Nintendo Switch 2 - Dark Heather Grey, Officially Licensed, Protective Case, Holds 10 Game Cards, Padded Screen Protector, Built-in Play Stand",
-      "image": "https://m.media-amazon.com/images/I/41Ef0k-aeqL._SL500_.jpg",
-      "price": 14.49,
-      "percentOff": 28,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0F69R7LLR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-27",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.99,
-      "features": [
-        "Structured Protection: Molded interior with soft fabric lining",
-        "Game Storage: Securely holds up to 10 game cards*"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
-    },
-    {
-      "id": "B0928VN44D",
-      "title": "AC Power Cord Compatible with Apple TV 1st, 2nd, 3rd, 4th, 5th Generation (4K) 10FT - UL Listed",
-      "image": "https://m.media-amazon.com/images/I/41cx53N9oIL._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 23,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0928VN44D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-27",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 12.95,
-      "features": [
-        "Compatible with: Apple TV 1st, 2nd, 3rd, 4th, 5th Generation (4K)",
-        "Power Cord Type: 2-Slot, 18 AWG, 125V 7A"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
-    },
-    {
-      "id": "B07C85J8TV",
-      "title": "Shun Classic 2 Piece Carving Set | Includes 9\" Classic HG Slicing Knife & Carving Fork, VG-MAX Core, Damascus Stainless Steel Cladding, Pakkawood Handle",
-      "image": "https://m.media-amazon.com/images/I/41pM0FR3qHL._SL500_.jpg",
-      "price": 194.95,
-      "percentOff": 25,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B07C85J8TV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-27",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 259.95,
-      "features": [
-        "2 PIECE CARVING SET: Featuring a 9-inch Hollow Ground Slicing Knife and Carving Fork, the Shun Classic 2-Piece Meat Carving Set will help you achieve beautiful, even slices.",
-        "PIONEERING EXCELLENCE: Bring home a piece of the renowned Classic Series – the original authentic Japanese cutlery line introduced to the United States. Enjoy superior craftsmanship and innovative design."
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
-    },
-    {
-      "id": "B001CCZF6E",
-      "title": "Pelican 1010 Micro Case (Black/Clear)",
-      "image": "https://m.media-amazon.com/images/I/411exATcBlL._SL500_.jpg",
-      "price": 16.76,
-      "percentOff": 20,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B001CCZF6E?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-27",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 20.95,
-      "expires": "2026-12-04",
-      "features": [
-        "WATER RESISTANT CASE: Water Resistant (IP67), crushproof, and dustproof protection for your cell phone, camera, GoPro or other portable electronics and valuables. IP67 Certification = water resistant for 30 minutes when submerged at 3.3 feet",
-        "FEATURES: Automatic pressure equalization valve (balances interior pressure to keep water out), rubber liner that delivers o-ring watertight protection, carabiner included, stainless steel hinge and latch pins, easy open latch"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
-    },
-    {
-      "id": "B001PYL1BM",
-      "title": "Pelican 1050 Micro Case (Blue/Clear) | Waterproof Hard Shell Case with pressure valve - being replaced with Pelican M50 Series case (ASIN B0C73LKMPV)",
-      "image": "https://m.media-amazon.com/images/I/41Ob0dGOsUL._SL500_.jpg",
-      "price": 23.96,
-      "percentOff": 20,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B001PYL1BM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-27",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.95,
-      "expires": "2026-12-04",
-      "features": [
-        "WATER RESISTANT CASE: Water Resistant (IP67), crushproof, and dustproof protection for your iPhone, cell phone, camera, GoPro or other portable electronics and valuables. IP67 Certification = water resistant for 30 minutes when submerged at 3.3 feet. Being replaced by the Pelican M50 Series case (AS",
-        "FEATURES: Automatic pressure equalization valve (balances interior pressure to keep water out), rubber liner that delivers o-ring watertight protection, carabiner included, stainless steel hinge and latch pins, easy open latch"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
-    },
-    {
       "id": "B00SAYCXWG",
       "title": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series | Wired Connectivity | 7.1 Surround Sound | Detachable Mic | Memory Foam",
       "image": "https://m.media-amazon.com/images/I/41SkA5j2l-L._SL500_.jpg",
@@ -1427,8 +1624,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B0D9ZQTZ8N",
@@ -1447,8 +1643,7 @@
         "TRIFORCE 40 MM DRIVERS — Razer patented 3-part driver design pushes out exceptional highs, mids and lows that doesn’t muddy, providing a more dynamic listening experience for deeper immersion",
         "RETRACTABLE HYPERCLEAR CARDIOID MIC — The improved pickup pattern in the microphone ensures more voice and less noise, while its retractable design allows for optimal positioning or protection when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B09PZG4R17",
@@ -1486,8 +1681,7 @@
       "features": [
         "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
         "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     },
     {
       "id": "B0CKLS8P2Q",
@@ -1504,8 +1698,7 @@
       "features": [
         "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
         "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     },
     {
       "id": "B081415GCS",
@@ -1525,8 +1718,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -1543,8 +1735,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     },
     {
       "id": "B0BXSXPG7K",
@@ -1562,8 +1753,7 @@
       "features": [
         "Custom Three-Capsule Array: Produces clear, powerful, broadcast-quality sound for YouTube, game streaming, podcasting, Zoom calls and music.",
         "Blue VOICE Software: Craft the perfect broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples. Advanced Blue VOICE is compatible with Yeti, Yeti Nano and Yeti X. To access Blue VOICE, please download Logitech’s free G HUB software."
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     },
     {
       "id": "B0FP1TRW4L",
@@ -1573,7 +1763,7 @@
       "percentOff": 33,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-27",
+      "added": "2026-12-04",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1582,8 +1772,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B0FLKJ7FH7",
@@ -1602,14 +1791,13 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
       "title": "HyperX QuadCast 2 USB Gaming Microphone | 24-bit | 96kHz | 4 Polar Patterns | USB-C | Removable Shock Mount | For PC, Mac, PS5 & Switch | LED Lighting | On-Board Controls",
       "image": "https://m.media-amazon.com/images/I/31v2asog0qL._SL500_.jpg",
-      "price": 118.49,
+      "price": 118.87,
       "percentOff": 21,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0D9MCK4R8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -1622,8 +1810,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      "priority": true
     },
     {
       "id": "B0GYF7PRYR",
@@ -1640,8 +1827,7 @@
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-04T03:39:43.175Z"
+      ]
     }
   ]
 }
