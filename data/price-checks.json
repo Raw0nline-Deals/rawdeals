@@ -6106,6 +6106,106 @@
       "skipped": 0,
       "changes": [],
       "requests": 10
+    },
+    {
+      "checkedAt": "2026-12-05T17:37:39.901Z",
+      "checked": 110,
+      "unchanged": 102,
+      "updated": 5,
+      "removed": 3,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07V8KG7ND",
+          "title": "Funko POP! Games: Pokemon - Squirtle | Official Merch - Collectable Vinyl Figurine for Shelf Display - Birthday Gift Idea for Fans and Collectors",
+          "url": "https://www.amazon.com/dp/B07V8KG7ND?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 11.24,
+          "newPrice": 11.18,
+          "oldPercentOff": 25,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D4MQ86NW",
+          "title": "Aurora Palm Pals 6\" Penny Mae Spider Adorable Plush | Bean-filled understuffed bodies with collectible personalities",
+          "url": "https://www.amazon.com/dp/B0D4MQ86NW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 8.55,
+          "newPrice": 8.45,
+          "oldPercentOff": 21,
+          "newPercentOff": 22,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FNNDBY9X",
+          "title": "Vanity Fair Everyday Paper Napkins, 2-Ply White Napkin, 400 Count | Soft and absorbent disposable napkins, 2-ply dinner napkins for mealtime; single-use for easy cleanup; classic white napkins",
+          "url": "https://www.amazon.com/dp/B0FNNDBY9X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 8.5,
+          "newPrice": 8.62,
+          "oldPercentOff": 23,
+          "newPercentOff": 22,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CP4GMJPF",
+          "title": "Dutch Blitz: Purple Expansion Pack - Use Alone Or w/ Original Deck to Play w/ 2-4 Players, 4 New Card Colors, Fast Paced Fun, Card Game, Ages 8+",
+          "url": "https://www.amazon.com/dp/B0CP4GMJPF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 9.79,
+          "newPrice": 10.97,
+          "oldPercentOff": 25,
+          "newPercentOff": 16,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B00QIT9NDW",
+          "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+          "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.29,
+          "newPrice": 4.27,
+          "oldPercentOff": 28,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HKFQSNFQ",
+          "title": "BENGOO 60H Wireless Gaming Headset with RGB Lights for PS5 PS4 PC | 7.1 Surround Sound, Noise Cancelling Mic, Bluetooth 5.3, Memory Foam Ear Cushions, Compatible with Switch Mac",
+          "url": "https://www.amazon.com/dp/B0HKFQSNFQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.97,
+          "newPrice": 39.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B00K8DYSKM",
+          "title": "Safavieh Lighting Collection Mercurio Double Gourd Blue and White Table Lamp, Set of 2",
+          "url": "https://www.amazon.com/dp/B00K8DYSKM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 87.18,
+          "newPrice": 87.18,
+          "oldPercentOff": 28,
+          "newPercentOff": 15,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0BXSXPG7K",
+          "title": "Blue Yeti USB Microphone for PC, Mac, Gaming, Recording, Streaming, and Podcasting + Logitech Litra Glow Premium LED Streaming Light with TrueSoft, brightness & color temp settings - Silver",
+          "url": "https://www.amazon.com/dp/B0BXSXPG7K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 99.98,
+          "newPrice": 114.98,
+          "oldPercentOff": 52,
+          "newPercentOff": 45,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 11
     }
   ]
 }
