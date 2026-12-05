@@ -6251,6 +6251,40 @@
         }
       ],
       "requests": 11
+    },
+    {
+      "checkedAt": "2026-12-05T23:39:16.114Z",
+      "checked": 105,
+      "unchanged": 103,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0BSBVPWCV",
+          "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
+          "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 295.78,
+          "newPrice": 295.6,
+          "oldPercentOff": 22,
+          "newPercentOff": 22,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B08RZ54JL6",
+          "title": "Manhattan Toy Playdate Friends Alex Machine Washable and Dryer Safe 14 Inch Doll with Mini Bear Stuffed Animal",
+          "url": "https://www.amazon.com/dp/B08RZ54JL6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 27.89,
+          "newPrice": 27.86,
+          "oldPercentOff": 30,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 11
     }
   ]
 }
