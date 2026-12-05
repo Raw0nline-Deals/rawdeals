@@ -2,6 +2,364 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0BSBVPWCV",
+      "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
+      "image": "https://m.media-amazon.com/images/I/31ZPUnFQUvL._SL500_.jpg",
+      "price": 295.78,
+      "percentOff": 22,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 379.99,
+      "features": [
+        "The Quintessential Gaming Mic: The Yeti Studio gaming microphone reinvents the traditional dynamic XLR microphone with advanced tech and a gamer-first design for a pro-quality gaming experience",
+        "ClearAmp Active Preamp Inside: Built-in ClearAmp technology delivers +25dB additional gain for exceptional audio sound quality for your audience - no external mic booster required"
+      ]
+    },
+    {
+      "id": "B07HM95PP1",
+      "title": "Melissa & Doug Fill & Fold Taco & Tortilla Wooden Play Food Set | 43 Pieces, Sliceable Wooden Play Food, Pretend Play Cooking, Skillet, Hard Taco, Tortillas, Preschool Toys for Kids, Ages 3+",
+      "image": "https://m.media-amazon.com/images/I/41SI8mrpn2L._SL500_.jpg",
+      "price": 17.59,
+      "percentOff": 60,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B07HM95PP1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 43.99,
+      "features": [
+        "43-piece Mexican/Tex-Mex play food and skillet set for making tacos, burritos, fajitas, and more with a durable hard taco shell and felt tortilla with self-stick tabs",
+        "Chop wooden food pieces with self-stick tabs using wooden knife (chicken, beef, shrimp, tomato, avocado, pepper, onion)"
+      ]
+    },
+    {
+      "id": "B0FK5RDV8X",
+      "title": "Champion Men's Mid-Length Soft Shell Performance Jacket with Sherpa Lining, Spruce Flex Tech, Medium",
+      "image": "https://m.media-amazon.com/images/I/31u6Lbfd+9L._SL500_.jpg",
+      "price": 85.46,
+      "percentOff": 34,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0FK5RDV8X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 130,
+      "expires": "2027-01-01",
+      "features": [
+        "Secure Center Front Zipper Closure: Men's sport shell jacket offers a reliable and adjustable fit for added warmth and comfort.",
+        "Practical Pockets: Performance jacket includes two lower zipper pockets and one interior zipper pocket for secure storage of essentials."
+      ]
+    },
+    {
+      "id": "B0DZX63NRN",
+      "title": "Nike Men's Downshifter 13 Road Running Shoes, White/Black-Pure Platinum-Bright Crimson, 8 Extra Wide",
+      "image": "https://m.media-amazon.com/images/I/31xY8yySFhL._SL500_.jpg",
+      "price": 56.79,
+      "percentOff": 29,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0DZX63NRN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 80,
+      "expires": "2026-12-16",
+      "features": [
+        "Breathable Upper: Soft and comfortable mesh offers breathability.",
+        "Midfoot Support: Updated internal fit band offers containment around the midfoot for support and security."
+      ]
+    },
+    {
+      "id": "B006RQ8TY0",
+      "title": "Learning Resources Original Farmer's Market Color Sorting Set | Pretend Play Food Sets for Kids Kitchen, Color Sorting Toys, Plastic Fruit and Vegetable Toy for Kids Kitchen Set",
+      "image": "https://m.media-amazon.com/images/I/41pwtUUvTrL._SL500_.jpg",
+      "price": 24.97,
+      "percentOff": 50,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B006RQ8TY0?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "features": [
+        "Bushels of Learning: Develop toddler color recognition and sorting skills with this fun collection of realistic-looking play food for toddlers!",
+        "Explore New Foods: As they play fun games of pretend with these toddler sorting toys, kids can also expand their vocabularies by naming familiar favorites and learning new foods!"
+      ]
+    },
+    {
+      "id": "B09KMM1X4S",
+      "title": "Columbia Youth Girls Fire Side Sherpa Full Zip Fleece Jacket | Fire Side Sherpa Hybrid Fleece Jacket delivers plush warmth for cozy winter days",
+      "image": "https://m.media-amazon.com/images/I/414KATHdr7L._SL500_.jpg",
+      "price": 39,
+      "percentOff": 29,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B09KMM1X4S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 55,
+      "features": [
+        "WARM AND COZY: THE Columbia Girl’s Fire Side Sherpa Full Zip Jacket is crafted from hourglass high pile fleece in a girl sized design, perfect for snug and activewear.",
+        "EXTRA PLUSH SHERPA PILE: Made of soft and plush sherpa pile, this jacket adds a nice touch of cozy warmth on any day."
+      ]
+    },
+    {
+      "id": "B0DP7F8N3W",
+      "title": "Nike, Womens, Zoom Vomero 5, Photon Dust/Metallic Gold/Gridiron/Sail, 7, Medium",
+      "image": "https://m.media-amazon.com/images/I/41k2bBbu1HL._SL500_.jpg",
+      "price": 124.99,
+      "percentOff": 26,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0DP7F8N3W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 170,
+      "features": [
+        "Zoom Vomero 5"
+      ]
+    },
+    {
+      "id": "B01M0DQQHQ",
+      "title": "Melissa & Doug Frozen Treats Wooden Ice Cream Pretend Play Food Set | 24 Pieces, Sliceable Toy Food, 6 Cookies, Ice Cream Fillings, Ice Pops, Spoons, Cups, Lids, Preschool Toys for Kids, Ages 3+",
+      "image": "https://m.media-amazon.com/images/I/41zFWqPnPXL._SL500_.jpg",
+      "price": 17.49,
+      "percentOff": 44,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B01M0DQQHQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 30.99,
+      "features": [
+        "24-piece wooden frozen treat play set",
+        "Includes 6 cookies, 3 ice cream fillings, 2 double-sided Italian ice inserts, 6 multi-colored ice pop halves, 2 Italian ice cups with lids, 2 spoons, reusable menu card"
+      ]
+    },
+    {
+      "id": "B0CR1MZ4FY",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Dusty Olive, Large",
+      "image": "https://m.media-amazon.com/images/I/3122WTtq6vL._SL500_.jpg",
+      "price": 44.99,
+      "percentOff": 25,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0CR1MZ4FY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 59.99,
+      "expires": "2026-12-07",
+      "features": [
+        "LOOSE, ROOMY FIT: Meet your go-to comfort hoodie designed with extra shoulder and body space that you’ll want to layer on and work in season after season.",
+        "RELIABLE, ALL-DAY WARMTH: When temps start to drop, you need a men’s pullover that can get the job done—that’s why we reinforced this hoodie with a rib-knit waistband, handwarmer pocket, and cuffs to help block the cold."
+      ]
+    },
+    {
+      "id": "B072M2PGX9",
+      "title": "Melissa & Doug Favorite Condiments Play Kitchen Food Toys | 5 Squirting Bottle Condiments, Ketchup, Mustard, Mayo, BBQ, Ranch, Pretend Play Food Set, Preschool Toys for Kids, Ages 3+",
+      "image": "https://m.media-amazon.com/images/I/31rgaHLJ3gL._SL500_.jpg",
+      "price": 14.69,
+      "percentOff": 30,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B072M2PGX9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 20.99,
+      "features": [
+        "5 pretend play containers of favorite condiments",
+        "Includes barbecue sauce, mustard, mayonnaise, ketchup, and ranch dressing"
+      ]
+    },
+    {
+      "id": "B0FMJVKFDZ",
+      "title": "KVE Girls' Quilted Waterproof Puffer Jacket with Hood-Black 10-12 | Windproof Water Resistant, Removable Hood, Thick Warm Insulated, Slim Fit, Outdoor School, Casual Winter Daily Outerwear",
+      "image": "https://m.media-amazon.com/images/I/31O+Pw-lksL._SL500_.jpg",
+      "price": 49.76,
+      "percentOff": 21,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0FMJVKFDZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 62.99,
+      "features": [
+        "High-Efficiency Cold-Proof Warm Insulation: Made of premium 100% polyester durable outer shell, thick quilted padding and professional thermal insulation layer achieves outstanding weight-to-warmth ratio. Keeps girls steadily warm in freezing winter without bulky restraint, long-lasting heat locking",
+        "All-Round Sealed Windproof Structure: Designed with detachable hood and elastic ribbed cuffs. Effectively blocks cold air from penetrating inside, delivers personalized slim tailored fit, fully protects head, wrists and waist from harsh winter chill wind"
+      ]
+    },
+    {
+      "id": "B07NFNBHFG",
+      "title": "Funko POP! Games: Pokemon - Bulbasaur | Official Merch - Collectable Vinyl Figurine for Shelf Display - Birthday Gift Idea for Fans and Collectors",
+      "image": "https://m.media-amazon.com/images/I/31YKIU83wyL._SL500_.jpg",
+      "price": 11.24,
+      "percentOff": 25,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B07NFNBHFG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "features": [
+        "IDEAL COLLECTIBLE SIZE - At approximately 3.75 inches (9.5 cm) tall, this vinyl mini figurine complements other collectable merchandise and fits perfectly in your display case or on your desk.",
+        "PREMIUM VINYL MATERIAL - Made from high-quality, durable vinyl, this collectible is built to last and withstand daily wear, ensuring long-lasting enjoyment for fans and collectors alike."
+      ]
+    },
+    {
+      "id": "B0GMYB4MDJ",
+      "title": "Disney Lilo & Stitch Big Girls' Printed Zip-Up Fleece Coat Stitch Blue Lavender 10-12",
+      "image": "https://m.media-amazon.com/images/I/41vgh1A7nhL._SL500_.jpg",
+      "price": 26.99,
+      "percentOff": 21,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0GMYB4MDJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 33.99,
+      "features": [
+        "Cozy Disney girls outerwear sherpa jackets; features favorite characters Minnie Mouse and Stitch in stylish designs; ideal outerwear for toddlers, little kids, and big girls.",
+        "Warm sherpa fleece construction; incredibly soft to the touch and provides reliable warmth during cooler fall and winter months; fully lined interior keeps children comfortable all day."
+      ]
+    },
+    {
+      "id": "B07V8KG7ND",
+      "title": "Funko POP! Games: Pokemon - Squirtle | Official Merch - Collectable Vinyl Figurine for Shelf Display - Birthday Gift Idea for Fans and Collectors",
+      "image": "https://m.media-amazon.com/images/I/41YWnCNKLkL._SL500_.jpg",
+      "price": 11.24,
+      "percentOff": 25,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B07V8KG7ND?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "features": [
+        "IDEAL COLLECTIBLE SIZE - At approximately 3.75 inches (9.5 cm) tall, this vinyl mini figurine complements other collectable merchandise and fits perfectly in your display case or on your desk.",
+        "PREMIUM VINYL MATERIAL - Made from high-quality, durable vinyl, this collectible is built to last and withstand daily wear, ensuring long-lasting enjoyment for fans and collectors alike."
+      ]
+    },
+    {
+      "id": "B01M9A7Z5G",
+      "title": "Melissa & Doug Prepare & Serve Pasta Set with Toy Food & Kids Play Kitchen Accessories, Montessori-Inspired Preschool Learning Toys for Girls & Boys 3+",
+      "image": "https://m.media-amazon.com/images/I/41MBl+XSUjL._SL500_.jpg",
+      "price": 33.65,
+      "percentOff": 24,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B01M9A7Z5G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 43.99,
+      "features": [
+        "Cook, Strain & Serve: Whip up yummy pasta creations with this fan-favorite pretend play set—stuff ravioli, “boil” noodles in the pot, strain in a colander, add toppings then serve to hungry customers",
+        "50+ Piece Pasta Set: Includes felt penne, bowties, linguini, ravioli with fillings, sauce & cheese jars, pot with lid, colander, bowl, fork & printed mat with sink & stovetop burner for realistic play"
+      ]
+    },
+    {
+      "id": "B09L7WD95T",
+      "title": "Funko Pop! Star Wars: Mandalorian - Boba Fett Without Helmet Vinyl Bobblehead Exclusive",
+      "image": "https://m.media-amazon.com/images/I/51Wj0fvA5yL._SL500_.jpg",
+      "price": 7.93,
+      "percentOff": 21,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B09L7WD95T?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.98
+    },
+    {
+      "id": "B0D4MQ86NW",
+      "title": "Aurora Palm Pals 6\" Penny Mae Spider Adorable Plush | Bean-filled understuffed bodies with collectible personalities",
+      "image": "https://m.media-amazon.com/images/I/4162JAuqycL._SL500_.jpg",
+      "price": 8.55,
+      "percentOff": 21,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0D4MQ86NW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 10.89,
+      "features": [
+        "This plush is approx. 6\" x 4\" x 4\" in size.",
+        "Made from high-quality materials for a soft, fluffy touch."
+      ]
+    },
+    {
+      "id": "B0CGY26D8G",
+      "title": "LEGO Disney Stitch 43249 | Building Toy for Girls & Boys, Ages 9+, 730 Pieces, Stitch Toy for Kids, Display in Bedroom or on Desk, Gift Idea for Fans",
+      "image": "https://m.media-amazon.com/images/I/41IBqSx5O8L._SL500_.jpg",
+      "price": 51.95,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0CGY26D8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 64.99,
+      "features": [
+        "Disney’s Lilo and Stitch building set for kids – Buildable LEGO Disney Stitch toy for girls and boys ages 9 and up that sparks imagination as kids build the model, then play with and display it afterwards",
+        "Disney Stitch character – This creative LEGO building set features a displayable model from Lilo and Stitch, a buildable ice cream cone and a flower that can be used to decorate the character"
+      ]
+    },
+    {
+      "id": "B0FMYVG58P",
+      "title": "LEGO Pokémon Pikachu and Poké Ball 72152 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book Shelf Decor, 2050 Pieces, Gift for Fans",
+      "image": "https://m.media-amazon.com/images/I/51jsU96ANGL._SL500_.jpg",
+      "price": 159.95,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0FMYVG58P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199.99,
+      "features": [
+        "BUILD AN ICONIC POKÉMON MODEL – The LEGO Pokémon Pikachu and Poké Ball (72152) building kit for adults ages 18 and up assembles into a detailed, posable Pikachu model kit with a display-ready Poké Ball replica",
+        "POSABLE PIKACHU FIGURE – The Pikachu figure has posable ears and limbs so it can be posed leaping from the opened Poké Ball in a battle stance, or displayed in a resting pose with the Poké Ball closed"
+      ]
+    },
+    {
+      "id": "B0G2SZQS1C",
+      "title": "LEGO Botanicals Rocking Plants 11506 | Building Toys for Girls & Boys, Ages 9+, Decor for Dorm Room or Kids Bedroom, 253 Pieces, Gift Idea",
+      "image": "https://m.media-amazon.com/images/I/51CWNgq4coL._SL500_.jpg",
+      "price": 18.39,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0G2SZQS1C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-05",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 22.99,
+      "features": [
+        "TOTALLY ROCKIN' LEGO PLANTS – Young plant lovers can brighten up creative play with the LEGO Botanicals Rocking Plants (11506) building toy for girls and boys ages 9 years old and up",
+        "WHAT'S IN THE BOX – This nature-themed building set includes a delosperma (ice plant) named Lumi with purple buds and an echeveria named Ellie with a long stem and coral buds, each in a pastel-colored pot with arms, legs and a smiley face"
+      ]
+    },
+    {
       "id": "B0BF976MJY",
       "title": "2-Pack LED Video Light Kit, NiceVeedi Studio Light, 2800-6500K Dimmable Photography Lighting Kit with Tripod Stand&Phone Holder, 73\" Stream Light for Video Recording, Game Streaming, YouTube",
       "image": "https://m.media-amazon.com/images/I/416LIaAUumL._SL500_.jpg",
@@ -16,8 +374,7 @@
       "features": [
         "【MULTIPLE COLOR TEMPERATURE & ADJUSTABLE BRIGHTNESS】There are 3 Color temperatures (2800K, 4800K & 6500K) which offer different lighting atmosphere; This Studio Light is equipped with 356 Led beads which offers a stable and ample output of 15W. Features a high CRI of 97+ for precise color rendering.",
         "【LIGHT PANEL & POWER CABLE】The 10” (25.5 cm) x 7.8” (19.8 cm) LED light panel with compact design allows you to carry around conveniently with durable storage bag. Thickened light shell works a diffusion, making the lighting more softer. Ideal USB port for powering the device with 5V, 2A DC wall cha"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     },
     {
       "id": "B0HND21RYR",
@@ -36,8 +393,7 @@
         "[Capture the Detail in Your Voice]--Give your recordings the nuance of your natural voice, from spoken commentary to sung vocals. Whether you're choosing a podcast microphone or recording voice-overs, this dynamic microphone offers up to 192 kHz/32-bit USB recording, a 95 dB signal-to-noise ratio an",
         "[Put Your Voice Front and Center]--Keep your gaming microphone 2–6 in (5–15 cm) from your mouth and speak into the top. Close placement helps your voice stand out relative to keyboard, mouse and room sounds, while the adjustable bracket lets you find a comfortable speaking angle for long games and l"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B0035BTQ06",
@@ -113,8 +469,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B0DQYR6X8R",
@@ -191,8 +546,7 @@
         "These lightweight gaming headphones, weighing under 300 g, are designed for exceptional comfort with their ultra-light, class-leading build",
         "The 48 kHz high-resolution microphone on this HD gaming headset with mic features Blue VO!CE customization for crystal-clear sound and personalized audio settings"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B0FNNDBY9X",
@@ -268,8 +622,7 @@
         "Ultra-plush comfort: This lightweight over the ear headphones gaming headset (212 g) delivers all-day comfort with dual-layer memory foam ear cups and soft knit headband for long gaming sessions",
         "24+ hour battery life, durable design: Wireless headphones that last up to an entire day’s worth of play from a single charge, so you can get in longer gaming sessions wherever the day takes you*"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B09M5XF6JV",
@@ -422,8 +775,7 @@
         "Immersive 3D Surround Sound: This headset for xbox lets you hear every detail, from subtle footsteps to massive explosions. Equipped with high-precision 40mm magnetic neodymium drivers, this gaming headset for xbox delivers strong bass and crisp audio. The 3D spatial sound and ambient noise isolatio",
         "7.3oz/207g Weight for All-Day Comfort: Weighing only 7.3 ounces (0.45 lbs), this headset for PS5 reduces head pressure and neck strain during continuous daily use. This gaming headphones feature a fully adjustable headbeam and soft, breathable synthetic leather earmuffs. The sweat-resistant, dirt-re"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B01M3PPSQG",
@@ -745,8 +1097,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     },
     {
       "id": "B07K1FVM4S",
@@ -879,8 +1230,7 @@
       "features": [
         "Custom Blue Condenser Capsule - Delivers Blue’s legendary broadcast sound quality with depth and clarity",
         "Modern, Crystal-Clear Sound - Pristine, highly versatile sound that makes every detail of your performance come to life"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     },
     {
       "id": "B00QIT9NDW",
@@ -1053,8 +1403,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B0F5WQ7JXF",
@@ -1131,8 +1480,7 @@
       "features": [
         "Be Dynamic: The Yeti GX is a premium RGB gaming mic powered by LIGHTSYNC, with a custom dynamic capsule and advanced software that deliver serious audio performance via USB",
         "Dynamic Mic Capsule: Designed specifically for gamers, this microphone for gaming offers a broadcast-style dynamic mic capsule which uses a supercardioid pattern that ignores key clicks to focus on your voice"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     },
     {
       "id": "B0HQZ9Y8KP",
@@ -1169,8 +1517,7 @@
       "features": [
         "STUDIO SOUND CLARITY - Record clean, rich audio with this studio microphone built for creators. The dynamic core and cardioid pickup reduce room noise for crisp voiceovers. A perfect podcast microphone for streaming, interviews, and daily content",
         "USB-C + XLR READY - Switch setups easily with dual connections: use it as a usbc microphone for plug-and-play recording, or as an xlr microphone for mixers and interfaces. This podcast mic supports home creators and pro studios with easy setup"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     },
     {
       "id": "B0FK49L47R",
@@ -1208,8 +1555,7 @@
       "features": [
         "Crystal-Clear Sound: This computer microphone features exceptional 360-degree omni-directional audio pickup, capturing your voice with clarity and natural tone within the optimal 6-12 inch range. And with windproof fluffy caps, the microphone can reduce the breaking noise generated by the spray and",
         "Plug-and-Play, Easy To Use: No drivers or software, simply plug this usb microphone into your PC to be game-ready in seconds for gaming, streaming, or chatting. microphone for computer desktop for video recording is for windows and mac compatible. ( not a speaker.)"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     },
     {
       "id": "B0H6JGMPQN",
@@ -1369,7 +1715,7 @@
       "id": "B00YXO5UKY",
       "title": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5, Xbox, PC | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Removable Mic, 40mm Speakers, In-Line Controls, Lightweight, Black Blue",
       "image": "https://m.media-amazon.com/images/I/31jw+FO9orL._SL500_.jpg",
-      "price": 19.88,
+      "price": 19.99,
       "percentOff": 29,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00YXO5UKY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -1378,12 +1724,12 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 27.99,
+      "expires": "2026-12-14",
       "features": [
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B0G86TCCQS",
@@ -1505,83 +1851,6 @@
       "lastChecked": "2026-12-05T02:56:03.793Z"
     },
     {
-      "id": "B081T3HBNF",
-      "title": "E-far 9 Inch Round Canning Cooking Racks, Stainless Steel Round Steaming Baking Cooling Rack Set of 2, Multi-Purpose for Air Fryer Pressure Cooker, Dishwasher Safe",
-      "image": "https://m.media-amazon.com/images/I/41loD2VVwSL._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 33,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B081T3HBNF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-28",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 14.99,
-      "features": [
-        "HEALTHY MATERIAL - E-far round cooling racks are made of pure stainless steel to ensure no harmful substance into food, Rust free and healthy racks to meet your daily kitchen use",
-        "STURDY & DURABLE - High hardness stainless to resist deformation, Solid welded thick wires sturdy enough to lift heavy food, Mirror finish surface for easy clean up, Dishwasher safe"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
-    },
-    {
-      "id": "B016JBE8LU",
-      "title": "Logitech G29 Driving Force Racing Wheel and Pedals, Force Feedback, Real Leather + Logitech G Driving Force Shifter - For PS5, PS4 and PC, Mac - Black",
-      "image": "https://m.media-amazon.com/images/I/413zcGlvzsL._SL500_.jpg",
-      "price": 234.98,
-      "percentOff": 35,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B016JBE8LU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-28",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 359.98,
-      "features": [
-        "REALISTIC RACING SIMULATION DUO: Feel what is like to drive a real race car with G29 Driving Force Racing Wheel & Pedals and Driving Force Shifter",
-        "PAIRED FOR PRECISION: Take full control of the race with G29 Driving Force Racing Wheel & Pedals and Driving Force Shifter"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
-    },
-    {
-      "id": "B0DXF5RGWW",
-      "title": "LIANYU 6 Inch Round Cake Pan, Stainless Steel Baking Layer Cake Pan Tin | Heavy Duty Metal Round Tier Cake Baking Tins, 2In Tall, Oven & Dishwasher Safe, No Coating, Non Toxic Bakeware",
-      "image": "https://m.media-amazon.com/images/I/31BE9--YbtL._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 29,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0DXF5RGWW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-28",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 13.99,
-      "features": [
-        "Durable & healthy, round cake pan is made from food-grade, heavy gauge stainless steel, which is corrosion resistant and sturdy, no coating on this baking pan, you no longer worry about harmful coatings or chemicals leaching off into your food, safely bake for your family everyday",
-        "Exquisite design, engineered for professional-grade baking performance, our round cake pan features a precision-polished surface that ensures effortless release while protecting hands from abrasions, the reinforced rolled rims provide a secure ergonomic grip during handling"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
-    },
-    {
-      "id": "B0C33CHG99",
-      "title": "Cosori TurboBlaze Air Fryer, 9-in-1, 6 Qt, PFAS-Free Ceramic Coating | 90°-450°F, 5 Fan Speeds, Air Fry, Roast, Broil, Frozen, Bake, Dry, Proof, 95% Less Oil, Safety Lock, Dishwasher-Safe, 1725W",
-      "image": "https://m.media-amazon.com/images/I/413JPonrV1L._SL500_.jpg",
-      "price": 89.98,
-      "percentOff": 25,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0C33CHG99?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-28",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 119.99,
-      "expires": "2026-12-19",
-      "features": [
-        "𝘼𝙞𝙧 𝙁𝙧𝙮𝙚𝙧 𝙐𝙥𝙜𝙧𝙖𝙙𝙚: Innovative TurboBlaze Technology delivers a powerful 3600 rpm fan speed and temperatures up to 450℉, achieving crispy, juicy results every time",
-        "𝙃𝙚𝙖𝙩𝙞𝙣𝙜 𝙐𝙥𝙜𝙧𝙖𝙙𝙚: Cosori's unique 5-fan speed system and precise 90°– 450°F temperature control deliver evenly cooked dishes with perfect texture in every bite"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
-    },
-    {
       "id": "B00SAYCXWG",
       "title": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series | Wired Connectivity | 7.1 Surround Sound | Detachable Mic | Memory Foam",
       "image": "https://m.media-amazon.com/images/I/41SkA5j2l-L._SL500_.jpg",
@@ -1598,8 +1867,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B0D9ZQTZ8N",
@@ -1618,8 +1886,7 @@
         "TRIFORCE 40 MM DRIVERS — Razer patented 3-part driver design pushes out exceptional highs, mids and lows that doesn’t muddy, providing a more dynamic listening experience for deeper immersion",
         "RETRACTABLE HYPERCLEAR CARDIOID MIC — The improved pickup pattern in the microphone ensures more voice and less noise, while its retractable design allows for optimal positioning or protection when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B09PZG4R17",
@@ -1638,8 +1905,7 @@
         "IMMERSIVE, 7.1 SURROUND SOUND — Heighten awareness with accurate positional audio that lets you pinpoint intuitively where every sound is coming from (only available on Windows 10 64-bit)",
         "TRIFORCE 50MM DRIVERS — Cutting-edge proprietary design that divides the driver into 3 parts for the individual tuning of highs, mids, and lows —producing brighter, clearer audio with richer highs and more powerful lows"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B07MWQBMDR",
@@ -1657,8 +1923,7 @@
       "features": [
         "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
         "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     },
     {
       "id": "B0CKLS8P2Q",
@@ -1669,14 +1934,13 @@
       "percentOff": 19,
       "category": "Kitchen",
       "url": "https://www.amazon.com/dp/B0CKLS8P2Q?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-11-28",
+      "added": "2026-12-05",
       "sample": false,
       "source": "api",
       "features": [
         "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
         "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     },
     {
       "id": "B081415GCS",
@@ -1696,8 +1960,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -1714,8 +1977,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     },
     {
       "id": "B0BXSXPG7K",
@@ -1753,8 +2015,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B0FLKJ7FH7",
@@ -1773,8 +2034,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -1793,8 +2053,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      "priority": true
     },
     {
       "id": "B0GYF7PRYR",
@@ -1811,8 +2070,7 @@
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-05T02:56:03.793Z"
+      ]
     }
   ]
 }
