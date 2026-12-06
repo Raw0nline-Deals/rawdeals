@@ -6497,6 +6497,73 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-06T23:38:58.507Z",
+      "checked": 113,
+      "unchanged": 108,
+      "updated": 3,
+      "removed": 2,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0BF976MJY",
+          "title": "2-Pack LED Video Light Kit, NiceVeedi Studio Light, 2800-6500K Dimmable Photography Lighting Kit with Tripod Stand&Phone Holder, 73\" Stream Light for Video Recording, Game Streaming, YouTube",
+          "url": "https://www.amazon.com/dp/B0BF976MJY?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+          "oldPrice": 45.59,
+          "newPrice": 49.99,
+          "oldPercentOff": 9,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B01M3PPSQG",
+          "title": "Café Bustelo Espresso Ground Coffee, Dark Roast, 36-Ounce Canister",
+          "url": "https://www.amazon.com/dp/B01M3PPSQG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 17.99,
+          "newPrice": 17.99,
+          "oldPercentOff": 46,
+          "newPercentOff": 46,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00Y8AUEU4",
+          "title": "Melissa & Doug Baking Play Set (20 pcs) - Play Kitchen Accessories",
+          "url": "https://www.amazon.com/dp/B00Y8AUEU4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 20.99,
+          "newPrice": 29.99,
+          "oldPercentOff": 30,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B08RZ54JL6",
+          "title": "Manhattan Toy Playdate Friends Alex Machine Washable and Dryer Safe 14 Inch Doll with Mini Bear Stuffed Animal",
+          "url": "https://www.amazon.com/dp/B08RZ54JL6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 27.86,
+          "newPrice": 27.78,
+          "oldPercentOff": 30,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D9MCK4R8",
+          "title": "HyperX QuadCast 2 USB Gaming Microphone | 24-bit | 96kHz | 4 Polar Patterns | USB-C | Removable Shock Mount | For PC, Mac, PS5 & Switch | LED Lighting | On-Board Controls",
+          "url": "https://www.amazon.com/dp/B0D9MCK4R8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 118.87,
+          "newPrice": 118.86,
+          "oldPercentOff": 21,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
