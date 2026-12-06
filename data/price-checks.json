@@ -6474,6 +6474,29 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-06T20:37:18.351Z",
+      "checked": 114,
+      "unchanged": 113,
+      "updated": 0,
+      "removed": 0,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07K1FVM4S",
+          "title": "Versace Eros Flame for Men 3.4 oz Eau de Parfum Spray",
+          "url": "https://www.amazon.com/dp/B07K1FVM4S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 69.99,
+          "newPrice": 69.99,
+          "oldPercentOff": 53,
+          "newPercentOff": 53,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
