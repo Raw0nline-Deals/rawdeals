@@ -2,6 +2,369 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0HPY31DM5",
+      "title": "Wireless Gaming Headset for PS5 PS4 PC Mac, 100H Playtime | 2.4GHz ≤20ms Low Latency & Bluetooth, Game/Music Modes, 50mm 3D Stereo, ENC Mic, Foldable Comfort for FPS, RPG & Multiplayer",
+      "image": "https://m.media-amazon.com/images/I/41KnCFT9j6L._SL500_.jpg",
+      "price": 33.99,
+      "percentOff": 32,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HPY31DM5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "features": [
+        "🔊【 Immersive 3D Stereo Sound with Deep Bass 】Powered by advanced 50mm drivers and 2.4GHz lossless wireless technology, this wireless gaming headset delivers rich bass, clear highs, and immersive 3D stereo sound. Hear every footstep, gunshot, and teammate callout with precision to stay ahead in ever",
+        "🔄【 Dual Mode Flexibility & Wide Compatibility 】① This Headset for PC supports 2.4GHz USB dongle connection for PS5, PS4, PC, Switch, Mac, and laptops, delivering stable and responsive performance. ②Bluetooth mode connects easily to smobile phones, tablets, iPads, and other smart devices, and works"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B000WLHNP2",
+      "title": "Cento Tomato Puree, 28 Oz, Thick Puree from Red, Ripe Tomatoes on the Vine, Seeded & Strained, Not from Concentrate for Marinara, Pasta, Salsa, Soup, Pizza Sauce - Gluten-Free, BPA Free, Non-GMO",
+      "image": "https://m.media-amazon.com/images/I/5125kshhmsL._SL500_.jpg",
+      "price": 2.75,
+      "percentOff": 50,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B000WLHNP2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 5.45,
+      "features": [
+        "Packed with Flavor: Picked at the peak of freshness, our tomatoes are seeded and strained then fresh packed to preserve their fresh taste. Smooth, thick and deep in flavor, it's ideal for the perfect pizza sauce",
+        "Crafted with Excellence: All Cento Products are made with the freshest ingredients available. We maintain strict specifications, from seed to shelf, to ensure superior quality"
+      ]
+    },
+    {
+      "id": "B0FBWRJR54",
+      "title": "G4Free Maternity Dress Pants Pregnancy Flare Leggings,Black,L,Regular | Two Practical Pockets,Over the Belly,Stretchy,Buttery Soft,for Yoga,Office or Casual Lounge",
+      "image": "https://m.media-amazon.com/images/I/31RPXBcoCLL._SL500_.jpg",
+      "price": 14.99,
+      "percentOff": 58,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0FBWRJR54?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 35.99,
+      "features": [
+        "Designed for casual or yoga",
+        "BareFeel fabric, skin-like touch, extremely butter soft on body, feel barely there, matte finish"
+      ]
+    },
+    {
+      "id": "B0F4X4TZD8",
+      "title": "adidas Unisex-Kids Fortarun 4.0 BOA, Crystal White/Grey/Lucid Pink, 1",
+      "image": "https://m.media-amazon.com/images/I/31TRQ9EtEsL._SL500_.jpg",
+      "price": 42.76,
+      "percentOff": 34,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0F4X4TZD8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 65,
+      "features": [
+        "INSTANT, SECURE FIT: Micro-adjustable dial technology engineered to perform in tough conditions lets kids customize their fit instantly; turn the dial for quick adjustments to deliver a secure, precision fit without hassling with laces",
+        "PLUSH ULTRA-SOFT CUSHIONING: Experience plush comfort with extra cushioning that makes every step feel like walking on clouds; this innovative midsole technology delivers support for activities and all-day wear"
+      ]
+    },
+    {
+      "id": "B0CWS6WV23",
+      "title": "Turtle Beach Recon 70 Wired Multiplatform Gaming Headset for PS5, PC, Xbox | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Flip-to-Mute Mic, 40mm Speakers, Lightweight, Soft Earpads, Black",
+      "image": "https://m.media-amazon.com/images/I/31UXgBMnRGL._SL500_.jpg",
+      "price": 29.94,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0CWS6WV23?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "On-Ear Volume Control",
+        "Convenient Flip-To-Mute Mic"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B003M0ZDAM",
+      "title": "Kraft Mac and Cheese, 4 Boxes, for Easy Dinner or Dinner Sides, Original Flavor, No Artificial Flavors, Preservatives or Dyes, 7.25 oz",
+      "image": "https://m.media-amazon.com/images/I/51y6Ulr7P7L._SL500_.jpg",
+      "price": 3.9,
+      "percentOff": 44,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B003M0ZDAM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 6.92,
+      "features": [
+        "KRAFT MAC AND CHEESE: Four 7.25 oz boxes of Kraft Original Mac & Cheese Macaroni and Cheese Dinner",
+        "CHEESY DELICIOUSNESS: Help yourself to the comforting taste you love with our box mac and cheese"
+      ]
+    },
+    {
+      "id": "B0C24NCRHX",
+      "title": "The Children's Place,Long Sleeve Thermal Henley Shirt,Medium (7/8)",
+      "image": "https://m.media-amazon.com/images/I/51g6JhhAFJL._SL500_.jpg",
+      "price": 14.97,
+      "percentOff": 40,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0C24NCRHX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.95,
+      "features": [
+        "HENLEY TOP — An everyday top with a classic button placket",
+        "FABRIC — Made of 60% cotton/40% polyester waffle"
+      ]
+    },
+    {
+      "id": "B0F4W9RKLN",
+      "title": "adidas Men's Response Pace Running, Grey/Grey, 5",
+      "image": "https://m.media-amazon.com/images/I/315NeN3ZnEL._SL500_.jpg",
+      "price": 45.49,
+      "percentOff": 30,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0F4W9RKLN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 65,
+      "features": [
+        "Shoes with Cloudfoam midsole cushioning for comfort and support.",
+        "Regular fit"
+      ]
+    },
+    {
+      "id": "B000RULSPY",
+      "title": "Barilla Angel Hair Pasta, 16 oz. Box - Non-GMO, Made with Durum Wheat Semolina - Kosher Certified",
+      "image": "https://m.media-amazon.com/images/I/31e1MBTPYbL._SL500_.jpg",
+      "price": 1.45,
+      "percentOff": 23,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B000RULSPY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 1.88,
+      "features": [
+        "Angel Hair pasta, also known as capellini, or 'fine hair,' is the perfect choice when you want to pair a light, refined sauce with a delicate cut of thin pasta.",
+        "Lovers of thin spaghetti rejoice"
+      ]
+    },
+    {
+      "id": "B0CJJWRM64",
+      "title": "The Children's Place,Athletic Performance Short Sleeve Tee,Small (5/6)",
+      "image": "https://m.media-amazon.com/images/I/31fdFltgFoL._SL500_.jpg",
+      "price": 8.97,
+      "percentOff": 40,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0CJJWRM64?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.95,
+      "features": [
+        "PERFORMANCE TOP — Made for movement with quick drying and moisture wicking technology.",
+        "FABRIC — Made of 100% polyester interlock"
+      ]
+    },
+    {
+      "id": "B0FTDLHR9D",
+      "title": "adidas Men's Athletic Cushioned Low Cut Ankle Socks 6 Pairs | 6-Pack, Targeted Cushioning, Arch Support, Breathable Moisture-Wicking, Reinforced Heel & Toe, All-Day Comfort",
+      "image": "https://m.media-amazon.com/images/I/41JbQ2pD9IL._SL500_.jpg",
+      "price": 18.19,
+      "percentOff": 30,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0FTDLHR9D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 26,
+      "features": [
+        "CUSHIONED ALL-DAY COMFORT: A cushioned foot delivers comfort and durability through the everyday athletic rotation — gym workouts, weight room sessions, running, daily walks, weekend tennis and full-day casual wear — delivering a no-slip fit. Built for active men who put in the miles.",
+        "ARCH COMPRESSION + REINFORCED HEEL/TOE: Arch compression secures the foot and offers extra support through long days on your feet — so the sock stays put on foot. Reinforced heel and toe construction holds up to regular wear and wash through repeated training and casual rotation."
+      ]
+    },
+    {
+      "id": "B00WBGKJPW",
+      "title": "Barilla Spaghetti Pasta, Non-GMO Kosher Pasta, 16oz. (8PK) | Classic Blue Box pasta made with high-quality Durum Wheat Semolina, Non-GMO and Kosher certified",
+      "image": "https://m.media-amazon.com/images/I/411T09Gv5GL._SL500_.jpg",
+      "price": 12,
+      "percentOff": 20,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B00WBGKJPW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.04,
+      "features": [
+        "SPAGHETTI PASTA: Give Barilla Spaghetti a twirl; it's the most fun pasta to eat and its delicious texture will please the whole family; Stock up with this bulk pasta pack of 8, 16-ounce boxes of spaghetti",
+        "BARILLA PASTA: This durum wheat pasta delivers great taste and perfect \"al dente\" texture every time"
+      ]
+    },
+    {
+      "id": "B0HBX2B7SW",
+      "title": "KLVEE Thermal Underwear for Women Set, Long Johns with Thumbhole Base Layer | Fleece Lined Long Sleeve Shirts Leggings Top, Moisture Wicking Heat Retention for Outdoor Winter Cold Weather, Lounge Set",
+      "image": "https://m.media-amazon.com/images/I/316gP7XBewL._SL500_.jpg",
+      "price": 13.32,
+      "percentOff": 39,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0HBX2B7SW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 21.99,
+      "features": [
+        "Built for Cold Mornings Without the Bulk: This long johns for women thermal uses a close-to-body slim fit cut that traps body heat while staying thin enough to slide under jeans, sweaters, or work clothes. The fitted top and leggings move with you instead of bunching at the waist or knees, so you ca",
+        "Thumbholes Keep Sleeves Down and Hands Covered: Thermals for women with thumbholes in a 4-way stretch knit anchor each sleeve at the wrist, so the cuff stops sliding up every time you reach, drive, or pull on a jacket. The loop also covers the back of your hand for extra warmth on days you skip glov"
+      ]
+    },
+    {
+      "id": "B0FXJXWPCQ",
+      "title": "adidas Mens Supernova Rise 3 Running Sneakers Shoes - Blue - Size 9 M",
+      "image": "https://m.media-amazon.com/images/I/316ARnGRkFL._SL500_.jpg",
+      "price": 98.06,
+      "percentOff": 27,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0FXJXWPCQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 134.12,
+      "features": [
+        "Regular fit",
+        "Laces"
+      ]
+    },
+    {
+      "id": "B0C6GZSWQY",
+      "title": "2-Set Boys Thermal Underwear Set Fleece Lined Compression Long Johns 2B L | Ultra-Soft Warmth, High Elasticity, Quick-Dry Fabric, Base Layer, Leggings, Shirt, Soccer, Skiing, Hockey, Campus, Youth, Kid",
+      "image": "https://m.media-amazon.com/images/I/41z8D0XFbsL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 33,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0C6GZSWQY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "Thermal Fabric and Cozy: Our thermal underwear for kids is crafted with a fleece-lined interior that locks in body heat. Whether your children are building snowmen in the snow, attending classes at school, or going on weekend outings, these boys thermal set will provide them with ample warmth and co",
+        "Moisture-Wicking: The quick-drying fabric absorbs and evaporates moisture rapidly. The moisture-wicking technology of these boys thermal underwear set reduces sweat buildup on your children's bodies during snowball fights, playground chases or workouts, keeping the thermal base layer dry and comfort"
+      ]
+    },
+    {
+      "id": "B0CKMB663F",
+      "title": "Adidas Unisex-Kids Lite Racer Adapt 7.0, Black/Black/Grey, 8K",
+      "image": "https://m.media-amazon.com/images/I/31X4kNUNcNL._SL500_.jpg",
+      "price": 33.75,
+      "percentOff": 25,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0CKMB663F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 45,
+      "features": [
+        "The Cloudfoam midsole delivers lightweight cushioning for all-day comfort, while the stretchy textile upper ensures a flexible, sock-like fit. Elastic laces provide a secure, fuss-free fit, perfect for active kids on the move.",
+        "NARROW FIT: Features a narrow fit through the toe box, making them best suited for customers with regular or slim-width feet. If you prefer a roomier feel in the toe area, you may want to size up half a size."
+      ]
+    },
+    {
+      "id": "B0H7W7FDYK",
+      "title": "Fleece Lined Pants Women Warm Sweatpants with Pockets(Black, 30\", M) | Water Resistant, Straight Leg, High Waist with Drawstring, Soft, Fall Winter Clothes for Hiking, Snow, Ski, Cold Weather",
+      "image": "https://m.media-amazon.com/images/I/311CiUtRJDL._SL500_.jpg",
+      "price": 26.99,
+      "percentOff": 33,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0H7W7FDYK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "expires": "2026-12-14",
+      "features": [
+        "Fleece Lined Warmth: Gentle fleece lining holds in body heat for a cozy, comfortable feel without extra bulk. Designed for 20°F–50°F, great for winter walks, hiking, and everyday wear.",
+        "Straight Leg & Inseam: Classic straight leg fit sits below the ankle. Available in 28\" and 30\" inseams for different heights. Soft stretch fabric moves with you for all day ease."
+      ]
+    },
+    {
+      "id": "B0FXJYC71R",
+      "title": "adidas Mens Supernova Rise 3 Running Sneakers Shoes - Blue - Size 10- M | Supernova Rise 3 Running Shoe delivers daily comfort with smooth, stable support",
+      "image": "https://m.media-amazon.com/images/I/31sDcnfg8pL._SL500_.jpg",
+      "price": 104.95,
+      "percentOff": 23,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0FXJYC71R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 135.95,
+      "features": [
+        "Regular fit",
+        "Laces"
+      ]
+    },
+    {
+      "id": "B0841X35YN",
+      "title": "TELALEO Boys Thermal Set Fleece Lined Youth Compression Shirt Pants 1B-M | Boys thermal underwear set; youth athletic baselayer set for skiing、soccer、football；cold weather sport gear for kids",
+      "image": "https://m.media-amazon.com/images/I/31k39ti52HL._SL500_.jpg",
+      "price": 16.99,
+      "percentOff": 29,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0841X35YN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 23.97,
+      "features": [
+        "85% Polyester / 15% Spandex (elastic fabric), Fleece Lined.",
+        "Feature: TELALEO Boys long sleeve compression shirts use stretchy brushed inner fleece material,thick and thermal, keeps your children warm in cold winter days."
+      ]
+    },
+    {
+      "id": "B07ZBYPV89",
+      "title": "DEVOROPA Youth Boys Compression Thermal Shirts Long Sleeve Undershirt Fleece Baselayer Mock Top Black XS",
+      "image": "https://m.media-amazon.com/images/I/31CbvEaC+BL._SL500_.jpg",
+      "price": 14.99,
+      "percentOff": 25,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B07ZBYPV89?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-06",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "Soft and thick thermal fabric with a brushed interior provides better compression support and extra warmth. For all-over warmth, pair the shirts with our youth boys tights",
+        "Fast-drying exterior material wicks sweat away keeps your kids cool and comfort"
+      ]
+    },
+    {
       "id": "B0BSBVPWCV",
       "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
       "image": "https://m.media-amazon.com/images/I/31ZPUnFQUvL._SL500_.jpg",
@@ -375,15 +738,14 @@
       "features": [
         "【MULTIPLE COLOR TEMPERATURE & ADJUSTABLE BRIGHTNESS】There are 3 Color temperatures (2800K, 4800K & 6500K) which offer different lighting atmosphere; This Studio Light is equipped with 356 Led beads which offers a stable and ample output of 15W. Features a high CRI of 97+ for precise color rendering.",
         "【LIGHT PANEL & POWER CABLE】The 10” (25.5 cm) x 7.8” (19.8 cm) LED light panel with compact design allows you to carry around conveniently with durable storage bag. Thickened light shell works a diffusion, making the lighting more softer. Ideal USB port for powering the device with 5V, 2A DC wall cha"
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     },
     {
       "id": "B0HND21RYR",
       "title": "MAILANGSHI USB/XLR Dynamic Gaming Microphone, 192 kHz/32-bit,All-Metal | Podcast Mic and Streaming Microphone for PC/Mac, 95 dB SNR, 128 dB Max SPL, Headphone Monitoring, Tap-to-Mute, RGB",
       "image": "https://m.media-amazon.com/images/I/314iD3uDskL._SL500_.jpg",
-      "price": 34.99,
-      "percentOff": 56,
+      "price": 36.99,
+      "percentOff": 54,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0HND21RYR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-04",
@@ -395,8 +757,7 @@
         "[Capture the Detail in Your Voice]--Give your recordings the nuance of your natural voice, from spoken commentary to sung vocals. Whether you're choosing a podcast microphone or recording voice-overs, this dynamic microphone offers up to 192 kHz/32-bit USB recording, a 95 dB signal-to-noise ratio an",
         "[Put Your Voice Front and Center]--Keep your gaming microphone 2–6 in (5–15 cm) from your mouth and speak into the top. Close placement helps your voice stand out relative to keyboard, mouse and room sounds, while the adjustable bracket lets you find a comfortable speaking angle for long games and l"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B0035BTQ06",
@@ -472,8 +833,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B0DQYR6X8R",
@@ -608,8 +968,7 @@
         "Ultra-plush comfort: This lightweight over the ear headphones gaming headset (212 g) delivers all-day comfort with dual-layer memory foam ear cups and soft knit headband for long gaming sessions",
         "24+ hour battery life, durable design: Wireless headphones that last up to an entire day’s worth of play from a single charge, so you can get in longer gaming sessions wherever the day takes you*"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B09M5XF6JV",
@@ -743,8 +1102,7 @@
         "Immersive 3D Surround Sound: This headset for xbox lets you hear every detail, from subtle footsteps to massive explosions. Equipped with high-precision 40mm magnetic neodymium drivers, this gaming headset for xbox delivers strong bass and crisp audio. The 3D spatial sound and ambient noise isolatio",
         "7.3oz/207g Weight for All-Day Comfort: Weighing only 7.3 ounces (0.45 lbs), this headset for PS5 reduces head pressure and neck strain during continuous daily use. This gaming headphones feature a fully adjustable headbeam and soft, breathable synthetic leather earmuffs. The sweat-resistant, dirt-re"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B01M3PPSQG",
@@ -1066,8 +1424,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     },
     {
       "id": "B07K1FVM4S",
@@ -1200,8 +1557,7 @@
       "features": [
         "Custom Blue Condenser Capsule - Delivers Blue’s legendary broadcast sound quality with depth and clarity",
         "Modern, Crystal-Clear Sound - Pristine, highly versatile sound that makes every detail of your performance come to life"
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     },
     {
       "id": "B00QIT9NDW",
@@ -1374,8 +1730,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B0F5WQ7JXF",
@@ -1431,8 +1786,7 @@
       "features": [
         "Be Dynamic: The Yeti GX is a premium RGB gaming mic powered by LIGHTSYNC, with a custom dynamic capsule and advanced software that deliver serious audio performance via USB",
         "Dynamic Mic Capsule: Designed specifically for gamers, this microphone for gaming offers a broadcast-style dynamic mic capsule which uses a supercardioid pattern that ignores key clicks to focus on your voice"
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     },
     {
       "id": "B0HQZ9Y8KP",
@@ -1469,8 +1823,7 @@
       "features": [
         "STUDIO SOUND CLARITY - Record clean, rich audio with this studio microphone built for creators. The dynamic core and cardioid pickup reduce room noise for crisp voiceovers. A perfect podcast microphone for streaming, interviews, and daily content",
         "USB-C + XLR READY - Switch setups easily with dual connections: use it as a usbc microphone for plug-and-play recording, or as an xlr microphone for mixers and interfaces. This podcast mic supports home creators and pro studios with easy setup"
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     },
     {
       "id": "B0FK49L47R",
@@ -1508,8 +1861,7 @@
       "features": [
         "Crystal-Clear Sound: This computer microphone features exceptional 360-degree omni-directional audio pickup, capturing your voice with clarity and natural tone within the optimal 6-12 inch range. And with windproof fluffy caps, the microphone can reduce the breaking noise generated by the spray and",
         "Plug-and-Play, Easy To Use: No drivers or software, simply plug this usb microphone into your PC to be game-ready in seconds for gaming, streaming, or chatting. microphone for computer desktop for video recording is for windows and mac compatible. ( not a speaker.)"
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     },
     {
       "id": "B0H6JGMPQN",
@@ -1628,143 +1980,23 @@
       "lastChecked": "2026-12-06T02:51:54.209Z"
     },
     {
-      "id": "B0H9LFPVYK",
-      "title": "HUISEFOR Halloween Blender Cover for Kitchen Countertop Funny Ghost Small Appliance Dust Cover Kitchen Decor Food Processor Protector with Handle Blender Protection Accessories",
-      "image": "https://m.media-amazon.com/images/I/41KZjMcBmCL._SL500_.jpg",
-      "price": 4.99,
-      "percentOff": 62,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0H9LFPVYK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-29",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 12.99,
-      "features": [
-        "Size: 15.9 x 9.4 x 7.2 inches, our dust cover fits most standard blenders. (Please note: Package contains only 1 cover, please measure the size of the blender before purchasing.)",
-        "Material: Made of high quality 600D polyester, durable washable fabric, easy to wipe and clean. Protects the blender from dust, liquids and splashes of grease."
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
-    },
-    {
       "id": "B00YXO5UKY",
       "title": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5, Xbox, PC | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Removable Mic, 40mm Speakers, In-Line Controls, Lightweight, Black Blue",
       "image": "https://m.media-amazon.com/images/I/31jw+FO9orL._SL500_.jpg",
-      "price": 19.99,
+      "price": 19.88,
       "percentOff": 29,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00YXO5UKY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-29",
+      "added": "2026-12-06",
       "sample": false,
       "source": "api",
       "discovered": true,
       "originalPrice": 27.99,
-      "expires": "2026-12-14",
       "features": [
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
-    },
-    {
-      "id": "B0G86TCCQS",
-      "title": "Ninja UltraCrush Pro Kitchen System, 1500W, 72oz Blender, Silver, BP401 | Total Crushing Tech, smoothies, ice crush and chopping. 72-oz blender, 8-cup processor & 18-oz to-go cup. 1500W.",
-      "image": "https://m.media-amazon.com/images/I/41gQPYF139L._SL500_.jpg",
-      "price": 129.99,
-      "percentOff": 41,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0G86TCCQS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-29",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 219.99,
-      "features": [
-        "2 HORSEPOWER MOTOR: Delivers 1500W of professional grade power for smooth, consistent results every time.",
-        "CRUSH ICE TO SNOW: Blast through frozen ingredients with ultra-powerful performance in the XL 72-oz.* Pitcher with Total Crushing Technology. Great for making resort-style frozen drinks, smoothies & more. (*64-oz. max liquid capacity)."
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
-    },
-    {
-      "id": "B0H2JXW8LY",
-      "title": "Ninja CrushBOSS 2-in-1 Blender & Tumbler, 1850PW, Onyx, LB301BK | Ninja's most powerful & intelligent blender duo. 1850PW + SmartMenu for chef-level blends & on-the-go with BlendBOSS Tumbler.",
-      "image": "https://m.media-amazon.com/images/I/41oGMeNkX1L._SL500_.jpg",
-      "price": 149.99,
-      "percentOff": 35,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0H2JXW8LY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-29",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 229.99,
-      "expires": "2026-12-06",
-      "features": [
-        "72-OZ XL PITCHER: The curved, square bottom design eliminates dead zones, stacks ingredients to promote even blending, and ensures nothing is left unblended.",
-        "26-OZ NINJA BLENDBOSS TUMBLER: With the cupholder-friendly Ninja BlendBoss Tumbler, your favorite blended drinks can be enjoyed on-the-go."
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
-    },
-    {
-      "id": "B0HGBN7GW5",
-      "title": "Ninja TotalCrush Professional Blender with Auto-iQ, Onyx, IQ601BK | Ninja's next-gen TotalCrush Blender delivers powerful, effortless crushing for smoothies & frozen drinks",
-      "image": "https://m.media-amazon.com/images/I/31RnomM7IaL._SL500_.jpg",
-      "price": 79.99,
-      "percentOff": 33,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0HGBN7GW5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-29",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 119.99,
-      "expires": "2026-12-06",
-      "features": [
-        "MORE POWERFUL PERFORMANCE & ENHANCED DESIGN: The Ninja TotalCrush Professional Blender features an elevated design and more powerful performance* than Ninja’s original Professional Blender (*vs. BL610 based on operating wattage rating).",
-        "15+ YEARS OF NINJA TOTAL CRUSHING POWER: Ninja’s Total Crushing Blades and 1400 peak watts of power deliver expertly crushed ice, smoothies, frozen drinks, sauces, dips, and more."
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
-    },
-    {
-      "id": "B0HFTH226D",
-      "title": "Ninja Nutri Power Blender, 24oz, 110PW, Auto iQ, Blue, BQ401BL | Powerful Ninja blending power with 1100 peak watt motor, (2) 24 oz cups allow for on the go convenience, (2) Auto-iQ presets",
-      "image": "https://m.media-amazon.com/images/I/31qvsALfZNL._SL500_.jpg",
-      "price": 74.99,
-      "percentOff": 32,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0HFTH226D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-29",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 109.99,
-      "expires": "2026-12-06",
-      "features": [
-        "POWERFUL BLENDING PERFORMANCE: 1100-peak-watt motor powers through tough ingredients and pulverizes ice to snow in seconds for creamy frozen drinks, smoothies, sauces, and more",
-        "AUTO-IQ ONE-TOUCH PRESETS: 2 Auto-iQ preset programs combine unique timed pulsing, blending, and pausing patterns for one-touch smoothies and crushed ice without guesswork"
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
-    },
-    {
-      "id": "B08C1DJNR2",
-      "title": "Ninja Foodi Personal Blender and Smoothie Maker, 1200PW, SS101 | smartTORQUE motor, Smooth nutrient extractor, (2) 24-oz cups. Dishwasher safe.",
-      "image": "https://m.media-amazon.com/images/I/41W-JMkciGS._SL500_.jpg",
-      "price": 89.95,
-      "percentOff": 31,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B08C1DJNR2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-29",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 129.99,
-      "expires": "2026-12-06",
-      "features": [
-        "THICK SMOOTHIE BOWLS: 14-oz. Smoothie Bowl Maker with built-in tamper blends and powers through frozen foods with less liquid for perfectly thick bowls, nut butters, and blender ice cream",
-        "SMOOTH NUTRIENT EXTRACTION*: 24-oz. Cup with better breakdown delivers smoother extractions, smoothies, and frozen drinks (vs. BL480), unlocking vitamins and nutrients from whole fruits and vegetables"
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
@@ -1783,8 +2015,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B0D9ZQTZ8N",
@@ -1803,15 +2034,14 @@
         "TRIFORCE 40 MM DRIVERS — Razer patented 3-part driver design pushes out exceptional highs, mids and lows that doesn’t muddy, providing a more dynamic listening experience for deeper immersion",
         "RETRACTABLE HYPERCLEAR CARDIOID MIC — The improved pickup pattern in the microphone ensures more voice and less noise, while its retractable design allows for optimal positioning or protection when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B09PZG4R17",
       "title": "Razer BlackShark V2 X Gaming Headset for PC, 3.5mm Audio Jack, White | 50mm Drivers, Cardioid Mic, Memory Foam Cushion, Lightweight- Comfortable, Noise Isolating Earcups, For Mac, PS4, PS5, Switch",
       "image": "https://m.media-amazon.com/images/I/41tUFcXMOKL._SL500_.jpg",
-      "price": 39.99,
-      "percentOff": 33,
+      "price": 41.99,
+      "percentOff": 30,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B09PZG4R17?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-03",
@@ -1823,8 +2053,7 @@
         "IMMERSIVE, 7.1 SURROUND SOUND — Heighten awareness with accurate positional audio that lets you pinpoint intuitively where every sound is coming from (only available on Windows 10 64-bit)",
         "TRIFORCE 50MM DRIVERS — Cutting-edge proprietary design that divides the driver into 3 parts for the individual tuning of highs, mids, and lows —producing brighter, clearer audio with richer highs and more powerful lows"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B07MWQBMDR",
@@ -1834,7 +2063,7 @@
       "percentOff": 63,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B07MWQBMDR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-29",
+      "added": "2026-12-06",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1842,8 +2071,7 @@
       "features": [
         "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
         "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     },
     {
       "id": "B0CKLS8P2Q",
@@ -1860,8 +2088,7 @@
       "features": [
         "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
         "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     },
     {
       "id": "B081415GCS",
@@ -1881,8 +2108,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -1899,8 +2125,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     },
     {
       "id": "B0BXSXPG7K",
@@ -1938,8 +2163,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B0FLKJ7FH7",
@@ -1958,8 +2182,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -1978,8 +2201,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      "priority": true
     },
     {
       "id": "B0GYF7PRYR",
@@ -1996,8 +2218,7 @@
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-06T02:51:54.209Z"
+      ]
     }
   ]
 }
