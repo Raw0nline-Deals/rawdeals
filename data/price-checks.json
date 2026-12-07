@@ -6564,6 +6564,73 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-07T02:57:37.778Z",
+      "checked": 111,
+      "unchanged": 106,
+      "updated": 4,
+      "removed": 1,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0841X35YN",
+          "title": "TELALEO Boys Thermal Set Fleece Lined Youth Compression Shirt Pants 1B-M | Boys thermal underwear set; youth athletic baselayer set for skiing、soccer、football；cold weather sport gear for kids",
+          "url": "https://www.amazon.com/dp/B0841X35YN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 16.99,
+          "newPrice": 16.79,
+          "oldPercentOff": 29,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DP7F8N3W",
+          "title": "Nike, Womens, Zoom Vomero 5, Photon Dust/Metallic Gold/Gridiron/Sail, 7, Medium",
+          "url": "https://www.amazon.com/dp/B0DP7F8N3W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 119.95,
+          "newPrice": 122.14,
+          "oldPercentOff": 29,
+          "newPercentOff": 28,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B01M9A7Z5G",
+          "title": "Melissa & Doug Prepare & Serve Pasta Set with Toy Food & Kids Play Kitchen Accessories, Montessori-Inspired Preschool Learning Toys for Girls & Boys 3+",
+          "url": "https://www.amazon.com/dp/B01M9A7Z5G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 33.65,
+          "newPrice": 43.99,
+          "oldPercentOff": 24,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0D4MQ86NW",
+          "title": "Aurora Palm Pals 6\" Penny Mae Spider Adorable Plush | Bean-filled understuffed bodies with collectible personalities",
+          "url": "https://www.amazon.com/dp/B0D4MQ86NW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 8.26,
+          "newPrice": 8.43,
+          "oldPercentOff": 24,
+          "newPercentOff": 23,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00QIT9NDW",
+          "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+          "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.29,
+          "newPrice": 4.27,
+          "oldPercentOff": 28,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
