@@ -6753,6 +6753,139 @@
         }
       ],
       "requests": 13
+    },
+    {
+      "checkedAt": "2026-12-07T20:47:31.144Z",
+      "checked": 125,
+      "unchanged": 114,
+      "updated": 8,
+      "removed": 1,
+      "unavailable": 2,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0F61TSMJD",
+          "title": "BOSS, Parkour Runn Sneakers, Joshua Tree, 10",
+          "url": "https://www.amazon.com/dp/B0F61TSMJD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 132.33,
+          "newPrice": 199,
+          "oldPercentOff": 34,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0D853Z4J8",
+          "title": "SCARPA Men's Mojito Walking Shoes - Petrol - 9-9.5 | Leather, Outdoor Shoes For Hiking & Walking",
+          "url": "https://www.amazon.com/dp/B0D853Z4J8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 149.19,
+          "newPrice": 157.91,
+          "oldPercentOff": 25,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CLBBDJPG",
+          "title": "New Balance Men's Fresh Foam X 3000 V7 Baseball Shoe, Team Navy/White, 7 W",
+          "url": "https://www.amazon.com/dp/B0CLBBDJPG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 88.05,
+          "newPrice": 88.27,
+          "oldPercentOff": 20,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DP7F8N3W",
+          "title": "Nike, Womens, Zoom Vomero 5, Photon Dust/Metallic Gold/Gridiron/Sail, 7, Medium",
+          "url": "https://www.amazon.com/dp/B0DP7F8N3W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 120.4,
+          "newPrice": 119.96,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07NFNBHFG",
+          "title": "Funko POP! Games: Pokemon - Bulbasaur | Official Merch - Collectable Vinyl Figurine for Shelf Display - Birthday Gift Idea for Fans and Collectors",
+          "url": "https://www.amazon.com/dp/B07NFNBHFG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 11.24,
+          "newPrice": 11.24,
+          "oldPercentOff": 25,
+          "newPercentOff": 25,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B01M3PPSQG",
+          "title": "Café Bustelo Espresso Ground Coffee, Dark Roast, 36-Ounce Canister",
+          "url": "https://www.amazon.com/dp/B01M3PPSQG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 17.99,
+          "newPrice": 17.99,
+          "oldPercentOff": 46,
+          "newPercentOff": 46,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00QIT9NDW",
+          "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+          "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.27,
+          "newPrice": 4.29,
+          "oldPercentOff": 29,
+          "newPercentOff": 28,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BZBZK4DS",
+          "title": "Logitech G Yeti GX Dynamic RGB Gaming/Podcast USB Microphone - Black | Blue VO!CE microphone for pc with smart audio lock, G HUB Control, supercardioid, USB plug and play on PC/Mac",
+          "url": "https://www.amazon.com/dp/B0BZBZK4DS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 89.99,
+          "newPrice": 130.52,
+          "oldPercentOff": 47,
+          "newPercentOff": 23,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0GS6QMG1R",
+          "title": "Pyle Dynamic USB/XLR Microphone for Podcasting, Streaming & Gaming, Cardioid Recording Mic with RGB Lighting, Mute Button, Zero-Latency Monitoring, Volume Control & Desktop Stand (PDMIC7B)",
+          "url": "https://www.amazon.com/dp/B0GS6QMG1R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 45.99,
+          "newPrice": 39.99,
+          "oldPercentOff": 22,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.37,
+          "newPrice": 67.33,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D9MCK4R8",
+          "title": "HyperX QuadCast 2 USB Gaming Microphone | 24-bit | 96kHz | 4 Polar Patterns | USB-C | Removable Shock Mount | For PC, Mac, PS5 & Switch | LED Lighting | On-Board Controls",
+          "url": "https://www.amazon.com/dp/B0D9MCK4R8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 118.86,
+          "newPrice": 118.77,
+          "oldPercentOff": 21,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 13
     }
   ]
 }
