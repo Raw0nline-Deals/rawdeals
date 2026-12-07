@@ -2,6 +2,371 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0HRJ1WTJW",
+      "title": "AOC Wired Gaming Headset for Xbox Series X|S & Xbox One, PS5, PC, Green | Clear Mic & Stereo Bass, 79in Cable, in-Line Controls, 7.3oz Lightweight, 3.5mm Splitter",
+      "image": "https://m.media-amazon.com/images/I/41bO4lzhwsL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 29,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HRJ1WTJW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.99,
+      "expires": "2026-12-21",
+      "features": [
+        "Immersive 3D Surround Sound: This headset for xbox lets you hear every detail, from subtle footsteps to massive explosions. Equipped with high-precision 40mm magnetic neodymium drivers, this gaming headset for xbox delivers strong bass and crisp audio. The 3D spatial sound and ambient noise isolatio",
+        "7.3oz/207g Weight for All-Day Comfort: Weighing only 7.3 ounces (0.45 lbs), this headset for PS5 reduces head pressure and neck strain during continuous daily use. This gaming headphones feature a fully adjustable headbeam and soft, breathable synthetic leather earmuffs. The sweat-resistant, dirt-re"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0CX6Y19YV",
+      "title": "Smartwool Hike Light Cushion Crew Socks Multipack - Socks for Women - Mesh Zones - Merino Wool Fabrick Twilight Blue MD (Women's Shoe 7-9.5) One Size",
+      "image": "https://m.media-amazon.com/images/I/41wEnVe3YPL._SL500_.jpg",
+      "price": 43.99,
+      "percentOff": 41,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0CX6Y19YV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 75,
+      "features": [
+        "DURABILITY FOR EVERY TRAIL: Built for adventure, the Smartwool Hike Light Cushion Crew Socks Multipack incorporates Indestructawool Technology, ensuring extended durability in high-wear areas. Whether you're trekking through rocky landscapes or navigating forest trails, these socks provide long-last",
+        "STAY-PUT FIT FOR ALL-DAY COMFORT: Engineered with the 4 Degree Elite Fit System, these socks ensure a secure, stay-put feel that eliminates bunching and slipping inside your boots. The supportive arch brace enhances stability, offering a contoured fit tailored to a woman's foot. Whether you're ascen"
+      ]
+    },
+    {
+      "id": "B0CB9GQ44B",
+      "title": "Cole Haan Men's Grandpro Topspin Golf, Black/Pecan/Optic White, 9-M US | Waterproof Leather Upper, Gusseted Tongue, Seam-Sealed Build, Spikeless Rubber Traction",
+      "image": "https://m.media-amazon.com/images/I/41Avh3HYBUL._SL500_.jpg",
+      "price": 108,
+      "percentOff": 40,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0CB9GQ44B?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 180,
+      "features": [
+        "OFFICIAL COLE HAAN: Men's GrandPro Golf Shoes; Timeless style powered by innovation, for when you need to look, feel, and perform at your best",
+        "A COLLECTIVE MEMORY OF SPORTS: The Men's GrandPro Golf Shoes pay homage to a classic running shoe silhouette, reimagined for golf; These golf sneakers are lightweight with great cushioning and support—ideal for on and off the golf course"
+      ]
+    },
+    {
+      "id": "B0HD77JQRY",
+      "title": "Mini Bluetooth Speaker, Portable Wireless Small Speaker with Rich Bass, RGB | Ultra-Light Mini Wireless Speaker,TWS Pairing,Metal Cover,IP67 Waterproof,Mini Speaker for Shower, Room,Bike, Beach & Gift",
+      "image": "https://m.media-amazon.com/images/I/41JjhdBNwBL._SL500_.jpg",
+      "price": 17.99,
+      "percentOff": 64,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HD77JQRY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2026-12-21",
+      "features": [
+        "Loud Clear Sound With Enhanced Bass: Despite its mini footprint, this small Bluetooth speaker adopts optimized driver unit to produce balanced crisp treble, clear midrange and boosted deep bass, avoiding thin flat sound common in cheap tiny speakers. Support TWS wireless stereo pairing: connect two",
+        "Weighs Just 80g – You’ll Forget It’s in Your Pocket: At only 80 grams, this is one of the lightest Bluetooth speakers you can find. With it to your bag, bike handlebar, or belt loop, and enjoy music anywhere without bulky weight. So it is perfect for outdoor, hiking, beach, kitchen, bathroom, boat,"
+      ]
+    },
+    {
+      "id": "B0HKFQSNFQ",
+      "title": "BENGOO 60H Wireless Gaming Headset with RGB Lights for PS5 PS4 PC | 7.1 Surround Sound, Noise Cancelling Mic, Bluetooth 5.3, Memory Foam Ear Cushions, Compatible with Switch Mac",
+      "image": "https://m.media-amazon.com/images/I/41cl8hA+KNL._SL500_.jpg",
+      "price": 29.97,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HKFQSNFQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "expires": "2026-12-15",
+      "features": [
+        "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
+        "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0D8YYZG1B",
+      "title": "Smartwool Hike Light Cushion Ankle Socks Multipack - Unisex Socks - Ankle-height Socks - Mesh Zones Black MD (Women's Shoe 7-9.5) One Size",
+      "image": "https://m.media-amazon.com/images/I/31-CFzgQf8L._SL500_.jpg",
+      "price": 42.99,
+      "percentOff": 35,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0D8YYZG1B?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 66,
+      "features": [
+        "DURABLE INDESCTRUCTAWOOL TECHNOLOGY: Designed to withstand the toughest trails, the Smartwool Hike Light Cushion Ankle Socks feature Indestructawool Technology, ensuring reinforced durability zones that keep up with your most challenging hikes. This advanced construction method enhances longevity wi",
+        "SECURE PERFORMANCE FIT WITH 4 DEGREE ELITE SYSTEM: Enjoy a locked-in feel with the 4 Degree Elite Fit System, providing targeted support and a stay-put fit for all-day performance. This innovative multi-elastic construction ensures the socks stay in place without slipping or bunching, even on the mo"
+      ]
+    },
+    {
+      "id": "B0G61C16V3",
+      "title": "Converse, Unisex, Chuck Taylor All Star Camo High-Top Sneakers, Nutty Granola/Avocado Glass, Men's 10, Women's 12 Medium",
+      "image": "https://m.media-amazon.com/images/I/417rHvrLRhL._SL500_.jpg",
+      "price": 44.97,
+      "percentOff": 36,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0G61C16V3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 70,
+      "features": [
+        "Water-repellant leather upper keeps dreary weather away",
+        "EVA foam midsole puts comfort front of mind"
+      ]
+    },
+    {
+      "id": "B08PJ7JMQM",
+      "title": "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and punchy bass, integrated carabiner, IP67 waterproof and dustproof, 10 hours of playtime, speaker for home, outdoor and travel (Black)",
+      "image": "https://m.media-amazon.com/images/I/41L8Ys8BGWL._SL500_.jpg",
+      "price": 39.95,
+      "percentOff": 38,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B08PJ7JMQM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 64.95,
+      "features": [
+        "SOUND TO GO - The JBL Clip 4 is an ultra-portable Bluetooth 5.1 speaker that’s small in size, but delivers surprisingly big sound. Simply press play and make the moment pop with improved sound quality & extended frequency range.",
+        "UP TO 10 HOURS OF PLAYTIME - This speaker features a built-in rechargeable Li-ion battery with up to 10 hours of battery life, plus a redesigned carabiner, so you can easily hook it to your clothes, backpack, or belt loop."
+      ]
+    },
+    {
+      "id": "B0GJRJ3HKD",
+      "title": "SukModen Mens Ankle Running Socks - Low Cut Cushioned Athletic Socks, Moisture Wicking & Breathable Cotton Short Sport Sock for Running Cycling Gym Workout Multipack 6 Pairs, Black and Blue 9-12",
+      "image": "https://m.media-amazon.com/images/I/51frKO9575L._SL500_.jpg",
+      "price": 6.99,
+      "percentOff": 30,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0GJRJ3HKD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.99,
+      "features": [
+        "Premium Cotton Comfort：Experience cloud-like comfort with our mens ankle socks made from 80% quality cotton. These athletic socks offer superior softness and breathability, ideal for daily wear and sports, keeping your feet dry and comfortable",
+        "Breathable Running Socks: These low-cut athletic socks feature advanced moisture-wicking fabric and a mesh arch ventilation for maximum airflow. Enjoy cool, dry feet during intense sports, workouts, or hot summer days"
+      ]
+    },
+    {
+      "id": "B0F61TSMJD",
+      "title": "BOSS, Parkour Runn Sneakers, Joshua Tree, 10",
+      "image": "https://m.media-amazon.com/images/I/416pmjaajJL._SL500_.jpg",
+      "price": 132.33,
+      "percentOff": 34,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0F61TSMJD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199,
+      "features": [
+        "Parkour Runn Sneakers"
+      ]
+    },
+    {
+      "id": "B09BBH7LHJ",
+      "title": "Dickies Women's Dri-Tech Moisture Control Crew Socks Multipack, Black Dotted (6 Pairs), Shoe Size: 9-13",
+      "image": "https://m.media-amazon.com/images/I/51AHzkPiFoL._SL500_.jpg",
+      "price": 12.3,
+      "percentOff": 23,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B09BBH7LHJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.99,
+      "features": [
+        "Moisture Wicking Fibers Keep Feet Dry with Ventilation Channels Engineered for Air Circulation and Moisture Control",
+        "Arch Compression Provides Added Support and Stability"
+      ]
+    },
+    {
+      "id": "B0B9WRB758",
+      "title": "HEYDUDE Men's Wally Braided Slip On Loafer, Pompeian Red, Size 8 | Breathable Braided Textile Upper, Removable Cushioned Foam Insole, Flexible Outsole, Customizable Fit, Low Profile Design",
+      "image": "https://m.media-amazon.com/images/I/41MfdYuIF5L._SL500_.jpg",
+      "price": 45.49,
+      "percentOff": 30,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0B9WRB758?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 64.99,
+      "features": [
+        "Lightweight Braided Comfort: Crafted with a breathable textile, braided upper and signature HEYDUDE construction, Wally Braided delivers ultra light comfort, flexible movement, and everyday casual style designed for all day wear anywhere.",
+        "Easy On Elastic Laces: Elastic laces and an easy on system create a secure slip on fit that moves with you, making these men’s casual shoes perfect for travel, weekends, daily wear, and effortless comfort without slowing you down."
+      ]
+    },
+    {
+      "id": "B082X82LKR",
+      "title": "IDEGG No Show Socks Women 10 Pairs Low Cut Anti-Slid Athletic Casual Socks | Women Invisible Line Ankle Short Athletic Socks with Heel Grips prevents slipping, snug fit, all‑day comfy hidden wearing",
+      "image": "https://m.media-amazon.com/images/I/51p2ZPiMQRL._SL500_.jpg",
+      "price": 14.39,
+      "percentOff": 20,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B082X82LKR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 17.99,
+      "expires": "2026-12-19",
+      "features": [
+        "No-Show Invisibility: Easily matches various shoes like sneakers, oxfords, running shoes, casual shoes, training shoes, athletic shoes, and business shoes. Not suitable for very low-cut shoes.",
+        "Two Size: Fit shoe size S (US Women Size 5-8.5, Men Size:3-4)/XM (US Women Size 7.5-9, Men Size 3-4) M(US Women Size 9-12, Men Size:5-7) Attention:For women size in 8.5-9, choose size M for wide feet and S for thin feet"
+      ]
+    },
+    {
+      "id": "B0D9PKGZ9K",
+      "title": "Lacoste Men's Carnaby Set Trainers, NVY/WHT, 9",
+      "image": "https://m.media-amazon.com/images/I/21XVSBo7ubL._SL500_.jpg",
+      "price": 70,
+      "percentOff": 30,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0D9PKGZ9K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 100,
+      "features": [
+        "PREMIUM MATERIALS: Coated leather upper for elevated appeal",
+        "BUILT FOR MOVEMENT: Padded collar for added comfort"
+      ]
+    },
+    {
+      "id": "B0H6CMTGL4",
+      "title": "Lacoste Men's L003 2K24 Sneakers Dark Grey/Black, 8 Medium",
+      "image": "https://m.media-amazon.com/images/I/413Yqqh7O9L._SL500_.jpg",
+      "price": 111.99,
+      "percentOff": 30,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0H6CMTGL4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 160,
+      "features": [
+        "Lacoste L003 2k24 Sneakers - where contemporary design meets unbeatable performance! Featuring a premium mixed-material upper crafted from suede, breathable mesh, and synthetic leather, these sneakers promise a snug, breathable fit that keeps you fee",
+        "Lace-up closure."
+      ]
+    },
+    {
+      "id": "B09SKLHZMP",
+      "title": "Cole Haan Men's 5.Zerogrand Wing Oxfords, Black/Pavement/Stormcloud, 11-M US",
+      "image": "https://m.media-amazon.com/images/I/21PAFs-t8UL._SL500_.jpg",
+      "price": 165.82,
+      "percentOff": 29,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B09SKLHZMP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 235,
+      "features": [
+        "36Ø DESIGN AND ENGINEERING ELEMENTS",
+        "Built for Ideal Fit Back pull tab allows for easy on and off"
+      ]
+    },
+    {
+      "id": "B0D853Z4J8",
+      "title": "SCARPA Men's Mojito Walking Shoes - Petrol - 9-9.5 | Leather, Outdoor Shoes For Hiking & Walking",
+      "image": "https://m.media-amazon.com/images/I/31420SYSU0L._SL500_.jpg",
+      "price": 149.19,
+      "percentOff": 25,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0D853Z4J8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199,
+      "features": [
+        "EU Size: 42.5 - US Size: 9-9.5 Men/10-10.5 Women | The Original Outdoor Lifestyle Hybrid | SCARPA’s first urban outdoor approach shoe made for urban lifestyle wear and the occasional on-trail adventure.",
+        "Vibram Rubber Sole | On- and off-road traction is made possible with Vibram’s rubber shaped up with moderately sized lugs."
+      ]
+    },
+    {
+      "id": "B0D77696HR",
+      "title": "Reebok Men's Classic Nylon Sneaker, Hunter Green/Pump Orange/Vintage Chalk, 6.5",
+      "image": "https://m.media-amazon.com/images/I/31YnltJvXHL._SL500_.jpg",
+      "price": 58.5,
+      "percentOff": 22,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0D77696HR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 75,
+      "features": [
+        "Men's Fashion Sneakers: Complete with classic Reebok logos and a clean, casual design, our fashion sneakers for men are a must-have addition to any modern, low-key look",
+        "Premium Construction: Ideal for daily wear, our men's tennis shoes offer unmatched style and a durable rubber sole for support that’s designed to last"
+      ]
+    },
+    {
+      "id": "B0CLBBDJPG",
+      "title": "New Balance Men's Fresh Foam X 3000 V7 Baseball Shoe, Team Navy/White, 7 W",
+      "image": "https://m.media-amazon.com/images/I/318V+AoeNTL._SL500_.jpg",
+      "price": 87.81,
+      "percentOff": 20,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0CLBBDJPG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 109.99,
+      "features": [
+        "These mens baseball cleats feature Fresh Foam X midsole technology delivering our most cushioned experience for incredible all-game comfort.",
+        "The metal spike outsole provides superior traction on the field, giving you confident footing for powerful plays and quick movements."
+      ]
+    },
+    {
+      "id": "B0FWBFPN9Y",
+      "title": "adidas Men's Adizero Impact 3.0 Baseball, SolarLemonBlackSolarTurbo, 11",
+      "image": "https://m.media-amazon.com/images/I/31G11ylP0lL._SL500_.jpg",
+      "price": 76,
+      "percentOff": 20,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0FWBFPN9Y?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-07",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 95,
+      "features": [
+        "Baseball boots with Lightstrike for next-level speed.",
+        "Regular fit"
+      ]
+    },
+    {
       "id": "B0HPY31DM5",
       "title": "Wireless Gaming Headset for PS5 PS4 PC Mac, 100H Playtime | 2.4GHz ≤20ms Low Latency & Bluetooth, Game/Music Modes, 50mm 3D Stereo, ENC Mic, Foldable Comfort for FPS, RPG & Multiplayer",
       "image": "https://m.media-amazon.com/images/I/41KnCFT9j6L._SL500_.jpg",
@@ -18,8 +383,7 @@
         "🔊【 Immersive 3D Stereo Sound with Deep Bass 】Powered by advanced 50mm drivers and 2.4GHz lossless wireless technology, this wireless gaming headset delivers rich bass, clear highs, and immersive 3D stereo sound. Hear every footstep, gunshot, and teammate callout with precision to stay ahead in ever",
         "🔄【 Dual Mode Flexibility & Wide Compatibility 】① This Headset for PC supports 2.4GHz USB dongle connection for PS5, PS4, PC, Switch, Mac, and laptops, delivering stable and responsive performance. ②Bluetooth mode connects easily to smobile phones, tablets, iPads, and other smart devices, and works"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B000WLHNP2",
@@ -95,8 +459,7 @@
         "On-Ear Volume Control",
         "Convenient Flip-To-Mute Mic"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B003M0ZDAM",
@@ -1047,12 +1410,12 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 27.99,
+      "expires": "2026-12-21",
       "features": [
         "Immersive 3D Surround Sound: This headset for xbox lets you hear every detail, from subtle footsteps to massive explosions. Equipped with high-precision 40mm magnetic neodymium drivers, this gaming headset for xbox delivers strong bass and crisp audio. The 3D spatial sound and ambient noise isolatio",
         "7.3oz/207g Weight for All-Day Comfort: Weighing only 7.3 ounces (0.45 lbs), this headset for PS5 reduces head pressure and neck strain during continuous daily use. This gaming headphones feature a fully adjustable headbeam and soft, breathable synthetic leather earmuffs. The sweat-resistant, dirt-re"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B01M3PPSQG",
@@ -1355,8 +1718,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      ]
     },
     {
       "id": "B0CQKNQ62N",
@@ -1470,8 +1832,7 @@
       "features": [
         "Custom Blue Condenser Capsule - Delivers Blue’s legendary broadcast sound quality with depth and clarity",
         "Modern, Crystal-Clear Sound - Pristine, highly versatile sound that makes every detail of your performance come to life"
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      ]
     },
     {
       "id": "B00QIT9NDW",
@@ -1644,8 +2005,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B0F5WQ7JXF",
@@ -1739,8 +2099,7 @@
       "features": [
         "STUDIO SOUND CLARITY - Record clean, rich audio with this studio microphone built for creators. The dynamic core and cardioid pickup reduce room noise for crisp voiceovers. A perfect podcast microphone for streaming, interviews, and daily content",
         "USB-C + XLR READY - Switch setups easily with dual connections: use it as a usbc microphone for plug-and-play recording, or as an xlr microphone for mixers and interfaces. This podcast mic supports home creators and pro studios with easy setup"
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      ]
     },
     {
       "id": "B0FK49L47R",
@@ -1778,8 +2137,7 @@
       "features": [
         "Crystal-Clear Sound: This computer microphone features exceptional 360-degree omni-directional audio pickup, capturing your voice with clarity and natural tone within the optimal 6-12 inch range. And with windproof fluffy caps, the microphone can reduce the breaking noise generated by the spray and",
         "Plug-and-Play, Easy To Use: No drivers or software, simply plug this usb microphone into your PC to be game-ready in seconds for gaming, streaming, or chatting. microphone for computer desktop for video recording is for windows and mac compatible. ( not a speaker.)"
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      ]
     },
     {
       "id": "B0H6JGMPQN",
@@ -1820,45 +2178,6 @@
       "lastChecked": "2026-12-07T02:57:37.778Z"
     },
     {
-      "id": "B0FGY1HZQY",
-      "title": "WOTYPU Toilet Black Bear Gift Hand Towels for Bathroom, Kids Bathroom Decor, Bear Lover Gifts Decorative Hand Towels for Kids Guest Bath Room Washroom Power Room Vanity Half Bath, 16x24 Inch",
-      "image": "https://m.media-amazon.com/images/I/41P+Kt5XxaL._SL500_.jpg",
-      "price": 5.99,
-      "percentOff": 50,
-      "category": "Home",
-      "url": "https://www.amazon.com/dp/B0FGY1HZQY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-30",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 11.99,
-      "expires": "2026-12-09",
-      "features": [
-        "[Elegant Design]:Every WOTYPU kitchen towel showcases a distinctive design that brings character and charm to your kitchen space. With eye-catching patterns and elegant details, these towels combine style and practicality, making them a delightful accent to any home décor.",
-        "[Perfect Gift Idea]: This elegant towel makes a heartfelt gift for the special people in your life, ideal for celebrating meaningful occasions such as Teacher Appreciation Week, Mother’s Day, Father’s Day, anniversaries, romantic milestones, Thanksgiving, Christmas, or any cherished moment"
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
-    },
-    {
-      "id": "B0H74MMVWQ",
-      "title": "Quera Thanksgiving Hand Towels Rust Turkey Gobble for Bathroom Kitchen | 2 Pack Cotton Embroidered Bath Dish Towel for Drying, Cleaning, Cooking, Harvest Maple Leaves Fall Decor, 13.7'' x 29.5''",
-      "image": "https://m.media-amazon.com/images/I/51GyobdukFL._SL500_.jpg",
-      "price": 12.99,
-      "percentOff": 24,
-      "category": "Home",
-      "url": "https://www.amazon.com/dp/B0H74MMVWQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-11-30",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.99,
-      "features": [
-        "【Thanksgiving Design】Our towels feature 3d towel embroidered Turkey，Maple Leaves and the word“gobble”,warm and lovely, adding a Thanksgiving atmosphere to your bathroom and kitchen.",
-        "【High-Quality Materials】100% Cotton. These Cotton Towels are highly absorbent,soft and durable."
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
-    },
-    {
       "id": "B00YXO5UKY",
       "title": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5, Xbox, PC | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Removable Mic, 40mm Speakers, In-Line Controls, Lightweight, Black Blue",
       "image": "https://m.media-amazon.com/images/I/31jw+FO9orL._SL500_.jpg",
@@ -1875,15 +2194,14 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
       "title": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series | Wired Connectivity | 7.1 Surround Sound | Detachable Mic | Memory Foam",
       "image": "https://m.media-amazon.com/images/I/41SkA5j2l-L._SL500_.jpg",
-      "price": 44.99,
-      "percentOff": 44,
+      "price": 59.99,
+      "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00SAYCXWG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-03",
@@ -1895,15 +2213,14 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B0D9ZQTZ8N",
       "title": "Razer Kraken V4 X Wired USB-C & Type A Gaming Headset, Black | Cardioid Mic, Memory Foam Cushions, Chroma RGB Lighting, For PC, Mac, PS5, Nintendo Switch 2",
       "image": "https://m.media-amazon.com/images/I/41OruI80JAL._SL500_.jpg",
-      "price": 57.59,
-      "percentOff": 28,
+      "price": 63.99,
+      "percentOff": 20,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0D9ZQTZ8N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-03",
@@ -1915,8 +2232,7 @@
         "TRIFORCE 40 MM DRIVERS — Razer patented 3-part driver design pushes out exceptional highs, mids and lows that doesn’t muddy, providing a more dynamic listening experience for deeper immersion",
         "RETRACTABLE HYPERCLEAR CARDIOID MIC — The improved pickup pattern in the microphone ensures more voice and less noise, while its retractable design allows for optimal positioning or protection when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B09PZG4R17",
@@ -1935,8 +2251,7 @@
         "IMMERSIVE, 7.1 SURROUND SOUND — Heighten awareness with accurate positional audio that lets you pinpoint intuitively where every sound is coming from (only available on Windows 10 64-bit)",
         "TRIFORCE 50MM DRIVERS — Cutting-edge proprietary design that divides the driver into 3 parts for the individual tuning of highs, mids, and lows —producing brighter, clearer audio with richer highs and more powerful lows"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B07MWQBMDR",
@@ -1954,8 +2269,7 @@
       "features": [
         "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
         "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      ]
     },
     {
       "id": "B0CKLS8P2Q",
@@ -1972,8 +2286,7 @@
       "features": [
         "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
         "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      ]
     },
     {
       "id": "B081415GCS",
@@ -1993,8 +2306,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2011,8 +2323,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      ]
     },
     {
       "id": "B0BXSXPG7K",
@@ -2037,8 +2348,8 @@
       "id": "B0FP1TRW4L",
       "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
       "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
-      "price": 67.11,
-      "percentOff": 33,
+      "price": 67.64,
+      "percentOff": 32,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-04",
@@ -2050,8 +2361,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2070,8 +2380,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -2090,8 +2399,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      "priority": true
     },
     {
       "id": "B0GYF7PRYR",
@@ -2108,8 +2416,7 @@
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-07T02:57:37.778Z"
+      ]
     }
   ]
 }
