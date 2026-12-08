@@ -7042,6 +7042,183 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-08T17:47:12.817Z",
+      "checked": 130,
+      "unchanged": 115,
+      "updated": 11,
+      "removed": 3,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07Y2PFM1W",
+          "title": "AKG Pro Audio Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver",
+          "url": "https://www.amazon.com/dp/B07Y2PFM1W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 62.4,
+          "newPrice": 61.89,
+          "oldPercentOff": 20,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D77696HR",
+          "title": "Reebok Men's Classic Nylon Sneaker, Hunter Green/Pump Orange/Vintage Chalk, 6.5",
+          "url": "https://www.amazon.com/dp/B0D77696HR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 58.5,
+          "newPrice": 58.24,
+          "oldPercentOff": 22,
+          "newPercentOff": 22,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FTDLHR9D",
+          "title": "adidas Men's Athletic Cushioned Low Cut Ankle Socks 6 Pairs | 6-Pack, Targeted Cushioning, Arch Support, Breathable Moisture-Wicking, Reinforced Heel & Toe, All-Day Comfort",
+          "url": "https://www.amazon.com/dp/B0FTDLHR9D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 18.2,
+          "newPrice": 17.23,
+          "oldPercentOff": 30,
+          "newPercentOff": 34,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HBX2B7SW",
+          "title": "KLVEE Thermal Underwear for Women Set, Long Johns with Thumbhole Base Layer | Fleece Lined Long Sleeve Shirts Leggings Top, Moisture Wicking Heat Retention for Outdoor Winter Cold Weather, Lounge Set",
+          "url": "https://www.amazon.com/dp/B0HBX2B7SW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 13.32,
+          "newPrice": 11.24,
+          "oldPercentOff": 39,
+          "newPercentOff": 49,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DP7F8N3W",
+          "title": "Nike, Womens, Zoom Vomero 5, Photon Dust/Metallic Gold/Gridiron/Sail, 7, Medium",
+          "url": "https://www.amazon.com/dp/B0DP7F8N3W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 120.06,
+          "newPrice": 119.96,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09L7WD95T",
+          "title": "Funko Pop! Star Wars: Mandalorian - Boba Fett Without Helmet Vinyl Bobblehead Exclusive",
+          "url": "https://www.amazon.com/dp/B09L7WD95T?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 7.93,
+          "newPrice": 7.98,
+          "oldPercentOff": 21,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D4MQ86NW",
+          "title": "Aurora Palm Pals 6\" Penny Mae Spider Adorable Plush | Bean-filled understuffed bodies with collectible personalities",
+          "url": "https://www.amazon.com/dp/B0D4MQ86NW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 8.36,
+          "newPrice": 6.93,
+          "oldPercentOff": 23,
+          "newPercentOff": 36,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0G12K3GD6",
+          "title": "Logitech G325 LIGHTSPEED Wireless Gaming Headset - White | All-day comfort, built-in mic with noise reduction, 24-bit audio, 24+ hr battery life, for PC, bluetooth",
+          "url": "https://www.amazon.com/dp/B0G12K3GD6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 63.99,
+          "newPrice": 78.79,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0D4C1S1Q3",
+          "title": "Asmodee Star Wars: The Deckbuilding Game: The Clone Wars Edition | Intense Galactic Battle Card Game, Strategy Game for Kids and Adults, Ages 12+, 2 Players, 30 Mins",
+          "url": "https://www.amazon.com/dp/B0D4C1S1Q3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 30.39,
+          "newPrice": null,
+          "oldPercentOff": 20,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B01M3PPSQG",
+          "title": "Café Bustelo Espresso Ground Coffee, Dark Roast, 36-Ounce Canister",
+          "url": "https://www.amazon.com/dp/B01M3PPSQG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 17.99,
+          "newPrice": 22.97,
+          "oldPercentOff": 46,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07HXLMTNP",
+          "title": "Bioworld Men's Bloody Guts Berserk T-Shirt-Small Black",
+          "url": "https://www.amazon.com/dp/B07HXLMTNP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 10,
+          "newPrice": 19.99,
+          "oldPercentOff": 37,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0DRW6Q453",
+          "title": "LEGO Friends Friendship Road-Trip Travel Car Toy - Buildable Storytelling Playset with Pretend Play Toys and Puppy Figurine - Fun Birthday Gift Idea for Girls & Boys, Ages 6+ - 42659",
+          "url": "https://www.amazon.com/dp/B0DRW6Q453?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 15.95,
+          "newPrice": 19.95,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0CQKNQ62N",
+          "title": "CloroxPro Pine-Sol Multi-Surface Cleaner, Original Pine, 80 fl. oz. | Professional Strength Clorox All Purpose Cleaner, Tackles Allergens, Odor, Dirt, Grime and Grease, Home and Commercial Use",
+          "url": "https://www.amazon.com/dp/B0CQKNQ62N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 11.84,
+          "newPrice": 11.28,
+          "oldPercentOff": 39,
+          "newPercentOff": 42,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0G21ST3PN",
+          "title": "Squishmallows Original 12in Drake the Blue Vampire Bat with Red Bow Tie – Official Jazwares Halloween Plush (Medium-Sized)",
+          "url": "https://www.amazon.com/dp/B0G21ST3PN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 10.06,
+          "newPrice": 9.51,
+          "oldPercentOff": 41,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.47,
+          "newPrice": 67.24,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 13
     }
   ]
 }
