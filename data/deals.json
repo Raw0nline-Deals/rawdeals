@@ -2,6 +2,379 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0HSXP3G6Q",
+      "title": "Gvyugke 2.4GHz Wireless Gaming Headset for PS5, PS4, Switch, PC - White | 20ms Low Latency Gaming Headphones for FPS, Bluetooth 5.3, Noise-Canceling Mic, 7.1 Surround Sound, 70H Playtime, Foldable",
+      "image": "https://m.media-amazon.com/images/I/41EnKkdaDRL._SL500_.jpg",
+      "price": 37.49,
+      "percentOff": 46,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HSXP3G6Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "expires": "2026-12-22",
+      "features": [
+        "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headset wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enjoy",
+        "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headset helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0CN348K7D",
+      "title": "HEYDUDE Women's Wendy Leopard Slip On Loafer, Black/Leopard Size 11 | Elastic Laces, Easy On System, Removable Foam Insole, Shimmery Heel Detail, Flexible EVA Outsole, Breathable Textile Upper",
+      "image": "https://m.media-amazon.com/images/I/21Y2LHc+0OL._SL500_.jpg",
+      "price": 44.99,
+      "percentOff": 31,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0CN348K7D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 64.99,
+      "features": [
+        "Leopard Print Slip On Shoe: Made for wild style and easy days, this women's Wendy Leopard shoe pairs a textile upper, elastic laces, removable foam insole, and lightweight flexible outsole for casual outfits, travel, and everyday wear.",
+        "Easy On Style: Elastic laces and a simple slip on design make this women's loafer quick to grab and easy to wear, so coffee runs, brunch plans, airport walks, errands, and laid back weekends feel effortlessly pulled together."
+      ]
+    },
+    {
+      "id": "B0HBW7JDPT",
+      "title": "2026 for Magsafe Portable Charger iPhone, Ultra Slim Magnetic Power Bank Fast Charging, 10000mAh Wireless Battery Pack for iPhone18/17/16/15/14/13/12, Travel & Daily Use Essentials Powerbank, Black",
+      "image": "https://m.media-amazon.com/images/I/41s8aoC3iTL._SL500_.jpg",
+      "price": 26.99,
+      "percentOff": 46,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HBW7JDPT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2026-12-21",
+      "features": [
+        "✨ Cool and Fashion Wireless Portable Charger - Ntaanoo for iPhone battery pack has upgraded with the latest 2026 magnetic technology, offering a magnetic force of up to 10N, firmly attaching to your phone. Its slim design allows you to hold both the phone and powerbank with one hand. Say goodbye to",
+        "🏃 Portable and Practical Pocket Powerbank - This ultra slim power bank has a thickness of only 0.63 inches, thinner than most 10000mAh battery bank on the market, which typically measure between 0.7 to 0.9 inches. Weighing just 189g, similar to an iPhone 17 Pro, it fits easily into your pocket or b"
+      ]
+    },
+    {
+      "id": "B09Q2ZZGH2",
+      "title": "FIFINE AmpliGame A6T USB Gaming Microphone Kit, Condenser Mic for Streaming | Mute Button, RGB Indicator, Boom Arm, Gain Control, Pop Filter, Shock Mount, for PC PS4/5 Discord Twitch Podcasts YouTube",
+      "image": "https://m.media-amazon.com/images/I/41B+stBkkiL._SL500_.jpg",
+      "price": 39.36,
+      "percentOff": 21,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B09Q2ZZGH2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2026-12-22",
+      "features": [
+        "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
+        "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0C4PL1N7Q",
+      "title": "Nike Big Kid's Court Borough Low Recraft Shoes, White/Black, 4Y",
+      "image": "https://m.media-amazon.com/images/I/31wUkMd+PBL._SL500_.jpg",
+      "price": 51.7,
+      "percentOff": 25,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0C4PL1N7Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69,
+      "features": [
+        "Perforations on the toes and sides add breathability.",
+        "Synthetic leather upper is durable and comfortable."
+      ]
+    },
+    {
+      "id": "B0GLFPN4F5",
+      "title": "SIXTHGU Laptop Power Bank, 20,000mAh Travel Essential, 200W Fast Charging | 3-Ports Portable Charger, Smart Display, PD3.1 Battery Pack, TSA-Approved, for iPhone 17, 18 Series, MacBook Pro 16, and More",
+      "image": "https://m.media-amazon.com/images/I/31jDFT+ePyL._SL500_.jpg",
+      "price": 89.99,
+      "percentOff": 40,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GLFPN4F5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 149.99,
+      "features": [
+        "140W Max Fast Charging: SIXTHGU power bank for laptop delivers up to 140W high-speed output when connected to a 5A cable. Charge a MacBook Pro (M4 Pro) to 50% in 28 minutes. Whether you're a remote worker on long workdays, a designer creating on computer, or a gamer for marathon sessions, this power",
+        "Airplane-Safe & Convenient: This portable laptop charger meets international air travel safety standards with TSA-Approved and FCC certifications, boasting professional-grade safety certifications, staying under the 100Wh aviation limit for easy flight carry-on. Compact at 6.2 x 2.6 x 1.6 inches and"
+      ]
+    },
+    {
+      "id": "B0C74GYW3J",
+      "title": "FIFINE AmpliGame AM8T XLR/USB Gaming Microphone Set, Dynamic PC Mic | Streaming RGB Mic Kit with Boom Arm Stand, Mute Button, Headphones Jack, for Podcasting Recording Vocal Voice-Over",
+      "image": "https://m.media-amazon.com/images/I/41rKkw3TT2L._SL500_.jpg",
+      "price": 57.74,
+      "percentOff": 21,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0C74GYW3J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 72.99,
+      "expires": "2026-12-22",
+      "features": [
+        "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
+        "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0F34FK9HW",
+      "title": "Under Armour Girls' Grade School Charged+ Assert 11 Wide, 014 Gray, 6.5",
+      "image": "https://m.media-amazon.com/images/I/31OmfkBeeTL._SL500_.jpg",
+      "price": 45,
+      "percentOff": 25,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0F34FK9HW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 60,
+      "features": [
+        "Lightweight, breathable mesh upper with synthetic overlays for added durability & support",
+        "Plush sockliner provides soft, step-in comfort"
+      ]
+    },
+    {
+      "id": "B0GXF72GJJ",
+      "title": "AsperX Portable Charger Power Bank, 45W 10,000mAh, Retractable USB-C Cable | TFT Smart Display, Compact Travel Battery Pack, Fast Charging Battery Pack for iPhone 18/17 Series, iPad, Galaxy, Pixel",
+      "image": "https://m.media-amazon.com/images/I/31MD1oYbQtL._SL500_.jpg",
+      "price": 29.98,
+      "percentOff": 40,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GXF72GJJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2026-12-21",
+      "features": [
+        "𝙋𝙪𝙡𝙡, 𝙋𝙡𝙪𝙜, 𝙋𝙤𝙬𝙚𝙧, 𝘽𝙪𝙞𝙡𝙩-𝙞𝙣 𝙍𝙚𝙩𝙧𝙖𝙘𝙩𝙖𝙗𝙡𝙚 𝘾𝙖𝙗𝙡𝙚: The AsperX 45W Portable Charger—crafted from 2 million fans' voices and 376 competitor studies—features a game-changing built-in retractable cable for instant charging anywhere. No more frantic searches for cords, jus",
+        "45𝙒 𝙎𝙪𝙥𝙚𝙧𝙁𝙖𝙨𝙩 𝙋𝙤𝙬𝙚𝙧 𝘽𝙖𝙣𝙠: Engineered specifically for iPhone 17 series & Galaxy series. Packing 10,000mAh and a blazing 45W max output, it unlocks the fastest charge your phone can handle – 50% in 25 minutes, a full 4× faster than standard power banks. It can also recharge at 30W"
+      ]
+    },
+    {
+      "id": "B07Y1C6GDS",
+      "title": "FIFINE T669 Studio Condenser USB Microphone for Recording Podcasting | Computer Microphone Kit for Voice Overs, Adjustable Boom Arm Stand, Shock Mount for Vocal, Instruments, Gaming, Streaming",
+      "image": "https://m.media-amazon.com/images/I/41tTdClCGOL._SL500_.jpg",
+      "price": 41.99,
+      "percentOff": 21,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B07Y1C6GDS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 52.99,
+      "expires": "2026-12-22",
+      "features": [
+        "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for recording vocals, podcasts and Skype. Studio microphone for recording vocals is never been easier to get high-q",
+        "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
+      ]
+    },
+    {
+      "id": "B0CCL61G7J",
+      "title": "IDEGG No Show Socks Women 10 Pairs Low Cut Anti-Slid Athletic Casual Socks | Women Invisible Line Ankle Short Athletic Socks with Heel Grips prevents slipping, snug fit, all‑day comfy hidden wearing",
+      "image": "https://m.media-amazon.com/images/I/41nWRSRmzYL._SL500_.jpg",
+      "price": 14.39,
+      "percentOff": 20,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0CCL61G7J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 17.99,
+      "expires": "2026-12-19",
+      "features": [
+        "No-Show Invisibility: Easily matches various shoes like sneakers, oxfords, running shoes, casual shoes, training shoes, athletic shoes, and business shoes. Not suitable for very low-cut shoes.",
+        "Two Size: Fit shoe size S (US Women Size 5-8.5, Men Size:3-4)/XM (US Women Size 7.5-9, Men Size 3-4) M(US Women Size 9-12, Men Size:5-7) Attention:For women size in 8.5-9, choose size M for wide feet and S for thin feet"
+      ]
+    },
+    {
+      "id": "B0HMCKVZ7Z",
+      "title": "For Magsafe Portable Charger, 10000mAh Magnetic Wireless Power Bank,Black | Travel Essentials Fast Charging Battery Pack, 22.5W USB-C, Compatible with iPhone 18/17/16 Pro, Apple Watch 1~11/Ultra/SE",
+      "image": "https://m.media-amazon.com/images/I/31VZ7yq8dXL._SL500_.jpg",
+      "price": 25.99,
+      "percentOff": 39,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HMCKVZ7Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42.7,
+      "expires": "2026-12-22",
+      "features": [
+        "【Strong Magnetic Hold with N52 Magnets】Built with 18 premium official-grade N52 magnets, delivering up to 3500GS magnetic strength—200% stronger than standard chargers—this MagSafe-compatible power bank snaps perfectly into place for secure, stable wireless charging even on the go. Even AirPods and",
+        "【Compact, Lightweight & Travel-Ready】Measuring only 1.7 × 7 × 10.7 cm（0.67 × 2.76 × 4.21 inch） and weighing just 195g（6.9 oz，about the weight of an iPhone 16 Pro Max）, this power bank slips easily into your pocket or bag without adding bulk. Perfect for travel, commuting, or daily use, it’s your rel"
+      ]
+    },
+    {
+      "id": "B07Y2PFM1W",
+      "title": "AKG Pro Audio Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver",
+      "image": "https://m.media-amazon.com/images/I/31lfg8cB0OL._SL500_.jpg",
+      "price": 62.4,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B07Y2PFM1W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 78,
+      "features": [
+        "C44-USB, Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver. Ultra-hd quality audio - 24-bit/192khz high-resolution converters. adaptive capsule array - four-capsule",
+        "Complete Production Solution: Includes Ableton Live 10 Lite audio production software. Modern Design and Vintage Appeal: Camera-ready styling for great on-screen presence."
+      ]
+    },
+    {
+      "id": "B0FX345F5C",
+      "title": "Lapanjuor 4 Pairs Shoe Laces for Sneakers,Fashion Soft Satin Ribbon Shoelaces for Women Girls,Casual Shoes Shoestring (4pair I)",
+      "image": "https://m.media-amazon.com/images/I/51bE2j79JyL._SL500_.jpg",
+      "price": 7.99,
+      "percentOff": 20,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0FX345F5C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.99,
+      "features": [
+        "FOUR LACES, ENDLESS OUTFIT IDEAS — Refresh your favorite footwear with 4 pairs of Fashion Shoe Laces for women, feminine coquette styling or a bold weekend outfit in minutes.",
+        "MAKE EVERY SNEAKER LOOK MORE SPECIAL — The airy organza Ribbon Shoe Laces create soft, eye-catching bows that add an elegant statement to everyday sneakers. Pair them with a dress for brunch, jeans for a coffee run, or casual outfits for travel, shopping and date nights—no new shoes required."
+      ]
+    },
+    {
+      "id": "B0H8N3J89N",
+      "title": "45W Fast Charging Portable Charger, 35% Smaller 20000mAh Travel Power Bank | Flight-Safe, USB-C Cable, 70% in 30min, LED Display Travel Essential Battery Pack for iPhone 17 / Galaxy S26 Series and More",
+      "image": "https://m.media-amazon.com/images/I/31BwswK+NvL._SL500_.jpg",
+      "price": 29.97,
+      "percentOff": 38,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0H8N3J89N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 47.99,
+      "expires": "2026-12-16",
+      "features": [
+        "Charges to 70% in 30 Minutes: This 45W fast charger boosts an iPhone 17 Pro Max to 76%, a Galaxy S25 Ultra to 84%, or an iPad Pro to 60% in just 30 minutes (charging from 20%) — this power bank supports PD, QC, built-in smart recognition chip automatically adjusts power output for different devices,",
+        "Charge Your Phone 4 Times: This portable charger features a new high-density polymer battery that provides 4 charges for iPhone 15, freeing you from battery anxiety. The 20,000mAh capacity meets airline carry-on standards, and it’s extremely portable. The design is incredibly compact; despite its sm"
+      ]
+    },
+    {
+      "id": "B0HGFLJVJZ",
+      "title": "Power Bank 10000mAh Slim 4 Built-in Cables Portable Charger for Travel | 5 Outputs & 3 Inputs Portable Charger Slim Travel Essential Battery Pack, Fits iPhone 18/17/16/15/14, Galaxy S23/22 Dark Blue",
+      "image": "https://m.media-amazon.com/images/I/41YNGjyI-lL._SL500_.jpg",
+      "price": 15.99,
+      "percentOff": 38,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HGFLJVJZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 25.99,
+      "features": [
+        "4 Built-in Cables — No More Tangled Mess Charge 4 devices simultaneously without carrying a single cable. Built-in Lightning, USB-C, and Micro-USB cables mean you're always ready — perfect for travel, commute, or emergency power. Zero cables to lose, zero adapters to pack.",
+        "5 Outputs & 3 Inputs — Ultimate Compatibility Power up to 5 devices at once with 5 outputs, and recharge the power bank 3 different ways (USB-C, Micro-USB, and built-in cable). Works with iPhone 18/17/16/15/14, Galaxy S23/S22, tablets, earbuds, and more. One power bank for the whole family."
+      ]
+    },
+    {
+      "id": "B0HP1VXXMJ",
+      "title": "for MagSafe Power Bank 10000mAh, Magnetic Portable Charger with Stand | 20W Fast Charging, Travel Essentials Wireless Battery Pack for iPhone 18/17/16/15/14 Air & Android, USB C Charging (In&Out)",
+      "image": "https://m.media-amazon.com/images/I/41-y8nd5n9L._SL500_.jpg",
+      "price": 20.99,
+      "percentOff": 38,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HP1VXXMJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 33.85,
+      "features": [
+        "Snap-On Magnetic Hold: 11N strong magnet powerbank snaps your iPhone perfectly into place in one second and holds rock-solid on the go—no cord fumbling or outlet hunting. Compatible with MagSafe cases for iPhone 18/17/16/15/14/13/12 series.( *For best grip and charging alignment, use a for MagSafe c",
+        "10000mAh Capacity, All-Day Peace of Mind: After extensive research and testing, this high-capacity battery pack strikes the perfect balance between power and portability. It delivers about twice the backup power of standard mini chargers—charging your iPhone 17 up to 2 full times, a tablet about 1.5"
+      ]
+    },
+    {
+      "id": "B0HP9Z62LK",
+      "title": "Nanotechnology Portable Charger 10000mAh with 2 Built-in Cables 45% Smaller | 22.5W Power Bank Fast Charging Battery Pack,LED Display CompactTravel Charger,for iPhone /Samsung /Google /Android Series",
+      "image": "https://m.media-amazon.com/images/I/41lmIT8AYsL._SL500_.jpg",
+      "price": 17.99,
+      "percentOff": 38,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HP9Z62LK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 28.99,
+      "expires": "2026-12-15",
+      "features": [
+        "Our 3-Year Promise to You：🛡️ 3-Year Coverage – Full protection against manufacturing defects💰 Free Replacement – We send you a new one, completely free📦 No Return Needed – Keep the old one. No wasting time at post offices",
+        "The Ultimate Tangle-Free Travel Companion: Ditch the messy cables for good. This 10000mAh power bank features 2 built-in, high-durability cables (Apple & Type-C), ensuring you are always ready to power up your devices. The integrated USB-C cable even supports bidirectional charging—simply plug it in"
+      ]
+    },
+    {
+      "id": "B0F66NH2ZX",
+      "title": "Anker Prime Power Bank, 20,100mAh 3-Port Portable Charger | 220W Max Output, Two-Way Charging, TSA-Approved, App Control, for MacBook, iPhone 17 / 16 Series (Base Not Included)",
+      "image": "https://m.media-amazon.com/images/I/217wCCtq3QL._SL500_.jpg",
+      "price": 119.99,
+      "percentOff": 33,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0F66NH2ZX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 179.99,
+      "features": [
+        "220W Total Output Power: Keep your office setup running strong with 220W total output from two USB-C ports and one USB-A port.",
+        "Flight-Ready 20K Power: Carry 20,100mAh (72.36Wh) of portable, TSA-approved power, enough for up to 4.2 days of video streaming on an iPhone 17 Pro Max."
+      ]
+    },
+    {
+      "id": "B0H7VTTX7C",
+      "title": "Luvknit Solar Power Bank 20000mAh, 22.5W Fast Charging Portable Charger with 27.6-Inch Retractable USB-C Cable, Lightning Adapter, Magnetic Wireless Charging for Camping, Travel and Emergencies",
+      "image": "https://m.media-amazon.com/images/I/515rKNzSheL._SL500_.jpg",
+      "price": 42.99,
+      "percentOff": 28,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0H7VTTX7C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-08",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 59.99,
+      "features": [
+        "𝟐𝟕.𝟔-𝐈𝐍𝐂𝐇 𝐑𝐄𝐓𝐑𝐀𝐂𝐓𝐀𝐁𝐋𝐄 𝐔𝐒𝐁-𝐂 𝐂𝐀𝐁𝐋𝐄 — 𝐁𝐔𝐈𝐋𝐓 𝐈𝐍 𝐀𝐍𝐃 𝐑𝐄𝐀𝐃𝐘 𝐓𝐎 𝐔𝐒𝐄 - Leave the extra charging cable at home. The integrated USB-C cable extends up to 27.6 inches and locks at different lengths, giving you room to hold and use your phone while it charges. Giv",
+        "𝟐𝟎𝟎𝟎𝟎𝐦𝐀𝐡 𝐁𝐀𝐂𝐊𝐔𝐏 𝐏𝐎𝐖𝐄𝐑 𝐖𝐈𝐓𝐇 𝟐𝟐.𝟓𝐖 𝐖𝐈𝐑𝐄𝐃 𝐅𝐀𝐒𝐓 𝐂𝐇𝐀𝐑𝐆𝐈𝐍𝐆 - Keep your phone powered through camping trips, travel days, outdoor events and unexpected outages. Compatible phones receive up to 22.5W through a supported wired connection. For the fastest charging s"
+      ]
+    },
+    {
       "id": "B0HRJ1WTJW",
       "title": "AOC Wired Gaming Headset for Xbox Series X|S & Xbox One, PS5, PC, Green | Clear Mic & Stereo Bass, 79in Cable, in-Line Controls, 7.3oz Lightweight, 3.5mm Splitter",
       "image": "https://m.media-amazon.com/images/I/41bO4lzhwsL._SL500_.jpg",
@@ -98,8 +471,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B0D8YYZG1B",
@@ -136,8 +508,7 @@
       "features": [
         "Water-repellant leather upper keeps dreary weather away",
         "EVA foam midsole puts comfort front of mind"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      ]
     },
     {
       "id": "B08PJ7JMQM",
@@ -366,8 +737,7 @@
         "🔊【 Immersive 3D Stereo Sound with Deep Bass 】Powered by advanced 50mm drivers and 2.4GHz lossless wireless technology, this wireless gaming headset delivers rich bass, clear highs, and immersive 3D stereo sound. Hear every footstep, gunshot, and teammate callout with precision to stay ahead in ever",
         "🔄【 Dual Mode Flexibility & Wide Compatibility 】① This Headset for PC supports 2.4GHz USB dongle connection for PS5, PS4, PC, Switch, Mac, and laptops, delivering stable and responsive performance. ②Bluetooth mode connects easily to smobile phones, tablets, iPads, and other smart devices, and works"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B000WLHNP2",
@@ -443,8 +813,7 @@
         "On-Ear Volume Control",
         "Convenient Flip-To-Mute Mic"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B003M0ZDAM",
@@ -1625,8 +1994,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      ]
     },
     {
       "id": "B0CQKNQ62N",
@@ -1839,45 +2207,6 @@
       "lastChecked": "2026-12-08T02:55:37.622Z"
     },
     {
-      "id": "B0CXH14PPD",
-      "title": "Razer BlackShark V2 X Wired PlayStation Gaming Headset, Black | 50mm Drivers, Cardioid Mic, Lightweight, Comfortable Noise Isolating Earcups, For PS5, Xbox Series X, PC, Switch, 3.5 mm Jack",
-      "image": "https://m.media-amazon.com/images/I/411600kNesL._SL500_.jpg",
-      "price": 28.99,
-      "percentOff": 42,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0CXH14PPD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "features": [
-        "TRIFORCE TITANIUM 50 MM DRIVERS — Our cutting-edge proprietary design divides the driver into 3 parts for the individual tuning of highs, mids, and lows—producing brighter, clearer audio with richer highs and more powerful lows",
-        "HYPERCLEAR CARDIOID MIC — An improved pickup pattern ensures more voice and less noise as it tapers off towards the mic’s back and sides, with the sweet spot easily placed at the mouth because of the mic’s bendable design"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
-    },
-    {
-      "id": "B000R9AKYU",
-      "title": "Mountain Dew Soda, 12 Fl Oz Cans (Pack of 12)",
-      "image": "https://m.media-amazon.com/images/I/51pCsmOFYxL._SL500_.jpg",
-      "price": 8.97,
-      "percentOff": 40,
-      "category": "Drinks",
-      "url": "https://www.amazon.com/dp/B000R9AKYU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 14.99,
-      "features": [
-        "Includes 12 (12 fl oz) cans of Mountain Dew Soda Pop, Original",
-        "MTN DEW exhilarates and quenches with its one of a kind taste"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
-    },
-    {
       "id": "B0HKS8TCPG",
       "title": "MRSDY Gaming Microphone for PC, USB Condenser Mic with AI Noise Reduction | Mute, Gain, Headphone Jack, RGB, Pop Filter, Shock Mount, Clear Sound, Suitable for PS4, PS5, Mac, Computer, Podcasting",
       "image": "https://m.media-amazon.com/images/I/41c1ymHGsTL._SL500_.jpg",
@@ -1885,7 +2214,7 @@
       "percentOff": 27,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0HKS8TCPG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
+      "added": "2026-12-08",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1895,84 +2224,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
-    },
-    {
-      "id": "B0F5WQ7JXF",
-      "title": "Pai Sence Fall Dog Bandanas Bulk for Small Dogs Sewn Edges 18\" 30Pcs S | Hemmed Dog Bandanas for Dogs Polyester Small Dog Bandana Bulk for Pets Groomer Dog Scarves Scarfs Party Grooming",
-      "image": "https://m.media-amazon.com/images/I/61-9jO7cU3L._SL500_.jpg",
-      "price": 14.98,
-      "percentOff": 40,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0F5WQ7JXF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.98,
-      "features": [
-        "Small dog bandana size:About 18.8 x 13.3 x 13.3 inch, suitable for most small dogs and cats doggies puppies kittens rabbits,please measure the size of your cutie and leave room to tie knot before buying",
-        "Fall dog bandanas materials:polyester,breathable and soft reversible;hemming seam edge stitching,sturdy and durable;can folded,easy to store and carry;can adjust the length according pet neck circumference"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
-    },
-    {
-      "id": "B0FK49MC3R",
-      "title": "Sanwuta 100 Pcs Halloween Dog Bandanas Bulk Collar Bows Small Medium Large | 50 Triangle Scarves 50 Bow Ties, Adjustable pets Costume Set, Soft Attachment Fabric, Holiday Parties Grooming accessory",
-      "image": "https://m.media-amazon.com/images/I/61yL5AXwElL._SL500_.jpg",
-      "price": 25.99,
-      "percentOff": 35,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0FK49MC3R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "features": [
-        "Dog Bandana Tie Set: a total of 100 sets of packaging, you will receive 50 pieces Halloween dog bandanas (50 patterns, 1 each), 50 Halloween dog bow ties (50 patterns, 1 each), sufficient quantity and various designs to meet your dogs' Halloween party decoration and daily needs, suitable for sharing",
-        "Halloween Style: these dog bandanas and bow tie sets are designed with classic Halloween patterns, such as Pumpkin and other related elements, etc., with bright colors and stylish designs, make your pets impressive in the crowd"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
-    },
-    {
-      "id": "B0HQZ9Y8KP",
-      "title": "Magic Brush Glove Pet Hair, 2 Pack Removal Tool for Dogs and Cats (Blue) | Electrostatic Magic Brush, Reusable, for Furniture, Clothes and Car Seats, Grooming or Cleaning Needs",
-      "image": "https://m.media-amazon.com/images/I/41D2pheN3JL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 33,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0HQZ9Y8KP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "VERSATILE HAIR REMOVAL: Magic Brush Glove effectively removes pet hair from clothes, couches, car seats and carpets with its powerful electrostatic design that attracts and traps loose fur with just a simple wipe",
-        "COMFORTABLE DESIGN: Features a skin-friendly, breathable inner lining that prevents hand fatigue and sweating during extended grooming or cleaning sessions, ensuring maximum comfort for the user"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
-    },
-    {
-      "id": "B0FK49L47R",
-      "title": "Sanwuta 50 Pcs Halloween Dog Bandanas Bulk Charm Collar Bow Ties Pet | Adjustable Triangle Scarf for Small Medium Large Dogs, Pumpkin Ghost themed, Party Holiday grooming costume accessory",
-      "image": "https://m.media-amazon.com/images/I/61OK-q+VauL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 29,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0FK49L47R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 27.99,
-      "features": [
-        "Dog Bandana Tie Set: a total of 50 sets of packaging, you will receive 25 pieces Halloween dog bandanas (25 patterns, 1 each), 25 Halloween dog bow ties (25 patterns, 1 each), sufficient quantity and various designs to meet your dogs' Halloween party decoration and daily needs, suitable for sharing",
-        "Halloween Style: these dog bandanas and bow tie sets are designed with classic Halloween patterns, such as Pumpkin Corn Candy and other related elements, etc., with bright colors and stylish designs, make your pets more charming and impressive"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B0FCYHZWZ7",
@@ -1982,7 +2234,7 @@
       "percentOff": 20,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FCYHZWZ7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
+      "added": "2026-12-08",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1991,46 +2243,7 @@
       "features": [
         "Crystal-Clear Sound: This computer microphone features exceptional 360-degree omni-directional audio pickup, capturing your voice with clarity and natural tone within the optimal 6-12 inch range. And with windproof fluffy caps, the microphone can reduce the breaking noise generated by the spray and",
         "Plug-and-Play, Easy To Use: No drivers or software, simply plug this usb microphone into your PC to be game-ready in seconds for gaming, streaming, or chatting. microphone for computer desktop for video recording is for windows and mac compatible. ( not a speaker.)"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
-    },
-    {
-      "id": "B0H6JGMPQN",
-      "title": "Sweetude 100 Pcs Fall Dog Collar Flowers Charms Bulk Pet Collar, Fall Style | Autumn Thanksgiving Holiday, Dog Accessories Grooming Supplies, Puppy Bows Slides Attachment for Small Medium Large Dog Cat",
-      "image": "https://m.media-amazon.com/images/I/610+Li7LQsL._SL500_.jpg",
-      "price": 28.95,
-      "percentOff": 24,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0H6JGMPQN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 37.99,
-      "features": [
-        "Abundant Quantity: receive 100 pieces of fall dog collar flowers bulk in 50 unique styles, ensuring a vast selection of fall flower charms to meet your dog's daily styling and replacement needs for any occasion",
-        "Universal Fit: measuring approximately 3.15 inches ( 8 cm) in diameter with a 1.18-inch ( 3 cm) elastic band, these dog collar flowers bulk suit most small, medium, and large dogs and cats; Measure your fall's neck for a secure fit"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
-    },
-    {
-      "id": "B0B72Q41SB",
-      "title": "Maitys 80 Pcs Thanksgiving Dog Bows Halloween Bow Ties for Dogs Collar | Pet Bow Ties, Orange Turkey Pattern, for Small Medium Dogs and Cats, Holiday Party Grooming Accessories",
-      "image": "https://m.media-amazon.com/images/I/61Dus8wtSLL._SL500_.jpg",
-      "price": 25.99,
-      "percentOff": 21,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0B72Q41SB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-01",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 32.99,
-      "features": [
-        "You Will Get: the package contains 80 pieces of fall dog bows in different patterns and orange colors, sufficient quantity and various styles can meet your pet's dressing needs, you can give your pet different wearings in fall, autumn, or thanksgiving",
-        "Fall Elements: the dog grooming bows bulk fall are designed with various fall&thanksgiving elements, including maple leaf, turkey, pumpkin, flowers, etc., creating a strong fall&thanksgiving atmosphere"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      ]
     },
     {
       "id": "B00YXO5UKY",
@@ -2049,8 +2262,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
@@ -2069,8 +2281,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B09PZG4R17",
@@ -2089,8 +2300,7 @@
         "IMMERSIVE, 7.1 SURROUND SOUND — Heighten awareness with accurate positional audio that lets you pinpoint intuitively where every sound is coming from (only available on Windows 10 64-bit)",
         "TRIFORCE 50MM DRIVERS — Cutting-edge proprietary design that divides the driver into 3 parts for the individual tuning of highs, mids, and lows —producing brighter, clearer audio with richer highs and more powerful lows"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B07MWQBMDR",
@@ -2108,8 +2318,7 @@
       "features": [
         "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
         "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      ]
     },
     {
       "id": "B0CKLS8P2Q",
@@ -2126,8 +2335,7 @@
       "features": [
         "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
         "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      ]
     },
     {
       "id": "B081415GCS",
@@ -2147,8 +2355,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2165,8 +2372,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      ]
     },
     {
       "id": "B0BXSXPG7K",
@@ -2224,8 +2430,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -2244,8 +2449,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      "priority": true
     },
     {
       "id": "B0GYF7PRYR",
@@ -2262,8 +2466,7 @@
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-08T02:55:37.622Z"
+      ]
     }
   ]
 }
