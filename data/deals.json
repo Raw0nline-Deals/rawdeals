@@ -2,6 +2,380 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0CN493YHF",
+      "title": "MAONO PD200XS XLR/USB Dynamic Microphone Kit, RGB Gaming Mic with Software | PC Mic with Mute, Gain Knob, Volume Control, Boom Arm for Streaming, Gaming, Podcasting, Voice-Over, Recording",
+      "image": "https://m.media-amazon.com/images/I/4165LmGnm4L._SL500_.jpg",
+      "price": 71.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0CN493YHF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 89.99,
+      "expires": "2026-12-23",
+      "features": [
+        "Superior Sound Quality: Capture crystal-clear audio with PD200X USB dynamic microphone. The built-in dynamic mic capsule helps you to capture deep lows, delicate highs, and crisp mid-tones. Ultra-wide frequency response of 40Hz-16kHz presents a warm and smooth sound. Cardioid polar pattern reduces u",
+        "Advanced Software Control: MAONO Link software takes your audio customization to the next level, allowing you to adjust various parameters and optimize your sound effortlessly setting the perfect vocal tone. And you can turn on/off the RGB light or switch in 9 different colors, also supports EQ, lim"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B08T76SY2J",
+      "title": "cocopar Portable Monitor 15.6 Inch 1080P FHD 60Hz 85% sRGB Travel Monitor with Speaker HDMI USB-C Second Screen for Laptop MacBook Surface PC Xbox PS4/5, VESA Mountable, with Full Cover Stand",
+      "image": "https://m.media-amazon.com/images/I/41Cx2TNfvwL._SL500_.jpg",
+      "price": 109.98,
+      "percentOff": 35,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B08T76SY2J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 169.99,
+      "expires": "2026-12-22",
+      "features": [
+        "Portable Monitor for Laptops: Cocopar laptop screen extender is the ideal portable monitor for Macbook, Surface Pro, Surface Laptop, Lenovo Laptop, HP Laptop, Dell Laptop, ASUS Laptop, etc. This second monitor for laptop supports Extend and Mirror Mode, bringing you efficiency for meetings, work fro",
+        "1080P HDR Monitor: 15.6 inch 1920x1080 Super Clear IPS A-grade screen. 1080p resolution, 178° FULL viewing angle, wide color gamut, FreeSync, HDR, Low Blue Light features. Born to deliver you stunning visuals with awesome color reproduction"
+      ]
+    },
+    {
+      "id": "B0GDVFWQPW",
+      "title": "Barista Coffee Maker Carring Bag with Keurig K-Mini or K-Mini Plus | Chef Pattern Carrying Storage Tote Bag Compatible Portable Single Serve Coffee Brewer Case with Pockets for K-cup Pods",
+      "image": "https://m.media-amazon.com/images/I/51-Q7EGKV+L._SL500_.jpg",
+      "price": 15.99,
+      "percentOff": 50,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0GDVFWQPW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 31.99,
+      "expires": "2026-12-19",
+      "features": [
+        "PROTECT YOUR PRECIOUS MACHINE: The St. Patrick's Day coffee maker carrying bag features a cushioned interior to ensure the protection of your coffee machine and accessories during travel.NOTE: Bag only, NOT includes machine and coffee supplies.",
+        "LARGE CAPACITY & MULTIPLE POCKETS: With dimensions of 12.5 x7.6 x13.7, the coffer maker tote bag perfectly fits Keurig K-mini or K-mini Plus machines. The main compartment easily accommodates the coffee machine, while the front pockets with PVC pockets and a zipper mesh pocket can store sugar pouche"
+      ]
+    },
+    {
+      "id": "B0HF3X1TLK",
+      "title": "Relivoween 50FT Permanent Outdoor Lights, 2026 Upgraded RGB+IC Eave Lights | 16 Million Colors & 100+ Scene Modes, Individual LED Control, App & Remote Control, IP67 Waterproof, DIY Music Sync Modes",
+      "image": "https://m.media-amazon.com/images/I/51Sfe3NStaL._SL500_.jpg",
+      "price": 39.99,
+      "percentOff": 50,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0HF3X1TLK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.99,
+      "expires": "2026-12-19",
+      "features": [
+        "【Bluetooth Smart Control With Privacy Protection】Effortlessly control your permanent outdoor lights via smartphone. Our App features a no-login guest mode to safeguard your privacy, allowing you to adjust lighting modes anytime, anywhere—no account required.",
+        "【DIY Custom Modes for Any Occasion】Each LED is individually controllable via the App. Choose from 16 million colors to craft custom lighting scenes for holidays and daily decor. Static and dynamic lighting modes are included."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0BVKXT1DD",
+      "title": "PowerA Nano Wired Controller with Comfort Grip - Pokemon: Sweet Assortment, Protection Case for Nintendo Switch",
+      "image": "https://m.media-amazon.com/images/I/31GK4qMf5LL._SL500_.jpg",
+      "price": 34.9,
+      "percentOff": 42,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BVKXT1DD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 59.99,
+      "features": [
+        "Get the party started with this treat-themed threesome featuring favorites Pikachu, Jigglypuff, Eevee, and Pichu.",
+        "Compact Nano Controller offers comfort for all"
+      ]
+    },
+    {
+      "id": "B07ZLY26FW",
+      "title": "cocopar Portable Monitor 15.6 Inch 1080P FHD 60Hz 85% sRGB Travel Monitor with Speaker HDMI USB-C Second Screen for Laptop MacBook Surface PC Xbox PS4/5, VESA Mountable, with Cover Stand",
+      "image": "https://m.media-amazon.com/images/I/31y1n0H2EtL._SL500_.jpg",
+      "price": 115.99,
+      "percentOff": 32,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B07ZLY26FW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 169.99,
+      "expires": "2026-12-22",
+      "features": [
+        "Portable Monitor for Laptops: Cocopar laptop screen extender is the ideal portable monitor for Macbook, Surface Pro, Surface Laptop, Lenovo Laptop, HP Laptop, Dell Laptop, ASUS Laptop, etc. This second monitor for laptop supports Extend and Mirror Mode, bringing you efficiency for meetings, work fro",
+        "Plug and Play USB-C Monitor: Cocopar portable laptop monitor provides 2 Full-featured USB-C ports and a HDMI port, is compatible with most laptops, PC, PS4, and Xbox. Only One single USB-C Cable is required for both power supply and display and supports power pass-through reverse charging. NOTE: You"
+      ]
+    },
+    {
+      "id": "B0GVSLJRJG",
+      "title": "EWX Silicone Coffee Mat with Raised Edges 17.7'' x 14.9'' – Waterproof Countertop Mat, Coffee Maker Pad, Espresso Machine Mat, Heat Resistant Dish Drying Mat",
+      "image": "https://m.media-amazon.com/images/I/51ZLL6lGpdL._SL500_.jpg",
+      "price": 10.63,
+      "percentOff": 30,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0GVSLJRJG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.19,
+      "expires": "2026-12-23",
+      "features": [
+        "Premium Silicone Coffee Mat – This durable silicone coffee mat is designed to protect your kitchen countertops from coffee spills, stains, and scratches while keeping your coffee station neat and stylish.",
+        "Raised Edges Coffee Bar Mat – Our coffee bar mat features raised edges that trap liquid, drips, and splashes, preventing messes and keeping your coffee corner or bar counter clean all day."
+      ]
+    },
+    {
+      "id": "B0HB4YK7YH",
+      "title": "MYLLIUIM Permanent Outdoor Lights for House 200FT, Triple-Color RGBW-IC | 44 Dynamic Modes, DIY Effects, Up to 40lm, App and Remote Control, IP67 Waterproof for Christmas Lights Outdoor, Patio, Yard",
+      "image": "https://m.media-amazon.com/images/I/51AOV2r8GGL._SL500_.jpg",
+      "price": 299.99,
+      "percentOff": 21,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0HB4YK7YH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 379.77,
+      "features": [
+        "TRIPLE-COLOR WALL-WASH EFFECT — Give your home a richer nighttime look. Each triple-lens light head can display three colors at once, creating layered, cone-shaped illumination on exterior walls for distinctive architectural accent lighting.",
+        "FESTIVE COLORS, EVERYDAY WARMTH — Light up Halloween, Christmas, and other celebrations with colorful static or dynamic effects, then switch to warm white for a calmer everyday look. Adjustable brightness lets you set the mood without changing the installed lights."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0D79HHW99",
+      "title": "PowerA Enhanced Wireless Controller for Nintendo Switch/Switch 2 / Switch Lite/OLED Model - Color Splash Heros - Gamepad, game controller, Officially Licensed",
+      "image": "https://m.media-amazon.com/images/I/41hTuNsVcjL._SL500_.jpg",
+      "price": 49.99,
+      "percentOff": 29,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0D79HHW99?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "features": [
+        "Works with Nintendo Switch 2. C button not available",
+        "Wireless controller with Bluetooth 5.0 technology"
+      ]
+    },
+    {
+      "id": "B0HFR2SG7W",
+      "title": "Venraty Upgraded 15.6\" Laptop Screen Extender,FHD 1080P IPS Detachable Triple Portable Monitor for Laptop, Multiple Screens Travel Monitor Extender for 13\"-17.3\" Laptops (Mac, Wins, Android, Dex)",
+      "image": "https://m.media-amazon.com/images/I/5187vETN1lL._SL500_.jpg",
+      "price": 229.98,
+      "percentOff": 28,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HFR2SG7W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 319.99,
+      "expires": "2026-12-21",
+      "features": [
+        "[New Upgraded 15.6\"laptop screen extender] Made of aluminum alloy and PC material, this new laptop monitor extender is durable; and the upgraded magnetic structure makes it more stable and drop-proof,folds compactly for easy storage in your computer bag. A variety of screen combinations and its deta",
+        "[FHD 1080P IPS Screen] The Portable laptop screen triple monitor uses 15.6-inch FHD 1080P IPS screen, with 300 nit brightness, 72% NTSC color gamut, 1920*1080 resolution and 1000:1 contrast ratio, providing customers with a wider field of view, more lifelike visual effects, and a more comfortable vi"
+      ]
+    },
+    {
+      "id": "B00NPZHX5M",
+      "title": "IMUSA 4 Cup Glass Replacement Carafe with Black Handle for Coffeemaker | Bare Glass Finish, Cool-Touch Black Handle with Lid, Ideal for Espresso, Perfect for Home or Office",
+      "image": "https://m.media-amazon.com/images/I/21mg1SqIT3L._SL500_.jpg",
+      "price": 11.99,
+      "percentOff": 27,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B00NPZHX5M?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 16.49,
+      "features": [
+        "CAPACITY: Capable of holding up to 4 cups of rich espresso, this carafe provides you have plenty of your favorite brew to satisfy your caffeine cravings",
+        "CLEAR AND COMPATIBLE DESIGN: Crafted from clear glass with a black handle, this carafe allows you to easily monitor the brewing process while providing compatibility with the models GAU-18202 and GAU-18215, guaranteeing a perfect fit and seamless brewing experience"
+      ]
+    },
+    {
+      "id": "B0F1J12R6N",
+      "title": "XBOX Wireless Gaming Controller | Shock Blue | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, USB-C, Play across Console & PC & Cloud Devices",
+      "image": "https://m.media-amazon.com/images/I/31s2MmDM8kL._SL500_.jpg",
+      "price": 49.49,
+      "percentOff": 29,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F1J12R6N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "features": [
+        "MODERNIZED DESIGN — Experience the modernized design of the XBOX Wireless Controller with sculpted surfaces and updated geometry that enhances comfort and control during long gaming sessions.",
+        "PRECISION PERFORMANCE — Stay on target with a hybrid D-pad and textured grips on triggers, bumpers, and back case for improved accuracy and handling."
+      ]
+    },
+    {
+      "id": "B08QTLYPVT",
+      "title": "VisionOwl Portable Monitor 15.6 Inch 1080P FHD 85% sRGB Second Screen, USB-C HDMI HDR External Travel Monitor for Laptop PC MacBook PS5 Xbox, VESA Mountable, with Speakers, Cover Stand, Silver",
+      "image": "https://m.media-amazon.com/images/I/51lSSk-OtkL._SL500_.jpg",
+      "price": 94.99,
+      "percentOff": 27,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B08QTLYPVT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 129.99,
+      "expires": "2026-12-23",
+      "features": [
+        "Stunning 15.6\" FHD 1080P Visuals: Upgrade your mobile workstation with the VisionOwl portable monitor for laptop, featuring a premium IPS panel with 1080P Full HD resolution and wide color gamut. Experience vibrant, color-accurate imagery and a wide 178° viewing angle, perfect for graphic design, ph",
+        "True Plug-and-Play USB-C Monitor: Boost efficiency with a seamless one-cable solution. This laptop screen extender supports power and video signal transmission via a single USB-C cable for Thunderbolt 3/4/5 laptops and DP Alt Mode devices. No drivers needed. It serves as an ideal dual monitor setup"
+      ]
+    },
+    {
+      "id": "B0BH8LSQ72",
+      "title": "CEEFU 16oz Porcelain Tea Mug with Infuser, Lid and Coaster | Teaware with Filter, Loose Leaf Tea Cup Steeper Maker, Tea/Coffee/Milk/Women/Office/Home/Gift, Red",
+      "image": "https://m.media-amazon.com/images/I/316v4j6nKJL._SL500_.jpg",
+      "price": 15.99,
+      "percentOff": 20,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0BH8LSQ72?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "[Elevate Your Tea Experience] Enjoy the full flavors and aromas of your favorite loose leaf teas with our premium ceramic tea cup and removable 304 stainless steel infuser. The included bamboo coaster adds a natural touch to your tea time ritual, while protecting your surfaces from heat damage.",
+        "[Safe, Durable, and Convenient] Made with high-quality ceramic, our tea cup is both dishwasher and microwave safe, making it easy to clean and reheat. Plus, the included lid keeps your tea hot for longer, so you can savor every sip."
+      ]
+    },
+    {
+      "id": "B09B1XX1PN",
+      "title": "PowerA Twin Charging Station for Dualsense Wireless Controllers, Dualsense Controller Charging, Charge, Sony PlayStation, PS5, Officially Licensed - PlayStation 5",
+      "image": "https://m.media-amazon.com/images/I/41iFkL0D5oL._SL500_.jpg",
+      "price": 20.37,
+      "percentOff": 27,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B09B1XX1PN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.99,
+      "features": [
+        "Charges 2 DualSense wireless controllers",
+        "Simple charging design"
+      ]
+    },
+    {
+      "id": "B0C9GNMDX3",
+      "title": "Upperizon Portable Monitor 18.5 inch FHD 125% sRGB 100Hz IPS HDR HDMI USB-C Travel Monitor for Laptop MacBook PC Surface PS5 Xbox, Large External Display with Kickstand & Speakers, VESA Compatible",
+      "image": "https://m.media-amazon.com/images/I/511f4ilCSyL._SL500_.jpg",
+      "price": 149.99,
+      "percentOff": 25,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0C9GNMDX3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199.99,
+      "expires": "2026-12-21",
+      "features": [
+        "18.5 Inch Portable Monitor 100 Hz: Upperizon portable monitor adopts a 18.5 inch 1080p FHD IPS screen, featuring 125% sRGB (88% NTSC), 1200:1 contrast ratio, and 8-bit color depth with 16.7 M colors display, delivering vivid colors and accurate image reproduction. Along with such a high-quality scre",
+        "Ultra-Slim Aluminum Alloy Design, Premium and Portable: Built with a high-quality aluminum alloy body, this 3-sided frameless portable monitor offers premium texture, better heat dissipation, and long-term durability. At only 2.7 lb lightweight, it fits effortlessly into your backpack and can be car"
+      ]
+    },
+    {
+      "id": "B0C8RGL1JG",
+      "title": "PowerA Solo Charging Station for DualSense Wireless Controllers - White",
+      "image": "https://m.media-amazon.com/images/I/317YMJS1nTL._SL500_.jpg",
+      "price": 14.99,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0C8RGL1JG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "Officially Licensed to charge the DualSense Wireless Controller",
+        "Snap-down charging design"
+      ]
+    },
+    {
+      "id": "B0FKH88JKK",
+      "title": "ARZOPA 17.3\" Portable Monitor Gray, 1080P FHD IPS 103% sRGB - Z1C Plus | Laptop Gaming Monitor with Built-in Kickstand HDMI USB C External Screen for PC Mac Phone Xbox PS5",
+      "image": "https://m.media-amazon.com/images/I/41cQGQ9WNWL._SL500_.jpg",
+      "price": 116.99,
+      "percentOff": 22,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0FKH88JKK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 149.99,
+      "expires": "2026-12-22",
+      "features": [
+        "[Superior 17.3 inch Large Display] ARZOPA Z1C PLUS portable laptop monitor, larger screen offers a more perfect 16:9 proportion which providing extra visual space for multitasking, gaming, or content viewing. The increased size eliminates the cramped feel of smaller monitors, making every interactio",
+        "[103% sRGB Gamut IPS Monitor] An IPS panel with 178° wide viewing angles, 1080P resolution, and 103% sRGB gamut that floods the screen with rich, true-to-life colors. Paired with a 1000:1 contrast ratio, it renders deep blacks and bright highlights, making images pop with stunning clarity"
+      ]
+    },
+    {
+      "id": "B0FBRQGZ9P",
+      "title": "GeekShare Compatible with ps5 Controller Skin Set, Silicone Protective Shell for Gaming Consoles Wireless Controller, Sweet Ice Cream Purple Cover with 2 Thumb Grip Caps - Mikko",
+      "image": "https://m.media-amazon.com/images/I/41w8H6G0sUL._SL500_.jpg",
+      "price": 15.19,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FBRQGZ9P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 18.99,
+      "features": [
+        "Package Including: 1 * silicone controller skin + 1 * customized stickers + 1 pair of thumb grip caps. (Controller and other accessories are not included)",
+        "Compatible with PS5 Controller: This slim ps5 protective case is only compatible with PS5 controller. Not for Xbox controller or Switch Pro controller"
+      ]
+    },
+    {
+      "id": "B0FLK76GN4",
+      "title": "kksmart Portable Monitor for Laptop MacBook Surface PC Xbox PS5, Travel Monitor Second Screen for Laptop, HDMI USB-C VESA Compatible Built-in Speaker, 15.6inches",
+      "image": "https://m.media-amazon.com/images/I/51byI+nnT9L._SL500_.jpg",
+      "price": 147.99,
+      "percentOff": 22,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0FLK76GN4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-09",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 189.99,
+      "expires": "2026-12-23",
+      "features": [
+        "10-Point Touch on macOS & Windows: Enjoy 10-point touch with multi-gesture support on both macOS and Windows. Pinch to zoom, scroll, swipe, drag or tap directly on the screen to enjoy a smoother workflow and enhanced productivity.",
+        "Wide Device Compatibility: Equipped with dual USB-C ports and one HDMI port, it’s compatible with most mainstream devices, including laptops, PCs, and gaming consoles. (NOTE: For single USB-C Plug and Play, your device’s USB-C port must support Thunderbolt 3/4/5 or DP Alt Mode.)"
+      ]
+    },
+    {
       "id": "B0HSXP3G6Q",
       "title": "Gvyugke 2.4GHz Wireless Gaming Headset for PS5, PS4, Switch, PC - White | 20ms Low Latency Gaming Headphones for FPS, Bluetooth 5.3, Noise-Canceling Mic, 7.1 Surround Sound, 70H Playtime, Foldable",
       "image": "https://m.media-amazon.com/images/I/41EnKkdaDRL._SL500_.jpg",
@@ -19,8 +393,7 @@
         "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headset wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enjoy",
         "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headset helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B0CN348K7D",
@@ -79,8 +452,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B0C4PL1N7Q",
@@ -138,8 +510,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B0F34FK9HW",
@@ -197,8 +568,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for recording vocals, podcasts and Skype. Studio microphone for recording vocals is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      ]
     },
     {
       "id": "B0CCL61G7J",
@@ -244,8 +614,8 @@
       "id": "B07Y2PFM1W",
       "title": "AKG Pro Audio Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver",
       "image": "https://m.media-amazon.com/images/I/31lfg8cB0OL._SL500_.jpg",
-      "price": 61.41,
-      "percentOff": 21,
+      "price": 61.21,
+      "percentOff": 22,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B07Y2PFM1W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-08",
@@ -256,8 +626,7 @@
       "features": [
         "C44-USB, Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver. Ultra-hd quality audio - 24-bit/192khz high-resolution converters. adaptive capsule array - four-capsule",
         "Complete Production Solution: Includes Ableton Live 10 Lite audio production software. Modern Design and Vintage Appeal: Camera-ready styling for great on-screen presence."
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      ]
     },
     {
       "id": "B0FX345F5C",
@@ -491,8 +860,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B0D8YYZG1B",
@@ -725,7 +1093,7 @@
     },
     {
       "id": "B0HPY31DM5",
-      "title": "Wireless Gaming Headset for PS5 PS4 PC Mac, 100H Playtime | 2.4GHz ≤20ms Low Latency & Bluetooth, Game/Music Modes, 50mm 3D Stereo, ENC Mic, Foldable Comfort for FPS, RPG & Multiplayer",
+      "title": "SKAPENDY Wireless Gaming Headset for PS5 PS4 PC Mac, 100H Playtime | 2.4GHz ≤20ms Low Latency & Bluetooth, Game/Music Modes, 50mm 3D Stereo, ENC Mic, Foldable Comfort for FPS, RPG & Multiplayer",
       "image": "https://m.media-amazon.com/images/I/41KnCFT9j6L._SL500_.jpg",
       "price": 33.99,
       "percentOff": 32,
@@ -740,8 +1108,7 @@
         "🔊【 Immersive 3D Stereo Sound with Deep Bass 】Powered by advanced 50mm drivers and 2.4GHz lossless wireless technology, this wireless gaming headset delivers rich bass, clear highs, and immersive 3D stereo sound. Hear every footstep, gunshot, and teammate callout with precision to stay ahead in ever",
         "🔄【 Dual Mode Flexibility & Wide Compatibility 】① This Headset for PC supports 2.4GHz USB dongle connection for PS5, PS4, PC, Switch, Mac, and laptops, delivering stable and responsive performance. ②Bluetooth mode connects easily to smobile phones, tablets, iPads, and other smart devices, and works"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B000WLHNP2",
@@ -817,8 +1184,7 @@
         "On-Ear Volume Control",
         "Convenient Flip-To-Mute Mic"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B003M0ZDAM",
@@ -1432,8 +1798,8 @@
       "id": "B0FDPM6DWH",
       "title": "Razer BlackShark V3 X HyperSpeed Wireless PS5 Gaming Headset, Black | 50mm Drivers, Cardioid Mic, 2.4 GHz, Bluetooth, Works with PC, Mac, Nintendo Switch, Smartphone, 70 Hr Battery",
       "image": "https://m.media-amazon.com/images/I/41SrlIYAGUL._SL500_.jpg",
-      "price": 69.99,
-      "percentOff": 30,
+      "price": 79.99,
+      "percentOff": 20,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FDPM6DWH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-04",
@@ -1445,8 +1811,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B0DQYR6X8R",
@@ -1860,224 +2225,13 @@
       "percentOff": 21,
       "category": "Kitchen",
       "url": "https://www.amazon.com/dp/B0GX5XQG45?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-12-02",
+      "added": "2026-12-09",
       "sample": false,
       "source": "api",
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B0CQKNQ62N",
-      "title": "CloroxPro Pine-Sol Multi-Surface Cleaner, Original Pine, 80 fl. oz. | Professional Strength Clorox All Purpose Cleaner, Tackles Allergens, Odor, Dirt, Grime and Grease, Home and Commercial Use",
-      "image": "https://m.media-amazon.com/images/I/41136Dw6+tL._SL500_.jpg",
-      "price": 11.28,
-      "percentOff": 42,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0CQKNQ62N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.49,
-      "features": [
-        "ONE BOTTLE SOLUTION: This 80 fluid ounce bottle of CloroxPro Pine-Sol Multi-Surface Cleaner gives you 80 gallons of cleaning solution that is safe for use on most commercial high-touch surfaces",
-        "KILLS 99.9% OF GERMS (3): When used as directed, CloroxPro Pine-Sol Multi-Surface Cleaner disinfects both neat and diluted with a formula that kills 99.9% of cold and flu viruses (1)"
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B0CSKL9LS6",
-      "title": "Squishmallows 8-Inch Disney Jack Skellington Jazwares Plush | Soft Squishy Collectible Nightmare Before Christmas Decor Stuffed Animal Gift for Kids, Boys & Girls",
-      "image": "https://m.media-amazon.com/images/I/41lPODpO4cL._SL500_.jpg",
-      "price": 8.97,
-      "percentOff": 44,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0CSKL9LS6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16,
-      "features": [
-        "OFFICIAL DISNEY COLLECTIBLE: Bring home Jack Skellington from Disney's Nightmare Before Christmas in an officially licensed Squishmallows plush made by Jazwares. A must-have addition for Disney fans, plush collectors, and Squishmallow enthusiasts.",
-        "ULTRA SOFT SQUISHMALLOW FEEL: Made with premium marshmallow-soft materials that make Squishmallows famous. Perfect for cuddling, relaxing, reading, watching movies, road trips, and everyday comfort."
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B0HCVSQDXD",
-      "title": "NEEWER DM04 USB & XLR Dynamic Microphone, AI Noise Cancelling Mic, App EQ | Gaming Mic for Podcast Singing YouTube Streaming, RGB Light, Mic Gain, Low Cut, 192kHz/24bit 20Hz–20kHz, USB C for Phone & PC",
-      "image": "https://m.media-amazon.com/images/I/31Eev5cXTTL._SL500_.jpg",
-      "price": 52.48,
-      "percentOff": 25,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HCVSQDXD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 69.99,
-      "features": [
-        "【Versatile USB + XLR Connectivity】 A desk dynamic microphone for content creator podcast, gaming, streaming, podcasting, short video shooting, music recording, voiceover, online teaching, and video conferencing, DM04 mic connects to computers, phones, tablets, PS4, and PS5 via USB C, or to sound car",
-        "【29mm Moving Coil & Premium Sound】 29mm large moving coil and cardioid polar pattern record clear voice while minimizing side and rear noise; 192kHz/24bit sampling, 20Hz–20kHz frequency response, 90dB SNR, and 130dB maximum SPL deliver broadcast grade mic sound"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B09158614F",
-      "title": "Clorox Free & Clear Cleaning Wipes, Light Lemon Scent, 75 Count, 3 Pack | For Most Surfaces in Kitchen, Bathroom and High Touch Areas, Safe Around Kids, Pets and Food, Bleach Free, No Dyes or Ammonia",
-      "image": "https://m.media-amazon.com/images/I/51yFOfIMljL._SL500_.jpg",
-      "price": 13.97,
-      "percentOff": 33,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B09158614F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 20.97,
-      "features": [
-        "CLEANING WIPES: Safer Choice certified, Clorox Cleaning Wipes in a lemon scent are made from plant based fibers; Pack may vary",
-        "FAMILY FRIENDLY: Clorox Free & Clear Cleaning Wipes are formulated without dyes, bleach or ammonia to get the surface clean you want from the brand you trust"
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B0DVCHH6SG",
-      "title": "Itzy Ritzy Snuggles Plush Toy, Soft Stuffed Animal for All Ages (Goose) | Cozy Minky Fabric, Huggable Design w/ Textured Fabrics & Sensory Details Makes a Perfect Companion for Cuddles, Play, & Décor",
-      "image": "https://m.media-amazon.com/images/I/31nRD5TRUDL._SL500_.jpg",
-      "price": 14.98,
-      "percentOff": 40,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0DVCHH6SG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.99,
-      "features": [
-        "ADORABLE PLUSH GOOSE TOY - This plush toy is crafted from ultra-soft minky fabric, making it the perfect cuddly companion for newborns and beyond. With an irresistibly cute design, it brings warmth, charm, and snuggly comfort to playtime and bedtime.",
-        "SENSORY DEVELOPMENT FUN – This soft sensory toy is designed with textured ribbons and varied fabrics that help stimulate tactile exploration and promote sensory development. It’s the perfect way to keep your little one engaged while supporting their growth."
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B00QIT9NDW",
-      "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
-      "image": "https://m.media-amazon.com/images/I/41w0uD9S5FL._SL500_.jpg",
-      "price": 4.27,
-      "percentOff": 29,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 5.99,
-      "features": [
-        "ALL PURPOSE CLEANER KILLS 99.9% OF VIRUSES and BACTERIA: Lysol All Purpose disinfectant spray kills 99.9% of viruses and bacteria including the COVID-19 virus to help keep your family protected",
-        "KILLS 99.9% OF GERMS FOR A DEEP CLEAN: This disinfectant spray kills 99.9% of germs, removes soap scum and cuts through tough grease and grime — a versatile, multipurpose cleaner you can count on"
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B0G21ST3PN",
-      "title": "Squishmallows Original 12in Drake the Blue Vampire Bat with Red Bow Tie – Official Jazwares Halloween Plush (Medium-Sized)",
-      "image": "https://m.media-amazon.com/images/I/31FhepM8D7L._SL500_.jpg",
-      "price": 9.56,
-      "percentOff": 44,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0G21ST3PN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.99,
-      "features": [
-        "Squishmallows are made with ultrasoft material.",
-        "Each Squishmallows comes with a unique name and bio. Drake is a nurse!"
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B09PZLN5ZF",
-      "title": "Clorox Disinfecting Cleaner Pack, 32 fl. oz., 3 Pack | All-Purpose Cleaner and Bathroom Cleaner Pack, Bleach Free, Household Essentials, Cleans Dirt and Grime Off Most Surfaces",
-      "image": "https://m.media-amazon.com/images/I/51rZORpgz2L._SL500_.jpg",
-      "price": 11.85,
-      "percentOff": 28,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B09PZLN5ZF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.38,
-      "features": [
-        "COLD AND FLU SEASON ESSENTIAL: These disinfecting sprays kill 99.9% of germs (2), including Influenza A Virus, on hard nonporous surfaces throughout your home",
-        "WHAT IS THE 4 IN 1 ALL PURPOSE SPRAY? Clorox Disinfecting All Purpose Cleaner cleans, deodorizes, disinfects and shines (1) in one easy step for everyday messes"
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B08RZ54JL6",
-      "title": "Manhattan Toy Playdate Friends Alex Machine Washable and Dryer Safe 14 Inch Doll with Mini Bear Stuffed Animal",
-      "image": "https://m.media-amazon.com/images/I/41tTqTsgE1L._SL500_.jpg",
-      "price": 28.99,
-      "percentOff": 28,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B08RZ54JL6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 40,
-      "features": [
-        "PLAY ALL DAY AND WASH AWAY: Part of Manhattan Toy's first ever washable doll collection, each doll, outfit, and animal companion in the Playdate Friends plush doll collection is machine washable and dryer safe. Kids can play all day, and wash them away.",
-        "14 INCH SOFT DOLL: Playdate Friends Alex measures 14 inches from head to toe, with fully embroidered facial features and sculpted, fabric hair. Alex is wearing orange pants, a blue jacket, hat and shoes with hook-n-loop closures."
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B0F3PJ382T",
-      "title": "Aurora® Adorable Peanuts® 75th Anniversary Snoopy Palm Pals™ Stuffed Animal - Officially Licensed Toys for All Snoopy Fans - Nostalgic Gift for Adults and Birthday Celebrations - White 5 Inches",
-      "image": "https://m.media-amazon.com/images/I/313FdHvjpcL._SL500_.jpg",
-      "price": 9.59,
-      "percentOff": 29,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0F3PJ382T?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 13.49,
-      "features": [
-        "This plush is approx. 4.5\" x 4.5\" x 5\" in size.",
-        "Made from high-quality materials for a soft, fluffy touch."
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
-    },
-    {
-      "id": "B07XLTYPB9",
-      "title": "Aurora Shaun The Sheep 11\" Shaun The Sheep Playful Stuffed Animal | Screen-accurate details with contrasting textured fur",
-      "image": "https://m.media-amazon.com/images/I/4178dnGxqmL._SL500_.jpg",
-      "price": 13.65,
-      "percentOff": 27,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B07XLTYPB9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 18.6,
-      "features": [
-        "This plush is approx. 4\" x 4\" x 11\" in size",
-        "Made from the highest-quality materials so the fun never ends"
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      ]
     },
     {
       "id": "B0HKS8TCPG",
@@ -2097,8 +2251,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B0FCYHZWZ7",
@@ -2137,8 +2290,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
@@ -2157,8 +2309,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B09PZG4R17",
@@ -2177,8 +2328,7 @@
         "IMMERSIVE, 7.1 SURROUND SOUND — Heighten awareness with accurate positional audio that lets you pinpoint intuitively where every sound is coming from (only available on Windows 10 64-bit)",
         "TRIFORCE 50MM DRIVERS — Cutting-edge proprietary design that divides the driver into 3 parts for the individual tuning of highs, mids, and lows —producing brighter, clearer audio with richer highs and more powerful lows"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B07MWQBMDR",
@@ -2214,8 +2364,7 @@
       "features": [
         "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
         "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      ]
     },
     {
       "id": "B081415GCS",
@@ -2235,8 +2384,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2253,8 +2401,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      ]
     },
     {
       "id": "B0BXSXPG7K",
@@ -2299,11 +2446,11 @@
       "id": "B0FLKJ7FH7",
       "title": "HyperX SoloCast 2 USB Condenser Gaming Microphone | 24-bit | 96kHz | Cardioid | USB-C | Tap-to-Mute | PC Compatible",
       "image": "https://m.media-amazon.com/images/I/31PWz6pDdjL._SL500_.jpg",
-      "price": 44.98,
+      "price": 44.99,
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FLKJ7FH7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
+      "added": "2026-12-09",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2312,8 +2459,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -2323,7 +2469,7 @@
       "percentOff": 21,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0D9MCK4R8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-02",
+      "added": "2026-12-09",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2332,8 +2478,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      "priority": true
     },
     {
       "id": "B0GYF7PRYR",
@@ -2344,14 +2489,13 @@
       "percentOff": 24,
       "category": "Tech",
       "url": "https://www.amazon.com/dp/B0GYF7PRYR?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-12-02",
+      "added": "2026-12-09",
       "sample": false,
       "source": "api",
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-09T03:07:19.236Z"
+      ]
     }
   ]
 }
