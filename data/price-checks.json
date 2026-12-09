@@ -7386,6 +7386,84 @@
         }
       ],
       "requests": 13
+    },
+    {
+      "checkedAt": "2026-12-09T03:07:19.236Z",
+      "checked": 124,
+      "unchanged": 118,
+      "updated": 4,
+      "removed": 1,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0FWBFPN9Y",
+          "title": "adidas Men's Adizero Impact 3.0 Baseball, SolarLemonBlackSolarTurbo, 11",
+          "url": "https://www.amazon.com/dp/B0FWBFPN9Y?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 76,
+          "newPrice": 76,
+          "oldPercentOff": 20,
+          "newPercentOff": 5,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0DP7F8N3W",
+          "title": "Nike, Womens, Zoom Vomero 5, Photon Dust/Metallic Gold/Gridiron/Sail, 7, Medium",
+          "url": "https://www.amazon.com/dp/B0DP7F8N3W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 119.96,
+          "newPrice": 120.72,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B00QIT9NDW",
+          "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+          "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.29,
+          "newPrice": 4.27,
+          "oldPercentOff": 28,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0G21ST3PN",
+          "title": "Squishmallows Original 12in Drake the Blue Vampire Bat with Red Bow Tie – Official Jazwares Halloween Plush (Medium-Sized)",
+          "url": "https://www.amazon.com/dp/B0G21ST3PN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 9.51,
+          "newPrice": 9.56,
+          "oldPercentOff": 44,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B08RZ54JL6",
+          "title": "Manhattan Toy Playdate Friends Alex Machine Washable and Dryer Safe 14 Inch Doll with Mini Bear Stuffed Animal",
+          "url": "https://www.amazon.com/dp/B08RZ54JL6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 27.78,
+          "newPrice": 28.99,
+          "oldPercentOff": 31,
+          "newPercentOff": 28,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.17,
+          "newPrice": 68.12,
+          "oldPercentOff": 33,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 13
     }
   ]
 }
