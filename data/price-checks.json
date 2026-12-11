@@ -8120,6 +8120,62 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-11T17:56:15.572Z",
+      "checked": 116,
+      "unchanged": 112,
+      "updated": 4,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0B3ZJDC15",
+          "title": "Victoria's Secret Aqua Kiss Mist & Lotion Set",
+          "url": "https://www.amazon.com/dp/B0B3ZJDC15?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 18.1,
+          "newPrice": 18.36,
+          "oldPercentOff": 35,
+          "newPercentOff": 34,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BSJSFY1M",
+          "title": "Tide PODS Free & Gentle Laundry Detergent, 76 Count, Trusted, Gentle Laundry Detergent Pods, 100% Free of Irritating Residues: No Added Dyes and Perfumes",
+          "url": "https://www.amazon.com/dp/B0BSJSFY1M?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 12.95,
+          "newPrice": 13.42,
+          "oldPercentOff": 35,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HF3X1TLK",
+          "title": "Relivoween 50FT Permanent Outdoor Lights, 2026 Upgraded RGB+IC Eave Lights | 16 Million Colors & 100+ Scene Modes, Individual LED Control, App & Remote Control, IP67 Waterproof, DIY Music Sync Modes",
+          "url": "https://www.amazon.com/dp/B0HF3X1TLK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 39.99,
+          "newPrice": 29.99,
+          "oldPercentOff": 50,
+          "newPercentOff": 63,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0F34FK9HW",
+          "title": "Under Armour Girls' Grade School Charged+ Assert 11 Wide, 014 Gray, 6.5",
+          "url": "https://www.amazon.com/dp/B0F34FK9HW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 41.34,
+          "newPrice": 45,
+          "oldPercentOff": 31,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
