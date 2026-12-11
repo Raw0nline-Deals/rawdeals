@@ -2,6 +2,377 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0GGBNRM34",
+      "title": "MAONO DGM20WS Wireless Gaming Microphone for PC, Noise Reduction Boom Mic | USB-C Receiver, Clear Voice, Mute, Gain, Monitoring, Software, RGB, Desktop Mic for Vocal, Streaming, Discord, PS5/PS4",
+      "image": "https://m.media-amazon.com/images/I/41RLjrWFO2L._SL500_.jpg",
+      "price": 54.99,
+      "percentOff": 31,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0GGBNRM34?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.99,
+      "expires": "2026-12-24",
+      "features": [
+        "Wireless Freedom, Clutter-Free Desktop: Cut messy cords and embrace true wireless recording. The DGM20W wireless usb gaming microphone eliminates cable mess with a minimalist design, freeing content creators to record anytime, anywhere without interference or space restrictions, enjoying total freed",
+        "Dual-Mode Connectivity & Broad Compatibility: Plug-and-play 2.4G wireless and USB wired modes. The included USB-C receiver and USB adapter cable meet the different interface connection needs of various devices.The wireless gaming mic works smoothly with your computer, laptop, iphone, android phone a"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0DDPYQTXR",
+      "title": "Cutluxe Butcher Knife Set, Brisket, Breaking & Boning Knife for Meat | BBQ Carving & Slicing Blades, Ultra Sharp German Steel, Full Tang Ergonomic Handles – Grilling Gift",
+      "image": "https://m.media-amazon.com/images/I/51fnm9Oo7UL._SL500_.jpg",
+      "price": 65.54,
+      "percentOff": 51,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0DDPYQTXR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 134.99,
+      "expires": "2026-12-21",
+      "features": [
+        "BUTCHER KNIFE SET OF 3: Includes a 12\" brisket knife, a 10\" breaking cimeter knife, and a 6\" boning knife for meat cutting. The perfect BBQ knife set for any pitmaster.",
+        "VERSATILE BBQ KNIFE SET: breaking down primals with the breaking knife, trimming fat or filleting with the deboning knife, portioning briskets with the slicing knife. The right meat cutting knife for each job."
+      ]
+    },
+    {
+      "id": "B07N3GLX93",
+      "title": "Franco Kids Bedding Super Soft Sheet Set, 4 Piece Full Size, Trolls(Print May Vary)",
+      "image": "https://m.media-amazon.com/images/I/51rTptSw2gL._SL500_.jpg",
+      "price": 32,
+      "percentOff": 20,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B07N3GLX93?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "4 PIECE FULL SIZE LINEN SET INCLUDES (PRINTS MAY VARY1): 1 fitted sheet 54\" (W) x 75\" (L). 1 flat sheet 81\" (W) x 96\" (L). 2 standard pillow cases 20\" x 30\". Designed to fit a standard full size bed.",
+        "SUPER SOFT CHILDREN’S BED SHEETS: Crafted for comfort, the microfiber material is super soft and long lasting, keeping kids warm and cozy all night. This high-quality sheet set is an enduring choice that's sure to become a favorite in any collection."
+      ]
+    },
+    {
+      "id": "B01GJVBJ58",
+      "title": "Disney Dog Leash | Mickey Mouse Poses Scattered Red Black White Durable Stylish For Walks",
+      "image": "https://m.media-amazon.com/images/I/51g07kASphL._SL500_.jpg",
+      "price": 19.95,
+      "percentOff": 20,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B01GJVBJ58?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.95,
+      "features": [
+        "This leash is 4 feet long and 1\" wide.",
+        "The durable components and beautiful printing ensure that the colors will continue to pop for years to come! It is made of high-density polyester and metal hardware."
+      ]
+    },
+    {
+      "id": "B0B3ZJDC15",
+      "title": "Victoria's Secret Aqua Kiss Mist & Lotion Set",
+      "image": "https://m.media-amazon.com/images/I/41rDGdz+AOL._SL500_.jpg",
+      "price": 17.74,
+      "percentOff": 37,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0B3ZJDC15?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.99,
+      "features": [
+        "Scent notes of cool waters, bright daisy, make a splash.",
+        "Set includes Aqua Kiss 8.4oz Mist and Aqua Kiss 8.4oz Nourishing Hand & Body Lotion."
+      ]
+    },
+    {
+      "id": "B0FT97LLX3",
+      "title": "Lipton Cold Brew Iced Tea Bags, Family Size, Zero Calories, No Boiling Needed, 22 Count Each (Pack of 3, 66 Total Tea Bags)",
+      "image": "https://m.media-amazon.com/images/I/51koWiPmW5L._SL500_.jpg",
+      "price": 20,
+      "percentOff": 20,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0FT97LLX3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.98,
+      "features": [
+        "Cold Brew Iced Tea Made Easy: Family-size tea bags that brew directly in cold water—no boiling required.",
+        "What You’ll Get: Three boxes of Lipton Cold Brew Black Iced Tea, each with 22 tea bags, for a total of 66 tea bags (makes 66 quarts)."
+      ]
+    },
+    {
+      "id": "B0BSJSFY1M",
+      "title": "Tide PODS Free & Gentle Laundry Detergent, 76 Count, Trusted, Gentle Laundry Detergent Pods, 100% Free of Irritating Residues: No Added Dyes and Perfumes",
+      "image": "https://m.media-amazon.com/images/I/41sapRO99jL._SL500_.jpg",
+      "price": 13.42,
+      "percentOff": 33,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0BSJSFY1M?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "3-IN-1 CLEANING POWER: Tide PODS Free & Gentle laundry detergent tackles stain, odor, and dinge for outstanding results. Keep your clothes brighter for longer* with Tide laundry pods(*versus the leading free detergent)",
+        "TRUSTED GENTLENESS: 100% free of irritating residues: no added dyes and perfumes for gentle laundry care by Tide"
+      ]
+    },
+    {
+      "id": "B0HNRSRX9V",
+      "title": "AOC Wireless Gaming Headset for PS5, PS4, Switch, PC- Black | Bluetooth 5.4 & 2.4GHz Gaming Headphones with Noise Canceling Mic, RGB, Type-C, 20ms Latency, 45H, 7.1 Virtual Surround",
+      "image": "https://m.media-amazon.com/images/I/41t+QhvnY3L._SL500_.jpg",
+      "price": 39.98,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HNRSRX9V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2026-12-24",
+      "features": [
+        "【Dual-Mode Wireless with Ultra-Low Latency】Enjoy both 2.4 GHz and Bluetooth 5.4 connectivity with a guaranteed maximum latency of 20 ms. Whether you’re on devices, you get rock-solid audio synchronization for split-second reactions.",
+        "【4-in-1 Universal Connectivity】AOC PS5 Headset is equipped with USB-A, Type-C, Bluetooth 5.4, and 3.5 mm wired modes, this single gaming headset wireless plugs into consoles, mobile devices, and more—eliminating the need for multiple adapters or extra purchases. * Bluetooth modes are incompatible wi"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0CB6MR12S",
+      "title": "Cutluxe Carving Knife Set, Brisket Slicing & Boning Knife for Meat & BBQ | Razor Sharp German Steel, Full Tang Ergonomic Handle – Grilling Gift for Men, Artisan Series",
+      "image": "https://m.media-amazon.com/images/I/41jeCvWtTfL._SL500_.jpg",
+      "price": 47.49,
+      "percentOff": 45,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0CB6MR12S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 86.99,
+      "expires": "2026-12-21",
+      "features": [
+        "PREMIUM PERFORMANCE: This BBQ knife set includes a 12\" brisket slicing knife and a 6\" boning knife, designed for precise meat cutting, ensuring a perfect slice every time.",
+        "RAZOR-SHARP GRANTON BLADE EDGE: Experience premium performance with razor-sharp granton blades on both knives, reducing friction and preventing meat from sticking, making slicing effortless."
+      ]
+    },
+    {
+      "id": "B09P4P4PFJ",
+      "title": "Dawn Platinum Powerwash Dish Spray, Dish Soap Cleaning Spray, Apple Scent Refill, Dish Soap Liquid, 16 Fl Oz (Pack of 6)",
+      "image": "https://m.media-amazon.com/images/I/51guxLWLe1L._SL500_.jpg",
+      "price": 16.64,
+      "percentOff": 28,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B09P4P4PFJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 23.04,
+      "features": [
+        "1. FAST & EFFICIENT CLEANING: Dawn Platinum Powerwash Dish Spray, a dish soap liquid, gets dishes done faster in 3 easy steps: just spray, wipe, and rinse to achieve 5X FASTER* Grease Cleaning (*vs. Dawn Non-concentrated)",
+        "2. INNOVATIVE SPRAY TECHNOLOGY: Fully squeeze trigger and allow the innovative nozzle to continuously spray directly on dishes, suds will activate instantly on contact without water"
+      ]
+    },
+    {
+      "id": "B0DFPKHNBH",
+      "title": "Astercook 22 Piece Kitchen Knife Set with Block and Sharpener, Pink | Dishwasher Safe, Space-Saving Clear Knife Block",
+      "image": "https://m.media-amazon.com/images/I/41HBOz5qNLL._SL500_.jpg",
+      "price": 29.98,
+      "percentOff": 40,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0DFPKHNBH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2026-12-22",
+      "features": [
+        "Built for Everyday Reliability: This knife set with block is designed for consistent, everyday use in real home kitchens — reliable performance you can count on for daily meal prep, not knives meant only for occasional or professional use",
+        "Dishwasher Safe & Low Maintenance：Built for busy households, this dishwasher safe knife set makes cleanup fast and effortless. Easy to clean and low maintenance, it saves time after every meal"
+      ]
+    },
+    {
+      "id": "B0CQKSXHKJ",
+      "title": "Tide Power PODs + Downy Laundry Detergent Pods, 63 Count, Soft Boosters + April Fresh",
+      "image": "https://m.media-amazon.com/images/I/41RfJBzF7-L._SL500_.jpg",
+      "price": 19.86,
+      "percentOff": 28,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0CQKSXHKJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.49,
+      "features": [
+        "Tide with Downy Power PODs, now with upgraded softness",
+        "Cleans and conditions in one step, helping to protect clothes from stretching and fading in wash"
+      ]
+    },
+    {
+      "id": "B0C1YBPJ43",
+      "title": "Astercook Knife Set for Kitchen with Block and Sharpener 15pcs German | Stainless Steel Kitchen Utensils Set Dishwasher Safe",
+      "image": "https://m.media-amazon.com/images/I/417qPLCzukL._SL500_.jpg",
+      "price": 39.97,
+      "percentOff": 33,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0C1YBPJ43?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 59.99,
+      "expires": "2026-12-22",
+      "features": [
+        "【15 Pieces Multipurpose Knife Set】 15 pieces knife set includes: 8\" Chef knife, 8\" Slicing knife, 7\" Santoku knife, 8\" Serrated bread knife, 5\" Utility knife, 3.5\" Paring knife, 6 Pcs 4.5\" serrated steak knife, 1 Pc kitchen shear, and Black hard wood Knife Block with built-in Knife Sharpener.",
+        "【Black Non-Stick & Anti-Rust Coating】 The black coating on the stainless steel surface does a good job of stopping the knives from oxidizing in contact with oxygen in the air, so the kitchen knife set will remain non-stick and rust-proof for years to come."
+      ]
+    },
+    {
+      "id": "B0H1NVQ64P",
+      "title": "Dawn Ultra EZ Squeeze Dish Soap, Dishwashing Liquid, Tough Grease Removal, Apple Blossom, 22oz (Pack of 3)",
+      "image": "https://m.media-amazon.com/images/I/5106nZtS2FL._SL500_.jpg",
+      "price": 8.92,
+      "percentOff": 25,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0H1NVQ64P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 11.82,
+      "features": [
+        "BETTER GREASE GETTER*: Dawn dishwashing liquid breaks down grease with ease, so dishes are clean in less time (*vs. Dawn Non-Concentrated)",
+        "REMOVES GREASE ON CONTACT: Dawn Ultra packs a powerful punch of grease-fighting power for a deep, sparkling clean"
+      ]
+    },
+    {
+      "id": "B0D9B96TBX",
+      "title": "Astercook Knife Set, 13 Pieces Kitchen Knives Set with Healthy Anti-Rust Coating, Dishwasher Safe, Stainless Steel Chef Knife Sets with 6 Blade Guards, Perfect Holiday Gifts for Kitchen",
+      "image": "https://m.media-amazon.com/images/I/41TYDhehQAL._SL500_.jpg",
+      "price": 19.98,
+      "percentOff": 33,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0D9B96TBX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.98,
+      "expires": "2026-12-22",
+      "features": [
+        "Multipurpose Knife Set: This kitchen knives set includes 8\" Chef Knife, 8\" Slicing Knife, 7\" Santoku Knife, 8\" Serrated Bread Knife, 5\" Utility Knife, 3.5\" Paring Knife, Kitchen Shears and 6 pcs Blade Guards",
+        "Anti-rust coating: The healthy anti-rust coating protects the knife from oxidation and dishwasher safe, while the non-stick coating ensures the blades stay clean all day long"
+      ]
+    },
+    {
+      "id": "B09W69G979",
+      "title": "Tide Hygienic Clean Power PODS Laundry Detergent Pacs, Original Scent, 63 Count, Removes Visible and Invisible Dirt, Laundry Soap Detergent Pacs",
+      "image": "https://m.media-amazon.com/images/I/41zTHE0UKVL._SL500_.jpg",
+      "price": 20.99,
+      "percentOff": 24,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B09W69G979?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.49,
+      "features": [
+        "TACKLES TOUGH, SET-IN STAINS: Tide Power Pods provide powerful stain fighting, with the power of Hygienic Clean in this laundry detergent pac",
+        "DEEP, HYGIENIC CLEAN: Tide Power Pods laundry detergent gets between fibers to clean the hidden dirt"
+      ]
+    },
+    {
+      "id": "B0DLWLN8FL",
+      "title": "CAROTE Kitchen Knife Set, 6 Floral Knives with 6 Blade Guards, 12-Piece | Stainless Steel Blades, Ceramic Nonstick Coating, Long-Lasting Sharpness, Rust-Resistant, Non-Slip, Dishwasher Safe",
+      "image": "https://m.media-amazon.com/images/I/415tatr8shL._SL500_.jpg",
+      "price": 19.98,
+      "percentOff": 33,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0DLWLN8FL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "expires": "2026-12-22",
+      "features": [
+        "Razor-Sharp & Durable Stainless Steel: Crafted from high-quality stainless steel, these blades achieve a razor-sharp edge for effortless cutting, bringing efficiency and durability to daily food prep.",
+        "Chip & Stain-Resistant Ceramic Coating: The multicolored ceramic coating provides a hard, protective layer that effectively resists chipping, stains, and corrosion, ensuring long-lasting performance and food safety."
+      ]
+    },
+    {
+      "id": "B07GWW54HL",
+      "title": "all free clear, Original, Liquid Laundry Detergent for Sensitive Skin, Unscented and Hypoallergenic, Concentrated, 82.5oz, 110 Loads",
+      "image": "https://m.media-amazon.com/images/I/41E8jeTWweL._SL500_.jpg",
+      "price": 14.37,
+      "percentOff": 23,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B07GWW54HL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 18.68,
+      "features": [
+        "all free clear is the #1 laundry detergent brand recommended by dermatologists, allergists and pediatricians for sensitive skin.100% free of perfumes and dyes, all free clear liquid laundry detergent provides an effective clean that's gentle on skin",
+        "Now more concentrated. More cleaning power per drop* *vs previous 1.5oz dose formula. Removes impurities without leaving irritating residues** **Like dirt, body oil and allergens"
+      ]
+    },
+    {
+      "id": "B0G43YYLXW",
+      "title": "Cutluxe Boning Knife Set, 6\" Straight, Curved & Flexible for Fish & Meat | Razor Sharp High Carbon German Steel, Full Tang Ergonomic Handles – Artisan Series, Deboning",
+      "image": "https://m.media-amazon.com/images/I/51uBuebq+TL._SL500_.jpg",
+      "price": 49.63,
+      "percentOff": 28,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0G43YYLXW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 68.99,
+      "expires": "2026-12-21",
+      "features": [
+        "PREMIUM PERFORMANCE – Perfectly engineered flexible boning knife tapered to a razor-sharp edge for effortless filleting, de-boning, trimming, skinning and butterflying of different types of meat and fish.",
+        "RAZOR-SHARP PERFORMANCE: Each 6 Inch boning knife is hand sharpened to 14–16° per side for clean cuts. Designed as a meat cutting knife that cuts through fish, poultry, and meat with ease"
+      ]
+    },
+    {
+      "id": "B06Y3BKFFZ",
+      "title": "Spray 'n Wash Stain Remover Spray, Laundry Pre-Treat, 22oz (6-Count) | Spray and wash stain remover for clothes; pre-treat everyday stains before washing, 22oz bottles, 6-count pack",
+      "image": "https://m.media-amazon.com/images/I/51svl5tR3cL._SL500_.jpg",
+      "price": 12.92,
+      "percentOff": 22,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B06Y3BKFFZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-11",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 16.47,
+      "features": [
+        "Powerful Everyday Stain Removal – Tackles 100+ common stains like food, dirt, and greasy messes the first time",
+        "1st Time Stain Removal – Boosts cleaning power for everyday laundry stains better than detergent alone"
+      ]
+    },
+    {
       "id": "B0CN493YHF",
       "title": "MAONO PD200XS XLR/USB Dynamic Microphone Kit, RGB Gaming Mic with Software | PC Mic with Mute, Gain Knob, Volume Control, Boom Arm for Streaming, Gaming, Podcasting, Voice-Over, Recording",
       "image": "https://m.media-amazon.com/images/I/4165LmGnm4L._SL500_.jpg",
@@ -19,8 +390,7 @@
         "Superior Sound Quality: Capture crystal-clear audio with PD200X USB dynamic microphone. The built-in dynamic mic capsule helps you to capture deep lows, delicate highs, and crisp mid-tones. Ultra-wide frequency response of 40Hz-16kHz presents a warm and smooth sound. Cardioid polar pattern reduces u",
         "Advanced Software Control: MAONO Link software takes your audio customization to the next level, allowing you to adjust various parameters and optimize your sound effortlessly setting the perfect vocal tone. And you can turn on/off the RGB light or switch in 9 different colors, also supports EQ, lim"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B08T76SY2J",
@@ -393,8 +763,7 @@
         "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headset wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enjoy",
         "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headset helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B0CN348K7D",
@@ -453,8 +822,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B0C4PL1N7Q",
@@ -512,8 +880,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B0F34FK9HW",
@@ -571,8 +938,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for recording vocals, podcasts and Skype. Studio microphone for recording vocals is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      ]
     },
     {
       "id": "B0CCL61G7J",
@@ -865,8 +1231,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B0D8YYZG1B",
@@ -1076,8 +1441,7 @@
         "🔊【 Immersive 3D Stereo Sound with Deep Bass 】Powered by advanced 50mm drivers and 2.4GHz lossless wireless technology, this wireless gaming headset delivers rich bass, clear highs, and immersive 3D stereo sound. Hear every footstep, gunshot, and teammate callout with precision to stay ahead in ever",
         "🔄【 Dual Mode Flexibility & Wide Compatibility 】① This Headset for PC supports 2.4GHz USB dongle connection for PS5, PS4, PC, Switch, Mac, and laptops, delivering stable and responsive performance. ②Bluetooth mode connects easily to smobile phones, tablets, iPads, and other smart devices, and works"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B000WLHNP2",
@@ -1153,8 +1517,7 @@
         "On-Ear Volume Control",
         "Convenient Flip-To-Mute Mic"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B003M0ZDAM",
@@ -1688,296 +2051,6 @@
       "lastChecked": "2026-12-10T03:41:47.943Z"
     },
     {
-      "id": "B0HND21RYR",
-      "title": "MAILANGSHI USB/XLR Dynamic Gaming Microphone, 192 kHz/32-bit,All-Metal | Podcast Mic and Streaming Microphone for PC/Mac, 95 dB SNR, 128 dB Max SPL, Headphone Monitoring, Tap-to-Mute, RGB",
-      "image": "https://m.media-amazon.com/images/I/314iD3uDskL._SL500_.jpg",
-      "price": 36.99,
-      "percentOff": 54,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HND21RYR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 79.99,
-      "features": [
-        "[Capture the Detail in Your Voice]--Give your recordings the nuance of your natural voice, from spoken commentary to sung vocals. Whether you're choosing a podcast microphone or recording voice-overs, this dynamic microphone offers up to 192 kHz/32-bit USB recording, a 95 dB signal-to-noise ratio an",
-        "[Put Your Voice Front and Center]--Keep your gaming microphone 2–6 in (5–15 cm) from your mouth and speak into the top. Close placement helps your voice stand out relative to keyboard, mouse and room sounds, while the adjustable bracket lets you find a comfortable speaking angle for long games and l"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0035BTQ06",
-      "title": "Scott Shop Towels Original, 55 Towels/Roll, 12 Rolls/Case",
-      "image": "https://m.media-amazon.com/images/I/41lQiJAHiGL._SL500_.jpg",
-      "price": 34.8,
-      "percentOff": 37,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0035BTQ06?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 54.99,
-      "features": [
-        "55 Towels/Roll; 12 Rolls of Scott Shop Towels Original/Case; 660 Towels/Case; Original Blue Shop Towels; 9.4\"x11\" sheets",
-        "These multi-purpose blue shop towels are designed for cleaning up grease, absorbing liquids, oils and spills in automotive repair shops and garages"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0FDPM6DWH",
-      "title": "Razer BlackShark V3 X HyperSpeed Wireless PS5 Gaming Headset, Black | 50mm Drivers, Cardioid Mic, 2.4 GHz, Bluetooth, Works with PC, Mac, Nintendo Switch, Smartphone, 70 Hr Battery",
-      "image": "https://m.media-amazon.com/images/I/41SrlIYAGUL._SL500_.jpg",
-      "price": 79.99,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0FDPM6DWH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "features": [
-        "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
-        "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0DQYR6X8R",
-      "title": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
-      "image": "https://m.media-amazon.com/images/I/51FgIkrPypL._SL500_.jpg",
-      "price": 6.97,
-      "percentOff": 28,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0DQYR6X8R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.69,
-      "features": [
-        "Pack contains 2 Triple Rolls of white Bounty Select-A-Size Paper Towels",
-        "2 Triple Rolls = 6 Regular Rolls"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B00IZEUFIA",
-      "title": "Asmodee Splendor Gem Trading Strategy Board Game, 2-4 Players | For game nights, build a gem trading engine, Just 3 actions keeps turns quick to learn, Rewards timing and long-term planning",
-      "image": "https://m.media-amazon.com/images/I/514SLEmpC7L._SL500_.jpg",
-      "price": 31.99,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B00IZEUFIA?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "features": [
-        "ENGINE-BUILDING GAMEPLAY: Collect gem tokens, purchase development cards, and attract noble patrons as you build an economic engine and race to 15 prestige points in this strategy board game.",
-        "QUICK TO LEARN: With three possible actions per turn and clear token values, Splendor is easy to teach while still offering meaningful choices around timing, reservations, and long-term planning."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B01B395DDA",
-      "title": "Love Crunch Dark Chocolate & Peanut Butter Granola, 11.5 oz (Pack of 1) | Fair Trade Italian Dark Chocolate, 13g Whole Grains, Premium Organic Granola, Non-GMO, Vegan, Family Owned Company",
-      "image": "https://m.media-amazon.com/images/I/41IYwwTqobL._SL500_.jpg",
-      "price": 4.97,
-      "percentOff": 23,
-      "category": "Food",
-      "url": "https://www.amazon.com/dp/B01B395DDA?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 6.47,
-      "features": [
-        "Contains: 1 Pouch of Love Crunch Dark Chocolate & Peanut Butter Granola, 11.5 ounces",
-        "The chocolate chunks, roasted peanuts and great hearty crunch is the perfect blend for a go getter’s morning. If you’re a peanut butter kind of person, we’ve found the perfect match for your taste buds."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B00000IV35",
-      "title": "Five Crowns Rummy Style Card Game for Kids and Adults, Family Game Night | Unique Twist on Classic Rummy, Travel Games, Holiday Game, Playing Cards, Award-Winning, Holiday Gift",
-      "image": "https://m.media-amazon.com/images/I/51LOnrPPuoL._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 33,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B00000IV35?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 14.99,
-      "features": [
-        "FAMILY CARD GAME: It’s a unique twist on the classic rummy card game. A fifth suit of stars makes Five Crowns even more exciting than other family card games",
-        "EASY TO LEARN GAME: Make books and runs, knowing when to play your cards. But tread carefully! Rotating wild cards can change your luck in an instant"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B09M5XF6JV",
-      "title": "Kleenex Ultra Soft Facial Tissues, 4 Cube Boxes, 60 Tissues per Box",
-      "image": "https://m.media-amazon.com/images/I/51WjkqqI65L._SL500_.jpg",
-      "price": 5.88,
-      "percentOff": 21,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B09M5XF6JV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 7.49,
-      "features": [
-        "WHAT'S INCLUDED — 4 cube boxes of Kleenex Ultra Soft Facial Tissues, 3-Ply, 60 tissues per box (240 tissues total)",
-        "ALLERGIST APPROVED — Our tissues are hypoallergenic, dermatologist tested, and allergist approved"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0H3P49H94",
-      "title": "HANFEIZI Mahjong Mat, Egyptian Style, 33x33 Inch, 3mm Thick, in Clear Tube | Foldable, Quiet, Waterproof & Non-Slip, Printed Rules, Crease-Free Rolled Packaging, Includes Carry Bag",
-      "image": "https://m.media-amazon.com/images/I/51wdOPimksL._SL500_.jpg",
-      "price": 35.99,
-      "percentOff": 28,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0H3P49H94?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.98,
-      "expires": "2026-12-16",
-      "features": [
-        "IDEAL SIZE: This mahjong mat for table measures approx. 33\" x 33\", providing a spacious surface with ample room for mahjong, playing cards, dominoes and other games, perfect for multiplayer fun.",
-        "NON-SLIP & NOISE REDUCING: This mah jongg mat features an anti-slip textured premium neoprene base that grips tables securely, preventing scratches, while the 0.12-inch-thick (3 mm) cushioning layer effectively reduces clatter from mahjong tile collisions by 70%."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0DNNDDQG8",
-      "title": "Asmodee Marvel Champions The Card Game Silk Hero Pack | Cooperative Superhero Strategy Game for Kids & Adults, Ages 14+, 1-4 Players, 45-90 Min Playtime",
-      "image": "https://m.media-amazon.com/images/I/51G02jg-LlL._SL500_.jpg",
-      "price": 15.19,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0DNNDDQG8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 18.99,
-      "features": [
-        "PLAY AS SILK, THE SPIDER-HEROINE – Take on the role of Cindy Moon, the web-slinging journalist turned superhero, and adapt to any battle with her quick reflexes and enhanced senses​.",
-        "READY-TO-PLAY PROTECTION DECK – Includes a 40-card pre-built Protection deck, allowing you to jump right into the action while focusing on avoiding damage and counterattacks."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0FHF7WPSH",
-      "title": "Bicycle Disney Cats and Dogs Playing Cards Lady Tramp Chesire 1 Deck | Disney dogs in black suits cats in red, Ensemble card back with Dalmatians Lady and Tramp and Cheshire Cat",
-      "image": "https://m.media-amazon.com/images/I/41bAtkNdsqL._SL500_.jpg",
-      "price": 7.99,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0FHF7WPSH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.99,
-      "features": [
-        "FEATURES BELOVED DISNEY PETS - Disney dogs fill the black suits, while Disney cats control the reds! With an adorable ensemble card back featuring Dalmatians, Lady and the Tramp, Max, Cheshire Cat, and more; you may need to bring a bag of treats to your next game night!",
-        "CUTE, CUSTOM DESIGN - Find cute pawprints, toys, and bones found throughout the deck!"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0HQND62HV",
-      "title": "AOC Wired Gaming Headset for PS5, Xbox Series X|S & Xbox One, PC, Blue | Clear Mic & Stereo Bass, 79in Cable, in-Line Controls, 7.3oz Lightweight, 3.5mm Splitter",
-      "image": "https://m.media-amazon.com/images/I/41RQa1RF-OL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 29,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HQND62HV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 27.99,
-      "expires": "2026-12-21",
-      "features": [
-        "Immersive 3D Surround Sound: This headset for xbox lets you hear every detail, from subtle footsteps to massive explosions. Equipped with high-precision 40mm magnetic neodymium drivers, this gaming headset for xbox delivers strong bass and crisp audio. The 3D spatial sound and ambient noise isolatio",
-        "7.3oz/207g Weight for All-Day Comfort: Weighing only 7.3 ounces (0.45 lbs), this headset for PS5 reduces head pressure and neck strain during continuous daily use. This gaming headphones feature a fully adjustable headbeam and soft, breathable synthetic leather earmuffs. The sweat-resistant, dirt-re"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B01M3PPSQG",
-      "title": "Café Bustelo Espresso Ground Coffee, Dark Roast, 36-Ounce Canister",
-      "image": "https://m.media-amazon.com/images/I/416U4jzucfL._SL500_.jpg",
-      "price": 21,
-      "percentOff": 36,
-      "category": "Drinks",
-      "url": "https://www.amazon.com/dp/B01M3PPSQG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 33.01,
-      "features": [
-        "Contains 1 (one) 36-Ounce Canister of Café Bustelo Espresso Ground Coffee, Dark Roast",
-        "Delicious dark blend with a robust flavor and captivating aroma"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0HG9B58F6",
-      "title": "Fabric Shaver, Lint Remover Rechargeable with 3 Speeds, 6 Leaf Blades, Digital LED Display to Remove Fuzz Lint Balls for Clothes, Furniture, Sweater and Couch (Black)",
-      "image": "https://m.media-amazon.com/images/I/41TFO02bCHL._SL500_.jpg",
-      "price": 12.99,
-      "percentOff": 38,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0HG9B58F6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 21,
-      "features": [
-        "FABRIC SHAVER FOR CLOTHING: This fabric shaver comes with three sizes of holes to effectively clear all types of lint. This product can be used for winter coats, scarves, gloves, plush toys, bedding, sheets and other types of fabrics to keep clothes looking new.",
-        "RECHARGEABLE: The fabric shaver can be charged via Type-C charging port, mobile power, laptop and car power.The lint remover can be fully charged in just 2.4 hours, and the 800 mAh high-capacity battery says goodbye to the hassle of frequent battery replacements."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B09S3WY1V4",
-      "title": "Schleich Horse Club - 18Pc Horse Club Mia'S Vaulting Set - Kids 5+ | 42443 | Horse Figurine, Equestrian Toy for Girls 5+, Realistic Horse Toy, Screen-Free Imaginative Pretend Play, Party Gifts",
-      "image": "https://m.media-amazon.com/images/I/51CwJAUAEUL._SL500_.jpg",
-      "price": 17.49,
-      "percentOff": 50,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B09S3WY1V4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 34.99,
-      "features": [
-        "Dare to dream: It's time to train for the big vaulting competition with Mia and her horse! This horse toy set comes with all of the essentials for practicing even the most complex vaulting exercises",
-        "Inspire interests: This horse and rider toy set is an excellent way to foster children's interests in a variety of topics, from equestrian pursuits and vaulting to science, veterinary medicine and the outdoors"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
       "id": "B0B1VVM7WF",
       "title": "Tide Odor Defense + Oxi Laundry Detergent Pacs, Original Scent, 63 Count, Advanced Odor + Stain Fighter, laudry soap washing detergent pacs",
       "image": "https://m.media-amazon.com/images/I/51eKTVMpDDL._SL500_.jpg",
@@ -1985,7 +2058,7 @@
       "percentOff": 27,
       "category": "Household",
       "url": "https://www.amazon.com/dp/B0B1VVM7WF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
+      "added": "2026-12-11",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1993,142 +2066,7 @@
       "features": [
         "TACKLES TOUGH, SET-IN STAINS: skip pretreating with Tide Odor Defense + Oxi Laundry Detergent PODs",
         "TOUGH ON ODORS: Tide's best laundry detergent for tough odors"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B000Q5L7CY",
-      "title": "Eggo Homestyle Waffles, Breakfast Food, Frozen Breakfast, 10 Waffles (Frozen)",
-      "image": "https://m.media-amazon.com/images/I/41RRriu372L._SL500_.jpg",
-      "price": 2.29,
-      "percentOff": 23,
-      "category": "Food",
-      "url": "https://www.amazon.com/dp/B000Q5L7CY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 2.96,
-      "features": [
-        "Wake up to the enticing flavor and texture of Eggo Homestyle waffles, crafted with no artificial colors or flavors and no high fructose corn syrup",
-        "Crisp, golden, and delightfully fluffy, these delicious waffles have an irresistible sweet aroma and a yummy homemade taste"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0FMK4B87X",
-      "title": "Sealegend Magnetic Metal Lint Bin with Lid, Trash Can with Brush, White | Collect Dryer Lint Easily, Space-Saving Laundry Room Organization & Storage",
-      "image": "https://m.media-amazon.com/images/I/41iyQdzo+LL._SL500_.jpg",
-      "price": 18.99,
-      "percentOff": 21,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0FMK4B87X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 23.99,
-      "features": [
-        "[WITH LINT BRUSH] The easy way to clean and store lint in one step. Use the brush to remove lint from your dryer, then store it in the lint bin. This kit cleans your dryer, helps prevent fires, and keeps your laundry room tidy",
-        "[THREE MOUNTING OPTIONS] Easily attach the metal lint bin to your washer/dryer, or other metal surfaces with the magnetic support. You can also hang it on the wall with hooks or screws, or just place it on a table"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B00ND5XNY4",
-      "title": "Melissa & Doug Play-Time Produce Fruit (9 pcs) and Vegetables (7 pcs) Realistic Play Food",
-      "image": "https://m.media-amazon.com/images/I/41cwveZvsrL._SL500_.jpg",
-      "price": 31.99,
-      "percentOff": 41,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B00ND5XNY4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 53.99,
-      "features": [
-        "Realistically-sized fruits and vegetables look just like the real thing",
-        "Durable molded plastic sets are ideal for pretend kitchen, shopping, or restaurant play"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B07MQSBPLR",
-      "title": "Tim Hortons Original Blend, Medium Roast Coffee, Single-Serve K-Cup Pods Compatible with Keurig Brewers, 100ct K-Cups",
-      "image": "https://m.media-amazon.com/images/I/41mN4bjeTvL._SL500_.jpg",
-      "price": 37.49,
-      "percentOff": 22,
-      "category": "Drinks",
-      "url": "https://www.amazon.com/dp/B07MQSBPLR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 47.98,
-      "features": [
-        "Medium Roast: Our original blend coffee is expertly roasted, delivering a perfectly balanced flavor with a smooth finish. Our signature blend has not changed in over 50 years and only three lucky people know the recipe.",
-        "Compatible with Keurig: Our Original Blend coffee capsules are made for use with Keurig single-serve coffee brewers."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0HH8T1W95",
-      "title": "VIISHARE Disposable Toilet Brush: Toilet Wand Kit with 48 Refills | 360° Swivel Head Hands-Free Wall-Mounted Auto Open & Close for Easy Under-Rim Cleaning",
-      "image": "https://m.media-amazon.com/images/I/41rna+NU+fL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 20,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0HH8T1W95?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.99,
-      "features": [
-        "Complete Toilet Cleaning Kit: Our all-in-one system includes an 17\" (44 cm) long-handle toilet brush, storage caddy, 48 disposable toilet bowl cleaner wands, 1 strong sticky adhesive wall pads, enough supply for 3‑4 months of everyday toilet‑bowl cleaning",
-        "360°Cleaning: The flexible rotating head can reaches under the rim, corners, drain area, thoroughly clean the inner walls of the toilet bowl without scratching the porcelain"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B003AH6NII",
-      "title": "Melissa & Doug Seaside Sidekicks Sand Baking Set | 7 Piece Beach Toy Set, Mixing Bowl, Sifter Lid, Shell Measuring Cups, Whisk, Pretend Play, Preschool Toys for Kids, Ages 3+",
-      "image": "https://m.media-amazon.com/images/I/41Yt054G+0L._SL500_.jpg",
-      "price": 11.38,
-      "percentOff": 37,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B003AH6NII?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 17.99,
-      "features": [
-        "Sea-creature inspired \"baking\" set",
-        "Includes shell-shaped measuring cups, octopus whisk and crab mixing spoon"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0CV2F9R81",
-      "title": "LEGO Animal Crossing K.K.’s Concert in The Plaza Building Toys Set - Animal Crossing Toy Figures & Playsets for Kids, Girls & Boys, Ages 7+ - Pretend Play Gift for Christmas - 77052",
-      "image": "https://m.media-amazon.com/images/I/51T25aMr8xL._SL500_.jpg",
-      "price": 59,
-      "percentOff": 26,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0CV2F9R81?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 79.99,
-      "expires": "2026-12-17",
-      "features": [
-        "Building toy for girls and boys ages 7 and up – K.K.'s Concert in the Plaza building set gives kids who love pretend play and the Animal Crossing video game series hours of hands-on construction fun",
-        "With 3 recognizable Animal Crossing characters – This brick-built playset includes K.K., Isabelle and Audie minifigures, a model of Resident Services with a café and a drivable camper car toy"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      ]
     },
     {
       "id": "B0GX5XQG45",
@@ -2145,8 +2083,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      ]
     },
     {
       "id": "B0HKS8TCPG",
@@ -2166,8 +2103,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B00YXO5UKY",
@@ -2186,18 +2122,17 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
       "title": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series | Wired Connectivity | 7.1 Surround Sound | Detachable Mic | Memory Foam",
       "image": "https://m.media-amazon.com/images/I/41SkA5j2l-L._SL500_.jpg",
-      "price": 59.95,
+      "price": 59.99,
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00SAYCXWG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
+      "added": "2026-12-11",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2206,8 +2141,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B09PZG4R17",
@@ -2217,7 +2151,7 @@
       "percentOff": 30,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B09PZG4R17?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
+      "added": "2026-12-11",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2226,8 +2160,7 @@
         "IMMERSIVE, 7.1 SURROUND SOUND — Heighten awareness with accurate positional audio that lets you pinpoint intuitively where every sound is coming from (only available on Windows 10 64-bit)",
         "TRIFORCE 50MM DRIVERS — Cutting-edge proprietary design that divides the driver into 3 parts for the individual tuning of highs, mids, and lows —producing brighter, clearer audio with richer highs and more powerful lows"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B07MWQBMDR",
@@ -2245,8 +2178,7 @@
       "features": [
         "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
         "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      ]
     },
     {
       "id": "B0CKLS8P2Q",
@@ -2263,8 +2195,7 @@
       "features": [
         "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
         "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      ]
     },
     {
       "id": "B081415GCS",
@@ -2274,7 +2205,7 @@
       "percentOff": 38,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B081415GCS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
+      "added": "2026-12-11",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2284,8 +2215,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2296,59 +2226,19 @@
       "percentOff": 8,
       "category": "Home",
       "url": "https://www.amazon.com/dp/B09XF23WY2?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-12-03",
+      "added": "2026-12-11",
       "sample": false,
       "source": "api",
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0BXSXPG7K",
-      "title": "Blue Yeti USB Microphone for PC, Mac, Gaming, Recording, Streaming, and Podcasting + Logitech Litra Glow Premium LED Streaming Light with TrueSoft, brightness & color temp settings - Silver",
-      "image": "https://m.media-amazon.com/images/I/31NvcK2pV-L._SL500_.jpg",
-      "price": 124.3,
-      "percentOff": 41,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0BXSXPG7K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-03",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 209.98,
-      "features": [
-        "Custom Three-Capsule Array: Produces clear, powerful, broadcast-quality sound for YouTube, game streaming, podcasting, Zoom calls and music.",
-        "Blue VOICE Software: Craft the perfect broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples. Advanced Blue VOICE is compatible with Yeti, Yeti Nano and Yeti X. To access Blue VOICE, please download Logitech’s free G HUB software."
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
-    },
-    {
-      "id": "B0FP1TRW4L",
-      "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
-      "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
-      "price": 67.55,
-      "percentOff": 32,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-04",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "features": [
-        "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
-        "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
       "title": "HyperX SoloCast 2 USB Condenser Gaming Microphone | 24-bit | 96kHz | Cardioid | USB-C | Tap-to-Mute | PC Compatible",
       "image": "https://m.media-amazon.com/images/I/31PWz6pDdjL._SL500_.jpg",
-      "price": 44.99,
+      "price": 44.98,
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FLKJ7FH7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -2361,8 +2251,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -2381,8 +2270,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      "priority": true
     },
     {
       "id": "B0GYF7PRYR",
@@ -2399,8 +2287,7 @@
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-10T03:41:47.943Z"
+      ]
     }
   ]
 }
