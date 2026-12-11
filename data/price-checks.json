@@ -8086,6 +8086,40 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-11T11:57:33.494Z",
+      "checked": 116,
+      "unchanged": 114,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0B3ZJDC15",
+          "title": "Victoria's Secret Aqua Kiss Mist & Lotion Set",
+          "url": "https://www.amazon.com/dp/B0B3ZJDC15?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 17.74,
+          "newPrice": 18.1,
+          "oldPercentOff": 37,
+          "newPercentOff": 35,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0C6GZSWQY",
+          "title": "2-Set Boys Thermal Underwear Set Fleece Lined Compression Long Johns 2B L | Ultra-Soft Warmth, High Elasticity, Quick-Dry Fabric, Base Layer, Leggings, Shirt, Soccer, Skiing, Hockey, Campus, Youth, Kid",
+          "url": "https://www.amazon.com/dp/B0C6GZSWQY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.99,
+          "newPrice": 19.98,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
