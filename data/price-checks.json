@@ -8063,6 +8063,29 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-11T09:55:09.553Z",
+      "checked": 116,
+      "unchanged": 115,
+      "updated": 1,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0BSJSFY1M",
+          "title": "Tide PODS Free & Gentle Laundry Detergent, 76 Count, Trusted, Gentle Laundry Detergent Pods, 100% Free of Irritating Residues: No Added Dyes and Perfumes",
+          "url": "https://www.amazon.com/dp/B0BSJSFY1M?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 13.42,
+          "newPrice": 12.95,
+          "oldPercentOff": 33,
+          "newPercentOff": 35,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
