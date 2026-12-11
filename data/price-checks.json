@@ -7864,6 +7864,205 @@
         }
       ],
       "requests": 13
+    },
+    {
+      "checkedAt": "2026-12-11T08:17:38.539Z",
+      "checked": 120,
+      "unchanged": 103,
+      "updated": 13,
+      "removed": 3,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B08T76SY2J",
+          "title": "cocopar Portable Monitor 15.6 Inch 1080P FHD 60Hz 85% sRGB Travel Monitor with Speaker HDMI USB-C Second Screen for Laptop MacBook Surface PC Xbox PS4/5, VESA Mountable, with Full Cover Stand",
+          "url": "https://www.amazon.com/dp/B08T76SY2J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 109.98,
+          "newPrice": 105.99,
+          "oldPercentOff": 35,
+          "newPercentOff": 38,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FBRQGZ9P",
+          "title": "GeekShare Compatible with ps5 Controller Skin Set, Silicone Protective Shell for Gaming Consoles Wireless Controller, Sweet Ice Cream Purple Cover with 2 Thumb Grip Caps - Mikko",
+          "url": "https://www.amazon.com/dp/B0FBRQGZ9P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 15.19,
+          "newPrice": 18.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0FLK76GN4",
+          "title": "kksmart Portable Monitor for Laptop MacBook Surface PC Xbox PS5, Travel Monitor Second Screen for Laptop, HDMI USB-C VESA Compatible Built-in Speaker, 15.6inches",
+          "url": "https://www.amazon.com/dp/B0FLK76GN4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 147.99,
+          "newPrice": 139.99,
+          "oldPercentOff": 22,
+          "newPercentOff": 26,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CN348K7D",
+          "title": "HEYDUDE Women's Wendy Leopard Slip On Loafer, Black/Leopard Size 11 | Elastic Laces, Easy On System, Removable Foam Insole, Shimmery Heel Detail, Flexible EVA Outsole, Breathable Textile Upper",
+          "url": "https://www.amazon.com/dp/B0CN348K7D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 44.99,
+          "newPrice": null,
+          "oldPercentOff": 31,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0F34FK9HW",
+          "title": "Under Armour Girls' Grade School Charged+ Assert 11 Wide, 014 Gray, 6.5",
+          "url": "https://www.amazon.com/dp/B0F34FK9HW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 41.35,
+          "newPrice": 41.34,
+          "oldPercentOff": 31,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07Y2PFM1W",
+          "title": "AKG Pro Audio Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver",
+          "url": "https://www.amazon.com/dp/B07Y2PFM1W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 61.3,
+          "newPrice": 61.31,
+          "oldPercentOff": 21,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09BBH7LHJ",
+          "title": "Dickies Women's Dri-Tech Moisture Control Crew Socks Multipack, Black Dotted (6 Pairs), Shoe Size: 9-13",
+          "url": "https://www.amazon.com/dp/B09BBH7LHJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 10.52,
+          "newPrice": 9.47,
+          "oldPercentOff": 34,
+          "newPercentOff": 41,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D853Z4J8",
+          "title": "SCARPA Men's Mojito Walking Shoes - Petrol - 9-9.5 | Leather, Outdoor Shoes For Hiking & Walking",
+          "url": "https://www.amazon.com/dp/B0D853Z4J8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 158.2,
+          "newPrice": 198.95,
+          "oldPercentOff": 21,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0F4X4TZD8",
+          "title": "adidas Unisex-Kids Fortarun 4.0 BOA, Crystal White/Grey/Lucid Pink, 1",
+          "url": "https://www.amazon.com/dp/B0F4X4TZD8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 40.14,
+          "newPrice": 40.12,
+          "oldPercentOff": 38,
+          "newPercentOff": 38,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0C24NCRHX",
+          "title": "The Children's Place,Long Sleeve Thermal Henley Shirt,Medium (7/8)",
+          "url": "https://www.amazon.com/dp/B0C24NCRHX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.97,
+          "newPrice": 14.38,
+          "oldPercentOff": 40,
+          "newPercentOff": 42,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0F4W9RKLN",
+          "title": "adidas Men's Response Pace Running, Grey/Grey, 5",
+          "url": "https://www.amazon.com/dp/B0F4W9RKLN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 23.92,
+          "newPrice": 20.86,
+          "oldPercentOff": 63,
+          "newPercentOff": 68,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B000RULSPY",
+          "title": "Barilla Angel Hair Pasta, 16 oz. Box - Non-GMO, Made with Durum Wheat Semolina - Kosher Certified",
+          "url": "https://www.amazon.com/dp/B000RULSPY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 1.31,
+          "newPrice": 1.88,
+          "oldPercentOff": 27,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0HBX2B7SW",
+          "title": "KLVEE Thermal Underwear for Women Set, Long Johns with Thumbhole Base Layer | Fleece Lined Long Sleeve Shirts Leggings Top, Moisture Wicking Heat Retention for Outdoor Winter Cold Weather, Lounge Set",
+          "url": "https://www.amazon.com/dp/B0HBX2B7SW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 13.99,
+          "newPrice": 9.99,
+          "oldPercentOff": 36,
+          "newPercentOff": 55,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0841X35YN",
+          "title": "TELALEO Boys Thermal Set Fleece Lined Youth Compression Shirt Pants 1B-M | Boys thermal underwear set; youth athletic baselayer set for skiing、soccer、football；cold weather sport gear for kids",
+          "url": "https://www.amazon.com/dp/B0841X35YN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 16.79,
+          "newPrice": 14.98,
+          "oldPercentOff": 30,
+          "newPercentOff": 38,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FMJVKFDZ",
+          "title": "KVE Girls' Quilted Waterproof Puffer Jacket with Hood-Black 10-12 | Windproof Water Resistant, Removable Hood, Thick Warm Insulated, Slim Fit, Outdoor School, Casual Winter Daily Outerwear",
+          "url": "https://www.amazon.com/dp/B0FMJVKFDZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 49.76,
+          "newPrice": 43.99,
+          "oldPercentOff": 21,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09L7WD95T",
+          "title": "Funko Pop! Star Wars: Mandalorian - Boba Fett Without Helmet Vinyl Bobblehead Exclusive",
+          "url": "https://www.amazon.com/dp/B09L7WD95T?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 7.99,
+          "newPrice": 7.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D4MQ86NW",
+          "title": "Aurora Palm Pals 6\" Penny Mae Spider Adorable Plush | Bean-filled understuffed bodies with collectible personalities",
+          "url": "https://www.amazon.com/dp/B0D4MQ86NW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 7.92,
+          "newPrice": 6.93,
+          "oldPercentOff": 27,
+          "newPercentOff": 36,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
