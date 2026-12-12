@@ -2,6 +2,395 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0FLKC5JN4",
+      "title": "CMF BY Nothing Headphone Pro Active Noise Canceling Wireless Headphones Bluetooth 5.4 Over The Ear Headset, 50H ANC Playtime, Bass&Treble Slider, Custom EQ&Spatial Audio, Hi-Res LDAC, Light Grey",
+      "image": "https://m.media-amazon.com/images/I/31r72RmI-rL._SL500_.jpg",
+      "price": 49,
+      "originalPrice": 79,
+      "percentOff": 38,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0FLKC5JN4?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-12",
+      "expires": "2026-12-25",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
+        "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
+      ]
+    },
+    {
+      "id": "B0HLL8FK69",
+      "title": "Ordtop 2.4GHz Wireless Gaming Headset for PS5/PS4/PC/Switch, 45H RGB Lights | Gaming Headphones with ENC Mic, 7.1 Surround Sound, 40mm Drivers, <20ms Low Latency, 276g Lightweight, Memory Foam 2026",
+      "image": "https://m.media-amazon.com/images/I/41jkrL4MsXL._SL500_.jpg",
+      "price": 59.99,
+      "percentOff": 40,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HLL8FK69?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
+        "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B096Z9B5CJ",
+      "title": "BALEINE 6-Pack Oversized Moving Bags with Reinforced Handles, Heavy-Duty Storage Tote for Clothes, Moving Supplies (Clear, 6-Pack)",
+      "image": "https://m.media-amazon.com/images/I/51XWDGAKmYL._SL500_.jpg",
+      "price": 29.99,
+      "percentOff": 39,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B096Z9B5CJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 48.99,
+      "features": [
+        "[✔️HEAVY DUTY & OVERSIZED] The extra large storage bags are 27'' x 15'' x 14'' that provide a 24 Gallon storage volume. The load capacity of each storage bags is 100 lbs. The carrying handles are designed to surround the plstic tote to hold heavier loading than stitched handles",
+        "[✔️OPEN TOP DESIGN] The top side of the clothing storage bags can be fully opened for easier organization, loading and taking out clothes, books, shoes and everying you need to move or storage"
+      ]
+    },
+    {
+      "id": "B000255MZG",
+      "title": "API Stress Coat Aquarium Water Conditioner 16-Ounce Bottle",
+      "image": "https://m.media-amazon.com/images/I/31C7FD5opBL._SL500_.jpg",
+      "price": 10.98,
+      "percentOff": 29,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B000255MZG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.38,
+      "features": [
+        "Contains one (1) API STRESS COAT Aquarium Water Conditioner 16-Ounce Bottle",
+        "Makes tap water safe and protects fish with dual-action formula"
+      ]
+    },
+    {
+      "id": "B004G6MRQY",
+      "title": "Ralph Lauren Ralph Eau de Toilette - Fresh Floral Perfume for Women | Long Lasting Fragrance with Red Apple, Pink Magnolia,& Musk - Colorful Womens Perfume - Perfect for Everyday Wear",
+      "image": "https://m.media-amazon.com/images/I/31cWfG4TvTL._SL500_.jpg",
+      "price": 42.9,
+      "percentOff": 35,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B004G6MRQY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 66,
+      "expires": "2026-12-25",
+      "features": [
+        "A bright floral scent, this eau de toilette for women opens with juicy green apple and Mediterranean tangerine, accented by purple freesia. Pink magnolia, linden blossom, and osmanthus create a fresh, floral heart, while white iris and soft musk add a powdery finish with high intensity and seduction",
+        "Created for youthful, confident women, this women’s perfume radiates colorful optimism and sporty energy. Perfect for daytime adventures, active outings, or expressing a vibrant attitude wherever life takes you."
+      ]
+    },
+    {
+      "id": "B000R9AKYU",
+      "title": "Mountain Dew Soda, 12 Fl Oz Cans (Pack of 12)",
+      "image": "https://m.media-amazon.com/images/I/51pCsmOFYxL._SL500_.jpg",
+      "price": 8.97,
+      "percentOff": 40,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B000R9AKYU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "features": [
+        "Includes 12 (12 fl oz) cans of Mountain Dew Soda Pop, Original",
+        "MTN DEW exhilarates and quenches with its one of a kind taste"
+      ]
+    },
+    {
+      "id": "B0BDGMNF6V",
+      "title": "HyperX Cloud Stinger 2 Core Wired Gaming Headset for PlayStation | Wired Connectivity | 40mm Drivers | Swivel-to-Mute Mic | Lightweight",
+      "image": "https://m.media-amazon.com/images/I/31P+wV8+1TL._SL500_.jpg",
+      "price": 24.99,
+      "percentOff": 38,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BDGMNF6V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "Lightweight comfort: Soft ear cushions provide a comfortable fit, and the flexible mic can be positioned just as you like.",
+        "Crisp, clear in-game sound: Cloud Stinger 2 Core’s 40mm directional drivers are tuned to provide enhanced bass for impactful, immersive game audio."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0DGF616XN",
+      "title": "6 Pack Extra Heavy Duty Large Moving Bags with Strong Zipper, Dark Blue | Comfortable Handles, Sturdy & Durable Clothes Storage Bags Totes Bins, Blue Packing Moving Boxes for College Supplies",
+      "image": "https://m.media-amazon.com/images/I/41D8Mks69aL._SL500_.jpg",
+      "price": 23.97,
+      "percentOff": 35,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0DGF616XN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 36.99,
+      "expires": "2026-12-15",
+      "features": [
+        "【Extra Heavy Duty】Made of upgraded 180 GMS extra thick coated PE fabric, Fygrip moving bags with fully wrap around handles, strong zipper and reinforced stitching promise to safely hold more than 65 lbs loading.",
+        "【Extra Large Capacity】Sized at 29\"L x 14\"W x 13\"H, these extra large storage bags offers more than 23 gallon volume, perfect packing bags for the moving of college student."
+      ]
+    },
+    {
+      "id": "B0CQ3N2KTZ",
+      "title": "Ralph Lauren Polo 67 Eau de Toilette Solar Citrus Cologne - 1.36 Fl Oz | Fragrance with Pineapple Accord, Calabrian Bergamot & Vetiver - Long Lasting - Warm Woody Mens Scent Perfect for Everyday",
+      "image": "https://m.media-amazon.com/images/I/31O+Ml3Sb-L._SL500_.jpg",
+      "price": 50.25,
+      "percentOff": 25,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0CQ3N2KTZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 67,
+      "expires": "2026-12-25",
+      "features": [
+        "Bold. Bright. Powerful. Ralph Lauren Polo 67 Eau de Toilette Mens Cologne is a new fragrance for the man who dares to dream. Bergamot and Pineapple accords invigorate while notes of Vetiver envelope. When greatness calls, answer with the spirit of determination",
+        "Design your dreams with Ralph Lauren Polo 67 Eau de Toilette Perfume for Men. Leaving a powerful and sophisticated trail, this masculine fragrance redefines freshness."
+      ]
+    },
+    {
+      "id": "B003Q4TVKW",
+      "title": "S.Pellegrino Sparkling Natural Mineral Water, 33.8 fl oz. Plastic Bottles (Pack of 12)",
+      "image": "https://m.media-amazon.com/images/I/51aZrAzYUzL._SL500_.jpg",
+      "price": 16.99,
+      "percentOff": 36,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B003Q4TVKW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 26.71,
+      "features": [
+        "Includes twelve 33.8 fl oz (1 L) plastic bottles of S.Pellegrino Sparkling Natural Mineral Water SNAP and EBT Eligible item",
+        "This bottled sparkling water offers unmistakable taste and gentle bubbles"
+      ]
+    },
+    {
+      "id": "B0GT6CX8MV",
+      "title": "Sony INZONE H6 Air Wired Open-Back Gaming Headset with Mic, Black | Ultra‑Lightweight for All Day Comfort, For PC/PS5/Mobile, Detachable High-Fidelity Mic, Audiophile, USB‑C Audio Box",
+      "image": "https://m.media-amazon.com/images/I/31zjKtk11iL._SL500_.jpg",
+      "price": 158,
+      "percentOff": 21,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0GT6CX8MV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199.99,
+      "expires": "2026-12-14",
+      "features": [
+        "OPEN -BACK WIRED GAMING HEADSET FOR PC & PS5: Open‑back acoustic gaming headset delivers a wide, natural soundstage with accurate positional audio. Reduces internal sound reflections for realistic, creator‑intended game sound.",
+        "HD DRIVERS INSPIRED BY PROFESSIONAL STUDIO MONITOR HEADPHONES: Features high‑definition 40mm driver units adapted from Sony MDR‑MV1 open back monitor headphones. Delivers deep bass, clear mids, and detailed highs for immersive PC and console gaming."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0H4R6SLD5",
+      "title": "6 Pack Acrylic Stackable Storage Drawers & Boxes, Plastic Organizer Bins | Multi-Purpose Boxes for Bathroom Makeup Storage, Ideal for Cabinet, Shelf, Pantry, Desk Organization, Art Tool & Sketch",
+      "image": "https://m.media-amazon.com/images/I/51hHSV-dI6L._SL500_.jpg",
+      "price": 35.99,
+      "percentOff": 35,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0H4R6SLD5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 54.99,
+      "expires": "2026-12-15",
+      "features": [
+        "STACKABLE DESIGN & SPACE SAVER — Set of 6 Clear Storage Drawers : Maximize your countertop and shelf space with this stackable storage drawer set​ — includes 2pcs 12\"W wide drawers + 4pcs 4.4\" tall storage containers. The vertical stacking organizer​ design turns wasted air space into tidy storage,",
+        "BUILT-IN PULL-OUT HANDLE & NON-SLIP SILICONE PADS : Each clear plastic drawer​ features a built-in pull-out handle​ for smooth, effortless access to your items. Bonus anti-slip silicone pads​ stick to the bottom of the outer box, keeping the acrylic organizer bin​ firmly in place — no sliding or tip"
+      ]
+    },
+    {
+      "id": "B08XQNCXMH",
+      "title": "Rabanne Invictus Eau de Toilette Cologne for Men - 6.8 oz | Long Lasting Woody Aquatic Men's Cologne, Marine, Grapefruit & Guaiac Wood - Trophy Bottle French Fragrance Spray from Paris",
+      "image": "https://m.media-amazon.com/images/I/31gK3qo3-6L._SL500_.jpg",
+      "price": 141.6,
+      "percentOff": 20,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B08XQNCXMH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 177,
+      "features": [
+        "The Scent of Victory - Invictus Eau de Toilette is a clean, fresh and woody fragrance for men who thrive on performance. This heroic cologne delivers biting marine freshness colliding with raw, sensual guaiac wood for the half-god hero.",
+        "Woody Aquatic Olfactory Shock - Marine accord, grapefruit bark, and bay leaf deliver a rush of biting freshness. Hot guaiac wood, ambergris, and labdanum resin create a long lasting sensual blast where two forces collide for double victory."
+      ]
+    },
+    {
+      "id": "B000TA04IO",
+      "title": "Sprite Lemon-Lime Caffeine-Free Soda Soft Drink Bottles, 16.9 fl oz, 6 Pack | Naturally flavored soft drink, carbonated",
+      "image": "https://m.media-amazon.com/images/I/51iIofI6W4L._SL500_.jpg",
+      "price": 3.98,
+      "percentOff": 26,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B000TA04IO?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 5.37,
+      "expires": "2026-12-25",
+      "features": [
+        "Experience the crisp taste of Sprite OG lemon-lime flavored sodas",
+        "Boldly refreshing soft drinks made with 100% natural flavors and no caffeine, ever"
+      ]
+    },
+    {
+      "id": "B0HCVSQDXD",
+      "title": "NEEWER Dynamic Microphone for PC Gaming, USB XLR, AI Noise Cancelling, DM04 | Cuts Keyboard & Fan Sounds, App EQ, Podcast Streaming Mic for Computer Desktop Laptop PS5 Phone Mac, RGB Light, One Tap Mute",
+      "image": "https://m.media-amazon.com/images/I/31nFUdqZMrL._SL500_.jpg",
+      "price": 46.99,
+      "percentOff": 33,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HCVSQDXD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "expires": "2026-12-21",
+      "features": [
+        "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
+        "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
+      ]
+    },
+    {
+      "id": "B0CLYX9PQ7",
+      "title": "iDesign Plastic Stackable Pantry Bin, Clear | Storage Bin with Handles, For Cabinets or Fridge",
+      "image": "https://m.media-amazon.com/images/I/413rcBVVhDL._SL500_.jpg",
+      "price": 11.99,
+      "percentOff": 29,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0CLYX9PQ7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 16.99,
+      "features": [
+        "STYLISH FOOD STORAGE BIN – Streamline your kitchen storage with the iDesign portable storage bin; it’s a quick and easy addition to your pantry or cabinet that will bring functional beauty and organized style",
+        "INTEGRATED HANDLES – This plastic kitchen storage container features integrated handles that allow for quick access and easy fridge and pantry organization"
+      ]
+    },
+    {
+      "id": "B09R4PPDJP",
+      "title": "Rabanne 1 Million Elixir Parfum Intense for Men - 6.8 oz | Long Lasting Luxury Cologne for Men with Rose Damascena, Vanilla Absolute & Cedarwood - Men's Fragrance Spray",
+      "image": "https://m.media-amazon.com/images/I/31kuojai7eL._SL500_.jpg",
+      "price": 179.2,
+      "percentOff": 20,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B09R4PPDJP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 224,
+      "features": [
+        "The Pinnacle of Absolute Intensity - 1 Million Elixir Parfum Intense delivers a masterpiece composition of extreme quality. Apple and davana ignite thrilling sensations, the ultimate expression of unbelievably intense confidence that is extreme, enigmatic, and unmistakably 1 Million.",
+        "A New Dimension of Seduction - Liquorous rose damascena and osmanthus warm the heart before sensual black vanilla seeds deepen the trail. This long lasting parfum for men delivers absolute power for hours with an amber woody spicy signature that burns bright from first spray."
+      ]
+    },
+    {
+      "id": "B0FJK8PNJ3",
+      "title": "Bloom Pop Prebiotic Soda, Gut Health Support, Raspberry Lemon, 12 Pack | Clinically backed prebiotics support digestion and hydration with a crisp, refreshing soda experience.",
+      "image": "https://m.media-amazon.com/images/I/41XgKWp0CLL._SL500_.jpg",
+      "price": 18.67,
+      "percentOff": 24,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0FJK8PNJ3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.62,
+      "features": [
+        "Bloom Pop Raspberry Lemonade"
+      ]
+    },
+    {
+      "id": "B0FW52Q119",
+      "title": "Veken Coffee Canister with Window, Airtight Stainless Steel Container, 16OZ | Date Tracker,Kitchen Food Storage Organizers for Beans, Ground, Espresso, Rice,Tea, Sugar,Cereal, Gifts,Lids,Jars,Scoop,Cream",
+      "image": "https://m.media-amazon.com/images/I/41tFM3zk3vL._SL500_.jpg",
+      "price": 22.99,
+      "percentOff": 21,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0FW52Q119?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 28.99,
+      "features": [
+        "Freshness Is Everything: Our coffee canister helps maintain the freshness of your coffee beans by keeping air out and helping reduce oxidation with a one-way CO2 valve and silicone rubber seal",
+        "Gifts for Coffee Lovers: This elegantly designed jar is a stylish and functional gift for coffee lovers, friends, and family. It keeps coffee fresh and countertops tidy, making it a perfect choice for Christmas, Mother’s, or Father’s Day. Ideal for kitchen organization and holiday gifting"
+      ]
+    },
+    {
+      "id": "B09X3HB2BR",
+      "title": "SOL DE JANEIRO Brazilian Crush Cheirosa '62 Hair & Body Fragrance Mist 240mL/8 fl oz",
+      "image": "https://m.media-amazon.com/images/I/31lAlpt5uKL._SL500_.jpg",
+      "price": 31.2,
+      "percentOff": 20,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B09X3HB2BR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39,
+      "expires": "2026-12-25",
+      "features": [
+        "Vanilla perfume mist with notes of cream pistachio and salted caramel. Feels like summer all year round.",
+        "Key notes of pistachio, salted caramel, vanilla"
+      ]
+    },
+    {
+      "id": "B0BZ8FFPQL",
+      "title": "Valentino Born in Roma Uomo Intense Eau de Parfum Mens Cologne - 3.4 Fl Oz | Fougère Ambery Fragrance with Notes of Vanilla, Lavender & Vetiver, Long-Lasting Mens Cologne Best for Evening & Cool Seasons",
+      "image": "https://m.media-amazon.com/images/I/41bQ8mnoZSL._SL500_.jpg",
+      "price": 132,
+      "percentOff": 20,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0BZ8FFPQL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 165,
+      "expires": "2026-12-14",
+      "features": [
+        "Valentino Born in Roma Uomo Eau de Parfum Intense is a vanilla-lavender ambery fougère eau de parfum in the Uomo line, created for men who want a warmer, deeper signature with a bold and edgy presence. Built around Bourbon vanilla, couture lavender, and vetiver, Valentino Born in Roma Uomo Eau de Pa",
+        "The fragrance is built around three signature notes: Top note: Bourbon vanilla, a warm, ambery opening with bold presence. Heart note: lavender, a herbal-aromatic couture heart. Base note: Vetiver, a smoky woody base with structured depth. Its lasting trail feels richer and more enveloping than Vale"
+      ]
+    },
+    {
       "id": "B0GGBNRM34",
       "title": "MAONO DGM20WS Wireless Gaming Microphone for PC, Noise Reduction Boom Mic | USB-C Receiver, Clear Voice, Mute, Gain, Monitoring, Software, RGB, Desktop Mic for Vocal, Streaming, Discord, PS5/PS4",
       "image": "https://m.media-amazon.com/images/I/41RLjrWFO2L._SL500_.jpg",
@@ -19,8 +408,7 @@
         "Wireless Freedom, Clutter-Free Desktop: Cut messy cords and embrace true wireless recording. The DGM20W wireless usb gaming microphone eliminates cable mess with a minimalist design, freeing content creators to record anytime, anywhere without interference or space restrictions, enjoying total freed",
         "Dual-Mode Connectivity & Broad Compatibility: Plug-and-play 2.4G wireless and USB wired modes. The included USB-C receiver and USB adapter cable meet the different interface connection needs of various devices.The wireless gaming mic works smoothly with your computer, laptop, iphone, android phone a"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B0DDPYQTXR",
@@ -155,8 +543,7 @@
         "【Dual-Mode Wireless with Ultra-Low Latency】Enjoy both 2.4 GHz and Bluetooth 5.4 connectivity with a guaranteed maximum latency of 20 ms. Whether you’re on devices, you get rock-solid audio synchronization for split-second reactions.",
         "【4-in-1 Universal Connectivity】AOC PS5 Headset is equipped with USB-A, Type-C, Bluetooth 5.4, and 3.5 mm wired modes, this single gaming headset wireless plugs into consoles, mobile devices, and more—eliminating the need for multiple adapters or extra purchases. * Bluetooth modes are incompatible wi"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B0CB6MR12S",
@@ -410,8 +797,7 @@
         "Superior Sound Quality: Capture crystal-clear audio with PD200X USB dynamic microphone. The built-in dynamic mic capsule helps you to capture deep lows, delicate highs, and crisp mid-tones. Ultra-wide frequency response of 40Hz-16kHz presents a warm and smooth sound. Cardioid polar pattern reduces u",
         "Advanced Software Control: MAONO Link software takes your audio customization to the next level, allowing you to adjust various parameters and optimize your sound effortlessly setting the perfect vocal tone. And you can turn on/off the RGB light or switch in 9 different colors, also supports EQ, lim"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B08T76SY2J",
@@ -765,8 +1151,7 @@
         "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headset wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enjoy",
         "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headset helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B0HBW7JDPT",
@@ -806,8 +1191,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B0C4PL1N7Q",
@@ -865,8 +1249,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B0F34FK9HW",
@@ -924,8 +1307,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for recording vocals, podcasts and Skype. Studio microphone for recording vocals is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      ]
     },
     {
       "id": "B0CCL61G7J",
@@ -1218,8 +1600,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B0D8YYZG1B",
@@ -1487,8 +1868,7 @@
         "On-Ear Volume Control",
         "Convenient Flip-To-Mute Mic"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B003M0ZDAM",
@@ -1739,270 +2119,6 @@
       "lastChecked": "2026-12-11T17:56:15.572Z"
     },
     {
-      "id": "B07HM95PP1",
-      "title": "Melissa & Doug Fill & Fold Taco & Tortilla Wooden Play Food Set | 43 Pieces, Sliceable Wooden Play Food, Pretend Play Cooking, Skillet, Hard Taco, Tortillas, Preschool Toys for Kids, Ages 3+",
-      "image": "https://m.media-amazon.com/images/I/41SI8mrpn2L._SL500_.jpg",
-      "price": 17.59,
-      "percentOff": 60,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B07HM95PP1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 43.99,
-      "features": [
-        "43-piece Mexican/Tex-Mex play food and skillet set for making tacos, burritos, fajitas, and more with a durable hard taco shell and felt tortilla with self-stick tabs",
-        "Chop wooden food pieces with self-stick tabs using wooden knife (chicken, beef, shrimp, tomato, avocado, pepper, onion)"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B0FK5RDV8X",
-      "title": "Champion Men's Mid-Length Soft Shell Performance Jacket with Sherpa Lining, Spruce Flex Tech, Medium",
-      "image": "https://m.media-amazon.com/images/I/31u6Lbfd+9L._SL500_.jpg",
-      "price": 85.46,
-      "percentOff": 34,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0FK5RDV8X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 130,
-      "expires": "2027-01-01",
-      "features": [
-        "Secure Center Front Zipper Closure: Men's sport shell jacket offers a reliable and adjustable fit for added warmth and comfort.",
-        "Practical Pockets: Performance jacket includes two lower zipper pockets and one interior zipper pocket for secure storage of essentials."
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B0DZX63NRN",
-      "title": "Nike Men's Downshifter 13 Road Running Shoes, White/Black-Pure Platinum-Bright Crimson, 8 Extra Wide",
-      "image": "https://m.media-amazon.com/images/I/31xY8yySFhL._SL500_.jpg",
-      "price": 56.79,
-      "percentOff": 29,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0DZX63NRN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 80,
-      "expires": "2026-12-16",
-      "features": [
-        "Breathable Upper: Soft and comfortable mesh offers breathability.",
-        "Midfoot Support: Updated internal fit band offers containment around the midfoot for support and security."
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B006RQ8TY0",
-      "title": "Learning Resources Original Farmer's Market Color Sorting Set | Pretend Play Food Sets for Kids Kitchen, Color Sorting Toys, Plastic Fruit and Vegetable Toy for Kids Kitchen Set",
-      "image": "https://m.media-amazon.com/images/I/41pwtUUvTrL._SL500_.jpg",
-      "price": 24.97,
-      "percentOff": 50,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B006RQ8TY0?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "features": [
-        "Bushels of Learning: Develop toddler color recognition and sorting skills with this fun collection of realistic-looking play food for toddlers!",
-        "Explore New Foods: As they play fun games of pretend with these toddler sorting toys, kids can also expand their vocabularies by naming familiar favorites and learning new foods!"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B09KMM1X4S",
-      "title": "Columbia Youth Girls Fire Side Sherpa Full Zip Fleece Jacket | Fire Side Sherpa Hybrid Fleece Jacket delivers plush warmth for cozy winter days",
-      "image": "https://m.media-amazon.com/images/I/414KATHdr7L._SL500_.jpg",
-      "price": 39,
-      "percentOff": 29,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B09KMM1X4S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 55,
-      "features": [
-        "WARM AND COZY: THE Columbia Girl’s Fire Side Sherpa Full Zip Jacket is crafted from hourglass high pile fleece in a girl sized design, perfect for snug and activewear.",
-        "EXTRA PLUSH SHERPA PILE: Made of soft and plush sherpa pile, this jacket adds a nice touch of cozy warmth on any day."
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B01M0DQQHQ",
-      "title": "Melissa & Doug Frozen Treats Wooden Ice Cream Pretend Play Food Set | 24 Pieces, Sliceable Toy Food, 6 Cookies, Ice Cream Fillings, Ice Pops, Spoons, Cups, Lids, Preschool Toys for Kids, Ages 3+",
-      "image": "https://m.media-amazon.com/images/I/41zFWqPnPXL._SL500_.jpg",
-      "price": 17.49,
-      "percentOff": 44,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B01M0DQQHQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 30.99,
-      "features": [
-        "24-piece wooden frozen treat play set",
-        "Includes 6 cookies, 3 ice cream fillings, 2 double-sided Italian ice inserts, 6 multi-colored ice pop halves, 2 Italian ice cups with lids, 2 spoons, reusable menu card"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B072M2PGX9",
-      "title": "Melissa & Doug Favorite Condiments Play Kitchen Food Toys | 5 Squirting Bottle Condiments, Ketchup, Mustard, Mayo, BBQ, Ranch, Pretend Play Food Set, Preschool Toys for Kids, Ages 3+",
-      "image": "https://m.media-amazon.com/images/I/31rgaHLJ3gL._SL500_.jpg",
-      "price": 14.69,
-      "percentOff": 30,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B072M2PGX9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 20.99,
-      "features": [
-        "5 pretend play containers of favorite condiments",
-        "Includes barbecue sauce, mustard, mayonnaise, ketchup, and ranch dressing"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B0FMJVKFDZ",
-      "title": "KVE Girls' Quilted Waterproof Puffer Jacket with Hood-Black 10-12 | Windproof Water Resistant, Removable Hood, Thick Warm Insulated, Slim Fit, Outdoor School, Casual Winter Daily Outerwear",
-      "image": "https://m.media-amazon.com/images/I/31O+Pw-lksL._SL500_.jpg",
-      "price": 43.99,
-      "percentOff": 30,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0FMJVKFDZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 62.99,
-      "features": [
-        "High-Efficiency Cold-Proof Warm Insulation: Made of premium 100% polyester durable outer shell, thick quilted padding and professional thermal insulation layer achieves outstanding weight-to-warmth ratio. Keeps girls steadily warm in freezing winter without bulky restraint, long-lasting heat locking",
-        "All-Round Sealed Windproof Structure: Designed with detachable hood and elastic ribbed cuffs. Effectively blocks cold air from penetrating inside, delivers personalized slim tailored fit, fully protects head, wrists and waist from harsh winter chill wind"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B0GMYB4MDJ",
-      "title": "Disney Lilo & Stitch Big Girls' Printed Zip-Up Fleece Coat Stitch Blue Lavender 10-12",
-      "image": "https://m.media-amazon.com/images/I/41vgh1A7nhL._SL500_.jpg",
-      "price": 13.04,
-      "percentOff": 62,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0GMYB4MDJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 33.99,
-      "features": [
-        "Cozy Disney girls outerwear sherpa jackets; features favorite characters Minnie Mouse and Stitch in stylish designs; ideal outerwear for toddlers, little kids, and big girls.",
-        "Warm sherpa fleece construction; incredibly soft to the touch and provides reliable warmth during cooler fall and winter months; fully lined interior keeps children comfortable all day."
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B09L7WD95T",
-      "title": "Funko Pop! Star Wars: Mandalorian - Boba Fett Without Helmet Vinyl Bobblehead Exclusive",
-      "image": "https://m.media-amazon.com/images/I/51Wj0fvA5yL._SL500_.jpg",
-      "price": 7.99,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B09L7WD95T?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.95,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B0D4MQ86NW",
-      "title": "Aurora Palm Pals 6\" Penny Mae Spider Adorable Plush | Bean-filled understuffed bodies with collectible personalities",
-      "image": "https://m.media-amazon.com/images/I/4162JAuqycL._SL500_.jpg",
-      "price": 6.93,
-      "percentOff": 36,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0D4MQ86NW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 10.89,
-      "features": [
-        "This plush is approx. 6\" x 4\" x 4\" in size.",
-        "Made from high-quality materials for a soft, fluffy touch."
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B0CGY26D8G",
-      "title": "LEGO Disney Stitch 43249 | Building Toy for Girls & Boys, Ages 9+, 730 Pieces, Stitch Toy for Kids, Display in Bedroom or on Desk, Gift Idea for Fans",
-      "image": "https://m.media-amazon.com/images/I/41IBqSx5O8L._SL500_.jpg",
-      "price": 51.95,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0CGY26D8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 64.99,
-      "features": [
-        "Disney’s Lilo and Stitch building set for kids – Buildable LEGO Disney Stitch toy for girls and boys ages 9 and up that sparks imagination as kids build the model, then play with and display it afterwards",
-        "Disney Stitch character – This creative LEGO building set features a displayable model from Lilo and Stitch, a buildable ice cream cone and a flower that can be used to decorate the character"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B0FMYVG58P",
-      "title": "LEGO Pokémon Pikachu and Poké Ball 72152 | Building Sets for Adults, Ages 18+, Collectible Model for Display, Bedroom & Book Shelf Decor, 2050 Pieces, Gift for Fans",
-      "image": "https://m.media-amazon.com/images/I/51jsU96ANGL._SL500_.jpg",
-      "price": 159.95,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0FMYVG58P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 199.99,
-      "features": [
-        "BUILD AN ICONIC POKÉMON MODEL – The LEGO Pokémon Pikachu and Poké Ball (72152) building kit for adults ages 18 and up assembles into a detailed, posable Pikachu model kit with a display-ready Poké Ball replica",
-        "POSABLE PIKACHU FIGURE – The Pikachu figure has posable ears and limbs so it can be posed leaping from the opened Poké Ball in a battle stance, or displayed in a resting pose with the Poké Ball closed"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
-      "id": "B0G2SZQS1C",
-      "title": "LEGO Botanicals Rocking Plants 11506 | Building Toys for Girls & Boys, Ages 9+, Decor for Dorm Room or Kids Bedroom, 253 Pieces, Gift Idea",
-      "image": "https://m.media-amazon.com/images/I/51CWNgq4coL._SL500_.jpg",
-      "price": 18.39,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0G2SZQS1C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 22.99,
-      "features": [
-        "TOTALLY ROCKIN' LEGO PLANTS – Young plant lovers can brighten up creative play with the LEGO Botanicals Rocking Plants (11506) building toy for girls and boys ages 9 years old and up",
-        "WHAT'S IN THE BOX – This nature-themed building set includes a delosperma (ice plant) named Lumi with purple buds and an echeveria named Ellie with a long stem and coral buds, each in a pastel-colored pot with arms, legs and a smiley face"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
       "id": "B0B1VVM7WF",
       "title": "Tide Odor Defense + Oxi Laundry Detergent Pacs, Original Scent, 63 Count, Advanced Odor + Stain Fighter, laudry soap washing detergent pacs",
       "image": "https://m.media-amazon.com/images/I/51eKTVMpDDL._SL500_.jpg",
@@ -2036,8 +2152,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      ]
     },
     {
       "id": "B0HKS8TCPG",
@@ -2057,8 +2172,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B00YXO5UKY",
@@ -2077,8 +2191,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
@@ -2097,8 +2210,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B09PZG4R17",
@@ -2140,24 +2252,6 @@
       "lastChecked": "2026-12-11T17:56:15.572Z"
     },
     {
-      "id": "B0CKLS8P2Q",
-      "title": "Plano 4-Shelf Plastic Storage Shelves, 48” x 23” x 14”, 200lb Capacity, Pantry, Office, Closet and Garage Shelves, Easy to Assemble, Durable Plastic Shelving Unit",
-      "image": "https://m.media-amazon.com/images/I/31sM6IB72WL._SL500_.jpg",
-      "price": 24.19,
-      "originalPrice": 29.99,
-      "percentOff": 19,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0CKLS8P2Q?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-12-05",
-      "sample": false,
-      "source": "api",
-      "features": [
-        "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
-        "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
-    },
-    {
       "id": "B081415GCS",
       "title": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Switch Compatible",
       "image": "https://m.media-amazon.com/images/I/410QZvnpIxL._SL500_.jpg",
@@ -2175,8 +2269,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2193,8 +2286,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2213,8 +2305,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -2233,8 +2324,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      "priority": true
     },
     {
       "id": "B0GYF7PRYR",
@@ -2251,8 +2341,7 @@
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-11T17:56:15.572Z"
+      ]
     }
   ]
 }
