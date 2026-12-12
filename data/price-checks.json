@@ -8365,6 +8365,51 @@
       "skipped": 0,
       "changes": [],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-12T16:46:43.343Z",
+      "checked": 116,
+      "unchanged": 113,
+      "updated": 2,
+      "removed": 1,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0CWS6WV23",
+          "title": "Turtle Beach Recon 70 Wired Multiplatform Gaming Headset for PS5, PC, Xbox | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Flip-to-Mute Mic, 40mm Speakers, Lightweight, Soft Earpads, Black",
+          "url": "https://www.amazon.com/dp/B0CWS6WV23?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.94,
+          "newPrice": 29.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FTDLHR9D",
+          "title": "adidas Men's Athletic Cushioned Low Cut Ankle Socks 6 Pairs | 6-Pack, Targeted Cushioning, Arch Support, Breathable Moisture-Wicking, Reinforced Heel & Toe, All-Day Comfort",
+          "url": "https://www.amazon.com/dp/B0FTDLHR9D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 18.2,
+          "newPrice": 21,
+          "oldPercentOff": 30,
+          "newPercentOff": 19,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B00SAYCXWG",
+          "title": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series | Wired Connectivity | 7.1 Surround Sound | Detachable Mic | Memory Foam",
+          "url": "https://www.amazon.com/dp/B00SAYCXWG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 59.99,
+          "newPrice": 59.95,
+          "oldPercentOff": 25,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
