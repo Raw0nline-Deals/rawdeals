@@ -8410,6 +8410,29 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-13T06:41:27.905Z",
+      "checked": 134,
+      "unchanged": 133,
+      "updated": 1,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0D9PKGZ9K",
+          "title": "Lacoste Men's Carnaby Set Trainers, NVY/WHT, 9",
+          "url": "https://www.amazon.com/dp/B0D9PKGZ9K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 75,
+          "newPrice": 70,
+          "oldPercentOff": 25,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 14
     }
   ]
 }
