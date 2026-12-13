@@ -2,6 +2,377 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0HPY31DM5",
+      "title": "SKAPENDY Wireless Gaming Headset for PS5 PS4 PC Mac, 100H Playtime | 2.4GHz ≤20ms Low Latency & Bluetooth, Game/Music Modes, 50mm 3D Stereo, ENC Mic, Foldable Comfort for FPS, RPG & Multiplayer",
+      "image": "https://m.media-amazon.com/images/I/41KnCFT9j6L._SL500_.jpg",
+      "price": 33.99,
+      "percentOff": 32,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HPY31DM5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "features": [
+        "🔊【 Immersive 3D Stereo Sound with Deep Bass 】Powered by advanced 50mm drivers and 2.4GHz lossless wireless technology, this wireless gaming headset delivers rich bass, clear highs, and immersive 3D stereo sound. Hear every footstep, gunshot, and teammate callout with precision to stay ahead in ever",
+        "🔄【 Dual Mode Flexibility & Wide Compatibility 】① This Headset for PC supports 2.4GHz USB dongle connection for PS5, PS4, PC, Switch, Mac, and laptops, delivering stable and responsive performance. ②Bluetooth mode connects easily to smobile phones, tablets, iPads, and other smart devices, and works"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B09WZMLGG8",
+      "title": "MyGift Wood Remote Control Holder Organizer with 4 Compartments, Media Remote Caddy Storage with Cursive REMOTES Design, Whitewashed",
+      "image": "https://m.media-amazon.com/images/I/41FYcYRzvTL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 23,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B09WZMLGG8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 25.99,
+      "features": [
+        "Wooden media storage caddy with whitewashed finish and black cursive lettering \"Remotes\" keeps your TV, DVD, and other media remotes stylishly organized",
+        "4 separate slots allows you to hold several different remotes upright while keeping them easily accessible"
+      ]
+    },
+    {
+      "id": "B00XA0DP86",
+      "title": "Izze Sparkling Juice, 4 Flavor Variety Pack, 8.4 Fl Oz (24 Count)",
+      "image": "https://m.media-amazon.com/images/I/41BuNEtlbmL._SL500_.jpg",
+      "price": 11.99,
+      "percentOff": 27,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B00XA0DP86?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 16.49,
+      "features": [
+        "Savor the IZZE flavor with this 24-pack Variety Pack that includes tangy Blackberry, sunny Clementine, crisp Apple and refreshing Grapefruit – you get six 8.4 FL OZ cans of each flavor, all fizzed to perfection",
+        "IZZE is an exciting combination of 60% real fruit juice mixed with a splash of bubbly sparkling water – it's non-GMO, has no added sugar, no artificial sweeteners and comes in at 70 calories per can"
+      ]
+    },
+    {
+      "id": "B07NWC11T6",
+      "title": "Hefty Load & Carry 42 Gallon Contractor Trash Bags, Black, 26 Count | Construction Cleanup, Remodeling Projects, Extra-Long Flap Handles, Easy to Tie, Easy to Carry",
+      "image": "https://m.media-amazon.com/images/I/51gQHL5L6gL._SL500_.jpg",
+      "price": 20.04,
+      "percentOff": 34,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B07NWC11T6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 30.49,
+      "features": [
+        "LARGE GARBAGE BAGS—This package contains 26 Hefty Load & Carry Heavy Duty large, black, unscented, 42 gallon contractor trash bags",
+        "HANDLE FLAPS FOR EASY LOADING—Load, carry & tie up the toughest trash with the only trash bags to feature extra-long tie flaps with handles"
+      ]
+    },
+    {
+      "id": "B00000IV35",
+      "title": "Five Crowns Rummy Style Card Game for Kids and Adults, Family Game Night | Unique Twist on Classic Rummy, Travel Games, Holiday Game, Playing Cards, Award-Winning, Holiday Gift",
+      "image": "https://m.media-amazon.com/images/I/51LOnrPPuoL._SL500_.jpg",
+      "price": 7.87,
+      "percentOff": 47,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B00000IV35?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "expires": "2026-12-31",
+      "features": [
+        "FAMILY CARD GAME: It’s a unique twist on the classic rummy card game. A fifth suit of stars makes Five Crowns even more exciting than other family card games",
+        "EASY TO LEARN GAME: Make books and runs, knowing when to play your cards. But tread carefully! Rotating wild cards can change your luck in an instant"
+      ]
+    },
+    {
+      "id": "B0719DKT3P",
+      "title": "PLANTERS Deluxe Mixed Nuts, Plant Based Protein, 5.25 Oz (1 Ct) | Mixed Nuts: Cashews, Almonds, Pecans. Snacks for Adults. Resealable Canister. Party Snack",
+      "image": "https://m.media-amazon.com/images/I/51PR-uMbDGL._SL500_.jpg",
+      "price": 10.47,
+      "percentOff": 24,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B0719DKT3P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 13.85,
+      "expires": "2026-12-18",
+      "features": [
+        "PREMIUM CASHEW MIX: Planters Deluxe Cashews, Almonds & Pecans is a refined blend of your favorite nuts, roasted in peanut oil for that distinctive crunch, and lightly seasoned with sea salt for a rich flavor.",
+        "MIXED NUTS SNACKS FOR ADULTS: Deluxe Cashews, Almonds & Pecans provide 5g (6% DV) of plant-based protein, 190mg (4% DV) of potassium, and 1.4mg (8% DV) of iron per serving. Snack boldly on this indulgent mixed nut snack."
+      ]
+    },
+    {
+      "id": "B0GGC1BX93",
+      "title": "MAONO DGM20W Wireless Gaming Microphone for PC, Noise Reduction USB Mic | USB-C Receiver, Clear Voice, Mute, Gain, Monitoring, Software, RGB, Desktop Mic for Vocal, Streaming, Discord, PS5/PS4",
+      "image": "https://m.media-amazon.com/images/I/41RC0YOxFeL._SL500_.jpg",
+      "price": 45.99,
+      "percentOff": 27,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0GGC1BX93?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 62.99,
+      "expires": "2026-12-24",
+      "features": [
+        "Wireless Freedom, Clutter-Free Desktop: Cut messy cords and embrace true wireless recording. The DGM20W wireless usb gaming microphone eliminates cable mess with a minimalist design, freeing content creators to record anytime, anywhere without interference or space restrictions, enjoying total freed",
+        "Dual-Mode Connectivity & Broad Compatibility: Plug-and-play 2.4G wireless and USB wired modes. The included USB-C receiver and USB adapter cable meet the different interface connection needs of various devices. The wireless gaming mic works smoothly with your computer, laptop, iphone, android phone"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0CWH5ZKN2",
+      "title": "Veken Coffee Canister with Window,Airtight Stainless Steel Compact Jar,16OZ | Holds 1 lb, Kitchen Food Storage Container for Beans,Ground,Espresso, Rice,Tea, Sugar,Bar Accessories,Gifts,Lids,Scoop, Black",
+      "image": "https://m.media-amazon.com/images/I/41+rc4qDw9L._SL500_.jpg",
+      "price": 21.98,
+      "percentOff": 21,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0CWH5ZKN2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.99,
+      "expires": "2026-12-21",
+      "features": [
+        "Freshness Is Everything: Our coffee canister helps maintain the freshness of your coffee beans by keeping air out and helping reduce oxidation with a one-way CO2 valve and silicone rubber seal",
+        "Gifts for Coffee Lovers: This elegantly designed jar is a stylish and functional gift for coffee lovers, friends, and family. It keeps coffee fresh and countertops tidy, making it a perfect choice for Christmas, Mother’s, or Father’s Day. Ideal for kitchen organization and holiday gifting"
+      ]
+    },
+    {
+      "id": "B0BL42JY41",
+      "title": "Hefty Ultra Strong 13 Gallon Trash Bags, Tall Kitchen Trash Bags 13 Gallon Size, Resist Leaks, Punctures, and Rips, Continuous Odor Control, White, Fabuloso Lemon Scent, 110 Bags",
+      "image": "https://m.media-amazon.com/images/I/51jsr3wrElL._SL500_.jpg",
+      "price": 14.4,
+      "percentOff": 28,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0BL42JY41?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.93,
+      "features": [
+        "13 Gallon Tall Kitchen Garbage Bags-This package contains 110 Hefty Ultra Strong 13 Gallon Kitchen Trash Bags in White, Fabuloso Lemon scent",
+        "Toughness You Can Trust-Hefty's strongest tall kitchen garbage bags deliver toughness you can trust with a secure, break-resistant drawstring and superior durability"
+      ]
+    },
+    {
+      "id": "B081LMW4VH",
+      "title": "Renegade Game Studios Power Rangers Zeo Ranger Pack Board Game Expansion | Expansion for Heroes of the Grid, Includes 5 Playable Figures, Character Decks, Zords, for Ages 14+, 2-5 Players",
+      "image": "https://m.media-amazon.com/images/I/51zxfAX+ToL._SL500_.jpg",
+      "price": 27.97,
+      "percentOff": 38,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B081LMW4VH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 44.99,
+      "features": [
+        "Fan-Favorite Team: The Zeo Rangers were voted as fan-favorite for Phase 2, bringing beloved characters like Tommy Oliver, Adam Park, Rocky DeSantos, Tanya Sloan, and Kat Hillard to life with authentic roster representation",
+        "Unique Ranger Abilities: Each of the five playable Rangers includes their own character deck and powerful Zord card, delivering customized gameplay mechanics that reflect each hero's distinct fighting style and personality"
+      ]
+    },
+    {
+      "id": "B09XKBZ112",
+      "title": "FIFINE A6TB USB Streaming Microphone Kit, RGB Condenser Mic with Boom Arm | Mute Button, RGB Indicator, Gain Control, Cardioid pickup, Pop Filter, for PC PS5/Mac Gaming Discord Twitch Podcasts",
+      "image": "https://m.media-amazon.com/images/I/41PuHKaCFfL._SL500_.jpg",
+      "price": 41.73,
+      "percentOff": 21,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B09XKBZ112?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 52.99,
+      "expires": "2026-12-22",
+      "features": [
+        "Resonate With Audience-Cardioid pattern blocks annoying noise from tower fan to greatly stand out your voice. The USB condenser microphone can output a fuller sound, making your voice more distinct. The PC gaming microphone gives your audience from streaming room or podcasting listener deep impressi",
+        "Grabbing More Attention-Automatically changing RGB under the blue color streaming microphone for PC gaming makes your shooting or role-playing game more realistic and vivid. Lively light reflected on the PC mic enriches your game video or stream scene. The blue color USB microphone for PC puts you a"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B01FSY4YKO",
+      "title": "Hefty Ultra Strong 13 Gal Kitchen Trash Bags, Lavender Vanilla, 110ct | Bulk Pack, 13G Tall White Trash Bags with Drawstrings for Kitchen, Resists Leaks, Punctures, Rips, Continuous Odor Control",
+      "image": "https://m.media-amazon.com/images/I/514kPQhcWaL._SL500_.jpg",
+      "price": 16.25,
+      "percentOff": 26,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B01FSY4YKO?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 21.99,
+      "features": [
+        "13 Gallon Tall Kitchen Garbage Bags: This package contains 110 Hefty Ultra Strong 13 Gallon Kitchen Trash Bags in White, Lavender and Sweet Vanilla scent",
+        "Toughness You Can Trust: Hefty’s strongest tall kitchen garbage bags deliver toughness you can trust with a secure, break-resistant drawstring and superior durability"
+      ]
+    },
+    {
+      "id": "B0FK18R12Z",
+      "title": "​Mattel Games UNO Disney and Pixar Toy Story 5 Card Game | Movie-Inspired Deck with Special Movie Rule, For Kid & Family Nights, Parties, Travel & Camping, Gift for Game Lover",
+      "image": "https://m.media-amazon.com/images/I/51AQ4jmV1jL._SL500_.jpg",
+      "price": 8.49,
+      "percentOff": 29,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0FK18R12Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 11.99,
+      "expires": "2026-12-26",
+      "features": [
+        "​The UNO game players love features iconic images from the imaginative world ofToy Story 5.",
+        "​A convenient storage time makes the card game easy to take on the go for vacations, car trips and travel!"
+      ]
+    },
+    {
+      "id": "B0FDPM6DWH",
+      "title": "Razer BlackShark V3 X HyperSpeed Wireless PS5 Gaming Headset, Black | 50mm Drivers, Cardioid Mic, 2.4 GHz, Bluetooth, Works with PC, Mac, Nintendo Switch, Smartphone, 70 Hr Battery",
+      "image": "https://m.media-amazon.com/images/I/41SrlIYAGUL._SL500_.jpg",
+      "price": 79.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FDPM6DWH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
+        "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B07Q5VHD6V",
+      "title": "Glad Small Trash Bags, Great for Office, Bathrooms and Bedroom Bins, Beachside Breeze Scented Garbage Bags, Odor Resistant with Drawstring, Febreze Freshness, 4 Gallon Trash Bags, 80 Count",
+      "image": "https://m.media-amazon.com/images/I/41XqgT-EmVL._SL500_.jpg",
+      "price": 8.87,
+      "percentOff": 26,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B07Q5VHD6V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 11.99,
+      "features": [
+        "SCENTED GARBAGE BAGS: These small bathroom trash bags have Beachside Breeze scent with Febreze freshness to give you a tropical, breezy getaway from unwanted smells by providing odor neutralization",
+        "MINIMIZE MESSES: Glad garbage bags with drawstring closure keep trash secure inside the bag, letting you take out the trash with no frustration or fear of leaks and tears"
+      ]
+    },
+    {
+      "id": "B0H3P49H94",
+      "title": "HANFEIZI Mahjong Mat, Egyptian Style, 33x33 Inch, 3mm Thick, in Clear Tube | Foldable, Quiet, Waterproof & Non-Slip, Printed Rules, Crease-Free Rolled Packaging, Includes Carry Bag",
+      "image": "https://m.media-amazon.com/images/I/51wdOPimksL._SL500_.jpg",
+      "price": 35.99,
+      "percentOff": 28,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0H3P49H94?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.98,
+      "expires": "2026-12-16",
+      "features": [
+        "IDEAL SIZE: This mahjong mat for table measures approx. 33\" x 33\", providing a spacious surface with ample room for mahjong, playing cards, dominoes and other games, perfect for multiplayer fun.",
+        "NON-SLIP & NOISE REDUCING: This mah jongg mat features an anti-slip textured premium neoprene base that grips tables securely, preventing scratches, while the 0.12-inch-thick (3 mm) cushioning layer effectively reduces clatter from mahjong tile collisions by 70%."
+      ]
+    },
+    {
+      "id": "B01BZ0N69U",
+      "title": "Hefty Strong 30 Gallon Trash Bags with Drawstrings, Black, Unscented, 74ct | Bulk 30G Large Trash Bags, Resists Leaks, Punctures, Tears, Ideal for Party Cleanup, Donations, Storage, Multipurpose Uses",
+      "image": "https://m.media-amazon.com/images/I/51BthcUyzrL._SL500_.jpg",
+      "price": 17.74,
+      "percentOff": 23,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B01BZ0N69U?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 22.99,
+      "features": [
+        "LARGE GARBAGE BAGS-This package contains 74 Hefty Strong large, black, unscented, 30 gallon multipurpose drawstring trash bags",
+        "SUPERIOR PUNCTURE RESISTANCE-Composed of signature Hefty quality & thick 1.05 mil plastic, these Hefty trash bags help contain sharp indoor & outdoor debris"
+      ]
+    },
+    {
+      "id": "B00IZEUFIA",
+      "title": "Asmodee Splendor Gem Trading Strategy Board Game, 2-4 Players | For game nights, build a gem trading engine, Just 3 actions keeps turns quick to learn, Rewards timing and long-term planning",
+      "image": "https://m.media-amazon.com/images/I/514SLEmpC7L._SL500_.jpg",
+      "price": 31.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B00IZEUFIA?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "ENGINE-BUILDING GAMEPLAY: Collect gem tokens, purchase development cards, and attract noble patrons as you build an economic engine and race to 15 prestige points in this strategy board game.",
+        "QUICK TO LEARN: With three possible actions per turn and clear token values, Splendor is easy to teach while still offering meaningful choices around timing, reservations, and long-term planning."
+      ]
+    },
+    {
+      "id": "B010B2KZH4",
+      "title": "simplehuman Code D 60 Count, Dispenser Pack Custom Fit Liners, Drawstring Trash Bags, 20 Liter / 5.3 Gallon, White",
+      "image": "https://m.media-amazon.com/images/I/31JmBg3p4fL._SL500_.jpg",
+      "price": 14.22,
+      "percentOff": 21,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B010B2KZH4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 17.99,
+      "features": [
+        "GENUINE CUSTOM FIT LINERS - simplehuman's genuine liners are guaranteed to fit our cans perfectly so they don't slip, and they stay neatly hidden when the lid is closed.",
+        "NO RIPS, NO PUNCTURES - Extra-durable plastic and thick double seams let you pack your trash to the rim without worry of tears or leaks. Over 2x as thick as typical trash bags."
+      ]
+    },
+    {
+      "id": "B0FHF7WPSH",
+      "title": "Bicycle Disney Cats and Dogs Playing Cards Lady Tramp Chesire 1 Deck | Disney dogs in black suits cats in red, Ensemble card back with Dalmatians Lady and Tramp and Cheshire Cat",
+      "image": "https://m.media-amazon.com/images/I/41bAtkNdsqL._SL500_.jpg",
+      "price": 7.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0FHF7WPSH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-12",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.99,
+      "features": [
+        "FEATURES BELOVED DISNEY PETS - Disney dogs fill the black suits, while Disney cats control the reds! With an adorable ensemble card back featuring Dalmatians, Lady and the Tramp, Max, Cheshire Cat, and more; you may need to bring a bag of treats to your next game night!",
+        "CUTE, CUSTOM DESIGN - Find cute pawprints, toys, and bones found throughout the deck!"
+      ]
+    },
+    {
       "id": "B0FLKC5JN4",
       "title": "CMF BY Nothing Headphone Pro Active Noise Canceling Wireless Headphones Bluetooth 5.4 Over The Ear Headset, 50H ANC Playtime, Bass&Treble Slider, Custom EQ&Spatial Audio, Hi-Res LDAC, Light Grey",
       "image": "https://m.media-amazon.com/images/I/31r72RmI-rL._SL500_.jpg",
@@ -17,8 +388,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0HLL8FK69",
@@ -37,8 +407,7 @@
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B096Z9B5CJ",
@@ -75,8 +444,7 @@
       "features": [
         "Contains one (1) API STRESS COAT Aquarium Water Conditioner 16-Ounce Bottle",
         "Makes tap water safe and protects fish with dual-action formula"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B004G6MRQY",
@@ -95,8 +463,7 @@
       "features": [
         "A bright floral scent, this eau de toilette for women opens with juicy green apple and Mediterranean tangerine, accented by purple freesia. Pink magnolia, linden blossom, and osmanthus create a fresh, floral heart, while white iris and soft musk add a powdery finish with high intensity and seduction",
         "Created for youthful, confident women, this women’s perfume radiates colorful optimism and sporty energy. Perfect for daytime adventures, active outings, or expressing a vibrant attitude wherever life takes you."
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B000R9AKYU",
@@ -114,28 +481,7 @@
       "features": [
         "Includes 12 (12 fl oz) cans of Mountain Dew Soda Pop, Original",
         "MTN DEW exhilarates and quenches with its one of a kind taste"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
-    },
-    {
-      "id": "B0BDGMNF6V",
-      "title": "HyperX Cloud Stinger 2 Core Wired Gaming Headset for PlayStation | Wired Connectivity | 40mm Drivers | Swivel-to-Mute Mic | Lightweight",
-      "image": "https://m.media-amazon.com/images/I/31P+wV8+1TL._SL500_.jpg",
-      "price": 24.99,
-      "percentOff": 38,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0BDGMNF6V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-12",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "features": [
-        "Lightweight comfort: Soft ear cushions provide a comfortable fit, and the flexible mic can be positioned just as you like.",
-        "Crisp, clear in-game sound: Cloud Stinger 2 Core’s 40mm directional drivers are tuned to provide enhanced bass for impactful, immersive game audio."
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0DGF616XN",
@@ -154,8 +500,7 @@
       "features": [
         "【Extra Heavy Duty】Made of upgraded 180 GMS extra thick coated PE fabric, Fygrip moving bags with fully wrap around handles, strong zipper and reinforced stitching promise to safely hold more than 65 lbs loading.",
         "【Extra Large Capacity】Sized at 29\"L x 14\"W x 13\"H, these extra large storage bags offers more than 23 gallon volume, perfect packing bags for the moving of college student."
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0CQ3N2KTZ",
@@ -174,8 +519,7 @@
       "features": [
         "Bold. Bright. Powerful. Ralph Lauren Polo 67 Eau de Toilette Mens Cologne is a new fragrance for the man who dares to dream. Bergamot and Pineapple accords invigorate while notes of Vetiver envelope. When greatness calls, answer with the spirit of determination",
         "Design your dreams with Ralph Lauren Polo 67 Eau de Toilette Perfume for Men. Leaving a powerful and sophisticated trail, this masculine fragrance redefines freshness."
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0GT6CX8MV",
@@ -215,8 +559,7 @@
       "features": [
         "STACKABLE DESIGN & SPACE SAVER — Set of 6 Clear Storage Drawers : Maximize your countertop and shelf space with this stackable storage drawer set​ — includes 2pcs 12\"W wide drawers + 4pcs 4.4\" tall storage containers. The vertical stacking organizer​ design turns wasted air space into tidy storage,",
         "BUILT-IN PULL-OUT HANDLE & NON-SLIP SILICONE PADS : Each clear plastic drawer​ features a built-in pull-out handle​ for smooth, effortless access to your items. Bonus anti-slip silicone pads​ stick to the bottom of the outer box, keeping the acrylic organizer bin​ firmly in place — no sliding or tip"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B08XQNCXMH",
@@ -234,8 +577,7 @@
       "features": [
         "The Scent of Victory - Invictus Eau de Toilette is a clean, fresh and woody fragrance for men who thrive on performance. This heroic cologne delivers biting marine freshness colliding with raw, sensual guaiac wood for the half-god hero.",
         "Woody Aquatic Olfactory Shock - Marine accord, grapefruit bark, and bay leaf deliver a rush of biting freshness. Hot guaiac wood, ambergris, and labdanum resin create a long lasting sensual blast where two forces collide for double victory."
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B000TA04IO",
@@ -254,8 +596,7 @@
       "features": [
         "Experience the crisp taste of Sprite OG lemon-lime flavored sodas",
         "Boldly refreshing soft drinks made with 100% natural flavors and no caffeine, ever"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0HCVSQDXD",
@@ -274,8 +615,7 @@
       "features": [
         "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
         "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0CLYX9PQ7",
@@ -293,8 +633,7 @@
       "features": [
         "STYLISH FOOD STORAGE BIN – Streamline your kitchen storage with the iDesign portable storage bin; it’s a quick and easy addition to your pantry or cabinet that will bring functional beauty and organized style",
         "INTEGRATED HANDLES – This plastic kitchen storage container features integrated handles that allow for quick access and easy fridge and pantry organization"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B09R4PPDJP",
@@ -312,8 +651,7 @@
       "features": [
         "The Pinnacle of Absolute Intensity - 1 Million Elixir Parfum Intense delivers a masterpiece composition of extreme quality. Apple and davana ignite thrilling sensations, the ultimate expression of unbelievably intense confidence that is extreme, enigmatic, and unmistakably 1 Million.",
         "A New Dimension of Seduction - Liquorous rose damascena and osmanthus warm the heart before sensual black vanilla seeds deepen the trail. This long lasting parfum for men delivers absolute power for hours with an amber woody spicy signature that burns bright from first spray."
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0FJK8PNJ3",
@@ -330,8 +668,7 @@
       "originalPrice": 24.62,
       "features": [
         "Bloom Pop Raspberry Lemonade"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0FW52Q119",
@@ -369,8 +706,7 @@
       "features": [
         "Vanilla perfume mist with notes of cream pistachio and salted caramel. Feels like summer all year round.",
         "Key notes of pistachio, salted caramel, vanilla"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0BZ8FFPQL",
@@ -389,8 +725,7 @@
       "features": [
         "Valentino Born in Roma Uomo Eau de Parfum Intense is a vanilla-lavender ambery fougère eau de parfum in the Uomo line, created for men who want a warmer, deeper signature with a bold and edgy presence. Built around Bourbon vanilla, couture lavender, and vetiver, Valentino Born in Roma Uomo Eau de Pa",
         "The fragrance is built around three signature notes: Top note: Bourbon vanilla, a warm, ambery opening with bold presence. Heart note: lavender, a herbal-aromatic couture heart. Base note: Vetiver, a smoky woody base with structured depth. Its lasting trail feels richer and more enveloping than Vale"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0GGBNRM34",
@@ -527,8 +862,7 @@
         "【Dual-Mode Wireless with Ultra-Low Latency】Enjoy both 2.4 GHz and Bluetooth 5.4 connectivity with a guaranteed maximum latency of 20 ms. Whether you’re on devices, you get rock-solid audio synchronization for split-second reactions.",
         "【4-in-1 Universal Connectivity】AOC PS5 Headset is equipped with USB-A, Type-C, Bluetooth 5.4, and 3.5 mm wired modes, this single gaming headset wireless plugs into consoles, mobile devices, and more—eliminating the need for multiple adapters or extra purchases. * Bluetooth modes are incompatible wi"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B0CB6MR12S",
@@ -762,8 +1096,7 @@
         "Superior Sound Quality: Capture crystal-clear audio with PD200X USB dynamic microphone. The built-in dynamic mic capsule helps you to capture deep lows, delicate highs, and crisp mid-tones. Ultra-wide frequency response of 40Hz-16kHz presents a warm and smooth sound. Cardioid polar pattern reduces u",
         "Advanced Software Control: MAONO Link software takes your audio customization to the next level, allowing you to adjust various parameters and optimize your sound effortlessly setting the perfect vocal tone. And you can turn on/off the RGB light or switch in 9 different colors, also supports EQ, lim"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B08T76SY2J",
@@ -1117,8 +1450,7 @@
         "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headset wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enjoy",
         "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headset helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B0HBW7JDPT",
@@ -1196,8 +1528,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B0F34FK9HW",
@@ -1255,8 +1586,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for recording vocals, podcasts and Skype. Studio microphone for recording vocals is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0CCL61G7J",
@@ -1530,8 +1860,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B0D8YYZG1B",
@@ -1779,8 +2108,7 @@
         "On-Ear Volume Control",
         "Convenient Flip-To-Mute Mic"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B003M0ZDAM",
@@ -2045,8 +2373,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0HKS8TCPG",
@@ -2066,8 +2393,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B00YXO5UKY",
@@ -2082,12 +2408,12 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 27.99,
+      "expires": "2026-12-14",
       "features": [
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
@@ -2106,8 +2432,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B09PZG4R17",
@@ -2166,8 +2491,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2184,8 +2508,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2204,14 +2527,13 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
       "title": "HyperX QuadCast 2 USB Gaming Microphone | 24-bit | 96kHz | 4 Polar Patterns | USB-C | Removable Shock Mount | For PC, Mac, PS5 & Switch | LED Lighting | On-Board Controls",
       "image": "https://m.media-amazon.com/images/I/31v2asog0qL._SL500_.jpg",
-      "price": 118.77,
+      "price": 118.79,
       "percentOff": 21,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0D9MCK4R8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -2224,16 +2546,15 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      "priority": true
     },
     {
       "id": "B0GYF7PRYR",
       "title": "Niceveedi Softbox Lighting Kit, 2700-6500K LED Photography Lighting with 18” Quick-Release Softbox/Bowens Mount/Cooling System/Remote/Tripod, Video Light for Video Recording/Streaming/Portraits",
       "image": "https://m.media-amazon.com/images/I/41CqzCXk27L._SL500_.jpg",
       "price": 69.99,
-      "originalPrice": 99.99,
-      "percentOff": 30,
+      "originalPrice": 77.97,
+      "percentOff": 10,
       "category": "Tech",
       "url": "https://www.amazon.com/dp/B0GYF7PRYR?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
       "added": "2026-12-09",
@@ -2242,8 +2563,7 @@
       "features": [
         "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
         "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-12T16:46:43.343Z"
+      ]
     }
   ]
 }
