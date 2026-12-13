@@ -8490,6 +8490,51 @@
         }
       ],
       "requests": 14
+    },
+    {
+      "checkedAt": "2026-12-13T15:50:36.446Z",
+      "checked": 133,
+      "unchanged": 130,
+      "updated": 3,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B081LMW4VH",
+          "title": "Renegade Game Studios Power Rangers Zeo Ranger Pack Board Game Expansion | Expansion for Heroes of the Grid, Includes 5 Playable Figures, Character Decks, Zords, for Ages 14+, 2-5 Players",
+          "url": "https://www.amazon.com/dp/B081LMW4VH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.99,
+          "newPrice": 29.9,
+          "oldPercentOff": 33,
+          "newPercentOff": 34,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B010B2KZH4",
+          "title": "simplehuman Code D 60 Count, Dispenser Pack Custom Fit Liners, Drawstring Trash Bags, 20 Liter / 5.3 Gallon, White",
+          "url": "https://www.amazon.com/dp/B010B2KZH4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.22,
+          "newPrice": 14.14,
+          "oldPercentOff": 21,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09SKLHZMP",
+          "title": "Cole Haan Men's 5.Zerogrand Wing Oxfords, Black/Pavement/Stormcloud, 11-M US",
+          "url": "https://www.amazon.com/dp/B09SKLHZMP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 167.14,
+          "newPrice": 167.11,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 14
     }
   ]
 }
