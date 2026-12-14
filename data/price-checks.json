@@ -8657,6 +8657,84 @@
         }
       ],
       "requests": 14
+    },
+    {
+      "checkedAt": "2026-12-14T08:49:35.607Z",
+      "checked": 129,
+      "unchanged": 123,
+      "updated": 3,
+      "removed": 1,
+      "unavailable": 2,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0BDGMNF6V",
+          "title": "HyperX Cloud Stinger 2 Core Wired Gaming Headset for PlayStation | Wired Connectivity | 40mm Drivers | Swivel-to-Mute Mic | Lightweight",
+          "url": "https://www.amazon.com/dp/B0BDGMNF6V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 24.99,
+          "newPrice": 24.99,
+          "oldPercentOff": 38,
+          "newPercentOff": 38,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0D127437W",
+          "title": "AGYM Cat Toys for Indoor Cats, 60 Pack Interactive Cat Spring Toys | Colorful Durable Plastic Coils, Bounce & Roll for Hunting, Chasing and Biting, Bulk Toys for Bored Adult Cats Self Play",
+          "url": "https://www.amazon.com/dp/B0D127437W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 6.98,
+          "newPrice": 6.99,
+          "oldPercentOff": 22,
+          "newPercentOff": 22,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B081LMW4VH",
+          "title": "Renegade Game Studios Power Rangers Zeo Ranger Pack Board Game Expansion | Expansion for Heroes of the Grid, Includes 5 Playable Figures, Character Decks, Zords, for Ages 14+, 2-5 Players",
+          "url": "https://www.amazon.com/dp/B081LMW4VH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 27.97,
+          "newPrice": 29.99,
+          "oldPercentOff": 38,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BZ8FFPQL",
+          "title": "Valentino Born in Roma Uomo Intense Eau de Parfum Mens Cologne - 3.4 Fl Oz | Fougère Ambery Fragrance with Notes of Vanilla, Lavender & Vetiver, Long-Lasting Mens Cologne Best for Evening & Cool Seasons",
+          "url": "https://www.amazon.com/dp/B0BZ8FFPQL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 132,
+          "newPrice": null,
+          "oldPercentOff": 20,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0H7VTTX7C",
+          "title": "Luvknit Solar Power Bank 20000mAh, 22.5W Fast Charging Portable Charger with 27.6-Inch Retractable USB-C Cable, Lightning Adapter, Magnetic Wireless Charging for Camping, Travel and Emergencies",
+          "url": "https://www.amazon.com/dp/B0H7VTTX7C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 42.99,
+          "newPrice": 42.98,
+          "oldPercentOff": 28,
+          "newPercentOff": 28,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CWS6WV23",
+          "title": "Turtle Beach Recon 70 Wired Multiplatform Gaming Headset for PS5, PC, Xbox | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Flip-to-Mute Mic, 40mm Speakers, Lightweight, Soft Earpads, Black",
+          "url": "https://www.amazon.com/dp/B0CWS6WV23?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.99,
+          "newPrice": 39.94,
+          "oldPercentOff": 25,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        }
+      ],
+      "requests": 13
     }
   ]
 }
