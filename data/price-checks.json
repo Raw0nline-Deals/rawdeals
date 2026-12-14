@@ -8535,6 +8535,128 @@
         }
       ],
       "requests": 14
+    },
+    {
+      "checkedAt": "2026-12-14T06:53:29.448Z",
+      "checked": 136,
+      "unchanged": 126,
+      "updated": 3,
+      "removed": 4,
+      "unavailable": 3,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0B3Y28N87",
+          "title": "Prada Paradoxe by Prada for Women 3.0 oz Eau de Parfum Spray Rechargeable",
+          "url": "https://www.amazon.com/dp/B0B3Y28N87?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 118.96,
+          "newPrice": 106.99,
+          "oldPercentOff": 34,
+          "newPercentOff": 41,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0B3ZJDC15",
+          "title": "Victoria's Secret Aqua Kiss Mist & Lotion Set",
+          "url": "https://www.amazon.com/dp/B0B3ZJDC15?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.06,
+          "newPrice": 18.36,
+          "oldPercentOff": 32,
+          "newPercentOff": 34,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0BL42JY41",
+          "title": "Hefty Ultra Strong 13 Gallon Trash Bags, Tall Kitchen Trash Bags 13 Gallon Size, Resist Leaks, Punctures, and Rips, Continuous Odor Control, White, Fabuloso Lemon Scent, 110 Bags",
+          "url": "https://www.amazon.com/dp/B0BL42JY41?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.4,
+          "newPrice": 23.22,
+          "oldPercentOff": 28,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B081LMW4VH",
+          "title": "Renegade Game Studios Power Rangers Zeo Ranger Pack Board Game Expansion | Expansion for Heroes of the Grid, Includes 5 Playable Figures, Character Decks, Zords, for Ages 14+, 2-5 Players",
+          "url": "https://www.amazon.com/dp/B081LMW4VH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.9,
+          "newPrice": 27.97,
+          "oldPercentOff": 34,
+          "newPercentOff": 38,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09XKBZ112",
+          "title": "FIFINE A6TB USB Streaming Microphone Kit, RGB Condenser Mic with Boom Arm | Mute Button, RGB Indicator, Gain Control, Cardioid pickup, Pop Filter, for PC PS5/Mac Gaming Discord Twitch Podcasts",
+          "url": "https://www.amazon.com/dp/B09XKBZ112?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 41.73,
+          "newPrice": 52.99,
+          "oldPercentOff": 21,
+          "newPercentOff": 0,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0HF3X1TLK",
+          "title": "Relivoween 50FT Permanent Outdoor Lights, 2026 Upgraded RGB+IC Eave Lights | 16 Million Colors & 100+ Scene Modes, Individual LED Control, App & Remote Control, IP67 Waterproof, DIY Music Sync Modes",
+          "url": "https://www.amazon.com/dp/B0HF3X1TLK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.99,
+          "newPrice": 29.99,
+          "oldPercentOff": 57,
+          "newPercentOff": 57,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0D79HHW99",
+          "title": "PowerA Enhanced Wireless Controller for Nintendo Switch/Switch 2 / Switch Lite/OLED Model - Color Splash Heros - Gamepad, game controller, Officially Licensed",
+          "url": "https://www.amazon.com/dp/B0D79HHW99?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 51.1,
+          "newPrice": 59.9,
+          "oldPercentOff": 27,
+          "newPercentOff": 14,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0HP1VXXMJ",
+          "title": "for MagSafe Power Bank 10000mAh, Magnetic Portable Charger with Stand | 20W Fast Charging, Travel Essentials Wireless Battery Pack for iPhone 18/17/16/15/14 Air & Android, USB C Charging (In&Out)",
+          "url": "https://www.amazon.com/dp/B0HP1VXXMJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 20.99,
+          "newPrice": 33.85,
+          "oldPercentOff": 38,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0H6CMTGL4",
+          "title": "Lacoste Men's L003 2K24 Sneakers Dark Grey/Black, 8 Medium",
+          "url": "https://www.amazon.com/dp/B0H6CMTGL4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 111.99,
+          "newPrice": 160,
+          "oldPercentOff": 30,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B09SKLHZMP",
+          "title": "Cole Haan Men's 5.Zerogrand Wing Oxfords, Black/Pavement/Stormcloud, 11-M US",
+          "url": "https://www.amazon.com/dp/B09SKLHZMP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 167.11,
+          "newPrice": 167.1,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 14
     }
   ]
 }
