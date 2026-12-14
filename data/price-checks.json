@@ -8769,6 +8769,95 @@
         }
       ],
       "requests": 13
+    },
+    {
+      "checkedAt": "2026-12-14T17:10:38.244Z",
+      "checked": 126,
+      "unchanged": 119,
+      "updated": 4,
+      "removed": 3,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0B3ZJDC15",
+          "title": "Victoria's Secret Aqua Kiss Mist & Lotion Set",
+          "url": "https://www.amazon.com/dp/B0B3ZJDC15?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 18.36,
+          "newPrice": 17.47,
+          "oldPercentOff": 34,
+          "newPercentOff": 38,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B081LMW4VH",
+          "title": "Renegade Game Studios Power Rangers Zeo Ranger Pack Board Game Expansion | Expansion for Heroes of the Grid, Includes 5 Playable Figures, Character Decks, Zords, for Ages 14+, 2-5 Players",
+          "url": "https://www.amazon.com/dp/B081LMW4VH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.99,
+          "newPrice": 25.18,
+          "oldPercentOff": 33,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B08XQNCXMH",
+          "title": "Rabanne Invictus Eau de Toilette Cologne for Men - 6.8 oz | Long Lasting Woody Aquatic Men's Cologne, Marine, Grapefruit & Guaiac Wood - Trophy Bottle French Fragrance Spray from Paris",
+          "url": "https://www.amazon.com/dp/B08XQNCXMH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 141.6,
+          "newPrice": 177,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B09R4PPDJP",
+          "title": "Rabanne 1 Million Elixir Parfum Intense for Men - 6.8 oz | Long Lasting Luxury Cologne for Men with Rose Damascena, Vanilla Absolute & Cedarwood - Men's Fragrance Spray",
+          "url": "https://www.amazon.com/dp/B09R4PPDJP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 179.2,
+          "newPrice": 224,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0DDPYQTXR",
+          "title": "Cutluxe Butcher Knife Set, Brisket, Breaking & Boning Knife for Meat | BBQ Carving & Slicing Blades, Ultra Sharp German Steel, Full Tang Ergonomic Handles – Grilling Gift",
+          "url": "https://www.amazon.com/dp/B0DDPYQTXR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 65.54,
+          "newPrice": 64.99,
+          "oldPercentOff": 51,
+          "newPercentOff": 52,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00YXO5UKY",
+          "title": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5, Xbox, PC | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Removable Mic, 40mm Speakers, In-Line Controls, Lightweight, Black Blue",
+          "url": "https://www.amazon.com/dp/B00YXO5UKY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.99,
+          "newPrice": 27.38,
+          "oldPercentOff": 29,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B00SAYCXWG",
+          "title": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series | Wired Connectivity | 7.1 Surround Sound | Detachable Mic | Memory Foam",
+          "url": "https://www.amazon.com/dp/B00SAYCXWG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 59.99,
+          "newPrice": 59.95,
+          "oldPercentOff": 25,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 13
     }
   ]
 }
