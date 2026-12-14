@@ -8735,6 +8735,40 @@
         }
       ],
       "requests": 13
+    },
+    {
+      "checkedAt": "2026-12-14T10:32:41.291Z",
+      "checked": 126,
+      "unchanged": 124,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B010B2KZH4",
+          "title": "simplehuman Code D 60 Count, Dispenser Pack Custom Fit Liners, Drawstring Trash Bags, 20 Liter / 5.3 Gallon, White",
+          "url": "https://www.amazon.com/dp/B010B2KZH4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.14,
+          "newPrice": 14.18,
+          "oldPercentOff": 21,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00SAYCXWG",
+          "title": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series | Wired Connectivity | 7.1 Surround Sound | Detachable Mic | Memory Foam",
+          "url": "https://www.amazon.com/dp/B00SAYCXWG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 59.95,
+          "newPrice": 59.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 13
     }
   ]
 }
