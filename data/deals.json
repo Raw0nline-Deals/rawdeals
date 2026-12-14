@@ -2,6 +2,377 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0BDGMNF6V",
+      "title": "HyperX Cloud Stinger 2 Core Wired Gaming Headset for PlayStation | Wired Connectivity | 40mm Drivers | Swivel-to-Mute Mic | Lightweight",
+      "image": "https://m.media-amazon.com/images/I/31P+wV8+1TL._SL500_.jpg",
+      "price": 24.99,
+      "percentOff": 38,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BDGMNF6V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "Lightweight comfort: Soft ear cushions provide a comfortable fit, and the flexible mic can be positioned just as you like.",
+        "Crisp, clear in-game sound: Cloud Stinger 2 Core’s 40mm directional drivers are tuned to provide enhanced bass for impactful, immersive game audio."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B08CS2B781",
+      "title": "PetAmi Dog Travel Backpack 27L Airline Approved Pet Supplies Bag, Dark Gray | Cat Traveling Suitcase Organizer for Weekend Road Trip Camping, 2 Food Container, 2 Collapsible Bowl & Poop Bag Dispenser",
+      "image": "https://m.media-amazon.com/images/I/512pLnXrLQL._SL500_.jpg",
+      "price": 29.99,
+      "percentOff": 51,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B08CS2B781?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 60.99,
+      "features": [
+        "SPACIOUS DOG TRAVEL BAG BACKPACK: Measuring 13 x 8 x 16 inches with 27L of room, this dog travel backpack holds everything you need for a weekend trip or up to 4 days — food, toys, pee pads, leashes, and medications in one organized bag. Larger than typical 22–25L travel bags, built for road trips,",
+        "KEEP YOUR DOG FED AND HYDRATED ALL TRIP - 2 FOOD CONTAINERS, 2 BOWLS: Two 4L food containers (~17 cups each) store several days of dry kibble, fresh and ready to serve. Two collapsible silicone bowls fold flat when not in use and pop open instantly at the trailhead, campsite, or rest stop so your do"
+      ]
+    },
+    {
+      "id": "B0CD8B3T37",
+      "title": "Victoria's Secret Bare Eau de Parfum, Bare Rose - 1.7 fl oz",
+      "image": "https://m.media-amazon.com/images/I/31519xiwwpL._SL500_.jpg",
+      "price": 35.74,
+      "percentOff": 40,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0CD8B3T37?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 59.95,
+      "expires": "2026-12-15",
+      "features": [
+        "Fresh and floral, Bare Rose blends vivid petals and warm woods with a proprietary blend of musks that mixes with your body chemistry to reveal your signature.",
+        "Fragrance type: Warm Floral"
+      ]
+    },
+    {
+      "id": "B0GR6M1Q5C",
+      "title": "Finish Quantum Dishwasher Pods, Dish Detergent, Fresh Scent, 100ct | Dishwasher Detergent Dish Soap, Dishwasher Tabs, Dish Detergent Pods, Removes 24HR Dried-On Stains & Grease",
+      "image": "https://m.media-amazon.com/images/I/51L0hcDbaSL._SL500_.jpg",
+      "price": 17.18,
+      "percentOff": 21,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0GR6M1Q5C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 21.69,
+      "features": [
+        "QUANTUM DISHWASHER PODS: Finish Quantum delivers an effortless clean for tough loads, from the #1 Auto Dishwashing Global Brand1.",
+        "ADVANCED DISHWASHER PODS: Unleash the Quantum Leap with Finish Quantum dishwasher tabs that deliver 2X GREASE FIGHTING POWER*, making them powerful dishwasher detergent pods."
+      ]
+    },
+    {
+      "id": "B00N1YPXW2",
+      "title": "Logitech Creators Blue Yeti USB Microphone for PC, Mac, Gaming, Recording, Streaming, Podcasting, Studio and Computer Condenser Mic with Blue VO!CE effects, 4 Pickup Patterns, Plug and Play - Blackout",
+      "image": "https://m.media-amazon.com/images/I/31pNbKm0grL._SL500_.jpg",
+      "price": 69.99,
+      "percentOff": 50,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B00N1YPXW2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 139.99,
+      "features": [
+        "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
+        "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
+      ]
+    },
+    {
+      "id": "B0D127437W",
+      "title": "AGYM Cat Toys for Indoor Cats, 60 Pack Interactive Cat Spring Toys | Colorful Durable Plastic Coils, Bounce & Roll for Hunting, Chasing and Biting, Bulk Toys for Bored Adult Cats Self Play",
+      "image": "https://m.media-amazon.com/images/I/516kXKiCV6L._SL500_.jpg",
+      "price": 6.98,
+      "percentOff": 22,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0D127437W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 8.99,
+      "expires": "2026-12-14",
+      "features": [
+        "60 Pack Cat Spring Toys Set – Keep kitties busy with a bulk variety bundle of colorful plastic spiral springs. This multicolor set is perfect for indoor cats, kittens, and feline friends who love to bat, swat, chase, and pounce.",
+        "Interactive Play for Active Exercise – These bouncy cat springs encourage jumping, pouncing, chasing, and hunting instincts, helping indoor kitty cats stay active while providing boredom relief and daily mental stimulation."
+      ]
+    },
+    {
+      "id": "B0B3Y28N87",
+      "title": "Prada Paradoxe by Prada for Women 3.0 oz Eau de Parfum Spray Rechargeable",
+      "image": "https://m.media-amazon.com/images/I/41fTkgQTrKL._SL500_.jpg",
+      "price": 118.96,
+      "percentOff": 34,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0B3Y28N87?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 180,
+      "features": [
+        "Launched by the design house of Prada",
+        "This Amber Floral fragrance has a blend of orange blossom, neroli, vanilla, jasmine, pear, musk, amber, tangerine, bergamot, and benzoin"
+      ]
+    },
+    {
+      "id": "B0CFG7JSW7",
+      "title": "Scrub Daddy Kitchen Sponge (6) + Daddy Caddy Sponge Holder for Kitchen Sink | FlexTexture Dish Scrubber, Sponge Holder Included, Non-Scratch on 25+ Surfaces, Odor-Resistant, Dishwasher Safe, BPA-Free",
+      "image": "https://m.media-amazon.com/images/I/41e0oCbbAZL._SL500_.jpg",
+      "price": 17.58,
+      "percentOff": 20,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0CFG7JSW7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 21.97,
+      "expires": "2026-12-25",
+      "features": [
+        "Complete Scrub Daddy Set: Includes 6 Scrub Daddy sponges plus a Daddy Caddy sponge holder for your kitchen sink, the perfect home for your dish scrub. Safe on over 25+ surfaces, these scrubbers tackle dishes, pots and pans without leaving a mark.",
+        "You Control the Scrub: FlexTexture foam firms up in cold water for baked-on messes and softens in warm water for light cleaning, while the signature smiley face grips your fingers and its mouth cleans both sides of spoons and utensils."
+      ]
+    },
+    {
+      "id": "B06XCKGLTP",
+      "title": "FIFINE K669B USB Microphone, Condenser Recording Mic for Vocals, Meeting | Metal Cardioid Laptop Mic for MAC OS, Windows, Voice Overs, Streaming, Online Meeting and YouTube Videos",
+      "image": "https://m.media-amazon.com/images/I/41t4ZWLwumL._SL500_.jpg",
+      "price": 23.93,
+      "percentOff": 35,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B06XCKGLTP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 36.99,
+      "expires": "2026-12-22",
+      "features": [
+        "[Convenient Setup] Plug and play recording USB microphone for PC, with 5.9-Foot USB cable included for computer PC laptop, is connected directly to USB-A port for recording music, computer singing or podcast. The office condenser microphone for computer is easy to use and install. (NOT compatible wi",
+        "[Durable Metal Design] Solid sturdy metal construction design, the computer microphone for Zoom meetings with stable tripod stand is convenient when you are doing voice overs or livestreams on YouTube. Durable material extends the service life of the voice-over microphone."
+      ]
+    },
+    {
+      "id": "B00E0HQA7G",
+      "title": "Oxbow Vitamin C Guinea Pig Supplement, High-Fiber Timothy Hay, 4.2 oz | Stabilized Vitamin C, High Fiber, Guinea Pig Vitamin C, Timothy Hay, Immune Health, Small Pet Supplies, Vet Recommended",
+      "image": "https://m.media-amazon.com/images/I/41Bxw4Rk8vL._SL500_.jpg",
+      "price": 7.99,
+      "percentOff": 20,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B00E0HQA7G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.99,
+      "features": [
+        "PREMIUM INGREDIENTS: This high-fiber supplement is formulated with stabilized Vitamin C and other vital ingredients to support the health of your guinea pig, rabbits, and other small pets; A perfect addition to guinea pig food and pet vitamins",
+        "DIGESTIVE SYSTEM SUPPORT: High-fiber Timothy hay, a great source of natural vitamin C, supports a healthy digestive system in guinea pigs and other small animals; Ideal for pets that need digestive and immune support along with essential vitamin C"
+      ]
+    },
+    {
+      "id": "B0B3ZJDC15",
+      "title": "Victoria's Secret Aqua Kiss Mist & Lotion Set",
+      "image": "https://m.media-amazon.com/images/I/41rDGdz+AOL._SL500_.jpg",
+      "price": 19.06,
+      "percentOff": 32,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0B3ZJDC15?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.99,
+      "features": [
+        "Scent notes of cool waters, bright daisy, make a splash.",
+        "Set includes Aqua Kiss 8.4oz Mist and Aqua Kiss 8.4oz Nourishing Hand & Body Lotion."
+      ]
+    },
+    {
+      "id": "B0FWFGD7Q6",
+      "title": "Scrub Daddy Mickey & Minnie Mouse Dish Sponges - Includes 2 Scrub Daddy Kitchen Sponges & 2 Scrub Mommy Dish Scrubbers - Dual-Sided, Odor-Resistant & Scratch-Free - Special Edition Set (4 Count)",
+      "image": "https://m.media-amazon.com/images/I/51mq6f15TgL._SL500_.jpg",
+      "price": 14.79,
+      "percentOff": 20,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0FWFGD7Q6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 18.49,
+      "expires": "2026-12-25",
+      "features": [
+        "4 Count Pack - Includes four special edition Disney Mickey & Minnie Mouse shaped sponges; 2 Minnie Scrub Mommy sponges and 2 Mickey Scub Daddy scrubbers.",
+        "Scratch-Free - Safe to use on 25+ surfaces including non-stick cookware, stainless steel, glass, and more."
+      ]
+    },
+    {
+      "id": "B08DHH74JQ",
+      "title": "Logitech G ASTRO Gaming A20 Gen 2 Wireless Headset PlayStation - White/Blue | Compatible with PlayStation 5, PlayStation 4, PC, Mac",
+      "image": "https://m.media-amazon.com/images/I/41RFDLcL4fL._SL500_.jpg",
+      "price": 89.99,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B08DHH74JQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 119.99,
+      "features": [
+        "Up to 15m wireless range: Removing the boundaries of wires, the 2.4 GHz wireless signal provides a range of up to 15m",
+        "Cross-platform connectivity: With our new USB transmitter, you can easily connect cross-platform between console and PC; separately sold console-specific USB transmitters allow for cross-console compatibility using the same headset"
+      ]
+    },
+    {
+      "id": "B0CP8ZNLQG",
+      "title": "720 Count Lavender Scented 13” x 9” Dog Poop Bags Rolls | Leakproof Strong & Sturdy Waste Bags for Doggie Cat Pet",
+      "image": "https://m.media-amazon.com/images/I/512WoXtm0mL._SL500_.jpg",
+      "price": 19.98,
+      "percentOff": 20,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0CP8ZNLQG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.99,
+      "expires": "2026-12-15",
+      "features": [
+        "【100% Leakproof】: Made of premium plastic and Strict quality control process, these dog poop bags rolls ensures 100% leakproof, keep your hands clean when picking up your lovely pet’s poop.",
+        "【Strong & Sturdy】: These strong & sturdy poop bags for dogs won’t tear easily, the double sealed bottom make sure the bags won’t bust open."
+      ]
+    },
+    {
+      "id": "B003NLV6W4",
+      "title": "Lancôme Miracle Eau de Parfum - Spicy & Floral Women's Perfume - 3.4 Fl Oz | Perfume for Women - With Notes of Magnolia, Lychee, Ginger, Jasmine & Amber - Long Lasting Fragrance",
+      "image": "https://m.media-amazon.com/images/I/31dMqRdaWoL._SL500_.jpg",
+      "price": 95.9,
+      "percentOff": 30,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B003NLV6W4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 137,
+      "expires": "2026-12-24",
+      "features": [
+        "A joyful, empowering and inspiring eau de parfum that captures the feeling that life is extraordinary. This vibrant spicy floral fragrance opens with fresh, dewy notes of lychee and freesia for a sparkling scent that feels like the dawning of a new day. It is luminous, feminine and uplifting, with a",
+        "Bursting with brilliant freesia, peppered with ginger and balanced by warm amber notes, this scent offers all day wear with a luminous floral signature. It feels vibrant, sparkling and uplifting, making everyday moments feel more joyful and extraordinary. Wear it when you want a fragrance that feels"
+      ]
+    },
+    {
+      "id": "B0GGYZVFXT",
+      "title": "Scrub Daddy Scrub Mommy Toy Story Rocket Ship FlexTexture + ResoFoam Cleaning Sponges - Non-Scratch Sponges for Everyday Cleaning - Kitchen, Bathroom & Outdoor - Kitchen Sponges for Dishes (4 Count)",
+      "image": "https://m.media-amazon.com/images/I/51VhbUUifCL._SL500_.jpg",
+      "price": 14.39,
+      "percentOff": 20,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0GGYZVFXT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 17.99,
+      "expires": "2026-12-25",
+      "features": [
+        "Toy Story Design with Everyday Function - This special edition 4-pack includes Buzz Lightyear and Alien character sponges in a collectible rocket ship box, bringing fun personality to daily cleaning while still working as practical kitchen sponges for the home.",
+        "Dual-Sided Sponge for Scrubbing and Wiping - Each dish sponge combines FlexTexture foam for scrubbing with ResoFoam for absorbency, helping clean dishes, utensils, counters, and other surfaces with the versatility shoppers expect from Scrub Daddy sponges."
+      ]
+    },
+    {
+      "id": "B0B8SNVK5K",
+      "title": "FIFINE K688 USB/XLR Dynamic Microphone for PC, Gaming, Podcast, Streaming | Studio Recording Computer Mic with Mute, Headphone Jack, Monitoring Volume Control, Windscreen, for Vocal Voice-Over, Metal",
+      "image": "https://m.media-amazon.com/images/I/319T1FNtxxL._SL500_.jpg",
+      "price": 57.79,
+      "percentOff": 21,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0B8SNVK5K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 72.99,
+      "expires": "2026-12-22",
+      "features": [
+        "[Clean Sound Quality] Featured with durability and adaptability, the metal-build podcast microphone, with SPL of 130dB, will not distort the audio from vocal, video or music recording to keep its originality. Quite directional cardioid pattern deals with background noise, like hard drives or compute",
+        "[Upgrade XLR Output] XLR microphone reduces circuit noise interference and enhances the sense of audio space. Worked with S/N Ratio higher than 80dB, the dynamic microphone upgrades dynamics and details to makes your vocal easier to resonate. Use the streaming mic with sound card or mixer equipment"
+      ]
+    },
+    {
+      "id": "B0055QAD8I",
+      "title": "Florida Water Cologne 7.5 Oz - Three (3) Plastic Bottles",
+      "image": "https://m.media-amazon.com/images/I/41Lv595cZrL._SL500_.jpg",
+      "price": 11.99,
+      "percentOff": 30,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0055QAD8I?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 17.12,
+      "features": [
+        "Refreshing and leaves the skin fragrant",
+        "Faint and elusive, yet delightful scent"
+      ]
+    },
+    {
+      "id": "B0CTJ8BSWN",
+      "title": "Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black | OBS-certified USB-C and XLR dynamic mic with stand, LED touch panel, auto level and pop filter for podcasting",
+      "image": "https://m.media-amazon.com/images/I/212+jXZ4iZL._SL500_.jpg",
+      "price": 255,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0CTJ8BSWN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 319,
+      "expires": "2026-12-31",
+      "features": [
+        "OBS CERTIFIED MICROPHONE: The MV7+ dynamic microphone delivers top-tier audio with seamless OBS integration. Voice Isolation Technology and built-in DSP ensure crystal-clear sound for podcasting, live streaming, YouTube, and content creation.",
+        "LED TOUCH PANEL WITH MUTE CONTROL: Customize your mic with a multi-color LED touch panel and choose from 16.8 million hues, monitor levels, or enable pulse effects. Tap anywhere to instantly mute during streaming, gaming, or recording sessions."
+      ]
+    },
+    {
+      "id": "B0F5LG1YKL",
+      "title": "Sol de Janeiro Cheirosa 59 Hair & Body Perfume Mist Home and Away Bundle | Full Size and Travel Size Fragrance Mist Set, 8.1 & 3 fl oz Duo",
+      "image": "https://m.media-amazon.com/images/I/31210C+ia8L._SL500_.jpg",
+      "price": 48.75,
+      "percentOff": 25,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0F5LG1YKL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-13",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 65,
+      "expires": "2026-12-25",
+      "features": [
+        "This product is a bundle of 2 items Sol de Janeiro Cheirosa Hair & Body Mist 240 ml/8.1 fl oz Sol de Janeiro Cheirosa Hair & Body Mist 90 ml/3 fl oz"
+      ]
+    },
+    {
       "id": "B0HPY31DM5",
       "title": "SKAPENDY Wireless Gaming Headset for PS5 PS4 PC Mac, 100H Playtime | 2.4GHz ≤20ms Low Latency & Bluetooth, Game/Music Modes, 50mm 3D Stereo, ENC Mic, Foldable Comfort for FPS, RPG & Multiplayer",
       "image": "https://m.media-amazon.com/images/I/41KnCFT9j6L._SL500_.jpg",
@@ -18,8 +389,7 @@
         "🔊【 Immersive 3D Stereo Sound with Deep Bass 】Powered by advanced 50mm drivers and 2.4GHz lossless wireless technology, this wireless gaming headset delivers rich bass, clear highs, and immersive 3D stereo sound. Hear every footstep, gunshot, and teammate callout with precision to stay ahead in ever",
         "🔄【 Dual Mode Flexibility & Wide Compatibility 】① This Headset for PC supports 2.4GHz USB dongle connection for PS5, PS4, PC, Switch, Mac, and laptops, delivering stable and responsive performance. ②Bluetooth mode connects easily to smobile phones, tablets, iPads, and other smart devices, and works"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B09WZMLGG8",
@@ -408,8 +778,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      ]
     },
     {
       "id": "B0HLL8FK69",
@@ -428,8 +797,7 @@
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B096Z9B5CJ",
@@ -645,8 +1013,7 @@
       "features": [
         "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
         "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      ]
     },
     {
       "id": "B0CLYX9PQ7",
@@ -781,8 +1148,7 @@
         "Wireless Freedom, Clutter-Free Desktop: Cut messy cords and embrace true wireless recording. The DGM20W wireless usb gaming microphone eliminates cable mess with a minimalist design, freeing content creators to record anytime, anywhere without interference or space restrictions, enjoying total freed",
         "Dual-Mode Connectivity & Broad Compatibility: Plug-and-play 2.4G wireless and USB wired modes. The included USB-C receiver and USB adapter cable meet the different interface connection needs of various devices.The wireless gaming mic works smoothly with your computer, laptop, iphone, android phone a"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B0DDPYQTXR",
@@ -898,8 +1264,7 @@
         "【Dual-Mode Wireless with Ultra-Low Latency】Enjoy both 2.4 GHz and Bluetooth 5.4 connectivity with a guaranteed maximum latency of 20 ms. Whether you’re on devices, you get rock-solid audio synchronization for split-second reactions.",
         "【4-in-1 Universal Connectivity】AOC PS5 Headset is equipped with USB-A, Type-C, Bluetooth 5.4, and 3.5 mm wired modes, this single gaming headset wireless plugs into consoles, mobile devices, and more—eliminating the need for multiple adapters or extra purchases. * Bluetooth modes are incompatible wi"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B0CB6MR12S",
@@ -1488,8 +1853,7 @@
         "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headset wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enjoy",
         "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headset helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B0HBW7JDPT",
@@ -1567,8 +1931,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B0F34FK9HW",
@@ -1626,8 +1989,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for recording vocals, podcasts and Skype. Studio microphone for recording vocals is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      ]
     },
     {
       "id": "B0CCL61G7J",
@@ -1901,8 +2263,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B0D8YYZG1B",
@@ -2077,63 +2438,6 @@
       "lastChecked": "2026-12-13T15:50:36.446Z"
     },
     {
-      "id": "B000WLHNP2",
-      "title": "Cento Tomato Puree, 28 Oz, Thick Puree from Red, Ripe Tomatoes on the Vine, Seeded & Strained, Not from Concentrate for Marinara, Pasta, Salsa, Soup, Pizza Sauce - Gluten-Free, BPA Free, Non-GMO",
-      "image": "https://m.media-amazon.com/images/I/5125kshhmsL._SL500_.jpg",
-      "price": 2.75,
-      "percentOff": 50,
-      "category": "Food",
-      "url": "https://www.amazon.com/dp/B000WLHNP2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 5.45,
-      "features": [
-        "Packed with Flavor: Picked at the peak of freshness, our tomatoes are seeded and strained then fresh packed to preserve their fresh taste. Smooth, thick and deep in flavor, it's ideal for the perfect pizza sauce",
-        "Crafted with Excellence: All Cento Products are made with the freshest ingredients available. We maintain strict specifications, from seed to shelf, to ensure superior quality"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0FBWRJR54",
-      "title": "G4Free Maternity Dress Pants Pregnancy Flare Leggings,Black,L,Regular | Two Practical Pockets,Over the Belly,Stretchy,Buttery Soft,for Yoga,Office or Casual Lounge",
-      "image": "https://m.media-amazon.com/images/I/31RPXBcoCLL._SL500_.jpg",
-      "price": 14.99,
-      "percentOff": 58,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0FBWRJR54?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 35.99,
-      "features": [
-        "Designed for casual or yoga",
-        "BareFeel fabric, skin-like touch, extremely butter soft on body, feel barely there, matte finish"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0F4X4TZD8",
-      "title": "adidas Unisex-Kids Fortarun 4.0 BOA, Crystal White/Grey/Lucid Pink, 1",
-      "image": "https://m.media-amazon.com/images/I/31TRQ9EtEsL._SL500_.jpg",
-      "price": 40.13,
-      "percentOff": 38,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0F4X4TZD8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 65,
-      "features": [
-        "INSTANT, SECURE FIT: Micro-adjustable dial technology engineered to perform in tough conditions lets kids customize their fit instantly; turn the dial for quick adjustments to deliver a secure, precision fit without hassling with laces",
-        "PLUSH ULTRA-SOFT CUSHIONING: Experience plush comfort with extra cushioning that makes every step feel like walking on clouds; this innovative midsole technology delivers support for activities and all-day wear"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
       "id": "B0CWS6WV23",
       "title": "Turtle Beach Recon 70 Wired Multiplatform Gaming Headset for PS5, PC, Xbox | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Flip-to-Mute Mic, 40mm Speakers, Lightweight, Soft Earpads, Black",
       "image": "https://m.media-amazon.com/images/I/31UXgBMnRGL._SL500_.jpg",
@@ -2141,7 +2445,7 @@
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0CWS6WV23?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
+      "added": "2026-12-13",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2150,237 +2454,7 @@
         "On-Ear Volume Control",
         "Convenient Flip-To-Mute Mic"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B003M0ZDAM",
-      "title": "Kraft Mac and Cheese, 4 Boxes, for Easy Dinner or Dinner Sides, Original Flavor, No Artificial Flavors, Preservatives or Dyes, 7.25 oz",
-      "image": "https://m.media-amazon.com/images/I/51y6Ulr7P7L._SL500_.jpg",
-      "price": 3.9,
-      "percentOff": 44,
-      "category": "Food",
-      "url": "https://www.amazon.com/dp/B003M0ZDAM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 6.92,
-      "features": [
-        "KRAFT MAC AND CHEESE: Four 7.25 oz boxes of Kraft Original Mac & Cheese Macaroni and Cheese Dinner",
-        "CHEESY DELICIOUSNESS: Help yourself to the comforting taste you love with our box mac and cheese"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0C24NCRHX",
-      "title": "The Children's Place,Long Sleeve Thermal Henley Shirt,Medium (7/8)",
-      "image": "https://m.media-amazon.com/images/I/51g6JhhAFJL._SL500_.jpg",
-      "price": 14.38,
-      "percentOff": 42,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0C24NCRHX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.95,
-      "features": [
-        "HENLEY TOP — An everyday top with a classic button placket",
-        "FABRIC — Made of 60% cotton/40% polyester waffle"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0F4W9RKLN",
-      "title": "adidas Men's Response Pace Running, Grey/Grey, 5",
-      "image": "https://m.media-amazon.com/images/I/315NeN3ZnEL._SL500_.jpg",
-      "price": 20.86,
-      "percentOff": 68,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0F4W9RKLN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 65,
-      "features": [
-        "Shoes with Cloudfoam midsole cushioning for comfort and support.",
-        "Regular fit"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0CJJWRM64",
-      "title": "The Children's Place,Athletic Performance Short Sleeve Tee,Small (5/6)",
-      "image": "https://m.media-amazon.com/images/I/31fdFltgFoL._SL500_.jpg",
-      "price": 8.97,
-      "percentOff": 40,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0CJJWRM64?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 14.95,
-      "features": [
-        "PERFORMANCE TOP — Made for movement with quick drying and moisture wicking technology.",
-        "FABRIC — Made of 100% polyester interlock"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0HBX2B7SW",
-      "title": "KLVEE Thermal Underwear for Women Set, Long Johns with Thumbhole Base Layer | Fleece Lined Long Sleeve Shirts Leggings Top, Moisture Wicking Heat Retention for Outdoor Winter Cold Weather, Lounge Set",
-      "image": "https://m.media-amazon.com/images/I/316gP7XBewL._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 55,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0HBX2B7SW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 21.99,
-      "features": [
-        "Built for Cold Mornings Without the Bulk: This long johns for women thermal uses a close-to-body slim fit cut that traps body heat while staying thin enough to slide under jeans, sweaters, or work clothes. The fitted top and leggings move with you instead of bunching at the waist or knees, so you ca",
-        "Thumbholes Keep Sleeves Down and Hands Covered: Thermals for women with thumbholes in a 4-way stretch knit anchor each sleeve at the wrist, so the cuff stops sliding up every time you reach, drive, or pull on a jacket. The loop also covers the back of your hand for extra warmth on days you skip glov"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0FXJXWPCQ",
-      "title": "adidas Mens Supernova Rise 3 Running Sneakers Shoes - Blue - Size 9 M",
-      "image": "https://m.media-amazon.com/images/I/316ARnGRkFL._SL500_.jpg",
-      "price": 98.06,
-      "percentOff": 27,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0FXJXWPCQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 134.12,
-      "features": [
-        "Regular fit",
-        "Laces"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0C6GZSWQY",
-      "title": "2-Set Boys Thermal Underwear Set Fleece Lined Compression Long Johns 2B L | Ultra-Soft Warmth, High Elasticity, Quick-Dry Fabric, Base Layer, Leggings, Shirt, Soccer, Skiing, Hockey, Campus, Youth, Kid",
-      "image": "https://m.media-amazon.com/images/I/41z8D0XFbsL._SL500_.jpg",
-      "price": 19.98,
-      "percentOff": 33,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0C6GZSWQY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "Thermal Fabric and Cozy: Our thermal underwear for kids is crafted with a fleece-lined interior that locks in body heat. Whether your children are building snowmen in the snow, attending classes at school, or going on weekend outings, these boys thermal set will provide them with ample warmth and co",
-        "Moisture-Wicking: The quick-drying fabric absorbs and evaporates moisture rapidly. The moisture-wicking technology of these boys thermal underwear set reduces sweat buildup on your children's bodies during snowball fights, playground chases or workouts, keeping the thermal base layer dry and comfort"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0CKMB663F",
-      "title": "Adidas Unisex-Kids Lite Racer Adapt 7.0, Black/Black/Grey, 8K",
-      "image": "https://m.media-amazon.com/images/I/31X4kNUNcNL._SL500_.jpg",
-      "price": 33.75,
-      "percentOff": 25,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0CKMB663F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 45,
-      "features": [
-        "The Cloudfoam midsole delivers lightweight cushioning for all-day comfort, while the stretchy textile upper ensures a flexible, sock-like fit. Elastic laces provide a secure, fuss-free fit, perfect for active kids on the move.",
-        "NARROW FIT: Features a narrow fit through the toe box, making them best suited for customers with regular or slim-width feet. If you prefer a roomier feel in the toe area, you may want to size up half a size."
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0H7W7FDYK",
-      "title": "Fleece Lined Pants Women Warm Sweatpants with Pockets(Black, 30\", M) | Water Resistant, Straight Leg, High Waist with Drawstring, Soft, Fall Winter Clothes for Hiking, Snow, Ski, Cold Weather",
-      "image": "https://m.media-amazon.com/images/I/311CiUtRJDL._SL500_.jpg",
-      "price": 26.99,
-      "percentOff": 33,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0H7W7FDYK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "expires": "2026-12-14",
-      "features": [
-        "Fleece Lined Warmth: Gentle fleece lining holds in body heat for a cozy, comfortable feel without extra bulk. Designed for 20°F–50°F, great for winter walks, hiking, and everyday wear.",
-        "Straight Leg & Inseam: Classic straight leg fit sits below the ankle. Available in 28\" and 30\" inseams for different heights. Soft stretch fabric moves with you for all day ease."
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0FXJYC71R",
-      "title": "adidas Mens Supernova Rise 3 Running Sneakers Shoes - Blue - Size 10- M | Supernova Rise 3 Running Shoe delivers daily comfort with smooth, stable support",
-      "image": "https://m.media-amazon.com/images/I/31sDcnfg8pL._SL500_.jpg",
-      "price": 99.95,
-      "percentOff": 26,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0FXJYC71R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 135.95,
-      "features": [
-        "Regular fit",
-        "Laces"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0841X35YN",
-      "title": "TELALEO Boys Thermal Set Fleece Lined Youth Compression Shirt Pants 1B-M | Boys thermal underwear set; youth athletic baselayer set for skiing、soccer、football；cold weather sport gear for kids",
-      "image": "https://m.media-amazon.com/images/I/31k39ti52HL._SL500_.jpg",
-      "price": 14.98,
-      "percentOff": 38,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0841X35YN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 23.97,
-      "features": [
-        "85% Polyester / 15% Spandex (elastic fabric), Fleece Lined.",
-        "Feature: TELALEO Boys long sleeve compression shirts use stretchy brushed inner fleece material,thick and thermal, keeps your children warm in cold winter days."
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B07ZBYPV89",
-      "title": "DEVOROPA Youth Boys Compression Thermal Shirts Long Sleeve Undershirt Fleece Baselayer Mock Top Black XS",
-      "image": "https://m.media-amazon.com/images/I/31CbvEaC+BL._SL500_.jpg",
-      "price": 14.99,
-      "percentOff": 25,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B07ZBYPV89?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.99,
-      "features": [
-        "Soft and thick thermal fabric with a brushed interior provides better compression support and extra warmth. For all-over warmth, pair the shirts with our youth boys tights",
-        "Fast-drying exterior material wicks sweat away keeps your kids cool and comfort"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B0B1VVM7WF",
@@ -2416,8 +2490,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      ]
     },
     {
       "id": "B0HKS8TCPG",
@@ -2437,8 +2510,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B00YXO5UKY",
@@ -2448,7 +2520,7 @@
       "percentOff": 29,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00YXO5UKY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
+      "added": "2026-12-13",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2458,8 +2530,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
@@ -2478,27 +2549,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B07MWQBMDR",
-      "title": "Apogee Hype Mic - USB Microphone with Analog Compression for Capturing Vocals and Instruments, Streaming, Podcasting, and Gaming",
-      "image": "https://m.media-amazon.com/images/I/411gMxKJt4L._SL500_.jpg",
-      "price": 149,
-      "percentOff": 63,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B07MWQBMDR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-06",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 399,
-      "features": [
-        "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
-        "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B081415GCS",
@@ -2518,8 +2569,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2536,8 +2586,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2576,26 +2625,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-13T15:50:36.446Z"
-    },
-    {
-      "id": "B0GYF7PRYR",
-      "title": "Niceveedi Softbox Lighting Kit, 2700-6500K LED Photography Lighting with 18” Quick-Release Softbox/Bowens Mount/Cooling System/Remote/Tripod, Video Light for Video Recording/Streaming/Portraits",
-      "image": "https://m.media-amazon.com/images/I/41CqzCXk27L._SL500_.jpg",
-      "price": 69.99,
-      "originalPrice": 77.97,
-      "percentOff": 10,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0GYF7PRYR?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-12-09",
-      "sample": false,
-      "source": "api",
-      "features": [
-        "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
-        "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
-      ],
-      "lastChecked": "2026-12-13T15:50:36.446Z"
+      "priority": true
     }
   ]
 }
