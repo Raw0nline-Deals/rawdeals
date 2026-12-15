@@ -2,6 +2,374 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0DNTLYK6Z",
+      "title": "ASUS ROG Pelta Wireless Gaming Headset with Detachable Mic - Black | Tri-Mode (BT, 2.4GHz, USB-C) 50mm Titanium-Plated Drivers, 70H Battery, Ergonomic, Lightweight, for PC, PS4/5, Switch, Mobile",
+      "image": "https://m.media-amazon.com/images/I/41ojiD49RCL._SL500_.jpg",
+      "price": 64.99,
+      "percentOff": 50,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=eddie060-20",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 129.99,
+      "features": [
+        "Versatile Tri-Mode Connectivity: Features Bluetooth, 2.4GHz (via ROG SpeedNova wireless technology), and USB-C wired connection options for extensive compatibility. Enjoy lag-free audio across gaming, music, and everyday use.",
+        "Multi-Platform Compatibility: Works seamlessly across multiple devices including PC and Mac, consoles such as PlayStation (PS4/PS5), Nintendo (Switch 1/Switch 2), and mobile. The ROG Pelta is also the top choice as a ROG xbox Ally / Ally X accessories and headset."
+      ],
+      "priority": true,
+      "checkoutDiscount": true
+    },
+    {
+      "id": "B0HG9B58F6",
+      "title": "Fabric Shaver, Lint Remover Rechargeable with 3 Speeds, 6 Leaf Blades, Digital LED Display to Remove Fuzz Lint Balls for Clothes, Furniture, Sweater and Couch (Black)",
+      "image": "https://m.media-amazon.com/images/I/41TFO02bCHL._SL500_.jpg",
+      "price": 12.99,
+      "percentOff": 38,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0HG9B58F6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 21,
+      "features": [
+        "FABRIC SHAVER FOR CLOTHING: This fabric shaver comes with three sizes of holes to effectively clear all types of lint. This product can be used for winter coats, scarves, gloves, plush toys, bedding, sheets and other types of fabrics to keep clothes looking new.",
+        "RECHARGEABLE: The fabric shaver can be charged via Type-C charging port, mobile power, laptop and car power.The lint remover can be fully charged in just 2.4 hours, and the 800 mAh high-capacity battery says goodbye to the hassle of frequent battery replacements."
+      ]
+    },
+    {
+      "id": "B09JKVKC47",
+      "title": "LEGO Classic Green Baseplate 11023 | Square 32x32 Stud Foundation, Ages 4+, Build, Play & Display",
+      "image": "https://m.media-amazon.com/images/I/51eu6sXVh6L._SL500_.jpg",
+      "price": 5.79,
+      "percentOff": 28,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B09JKVKC47?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 7.99,
+      "features": [
+        "A foundation for creative play – This 32x32-stud baseplate provides an open landscape for all kinds of LEGO creations",
+        "Sturdy and durable – 1,024 aligned studs provide builders with a firm and durable grip for their LEGO building bricks"
+      ]
+    },
+    {
+      "id": "B088H5V854",
+      "title": "NuGo Dark, Pretzel & PB Cup, 12 Vegan Protein Bar, Gluten Free, 24 Count",
+      "image": "https://m.media-amazon.com/images/I/51Swm+v70AL._SL500_.jpg",
+      "price": 32.84,
+      "percentOff": 25,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B088H5V854?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 44,
+      "features": [
+        "Every NuGo Dark bar is dipped in decadent, REAL Dark Chocolate. Has the nutrition you need with the flavor you love! All of our NuGo Dark bars are Gluten Free, Vegan and have 10g-13g of quality protein.",
+        "GREAT FLAVOR: What differentiates a NuGo Dark bar from other protein bars? Flavor! Real Dark Chocolate with wholesome real ingredients provides an indulgent taste that everyone loves. Other protein bar brands like Gatorade, Kind, and Pure Protein utilize dark chocolate made from palm oil. NuGo Dark"
+      ]
+    },
+    {
+      "id": "B0FL6B5D82",
+      "title": "BIG ELEPHANT Boys Fleece Lined Zip Up Hoodie, Cotton Sweatshirt Jacket Red | Soft Cotton Feel, Cozy Fleece Interior, Lightweight Warmth, Easy Layering, Kangaroo Pocket",
+      "image": "https://m.media-amazon.com/images/I/41G+mEvI7ZL._SL500_.jpg",
+      "price": 14.99,
+      "percentOff": 50,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0FL6B5D82?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "【UNMATCHED COMFORT】BIG ELEPHANT boys' zip up hoodie sweatshirt is crafted with a cotton-blend outer layer and a cozy fleece interior, creating the ultimate comfort experience for everyday wear. This carefully selected fabric combination provides cloud-like softness and dependable warmth without feel",
+        "【ALL-DAY THERMAL WARMTH】Keep your child warm and comfortable with the kids cotton zip up fleece hoodie, crafted with a thick fleece-lined interior that traps and retains body heat on chilly days. This boys zip up outerwear delivers cozy insulation without the bulk of heavy coats, offering lightweigh"
+      ]
+    },
+    {
+      "id": "B0FP1TRW4L",
+      "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+      "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
+      "price": 67.12,
+      "percentOff": 33,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
+        "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0HH8T1W95",
+      "title": "VIISHARE Disposable Toilet Brush: Toilet Wand Kit with 48 Refills | 360° Swivel Head Hands-Free Wall-Mounted Auto Open & Close for Easy Under-Rim Cleaning",
+      "image": "https://m.media-amazon.com/images/I/41rna+NU+fL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 20,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0HH8T1W95?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.99,
+      "features": [
+        "Complete Toilet Cleaning Kit: Our all-in-one system includes an 17\" (44 cm) long-handle toilet brush, storage caddy, 48 disposable toilet bowl cleaner wands, 1 strong sticky adhesive wall pads, enough supply for 3‑4 months of everyday toilet‑bowl cleaning",
+        "360°Cleaning: The flexible rotating head can reaches under the rim, corners, drain area, thoroughly clean the inner walls of the toilet bowl without scratching the porcelain"
+      ]
+    },
+    {
+      "id": "B00AU56C5W",
+      "title": "PicassoTiles 100 Piece Magnetic Tiles, Clear 3D Building Blocks for Kids 3+ | No-limit scalable builds, hands-on magnet polarity fun, family group play, quick assemble & store, shape & color recognition",
+      "image": "https://m.media-amazon.com/images/I/51Isiza6ghL._SL500_.jpg",
+      "price": 29.99,
+      "percentOff": 25,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B00AU56C5W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "DREAM BIG & BUILD BIG - No limitations, scalable to build as big as desired by adding more pieces to create the master piece. PicassoTiles in colossal styles.",
+        "LEARNING BY PLAYING - Never too early to start developing kids creativity. Children can acquire strong sense of color, geometrical shapes including 3D forms numbers counts, magnetic polarities & architectural design at early age."
+      ]
+    },
+    {
+      "id": "B0FK5RDV8X",
+      "title": "Champion Men's Mid-Length Soft Shell Performance Jacket with Sherpa Lining, Spruce Flex Tech, Medium",
+      "image": "https://m.media-amazon.com/images/I/31u6Lbfd+9L._SL500_.jpg",
+      "price": 85.46,
+      "percentOff": 34,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0FK5RDV8X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 130,
+      "expires": "2027-01-01",
+      "features": [
+        "Secure Center Front Zipper Closure: Men's sport shell jacket offers a reliable and adjustable fit for added warmth and comfort.",
+        "Practical Pockets: Performance jacket includes two lower zipper pockets and one interior zipper pocket for secure storage of essentials."
+      ]
+    },
+    {
+      "id": "B0CWS6V29J",
+      "title": "Turtle Beach Recon 70 Wired Multiplatform Gaming Headset for PS5, PC, Xbox | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Flip-to-Mute Mic, 40mm Speakers, Lightweight, Soft Earpads, White",
+      "image": "https://m.media-amazon.com/images/I/315bnTIy-cL._SL500_.jpg",
+      "price": 29.99,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0CWS6V29J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "Premium, Noise-Isolating Ear Cushions",
+        "On-Ear Volume Control"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0BVVHZLN5",
+      "title": "PicassoTiles Clear Transparent Magnetic Tile Expansion Set STEM Educational Construction Toy Kit for Kids Age 3 Plus Magnet Building Blocks Preschool Learning Creativity and Skill Development PTE13",
+      "image": "https://m.media-amazon.com/images/I/51uhxRAIvBL._SL500_.jpg",
+      "price": 11.24,
+      "percentOff": 25,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0BVVHZLN5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "expires": "2026-12-21",
+      "features": [
+        "TRANSPARENT TILES FOR CREATIVE PLAY: This 12 piece clear tile set transforms magnetic building into a visually stunning experience. Kids can create bright, light-catching structures while developing creativity, spatial reasoning, and concentration. The see through design adds a unique dimension to p",
+        "DURABLE DESIGN WITH SNAP TOGETHER BUILDING: Each tile is built from high quality transparent ABS plastic with reinforced magnets that click together easily. Designed to withstand repeated use, these tiles allow kids to build confidently and experiment without frustration. A great option for classroo"
+      ]
+    },
+    {
+      "id": "B0HHLTJQCS",
+      "title": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr, Black | Bluetooth 6.0 Gaming Headphones with Noise Canceling Mic, 7.1 Virtual Surround, Great for Fortnite & Call of Duty/FPS Gamers",
+      "image": "https://m.media-amazon.com/images/I/41PSBRN28jL._SL500_.jpg",
+      "price": 39.98,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HHLTJQCS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2026-12-28",
+      "features": [
+        "Zero-Latency Audio for Competitive Edge: Dominate your matches with the AOC wireless gaming headset. Featuring ultra-fast 2.4GHz lossless technology (≤20ms latency), this ps5 headset ensures your audio is always perfectly synced with the action. Tuned 50mm drivers deliver clear gaming sound for foot",
+        "Crystal-Clear Squad Communication: Coordinate strategies flawlessly using the detachable, omni-directional noise-canceling microphone. Whether you are gaming in a lively dorm room or a busy living room, this ps5 headset wireless filters out background distractions, transmitting your voice with absol"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0CGY4HLPG",
+      "title": "LEGO Disney Encanto Mirabel’s Photo Frame and Jewelry Box, Buildable Disney Toy for Kids with Play Bracelet and Mirabel Madrigal Mini-Doll, Jewelry Box Gift for Girls and Boys Ages 6 and Up, 43239",
+      "image": "https://m.media-amazon.com/images/I/51CZvuuBKfL._SL500_.jpg",
+      "price": 23.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0CGY4HLPG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "LEGO Disney Encanto art and design for kids – The Mirabel’s Photo Frame and Jewelry Box building set lets girls and boys ages 6 and up have lots of fun while stretching their creativity",
+        "LEGO picture frame – The buildable set includes a small jewelry box, photo frame with stand and extra clips, wearable bracelet, plus a Mirabel LEGO Disney Encanto mini-doll figure"
+      ]
+    },
+    {
+      "id": "B0B8GRCXB6",
+      "title": "Elgato Wave DX Dynamic XLR Microphone, Cardioid Pattern | Speech-optimized capsule, Room noise rejection, No signal booster needed, Swivel mount included, Broadcast-ready",
+      "image": "https://m.media-amazon.com/images/I/41Q+cbbSDTL._SL500_.jpg",
+      "price": 79.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0B8GRCXB6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "Premium Dynamic Capsule, Speech Optimized: captures exceptional detail and clarity, warm, true-to-life sound character.",
+        "Works with any interface: any XLR preamp or audio interface, no signal booster required"
+      ]
+    },
+    {
+      "id": "B0DRW8L7HY",
+      "title": "LEGO Bluey: Bluey’s Family House 11203 | Building Toy for Boys & Girls, Ages 4+, 382 Pieces, Preschooler Toy for Pretend Play, House Playset w/ Bluey & 5 Characters",
+      "image": "https://m.media-amazon.com/images/I/51Q1nwR71rL._SL500_.jpg",
+      "price": 55.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0DRW8L7HY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "features": [
+        "FUN AT BLUEY'S HOUSE – Kids can recreate all the fun of the house from the Bluey TV show with the Bluey’s Family House building kit, designed especially for boys and girls ages 4 and up",
+        "KICK-START BUILDING FUN – A large Starter Brick, 1 buildable model per bag, and simple instructions help little builders gain confidence in their construction skills"
+      ]
+    },
+    {
+      "id": "B0FMS8TRJH",
+      "title": "LEGO Creator 3 in 1 Cute Animals: Playful Puppy Dog 31382 | Building Toys for Girls & Boys, Ages 8+, 3 Building Options, Kids Bedroom & Desk Décor, 336 Pieces, Gift for Birthdays",
+      "image": "https://m.media-amazon.com/images/I/416qjwXJjzL._SL500_.jpg",
+      "price": 23.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0FMS8TRJH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "3 IN 1 TOY FOR KIDS – LEGO Creator 3 in 1 Cute Animals: Playful Puppy Dog (31382) building toy lets boys and girls ages 8 years old and up construct 3 animal toys from 1 set of LEGO bricks",
+        "BUILD & REBUILD – Kids can dream up endless stories as they create 1 of 3 brick-built animals: a toy dog, a squirrel or a duck (models cannot be built simultaneously), then customize their builds with fun accessories like a collar and tag, toy bone, water bowl, acorn and greenery-filled pond"
+      ]
+    },
+    {
+      "id": "B0FNXM77MD",
+      "title": "LEGO Editions Cristiano Ronaldo – Soccer Highlights 43012 | Building Toys for Boys & Girls, Ages 10+, Collectible Soccer Set w/ Plaque, Bedroom Decor, 490 Pieces, Gift for Birthdays",
+      "image": "https://m.media-amazon.com/images/I/51JrhHBVtyL._SL500_.jpg",
+      "price": 23.95,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0FNXM77MD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "COLLECTIBLE FOR SOCCER FANS – The LEGO Editions Cristiano Ronaldo – Soccer Highlights (43012) building toy for boys and girls ages 10 years old and up lets young fans build a displayable tribute to their favorite player",
+        "DETAILED DISPLAY BASE – Kids can construct a scene with a base that forms Ronaldo's initials, the colors of Portugal's national team, his iconic CR7 logo and a collectible plaque with player stats and a signature"
+      ]
+    },
+    {
+      "id": "B0G2SZ4DKD",
+      "title": "LEGO Bluey Brick-Built Bluey Family 11217 | Bluey Building Toys for Girls & Boys, Ages 5+, Sturdy Build for Pretend Play, 466 pieces, Gift Idea for Birthdays",
+      "image": "https://m.media-amazon.com/images/I/51o1nYlo6GL._SL500_.jpg",
+      "price": 55.95,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0G2SZ4DKD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "features": [
+        "LEGO BLUEY BUILDING TOY – The LEGO Bluey Brick-Built Bluey Family (11217) building toy for girls and boys ages 5 years old and up lets kids build and customize all 4 members of the Heeler family from the Bluey TV show",
+        "4 CUSTOMIZABLE BLUEY FIGURES – Kids can build Bluey, Bingo, Mum and Dad figures with posable arms, hands and tails, then personalize their looks with adjustable eyebrows and swappable eyes and snouts"
+      ]
+    },
+    {
+      "id": "B0G2T1VJH5",
+      "title": "LEGO Harry Potter Hogwarts House Crest 76462 | Collectible Building Toy for Girls & Boys, Ages 12+, Display as Bedroom or Book Shelf Decor, W/ Stand, 545 pieces, Gifts Idea",
+      "image": "https://m.media-amazon.com/images/I/51HULplAsmL._SL500_.jpg",
+      "price": 39.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0G2T1VJH5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "features": [
+        "LEGO HARRY POTTER DECOR – Create an enchanting tribute to Gryffindor, Hufflepuff, Ravenclaw and Slytherin with the LEGO Harry Potter Hogwarts House Crest (76462) building toy for girls and boys ages 12 years old and up",
+        "AUTHENTIC DETAILS – Build the crest, which features LEGO brick recreations of the Gryffindor, Slytherin, Hufflepuff and Ravenclaw house animals"
+      ]
+    },
+    {
+      "id": "B0G2T3JF5X",
+      "title": "LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, Play or Display Model, 345 pieces, Gift for Birthdays",
+      "image": "https://m.media-amazon.com/images/I/51yRHx082bL._SL500_.jpg",
+      "price": 23.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0G2T3JF5X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-15",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "CUSTOM MUSTANG RACE CAR – This LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 (77262) building toy for boys and girls ages 9 years old and up lets kids recreate the viral YouTube sensation's iconic custom vehicle",
+        "AUTHENTIC DETAILS – Builders will recognize cool features from the car's debut in the 2014 Gymkhana SEVEN film, including exposed velocity stacks on the hood, custom wheels and Ken Block's number 43 logo"
+      ]
+    },
+    {
       "id": "B08CS2B781",
       "title": "PetAmi Dog Travel Backpack 27L Airline Approved Pet Supplies Bag, Dark Gray | Cat Traveling Suitcase Organizer for Weekend Road Trip Camping, 2 Food Container, 2 Collapsible Bowl & Poop Bag Dispenser",
       "image": "https://m.media-amazon.com/images/I/512pLnXrLQL._SL500_.jpg",
@@ -79,26 +447,6 @@
       "lastChecked": "2026-12-14T17:10:38.244Z"
     },
     {
-      "id": "B0D127437W",
-      "title": "AGYM Cat Toys for Indoor Cats, 60 Pack Interactive Cat Spring Toys | Colorful Durable Plastic Coils, Bounce & Roll for Hunting, Chasing and Biting, Bulk Toys for Bored Adult Cats Self Play",
-      "image": "https://m.media-amazon.com/images/I/516kXKiCV6L._SL500_.jpg",
-      "price": 6.99,
-      "percentOff": 22,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0D127437W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 8.99,
-      "expires": "2026-12-14",
-      "features": [
-        "60 Pack Cat Spring Toys Set – Keep kitties busy with a bulk variety bundle of colorful plastic spiral springs. This multicolor set is perfect for indoor cats, kittens, and feline friends who love to bat, swat, chase, and pounce.",
-        "Interactive Play for Active Exercise – These bouncy cat springs encourage jumping, pouncing, chasing, and hunting instincts, helping indoor kitty cats stay active while providing boredom relief and daily mental stimulation."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
       "id": "B0CFG7JSW7",
       "title": "Scrub Daddy Kitchen Sponge (6) + Daddy Caddy Sponge Holder for Kitchen Sink | FlexTexture Dish Scrubber, Sponge Holder Included, Non-Scratch on 25+ Surfaces, Odor-Resistant, Dishwasher Safe, BPA-Free",
       "image": "https://m.media-amazon.com/images/I/41e0oCbbAZL._SL500_.jpg",
@@ -115,8 +463,7 @@
       "features": [
         "Complete Scrub Daddy Set: Includes 6 Scrub Daddy sponges plus a Daddy Caddy sponge holder for your kitchen sink, the perfect home for your dish scrub. Safe on over 25+ surfaces, these scrubbers tackle dishes, pots and pans without leaving a mark.",
         "You Control the Scrub: FlexTexture foam firms up in cold water for baked-on messes and softens in warm water for light cleaning, while the signature smiley face grips your fingers and its mouth cleans both sides of spoons and utensils."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      ]
     },
     {
       "id": "B06XCKGLTP",
@@ -209,11 +556,11 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 119.99,
+      "expires": "2026-12-28",
       "features": [
         "Up to 15m wireless range: Removing the boundaries of wires, the 2.4 GHz wireless signal provides a range of up to 15m",
         "Cross-platform connectivity: With our new USB transmitter, you can easily connect cross-platform between console and PC; separately sold console-specific USB transmitters allow for cross-console compatibility using the same headset"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      ]
     },
     {
       "id": "B0CP8ZNLQG",
@@ -370,8 +717,7 @@
         "🔊【 Immersive 3D Stereo Sound with Deep Bass 】Powered by advanced 50mm drivers and 2.4GHz lossless wireless technology, this wireless gaming headset delivers rich bass, clear highs, and immersive 3D stereo sound. Hear every footstep, gunshot, and teammate callout with precision to stay ahead in ever",
         "🔄【 Dual Mode Flexibility & Wide Compatibility 】① This Headset for PC supports 2.4GHz USB dongle connection for PS5, PS4, PC, Switch, Mac, and laptops, delivering stable and responsive performance. ②Bluetooth mode connects easily to smobile phones, tablets, iPads, and other smart devices, and works"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     },
     {
       "id": "B09WZMLGG8",
@@ -586,8 +932,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     },
     {
       "id": "B07Q5VHD6V",
@@ -720,28 +1065,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0HLL8FK69",
-      "title": "Ordtop 2.4GHz Wireless Gaming Headset for PS5/PS4/PC/Switch, 45H RGB Lights | Gaming Headphones with ENC Mic, 7.1 Surround Sound, 40mm Drivers, <20ms Low Latency, 276g Lightweight, Memory Foam 2026",
-      "image": "https://m.media-amazon.com/images/I/41jkrL4MsXL._SL500_.jpg",
-      "price": 59.99,
-      "percentOff": 40,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HLL8FK69?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-12",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "features": [
-        "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
-        "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      ]
     },
     {
       "id": "B096Z9B5CJ",
@@ -861,27 +1185,6 @@
       "lastChecked": "2026-12-14T17:10:38.244Z"
     },
     {
-      "id": "B0GT6CX8MV",
-      "title": "Sony INZONE H6 Air Wired Open-Back Gaming Headset with Mic, Black | Ultra‑Lightweight for All Day Comfort, For PC/PS5/Mobile, Detachable High-Fidelity Mic, Audiophile, USB‑C Audio Box",
-      "image": "https://m.media-amazon.com/images/I/31zjKtk11iL._SL500_.jpg",
-      "price": 158,
-      "percentOff": 21,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0GT6CX8MV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-12",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 199.99,
-      "expires": "2026-12-14",
-      "features": [
-        "OPEN -BACK WIRED GAMING HEADSET FOR PC & PS5: Open‑back acoustic gaming headset delivers a wide, natural soundstage with accurate positional audio. Reduces internal sound reflections for realistic, creator‑intended game sound.",
-        "HD DRIVERS INSPIRED BY PROFESSIONAL STUDIO MONITOR HEADPHONES: Features high‑definition 40mm driver units adapted from Sony MDR‑MV1 open back monitor headphones. Delivers deep bass, clear mids, and detailed highs for immersive PC and console gaming."
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
       "id": "B0H4R6SLD5",
       "title": "6 Pack Acrylic Stackable Storage Drawers & Boxes, Plastic Organizer Bins | Multi-Purpose Boxes for Bathroom Makeup Storage, Ideal for Cabinet, Shelf, Pantry, Desk Organization, Art Tool & Sketch",
       "image": "https://m.media-amazon.com/images/I/51hHSV-dI6L._SL500_.jpg",
@@ -938,8 +1241,7 @@
       "features": [
         "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
         "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      ]
     },
     {
       "id": "B0CLYX9PQ7",
@@ -1152,8 +1454,7 @@
         "【Dual-Mode Wireless with Ultra-Low Latency】Enjoy both 2.4 GHz and Bluetooth 5.4 connectivity with a guaranteed maximum latency of 20 ms. Whether you’re on devices, you get rock-solid audio synchronization for split-second reactions.",
         "【4-in-1 Universal Connectivity】AOC PS5 Headset is equipped with USB-A, Type-C, Bluetooth 5.4, and 3.5 mm wired modes, this single gaming headset wireless plugs into consoles, mobile devices, and more—eliminating the need for multiple adapters or extra purchases. * Bluetooth modes are incompatible wi"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     },
     {
       "id": "B0CB6MR12S",
@@ -1371,7 +1672,7 @@
     },
     {
       "id": "B0CN493YHF",
-      "title": "MAONO PD200XS XLR/USB Dynamic Microphone Kit, RGB Gaming Mic with Software | PC Mic with Mute, Gain Knob, Volume Control, Boom Arm for Streaming, Gaming, Podcasting, Voice-Over, Recording",
+      "title": "MAONO PD200XS XLR/USB Dynamic Microphone Kit, PC Gaming Mic with Software | Streaming Mic with Mute, Headphone Jack, Volume Control, Boom Arm for Gaming, Recording, Podcast, Voice-Over",
       "image": "https://m.media-amazon.com/images/I/4165LmGnm4L._SL500_.jpg",
       "price": 71.99,
       "percentOff": 20,
@@ -1387,8 +1688,7 @@
         "Superior Sound Quality: Capture crystal-clear audio with PD200X USB dynamic microphone. The built-in dynamic mic capsule helps you to capture deep lows, delicate highs, and crisp mid-tones. Ultra-wide frequency response of 40Hz-16kHz presents a warm and smooth sound. Cardioid polar pattern reduces u",
         "Advanced Software Control: MAONO Link software takes your audio customization to the next level, allowing you to adjust various parameters and optimize your sound effortlessly setting the perfect vocal tone. And you can turn on/off the RGB light or switch in 9 different colors, also supports EQ, lim"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     },
     {
       "id": "B08T76SY2J",
@@ -1692,7 +1992,7 @@
       "percentOff": 46,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0HSXP3G6Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
+      "added": "2026-12-15",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1702,66 +2002,7 @@
         "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headset wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enjoy",
         "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headset helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0HBW7JDPT",
-      "title": "2026 for Magsafe Portable Charger iPhone, Ultra Slim Magnetic Power Bank Fast Charging, 10000mAh Wireless Battery Pack for iPhone18/17/16/15/14/13/12, Travel & Daily Use Essentials Powerbank, Black",
-      "image": "https://m.media-amazon.com/images/I/41s8aoC3iTL._SL500_.jpg",
-      "price": 26.99,
-      "percentOff": 46,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HBW7JDPT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "expires": "2026-12-21",
-      "features": [
-        "✨ Cool and Fashion Wireless Portable Charger - Ntaanoo for iPhone battery pack has upgraded with the latest 2026 magnetic technology, offering a magnetic force of up to 10N, firmly attaching to your phone. Its slim design allows you to hold both the phone and powerbank with one hand. Say goodbye to",
-        "🏃 Portable and Practical Pocket Powerbank - This ultra slim power bank has a thickness of only 0.63 inches, thinner than most 10000mAh battery bank on the market, which typically measure between 0.7 to 0.9 inches. Weighing just 189g, similar to an iPhone 17 Pro, it fits easily into your pocket or b"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0C4PL1N7Q",
-      "title": "Nike Big Kid's Court Borough Low Recraft Shoes, White/Black, 4Y",
-      "image": "https://m.media-amazon.com/images/I/31wUkMd+PBL._SL500_.jpg",
-      "price": 51.7,
-      "percentOff": 25,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0C4PL1N7Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 69,
-      "features": [
-        "Perforations on the toes and sides add breathability.",
-        "Synthetic leather upper is durable and comfortable."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0GLFPN4F5",
-      "title": "SIXTHGU Laptop Power Bank, 20,000mAh Travel Essential, 200W Fast Charging | 3-Ports Portable Charger, Smart Display, PD3.1 Battery Pack, TSA-Approved, for iPhone 17, 18 Series, MacBook Pro 16, and More",
-      "image": "https://m.media-amazon.com/images/I/31jDFT+ePyL._SL500_.jpg",
-      "price": 80.99,
-      "percentOff": 46,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0GLFPN4F5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 149.99,
-      "features": [
-        "140W Max Fast Charging: SIXTHGU power bank for laptop delivers up to 140W high-speed output when connected to a 5A cable. Charge a MacBook Pro (M4 Pro) to 50% in 28 minutes. Whether you're a remote worker on long workdays, a designer creating on computer, or a gamer for marathon sessions, this power",
-        "Airplane-Safe & Convenient: This portable laptop charger meets international air travel safety standards with TSA-Approved and FCC certifications, boasting professional-grade safety certifications, staying under the 100Wh aviation limit for easy flight carry-on. Compact at 6.2 x 2.6 x 1.6 inches and"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     },
     {
       "id": "B0C74GYW3J",
@@ -1771,7 +2012,7 @@
       "percentOff": 21,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0C74GYW3J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
+      "added": "2026-12-15",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1781,47 +2022,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0F34FK9HW",
-      "title": "Under Armour Girls' Grade School Charged+ Assert 11 Wide, 014 Gray, 6.5",
-      "image": "https://m.media-amazon.com/images/I/31OmfkBeeTL._SL500_.jpg",
-      "price": 45,
-      "percentOff": 25,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0F34FK9HW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 60,
-      "features": [
-        "Lightweight, breathable mesh upper with synthetic overlays for added durability & support",
-        "Plush sockliner provides soft, step-in comfort"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0GXF72GJJ",
-      "title": "AsperX Portable Charger Power Bank, 45W 10,000mAh, Retractable USB-C Cable | TFT Smart Display, Compact Travel Battery Pack, Fast Charging Battery Pack for iPhone 18/17 Series, iPad, Galaxy, Pixel",
-      "image": "https://m.media-amazon.com/images/I/31MD1oYbQtL._SL500_.jpg",
-      "price": 29.98,
-      "percentOff": 40,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0GXF72GJJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "expires": "2026-12-21",
-      "features": [
-        "𝙋𝙪𝙡𝙡, 𝙋𝙡𝙪𝙜, 𝙋𝙤𝙬𝙚𝙧, 𝘽𝙪𝙞𝙡𝙩-𝙞𝙣 𝙍𝙚𝙩𝙧𝙖𝙘𝙩𝙖𝙗𝙡𝙚 𝘾𝙖𝙗𝙡𝙚: The AsperX 45W Portable Charger—crafted from 2 million fans' voices and 376 competitor studies—features a game-changing built-in retractable cable for instant charging anywhere. No more frantic searches for cords, jus",
-        "45𝙒 𝙎𝙪𝙥𝙚𝙧𝙁𝙖𝙨𝙩 𝙋𝙤𝙬𝙚𝙧 𝘽𝙖𝙣𝙠: Engineered specifically for iPhone 17 series & Galaxy series. Packing 10,000mAh and a blazing 45W max output, it unlocks the fastest charge your phone can handle – 50% in 25 minutes, a full 4× faster than standard power banks. It can also recharge at 30W"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     },
     {
       "id": "B07Y1C6GDS",
@@ -1831,7 +2032,7 @@
       "percentOff": 21,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B07Y1C6GDS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
+      "added": "2026-12-15",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1840,417 +2041,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for recording vocals, podcasts and Skype. Studio microphone for recording vocals is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0CCL61G7J",
-      "title": "IDEGG No Show Socks Women 10 Pairs Low Cut Anti-Slid Athletic Casual Socks | Women Invisible Line Ankle Short Athletic Socks with Heel Grips prevents slipping, snug fit, all‑day comfy hidden wearing",
-      "image": "https://m.media-amazon.com/images/I/41nWRSRmzYL._SL500_.jpg",
-      "price": 14.39,
-      "percentOff": 20,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0CCL61G7J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 17.99,
-      "expires": "2026-12-19",
-      "features": [
-        "No-Show Invisibility: Easily matches various shoes like sneakers, oxfords, running shoes, casual shoes, training shoes, athletic shoes, and business shoes. Not suitable for very low-cut shoes.",
-        "Two Size: Fit shoe size S (US Women Size 5-8.5, Men Size:3-4)/XM (US Women Size 7.5-9, Men Size 3-4) M(US Women Size 9-12, Men Size:5-7) Attention:For women size in 8.5-9, choose size M for wide feet and S for thin feet"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0HMCKVZ7Z",
-      "title": "For Magsafe Portable Charger, 10000mAh Magnetic Wireless Power Bank,Black | Travel Essentials Fast Charging Battery Pack, 22.5W USB-C, Compatible with iPhone 18/17/16 Pro, Apple Watch 1~11/Ultra/SE",
-      "image": "https://m.media-amazon.com/images/I/31VZ7yq8dXL._SL500_.jpg",
-      "price": 25.99,
-      "percentOff": 39,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HMCKVZ7Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 42.7,
-      "expires": "2026-12-22",
-      "features": [
-        "【Strong Magnetic Hold with N52 Magnets】Built with 18 premium official-grade N52 magnets, delivering up to 3500GS magnetic strength—200% stronger than standard chargers—this MagSafe-compatible power bank snaps perfectly into place for secure, stable wireless charging even on the go. Even AirPods and",
-        "【Compact, Lightweight & Travel-Ready】Measuring only 1.7 × 7 × 10.7 cm（0.67 × 2.76 × 4.21 inch） and weighing just 195g（6.9 oz，about the weight of an iPhone 16 Pro Max）, this power bank slips easily into your pocket or bag without adding bulk. Perfect for travel, commuting, or daily use, it’s your rel"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0FX345F5C",
-      "title": "Lapanjuor 4 Pairs Shoe Laces for Sneakers,Fashion Soft Satin Ribbon Shoelaces for Women Girls,Casual Shoes Shoestring (4pair I)",
-      "image": "https://m.media-amazon.com/images/I/51bE2j79JyL._SL500_.jpg",
-      "price": 7.99,
-      "percentOff": 20,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0FX345F5C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.99,
-      "features": [
-        "FOUR LACES, ENDLESS OUTFIT IDEAS — Refresh your favorite footwear with 4 pairs of Fashion Shoe Laces for women, feminine coquette styling or a bold weekend outfit in minutes.",
-        "MAKE EVERY SNEAKER LOOK MORE SPECIAL — The airy organza Ribbon Shoe Laces create soft, eye-catching bows that add an elegant statement to everyday sneakers. Pair them with a dress for brunch, jeans for a coffee run, or casual outfits for travel, shopping and date nights—no new shoes required."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0H8N3J89N",
-      "title": "45W Fast Charging Portable Charger, 35% Smaller 20000mAh Travel Power Bank | Flight-Safe, USB-C Cable, 70% in 30min, LED Display Travel Essential Battery Pack for iPhone 17 / Galaxy S26 Series and More",
-      "image": "https://m.media-amazon.com/images/I/31BwswK+NvL._SL500_.jpg",
-      "price": 29.97,
-      "percentOff": 38,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0H8N3J89N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 47.99,
-      "expires": "2026-12-16",
-      "features": [
-        "Charges to 70% in 30 Minutes: This 45W fast charger boosts an iPhone 17 Pro Max to 76%, a Galaxy S25 Ultra to 84%, or an iPad Pro to 60% in just 30 minutes (charging from 20%) — this power bank supports PD, QC, built-in smart recognition chip automatically adjusts power output for different devices,",
-        "Charge Your Phone 4 Times: This portable charger features a new high-density polymer battery that provides 4 charges for iPhone 15, freeing you from battery anxiety. The 20,000mAh capacity meets airline carry-on standards, and it’s extremely portable. The design is incredibly compact; despite its sm"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0HGFLJVJZ",
-      "title": "Power Bank 10000mAh Slim 4 Built-in Cables Portable Charger for Travel | 5 Outputs & 3 Inputs Portable Charger Slim Travel Essential Battery Pack, Fits iPhone 18/17/16/15/14, Galaxy S23/22 Dark Blue",
-      "image": "https://m.media-amazon.com/images/I/41YNGjyI-lL._SL500_.jpg",
-      "price": 15.99,
-      "percentOff": 38,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HGFLJVJZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 25.99,
-      "features": [
-        "4 Built-in Cables — No More Tangled Mess Charge 4 devices simultaneously without carrying a single cable. Built-in Lightning, USB-C, and Micro-USB cables mean you're always ready — perfect for travel, commute, or emergency power. Zero cables to lose, zero adapters to pack.",
-        "5 Outputs & 3 Inputs — Ultimate Compatibility Power up to 5 devices at once with 5 outputs, and recharge the power bank 3 different ways (USB-C, Micro-USB, and built-in cable). Works with iPhone 18/17/16/15/14, Galaxy S23/S22, tablets, earbuds, and more. One power bank for the whole family."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0HP9Z62LK",
-      "title": "Nanotechnology Portable Charger 10000mAh with 2 Built-in Cables 45% Smaller | 22.5W Power Bank Fast Charging Battery Pack,LED Display CompactTravel Charger,for iPhone /Samsung /Google /Android Series",
-      "image": "https://m.media-amazon.com/images/I/41lmIT8AYsL._SL500_.jpg",
-      "price": 17.99,
-      "percentOff": 38,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HP9Z62LK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 28.99,
-      "expires": "2026-12-15",
-      "features": [
-        "Our 3-Year Promise to You：🛡️ 3-Year Coverage – Full protection against manufacturing defects💰 Free Replacement – We send you a new one, completely free📦 No Return Needed – Keep the old one. No wasting time at post offices",
-        "The Ultimate Tangle-Free Travel Companion: Ditch the messy cables for good. This 10000mAh power bank features 2 built-in, high-durability cables (Apple & Type-C), ensuring you are always ready to power up your devices. The integrated USB-C cable even supports bidirectional charging—simply plug it in"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0F66NH2ZX",
-      "title": "Anker Prime Power Bank, 20,100mAh 3-Port Portable Charger | 220W Max Output, Two-Way Charging, TSA-Approved, App Control, for MacBook, iPhone 17 / 16 Series (Base Not Included)",
-      "image": "https://m.media-amazon.com/images/I/217wCCtq3QL._SL500_.jpg",
-      "price": 119.99,
-      "percentOff": 33,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0F66NH2ZX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 179.99,
-      "features": [
-        "220W Total Output Power: Keep your office setup running strong with 220W total output from two USB-C ports and one USB-A port.",
-        "Flight-Ready 20K Power: Carry 20,100mAh (72.36Wh) of portable, TSA-approved power, enough for up to 4.2 days of video streaming on an iPhone 17 Pro Max."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0H7VTTX7C",
-      "title": "Luvknit Solar Power Bank 20000mAh, 22.5W Fast Charging Portable Charger with 27.6-Inch Retractable USB-C Cable, Lightning Adapter, Magnetic Wireless Charging for Camping, Travel and Emergencies",
-      "image": "https://m.media-amazon.com/images/I/515rKNzSheL._SL500_.jpg",
-      "price": 42.98,
-      "percentOff": 28,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0H7VTTX7C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 59.99,
-      "features": [
-        "𝟐𝟕.𝟔-𝐈𝐍𝐂𝐇 𝐑𝐄𝐓𝐑𝐀𝐂𝐓𝐀𝐁𝐋𝐄 𝐔𝐒𝐁-𝐂 𝐂𝐀𝐁𝐋𝐄 — 𝐁𝐔𝐈𝐋𝐓 𝐈𝐍 𝐀𝐍𝐃 𝐑𝐄𝐀𝐃𝐘 𝐓𝐎 𝐔𝐒𝐄 - Leave the extra charging cable at home. The integrated USB-C cable extends up to 27.6 inches and locks at different lengths, giving you room to hold and use your phone while it charges. Giv",
-        "𝟐𝟎𝟎𝟎𝟎𝐦𝐀𝐡 𝐁𝐀𝐂𝐊𝐔𝐏 𝐏𝐎𝐖𝐄𝐑 𝐖𝐈𝐓𝐇 𝟐𝟐.𝟓𝐖 𝐖𝐈𝐑𝐄𝐃 𝐅𝐀𝐒𝐓 𝐂𝐇𝐀𝐑𝐆𝐈𝐍𝐆 - Keep your phone powered through camping trips, travel days, outdoor events and unexpected outages. Compatible phones receive up to 22.5W through a supported wired connection. For the fastest charging s"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0HRJ1WTJW",
-      "title": "AOC Wired Gaming Headset for Xbox Series X|S & Xbox One, PS5, PC, Green | Clear Mic & Stereo Bass, 79in Cable, in-Line Controls, 7.3oz Lightweight, 3.5mm Splitter",
-      "image": "https://m.media-amazon.com/images/I/41bO4lzhwsL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 29,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HRJ1WTJW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 27.99,
-      "expires": "2026-12-21",
-      "features": [
-        "Immersive 3D Surround Sound: This headset for xbox lets you hear every detail, from subtle footsteps to massive explosions. Equipped with high-precision 40mm magnetic neodymium drivers, this gaming headset for xbox delivers strong bass and crisp audio. The 3D spatial sound and ambient noise isolatio",
-        "7.3oz/207g Weight for All-Day Comfort: Weighing only 7.3 ounces (0.45 lbs), this headset for PS5 reduces head pressure and neck strain during continuous daily use. This gaming headphones feature a fully adjustable headbeam and soft, breathable synthetic leather earmuffs. The sweat-resistant, dirt-re"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0CX6Y19YV",
-      "title": "Smartwool Hike Light Cushion Crew Socks Multipack - Socks for Women - Mesh Zones - Merino Wool Fabrick Twilight Blue MD (Women's Shoe 7-9.5) One Size",
-      "image": "https://m.media-amazon.com/images/I/41wEnVe3YPL._SL500_.jpg",
-      "price": 50.99,
-      "percentOff": 32,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0CX6Y19YV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 75,
-      "features": [
-        "DURABILITY FOR EVERY TRAIL: Built for adventure, the Smartwool Hike Light Cushion Crew Socks Multipack incorporates Indestructawool Technology, ensuring extended durability in high-wear areas. Whether you're trekking through rocky landscapes or navigating forest trails, these socks provide long-last",
-        "STAY-PUT FIT FOR ALL-DAY COMFORT: Engineered with the 4 Degree Elite Fit System, these socks ensure a secure, stay-put feel that eliminates bunching and slipping inside your boots. The supportive arch brace enhances stability, offering a contoured fit tailored to a woman's foot. Whether you're ascen"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0CB9GQ44B",
-      "title": "Cole Haan Men's Grandpro Topspin Golf, Black/Pecan/Optic White, 9-M US | Waterproof Leather Upper, Gusseted Tongue, Seam-Sealed Build, Spikeless Rubber Traction",
-      "image": "https://m.media-amazon.com/images/I/41Avh3HYBUL._SL500_.jpg",
-      "price": 108,
-      "percentOff": 40,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0CB9GQ44B?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 180,
-      "features": [
-        "OFFICIAL COLE HAAN: Men's GrandPro Golf Shoes; Timeless style powered by innovation, for when you need to look, feel, and perform at your best",
-        "A COLLECTIVE MEMORY OF SPORTS: The Men's GrandPro Golf Shoes pay homage to a classic running shoe silhouette, reimagined for golf; These golf sneakers are lightweight with great cushioning and support—ideal for on and off the golf course"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0HD77JQRY",
-      "title": "Mini Bluetooth Speaker, Portable Wireless Small Speaker with Rich Bass, RGB | Ultra-Light Mini Wireless Speaker,TWS Pairing,Metal Cover,IP67 Waterproof,Mini Speaker for Shower, Room,Bike, Beach & Gift",
-      "image": "https://m.media-amazon.com/images/I/41JjhdBNwBL._SL500_.jpg",
-      "price": 17.99,
-      "percentOff": 64,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0HD77JQRY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "expires": "2026-12-21",
-      "features": [
-        "Loud Clear Sound With Enhanced Bass: Despite its mini footprint, this small Bluetooth speaker adopts optimized driver unit to produce balanced crisp treble, clear midrange and boosted deep bass, avoiding thin flat sound common in cheap tiny speakers. Support TWS wireless stereo pairing: connect two",
-        "Weighs Just 80g – You’ll Forget It’s in Your Pocket: At only 80 grams, this is one of the lightest Bluetooth speakers you can find. With it to your bag, bike handlebar, or belt loop, and enjoy music anywhere without bulky weight. So it is perfect for outdoor, hiking, beach, kitchen, bathroom, boat,"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0HKFQSNFQ",
-      "title": "BENGOO 60H Wireless Gaming Headset with RGB Lights for PS5 PS4 PC | 7.1 Surround Sound, Noise Cancelling Mic, Bluetooth 5.3, Memory Foam Ear Cushions, Compatible with Switch Mac",
-      "image": "https://m.media-amazon.com/images/I/41cl8hA+KNL._SL500_.jpg",
-      "price": 29.97,
-      "percentOff": 25,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HKFQSNFQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "expires": "2026-12-15",
-      "features": [
-        "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
-        "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0D8YYZG1B",
-      "title": "Smartwool Hike Light Cushion Ankle Socks Multipack - Unisex Socks - Ankle-height Socks - Mesh Zones Black MD (Women's Shoe 7-9.5) One Size",
-      "image": "https://m.media-amazon.com/images/I/31-CFzgQf8L._SL500_.jpg",
-      "price": 42.99,
-      "percentOff": 35,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0D8YYZG1B?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 66,
-      "features": [
-        "DURABLE INDESCTRUCTAWOOL TECHNOLOGY: Designed to withstand the toughest trails, the Smartwool Hike Light Cushion Ankle Socks feature Indestructawool Technology, ensuring reinforced durability zones that keep up with your most challenging hikes. This advanced construction method enhances longevity wi",
-        "SECURE PERFORMANCE FIT WITH 4 DEGREE ELITE SYSTEM: Enjoy a locked-in feel with the 4 Degree Elite Fit System, providing targeted support and a stay-put fit for all-day performance. This innovative multi-elastic construction ensures the socks stay in place without slipping or bunching, even on the mo"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B08PJ7JMQM",
-      "title": "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and punchy bass, integrated carabiner, IP67 waterproof and dustproof, 10 hours of playtime, speaker for home, outdoor and travel (Black)",
-      "image": "https://m.media-amazon.com/images/I/41L8Ys8BGWL._SL500_.jpg",
-      "price": 39.95,
-      "percentOff": 38,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B08PJ7JMQM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 64.95,
-      "features": [
-        "SOUND TO GO - The JBL Clip 4 is an ultra-portable Bluetooth 5.1 speaker that’s small in size, but delivers surprisingly big sound. Simply press play and make the moment pop with improved sound quality & extended frequency range.",
-        "UP TO 10 HOURS OF PLAYTIME - This speaker features a built-in rechargeable Li-ion battery with up to 10 hours of battery life, plus a redesigned carabiner, so you can easily hook it to your clothes, backpack, or belt loop."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B09BBH7LHJ",
-      "title": "Dickies Women's Dri-Tech Moisture Control Crew Socks Multipack, Black Dotted (6 Pairs), Shoe Size: 9-13",
-      "image": "https://m.media-amazon.com/images/I/51AHzkPiFoL._SL500_.jpg",
-      "price": 9.47,
-      "percentOff": 41,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B09BBH7LHJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 15.99,
-      "features": [
-        "Moisture Wicking Fibers Keep Feet Dry with Ventilation Channels Engineered for Air Circulation and Moisture Control",
-        "Arch Compression Provides Added Support and Stability"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0B9WRB758",
-      "title": "HEYDUDE Men's Wally Braided Slip On Loafer, Pompeian Red, Size 8 | Breathable Braided Textile Upper, Removable Cushioned Foam Insole, Flexible Outsole, Customizable Fit, Low Profile Design",
-      "image": "https://m.media-amazon.com/images/I/41MfdYuIF5L._SL500_.jpg",
-      "price": 45.49,
-      "percentOff": 30,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0B9WRB758?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 64.99,
-      "features": [
-        "Lightweight Braided Comfort: Crafted with a breathable textile, braided upper and signature HEYDUDE construction, Wally Braided delivers ultra light comfort, flexible movement, and everyday casual style designed for all day wear anywhere.",
-        "Easy On Elastic Laces: Elastic laces and an easy on system create a secure slip on fit that moves with you, making these men’s casual shoes perfect for travel, weekends, daily wear, and effortless comfort without slowing you down."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B082X82LKR",
-      "title": "IDEGG No Show Socks Women 10 Pairs Low Cut Anti-Slid Athletic Casual Socks | Women Invisible Line Ankle Short Athletic Socks with Heel Grips prevents slipping, snug fit, all‑day comfy hidden wearing",
-      "image": "https://m.media-amazon.com/images/I/51p2ZPiMQRL._SL500_.jpg",
-      "price": 14.39,
-      "percentOff": 20,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B082X82LKR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 17.99,
-      "expires": "2026-12-19",
-      "features": [
-        "No-Show Invisibility: Easily matches various shoes like sneakers, oxfords, running shoes, casual shoes, training shoes, athletic shoes, and business shoes. Not suitable for very low-cut shoes.",
-        "Two Size: Fit shoe size S (US Women Size 5-8.5, Men Size:3-4)/XM (US Women Size 7.5-9, Men Size 3-4) M(US Women Size 9-12, Men Size:5-7) Attention:For women size in 8.5-9, choose size M for wide feet and S for thin feet"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0D9PKGZ9K",
-      "title": "Lacoste Men's Carnaby Set Trainers, NVY/WHT, 9",
-      "image": "https://m.media-amazon.com/images/I/21XVSBo7ubL._SL500_.jpg",
-      "price": 70,
-      "percentOff": 30,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0D9PKGZ9K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 100,
-      "features": [
-        "PREMIUM MATERIALS: Coated leather upper for elevated appeal",
-        "BUILT FOR MOVEMENT: Padded collar for added comfort"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B09SKLHZMP",
-      "title": "Cole Haan Men's 5.Zerogrand Wing Oxfords, Black/Pavement/Stormcloud, 11-M US",
-      "image": "https://m.media-amazon.com/images/I/21PAFs-t8UL._SL500_.jpg",
-      "price": 167.1,
-      "percentOff": 29,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B09SKLHZMP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 235,
-      "features": [
-        "36Ø DESIGN AND ENGINEERING ELEMENTS",
-        "Built for Ideal Fit Back pull tab allows for easy on and off"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0D77696HR",
-      "title": "Reebok Men's Classic Nylon Sneaker, Hunter Green/Pump Orange/Vintage Chalk, 6.5",
-      "image": "https://m.media-amazon.com/images/I/31YnltJvXHL._SL500_.jpg",
-      "price": 58.16,
-      "percentOff": 22,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0D77696HR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-07",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 75,
-      "features": [
-        "Men's Fashion Sneakers: Complete with classic Reebok logos and a clean, casual design, our fashion sneakers for men are a must-have addition to any modern, low-key look",
-        "Premium Construction: Ideal for daily wear, our men's tennis shoes offer unmatched style and a durable rubber sole for support that’s designed to last"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      ]
     },
     {
       "id": "B0B1VVM7WF",
@@ -2268,8 +2059,7 @@
       "features": [
         "TACKLES TOUGH, SET-IN STAINS: skip pretreating with Tide Odor Defense + Oxi Laundry Detergent PODs",
         "TOUGH ON ODORS: Tide's best laundry detergent for tough odors"
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      ]
     },
     {
       "id": "B0GX5XQG45",
@@ -2286,29 +2076,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
-    },
-    {
-      "id": "B0HKS8TCPG",
-      "title": "MRSDY Gaming Microphone for PC, USB Condenser Mic with AI Noise Reduction | Mute, Gain, Headphone Jack, RGB, Pop Filter, Shock Mount, Clear Sound, Suitable for PS4, PS5, Mac, Computer, Podcasting",
-      "image": "https://m.media-amazon.com/images/I/41c1ymHGsTL._SL500_.jpg",
-      "price": 23.98,
-      "percentOff": 27,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HKS8TCPG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-08",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 32.99,
-      "expires": "2026-12-15",
-      "features": [
-        "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
-        "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      ]
     },
     {
       "id": "B00SAYCXWG",
@@ -2327,8 +2095,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     },
     {
       "id": "B081415GCS",
@@ -2343,13 +2110,12 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 129.99,
-      "expires": "2026-12-14",
+      "expires": "2026-12-28",
       "features": [
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2366,8 +2132,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2386,8 +2151,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
@@ -2406,8 +2170,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-14T17:10:38.244Z"
+      "priority": true
     }
   ]
 }
