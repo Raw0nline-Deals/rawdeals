@@ -9126,6 +9126,51 @@
         }
       ],
       "requests": 11
+    },
+    {
+      "checkedAt": "2026-12-16T07:50:00.387Z",
+      "checked": 111,
+      "unchanged": 108,
+      "updated": 1,
+      "removed": 2,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.23,
+          "newPrice": 67.53,
+          "oldPercentOff": 33,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CGY4HLPG",
+          "title": "LEGO Disney Encanto Mirabel’s Photo Frame and Jewelry Box, Buildable Disney Toy for Kids with Play Bracelet and Mirabel Madrigal Mini-Doll, Jewelry Box Gift for Girls and Boys Ages 6 and Up, 43239",
+          "url": "https://www.amazon.com/dp/B0CGY4HLPG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 23.99,
+          "newPrice": 29.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0H3P49H94",
+          "title": "HANFEIZI Mahjong Mat, Egyptian Style, 33x33 Inch, 3mm Thick, in Clear Tube | Foldable, Quiet, Waterproof & Non-Slip, Printed Rules, Crease-Free Rolled Packaging, Includes Carry Bag",
+          "url": "https://www.amazon.com/dp/B0H3P49H94?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 35.99,
+          "newPrice": 49.98,
+          "oldPercentOff": 28,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
