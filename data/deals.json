@@ -2,6 +2,392 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0CKLS8P2Q",
+      "title": "Plano 4-Shelf Plastic Storage Shelves, 48” x 23” x 14”, 200lb Capacity, Pantry, Office, Closet and Garage Shelves, Easy to Assemble, Durable Plastic Shelving Unit",
+      "image": "https://m.media-amazon.com/images/I/31sM6IB72WL._SL500_.jpg",
+      "price": 24.19,
+      "originalPrice": 29.99,
+      "percentOff": 19,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0CKLS8P2Q?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "PLANO PLASTIC STORAGE SHELVES: Organize your home, closet, garage, laundry room or office with Plano heavy-duty Shelving Units.",
+        "200LB STORAGE CAPACITY: Each of the 4 plastic shelves has a maximum weight capacity of 50lbs. The full shelving unit can easily accommodate up to 200lbs of total weight."
+      ]
+    },
+    {
+      "id": "B0HSXJDTZS",
+      "title": "Gvyugke 2.4GHz Wireless Gaming Headphones for PS5/PS4/Switch/PC- MatteBlack | 20ms Low Latency Gaming Headset for FPS, Bluetooth 5.3, Noise-Canceling Mic, 7.1 Surround Sound, 70H Playtime, Foldable",
+      "image": "https://m.media-amazon.com/images/I/41+CWqntUgL._SL500_.jpg",
+      "price": 37.49,
+      "percentOff": 46,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HSXJDTZS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "expires": "2026-12-22",
+      "features": [
+        "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headphone wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enj",
+        "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headphone helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B09PGHFH28",
+      "title": "TUBBZ: Jurassic World - Dr Ellie Sattler First Edition Rubber Duck Toy 3.5\" | Officially Licensed Jurassic World Merchandise – Dr Ellie Sattler Vinyl Figure, Movie Character, Fan Gift & Display Decor",
+      "image": "https://m.media-amazon.com/images/I/41UUdndk7VL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 41,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B09PGHFH28?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 34,
+      "features": [
+        "Spirited palaeobotanist Dr. Ellie Sattler is ready to fight for survival against the turmoil of Jurassic Park in a wonderful new duck form",
+        "Comes in a limited edition stackable bathtub display case, featuring the Jurassic World logo - ONLY 3000 AVAILABLE!"
+      ]
+    },
+    {
+      "id": "B0DKGG71PN",
+      "title": "TEDDY GRAHAMS Honey Graham Snacks, 40 Kids Snack Packs (4 Boxes) | Good Source of Calcium, 8g of Whole Grain Per 30g Serving, No High Fructose Corn Syrup, Artificial Flavor or Colors",
+      "image": "https://m.media-amazon.com/images/I/51U7TpuY59L._SL500_.jpg",
+      "price": 20,
+      "percentOff": 33,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B0DKGG71PN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.68,
+      "features": [
+        "Four boxes of 10 - 1 oz snack packs of TEDDY GRAHAMS Honey Graham Snacks (packaging may vary)",
+        "Graham cookies made with real honey offer a classic sweet taste"
+      ]
+    },
+    {
+      "id": "B09BBH7LHJ",
+      "title": "Dickies Women's Dri-Tech Moisture Control Crew Socks Multipack, Black Dotted (6 Pairs), Shoe Size: 9-13",
+      "image": "https://m.media-amazon.com/images/I/51AHzkPiFoL._SL500_.jpg",
+      "price": 9.84,
+      "percentOff": 38,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B09BBH7LHJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.99,
+      "features": [
+        "Moisture Wicking Fibers Keep Feet Dry with Ventilation Channels Engineered for Air Circulation and Moisture Control",
+        "Arch Compression Provides Added Support and Stability"
+      ]
+    },
+    {
+      "id": "B0G62KZ2T2",
+      "title": "Converse, Unisex, Chuck Taylor All Star Camo High-Top Sneakers, Miso Glaze/Warm Quarry, Men's 12, Women's 14 Medium",
+      "image": "https://m.media-amazon.com/images/I/41A5Kn4g+aL._SL500_.jpg",
+      "price": 36.86,
+      "percentOff": 47,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0G62KZ2T2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 70,
+      "features": [
+        "Canvas upper for that classic Chucks look and feel",
+        "Archival Hodgman camo print stands out from the pack"
+      ]
+    },
+    {
+      "id": "B0GVSC9LZS",
+      "title": "tenlamp USB Gaming Microphone for Streaming & Podcast, Gain Control | Capture Clear Voice with Cardioid Condenser Sound, Noise Reduction, RGB Lighting, Touch Mute and Headphone Monitoring",
+      "image": "https://m.media-amazon.com/images/I/41I9kWVA3RL._SL500_.jpg",
+      "price": 29.97,
+      "percentOff": 40,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0GVSC9LZS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2026-12-22",
+      "features": [
+        "【Crystal-Clear Voice with AI Noise Reduction】Sound sharp and professional every time. The cardioid pickup pattern focuses on your voice while reducing keyboard clicks, room echo, and background distractions. Long press to activate AI noise cancellation for cleaner audio during gaming, streaming, pod",
+        "【Touch Mute & Real-Time Audio Control】Tap the top to instantly mute with a red LED indicator—perfect for avoiding awkward moments during calls or livestreams. Fine-tune your setup with dedicated controls for mic gain, headphone volume, and mic-to-PC balance for smooth, distortion-free sound."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0BQD5K9HB",
+      "title": "hand2mind Numberblock Four and the Terrible Twos, 3 Pieces, Ages 3+ | Cartoon Action Figure Set, Toy Figures, Play Figure Playsets, Small Figurines for Kids, Number Toys, Math Toys for Kids 3-5",
+      "image": "https://m.media-amazon.com/images/I/51JHz9iz4JL._SL500_.jpg",
+      "price": 7.99,
+      "percentOff": 38,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0BQD5K9HB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 12.99,
+      "features": [
+        "OFFICIALLY LICENSED NUMBERBLOCKS TOYS: From the friendly TV series Numberblocks, an award-winning show from BBC, the Numberblocks crew brings math learning to life with these officially licensed Numberblocks Four and the Terrible Twos figures!",
+        "COUNTING TOYS FOR KIDS AGES 3-5: Two plus Two equals Four. Numberblock Four is a sturdy square- until he splits into the Terrible Twos, who always have a trick up their sleeves!"
+      ]
+    },
+    {
+      "id": "B0D8YYZG1B",
+      "title": "Smartwool Hike Light Cushion Ankle Socks Multipack - Unisex Socks - Ankle-height Socks - Mesh Zones Black MD (Women's Shoe 7-9.5) One Size",
+      "image": "https://m.media-amazon.com/images/I/31-CFzgQf8L._SL500_.jpg",
+      "price": 42.99,
+      "percentOff": 35,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0D8YYZG1B?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 66,
+      "features": [
+        "DURABLE INDESCTRUCTAWOOL TECHNOLOGY: Designed to withstand the toughest trails, the Smartwool Hike Light Cushion Ankle Socks feature Indestructawool Technology, ensuring reinforced durability zones that keep up with your most challenging hikes. This advanced construction method enhances longevity wi",
+        "SECURE PERFORMANCE FIT WITH 4 DEGREE ELITE SYSTEM: Enjoy a locked-in feel with the 4 Degree Elite Fit System, providing targeted support and a stay-put fit for all-day performance. This innovative multi-elastic construction ensures the socks stay in place without slipping or bunching, even on the mo"
+      ]
+    },
+    {
+      "id": "B0DT1L1NCG",
+      "title": "Under Armour Girls' Pre School Charged+ Assert 11, 002 BLACK, 11K | Alternate Closure, Running Shoes",
+      "image": "https://m.media-amazon.com/images/I/31rkCILGefL._SL500_.jpg",
+      "price": 38.18,
+      "percentOff": 31,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0DT1L1NCG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 55,
+      "features": [
+        "Lightweight, breathable mesh upper with synthetic overlays for added durability & support",
+        "Hook & loop strap for easy on & off"
+      ]
+    },
+    {
+      "id": "B08KFL3SFV",
+      "title": "HyperX SoloCast – USB Condenser Gaming Microphone, for PC, PS4, PS5 and Mac, Tap-to-Mute Sensor, Cardioid Polar Pattern, great for Streaming, Podcasts, Twitch, YouTube, Discord,Black",
+      "image": "https://m.media-amazon.com/images/I/31yLGlpvgVL._SL500_.jpg",
+      "price": 39.99,
+      "percentOff": 32,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B08KFL3SFV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 58.6,
+      "features": [
+        "Plug N Play audio recording with USB-C connection: Get quality audio recordings with this easy-to-use USB condenser microphone. The cardioid polar pattern is most sensitive to sound sources in front of the microphone, and reduces background noise.",
+        "Hi-Res 24-bit/96 kHz recording: SoloCast supports a high, studio-level bit depth and sampling rate."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B08V3KG5PN",
+      "title": "Mega Brands Masters of the Universe MCX Heroes Online Bundle",
+      "image": "https://m.media-amazon.com/images/I/61qlQdDzaZS._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B08V3KG5PN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.99,
+      "features": [
+        "Country Of Origin :China",
+        "Package Dimensions :1.5\" L X11.6882\" W X6.313\" H"
+      ]
+    },
+    {
+      "id": "B0CX6Y19YV",
+      "title": "Smartwool Hike Light Cushion Crew Socks Multipack - Socks for Women - Mesh Zones - Merino Wool Fabrick Twilight Blue MD (Women's Shoe 7-9.5) One Size",
+      "image": "https://m.media-amazon.com/images/I/41wEnVe3YPL._SL500_.jpg",
+      "price": 50.99,
+      "percentOff": 32,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0CX6Y19YV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 75,
+      "features": [
+        "DURABILITY FOR EVERY TRAIL: Built for adventure, the Smartwool Hike Light Cushion Crew Socks Multipack incorporates Indestructawool Technology, ensuring extended durability in high-wear areas. Whether you're trekking through rocky landscapes or navigating forest trails, these socks provide long-last",
+        "STAY-PUT FIT FOR ALL-DAY COMFORT: Engineered with the 4 Degree Elite Fit System, these socks ensure a secure, stay-put feel that eliminates bunching and slipping inside your boots. The supportive arch brace enhances stability, offering a contoured fit tailored to a woman's foot. Whether you're ascen"
+      ]
+    },
+    {
+      "id": "B09TT3VFGB",
+      "title": "Vans Unisex UA Old Skool Stackforms, Black/True White, 8 US Women/6.5 US Men",
+      "image": "https://m.media-amazon.com/images/I/31rECqlVSGL._SL500_.jpg",
+      "price": 62.99,
+      "percentOff": 30,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B09TT3VFGB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 90,
+      "expires": "2026-12-26",
+      "features": [
+        "Rubber sole",
+        "Leather trim, Padded footbed"
+      ]
+    },
+    {
+      "id": "B0HKFQSNFQ",
+      "title": "BENGOO 60H Wireless Gaming Headset with RGB Lights for PS5 PS4 PC | 7.1 Surround Sound, Noise Cancelling Mic, Bluetooth 5.3, Memory Foam Ear Cushions, Compatible with Switch Mac",
+      "image": "https://m.media-amazon.com/images/I/41cl8hA+KNL._SL500_.jpg",
+      "price": 29.97,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HKFQSNFQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "expires": "2026-12-29",
+      "features": [
+        "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
+        "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0FMS81CZK",
+      "title": "LEGO Marvel Miles Morales Mech vs. Spider-Man 2099 76337 | Building Toys for Boys & Girls, Ages 6+, Super Hero Mech for Pretend Play, 2 Minifigures, 135 Pieces, Gift for Birthdays",
+      "image": "https://m.media-amazon.com/images/I/51Zilwni2hL._SL500_.jpg",
+      "price": 11.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0FMS81CZK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "features": [
+        "SUPERSIZED SPIDER-MAN ACTION – Kids gear up for epic mech battles with the LEGO Marvel Miles Morales Mech vs. Spider-Man 2099 (76337) building toy for boys and girls ages 6 years old and up",
+        "2 LEGO MARVEL MINIFIGURES – Includes Miles Morales and Spider-Man 2099 from Marvel Studios' Spider-Man: Across the Spider-Verse, both ready to swing into action"
+      ]
+    },
+    {
+      "id": "B0F344KRJL",
+      "title": "Under Armour Girls' Grade School Charged+ Assert 11, 464 Blue, 6",
+      "image": "https://m.media-amazon.com/images/I/31+eXZ2pdcL._SL500_.jpg",
+      "price": 46.13,
+      "percentOff": 23,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0F344KRJL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 60,
+      "features": [
+        "Lightweight, breathable mesh upper with synthetic overlays for added durability & support",
+        "Plush sockliner provides soft, step-in comfort"
+      ]
+    },
+    {
+      "id": "B0HLWY4WRV",
+      "title": "FIFINE AmpliGame AMX3 XLR/USB Dynamic Microphone Set for Gaming Streaming | 192kHz/24bit Mic with Base-Stand, 3-in-1 Volume knob, RGB Control, Touch Mute, Headphone Jack, for Streaming Podcast YouTube",
+      "image": "https://m.media-amazon.com/images/I/318+aQfXn0L._SL500_.jpg",
+      "price": 87.54,
+      "percentOff": 36,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HLWY4WRV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 136.99,
+      "expires": "2026-12-28",
+      "features": [
+        "[Studio Sound for Gaming] The AMX3 dynamic microphone delivers 192kHz/24-bit high-resolution audio with 107dB max SPL, keeping your voice clear from quiet whispers to loud game chat. Its cardioid capsule reduces keyboard and room noise, while 3-level smart noise suppression in FIFINE Control keeps y",
+        "[USB & XLR Connections] This streaming mic supports both USB and XLR connections. Plug in via USB for instant setup on your PC, laptop, smart phone or PS5, perfect for gaming, streaming, podcasting, and recording. When you're ready for a studio upgrade, connect the XLR output to an audio interface o"
+      ]
+    },
+    {
+      "id": "B0FDWZHZKZ",
+      "title": "New Balance Unisex-Adult 740, White/Metallic Silver/Black, Men 6.5 / Women 8",
+      "image": "https://m.media-amazon.com/images/I/31pI3rdneuL._SL500_.jpg",
+      "price": 89.95,
+      "percentOff": 22,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0FDWZHZKZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 114.99,
+      "features": [
+        "ABZORB midsole absorbs impact through a combination of cushioning and compression resistance",
+        "Molded TPU 'N' logo"
+      ]
+    },
+    {
+      "id": "B0HMZXG8X8",
+      "title": "JARO Origin M1 USB Condenser Microphone with Touchscreen & Built-in Tuner | Cardioid, 24bit/192 kHz, RGB; Gaming Streaming Podcasting Vocals & Instruments; Compatible with PC Mac Phone Tablet and PS5",
+      "image": "https://m.media-amazon.com/images/I/31l8eH0VyVL._SL500_.jpg",
+      "price": 139.99,
+      "percentOff": 30,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HMZXG8X8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199.99,
+      "features": [
+        "Control Your Mic at a Touch: A 1.85-inch full-color touchscreen puts mic gain, headphone monitoring, mute, and audio settings at your fingertips. No software needed",
+        "Capture Every Detail in High Resolution: A 16 mm gold-sputtered cardioid capsule and 24-bit/192 kHz audio processing deliver detailed sound for vocals, instruments, and streaming"
+      ]
+    },
+    {
+      "id": "B0D4DDR8B9",
+      "title": "Native Shoes Unisex-Child Jefferson Bio-Bling Sneakers, Barely Pink Bling/Shell White, 6 Big Kid",
+      "image": "https://m.media-amazon.com/images/I/41+ecDCdKiL._SL500_.jpg",
+      "price": 48,
+      "percentOff": 20,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0D4DDR8B9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-17",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 59.95,
+      "features": [
+        "Bio-based EVA upper is lightweight and flexible",
+        "All over perforations control temperature and let your feet breathe"
+      ]
+    },
+    {
       "id": "B0GT6CX8MV",
       "title": "Sony INZONE H6 Air Wired Open-Back Gaming Headset with Mic, Black | Ultra‑Lightweight for All Day Comfort, For PC/PS5/Mobile, Detachable High-Fidelity Mic, Audiophile, USB‑C Audio Box",
       "image": "https://m.media-amazon.com/images/I/31zjKtk11iL._SL500_.jpg",
@@ -19,8 +405,7 @@
         "OPEN -BACK WIRED GAMING HEADSET FOR PC & PS5: Open‑back acoustic gaming headset delivers a wide, natural soundstage with accurate positional audio. Reduces internal sound reflections for realistic, creator‑intended game sound.",
         "HD DRIVERS INSPIRED BY PROFESSIONAL STUDIO MONITOR HEADPHONES: Features high‑definition 40mm driver units adapted from Sony MDR‑MV1 open back monitor headphones. Delivers deep bass, clear mids, and detailed highs for immersive PC and console gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      "priority": true
     },
     {
       "id": "B0FNNDBY9X",
@@ -136,8 +521,7 @@
       "features": [
         "C44-USB, Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver. Ultra-hd quality audio - 24-bit/192khz high-resolution converters. adaptive capsule array - four-capsule",
         "Complete Production Solution: Includes Ableton Live 10 Lite audio production software. Modern Design and Vintage Appeal: Camera-ready styling for great on-screen presence."
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0CJJPJ9XH",
@@ -405,8 +789,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0HPK999SF",
@@ -425,8 +808,7 @@
         "🎮【Seamless Wireless Connected to The Official Xbox Controller】① The wireless gaming headset equipped with Dual-Lock Dongle technology, offers seamless wireless connectivity for official Xbox controllers — compatible with Xbox Series X/S, Xbox One, and Xbox 360. ②It is also compatible with PC, PS5/4",
         "⚡【2.4G Wireless Low-Latency & Stable Connection】Enjoy smooth and responsive with ultra-low latency and stable connection with this bluetooth gaming headphone. Experience smooth, responsive gameplay with no interruptions — just pure gaming action, keeping you ahead of the competition."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      "priority": true
     },
     {
       "id": "B0035BTQ06",
@@ -504,8 +886,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      "priority": true
     },
     {
       "id": "B0DQYR6X8R",
@@ -658,8 +1039,7 @@
       "features": [
         "Custom Three-Capsule Array: Produces clear, powerful, broadcast-quality sound for YouTube, game streaming, podcasting, Zoom calls and music.",
         "Blue VOICE Software: Craft the perfect broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples. Advanced Blue VOICE is compatible with Yeti, Yeti Nano and Yeti X. To access Blue VOICE, please download Logitech’s free G HUB software."
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0F1DHBP5M",
@@ -696,8 +1076,7 @@
       "features": [
         "Legendary Blue broadcast sound: Yeti Nano features 2 custom mic capsules to give your voice exceptional presence and detail for professional-level recording and streaming",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0F1PFDFQB",
@@ -876,7 +1255,7 @@
       "id": "B0FP1TRW4L",
       "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
       "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
-      "price": 67.46,
+      "price": 67.31,
       "percentOff": 33,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -889,8 +1268,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      "priority": true
     },
     {
       "id": "B0HH8T1W95",
@@ -967,8 +1345,7 @@
         "Premium, Noise-Isolating Ear Cushions",
         "On-Ear Volume Control"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      "priority": true
     },
     {
       "id": "B0BVVHZLN5",
@@ -1027,8 +1404,7 @@
       "features": [
         "Premium Dynamic Capsule, Speech Optimized: captures exceptional detail and clarity, warm, true-to-life sound character.",
         "Works with any interface: any XLR preamp or audio interface, no signal booster required"
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0DRW8L7HY",
@@ -1198,8 +1574,7 @@
       "features": [
         "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0CFG7JSW7",
@@ -1297,8 +1672,7 @@
       "features": [
         "Up to 15m wireless range: Removing the boundaries of wires, the 2.4 GHz wireless signal provides a range of up to 15m",
         "Cross-platform connectivity: With our new USB transmitter, you can easily connect cross-platform between console and PC; separately sold console-specific USB transmitters allow for cross-console compatibility using the same headset"
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B003NLV6W4",
@@ -1357,8 +1731,7 @@
       "features": [
         "[Clean Sound Quality] Featured with durability and adaptability, the metal-build podcast microphone, with SPL of 130dB, will not distort the audio from vocal, video or music recording to keep its originality. Quite directional cardioid pattern deals with background noise, like hard drives or compute",
         "[Upgrade XLR Output] XLR microphone reduces circuit noise interference and enhances the sense of audio space. Worked with S/N Ratio higher than 80dB, the dynamic microphone upgrades dynamics and details to makes your vocal easier to resonate. Use the streaming mic with sound card or mixer equipment"
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0055QAD8I",
@@ -1381,7 +1754,7 @@
     },
     {
       "id": "B0CTJ8BSWN",
-      "title": "Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black | OBS-certified USB-C and XLR dynamic mic with stand, LED touch panel, auto level and pop filter for podcasting",
+      "title": "Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black | OBS-Certified USB-C and XLR Dynamic mic with Stand, LED Touch Panel, auto Level and pop Filter for podcasting",
       "image": "https://m.media-amazon.com/images/I/212+jXZ4iZL._SL500_.jpg",
       "price": 255,
       "percentOff": 20,
@@ -1396,8 +1769,7 @@
       "features": [
         "OBS CERTIFIED MICROPHONE: The MV7+ dynamic microphone delivers top-tier audio with seamless OBS integration. Voice Isolation Technology and built-in DSP ensure crystal-clear sound for podcasting, live streaming, YouTube, and content creation.",
         "LED TOUCH PANEL WITH MUTE CONTROL: Customize your mic with a multi-color LED touch panel and choose from 16.8 million hues, monitor levels, or enable pulse effects. Tap anywhere to instantly mute during streaming, gaming, or recording sessions."
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0F5LG1YKL",
@@ -1726,8 +2098,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B096Z9B5CJ",
@@ -1863,8 +2234,7 @@
       "features": [
         "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
         "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0CLYX9PQ7",
@@ -2321,7 +2691,7 @@
     },
     {
       "id": "B07Y1C6GDS",
-      "title": "FIFINE T669 Studio Condenser USB Microphone for Recording Podcasting | Computer Microphone Kit for Voice Overs, Adjustable Boom Arm Stand, Shock Mount for Vocal, Instruments, Gaming, Streaming",
+      "title": "FIFINE T669 Studio Condenser USB Microphone for Musical Vocal Recording | Computer Microphone Kit for Voice Overs, Boom Arm Stand, Shock Mount for Instruments, Acoustic Guitar, Electronic Keyboard",
       "image": "https://m.media-amazon.com/images/I/41tTdClCGOL._SL500_.jpg",
       "price": 41.99,
       "percentOff": 21,
@@ -2334,10 +2704,9 @@
       "originalPrice": 52.99,
       "expires": "2026-12-22",
       "features": [
-        "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for recording vocals, podcasts and Skype. Studio microphone for recording vocals is never been easier to get high-q",
+        "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for vocals, podcasts and guitar recording. Studio microphone for music recording is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0B1VVM7WF",
@@ -2373,8 +2742,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B00SAYCXWG",
@@ -2393,8 +2761,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      "priority": true
     },
     {
       "id": "B081415GCS",
@@ -2413,8 +2780,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2431,8 +2797,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2471,8 +2836,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-17T08:17:20.781Z"
+      "priority": true
     }
   ]
 }
