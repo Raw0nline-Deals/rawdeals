@@ -1,349 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-11-18T17:52:17.847Z",
-      "checked": 145,
-      "unchanged": 122,
-      "updated": 9,
-      "removed": 12,
-      "unavailable": 2,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B01BZ0LXL8",
-          "title": "Hefty Ultra Strong 13 Gal Kitchen Trash Bags, White, Lavender Vanilla, 80ct | 13G Tall White Trash Bags with Drawstrings for Kitchen and Home Use, Resists Leaks, Punctures, Rips, Continuous Odor Control",
-          "url": "https://www.amazon.com/dp/B01BZ0LXL8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 7.99,
-          "newPrice": 15.52,
-          "oldPercentOff": 56,
-          "newPercentOff": 14,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0C3WTYZ3G",
-          "title": "Hefty 4 Gallon Small Trash Bags, White, Fabuloso Lavender Scent, 52ct | Drawstring Closure, 4G Small White Trash Bags for Bathrooms, Dorm Rooms, Home Offices, Scented, Continuous Odor Control",
-          "url": "https://www.amazon.com/dp/B0C3WTYZ3G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 4.5,
-          "newPrice": 9.79,
-          "oldPercentOff": 52,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0063KBZV4",
-          "title": "Hefty Ultra Strong 30 Gal Large Trash Bags, Black, Unscented, 25ct | 30G Large Black Trash Bags with Drawstrings, Resists Leaks, Punctures, Tears, Continuous Odor Control, Multipurpose Uses",
-          "url": "https://www.amazon.com/dp/B0063KBZV4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 7.99,
-          "newPrice": 12.99,
-          "oldPercentOff": 38,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B08MV9FM8G",
-          "title": "Robe Factory LLC STAR WARS Darth Vader LED Light | Desk Lamp | Night Light | 24 Inches",
-          "url": "https://www.amazon.com/dp/B08MV9FM8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 38.94,
-          "newPrice": 39,
-          "oldPercentOff": 22,
-          "newPercentOff": 22,
-          "action": "unavailable",
-          "reason": "out of stock or unavailable"
-        },
-        {
-          "asin": "B07NWC11T6",
-          "title": "Hefty Load & Carry 42 Gallon Contractor Trash Bags, Black, 26 Count | Construction Cleanup, Remodeling Projects, Extra-Long Flap Handles, Easy to Tie, Easy to Carry",
-          "url": "https://www.amazon.com/dp/B07NWC11T6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 20.41,
-          "newPrice": 26.26,
-          "oldPercentOff": 33,
-          "newPercentOff": 14,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B00HNW8CXA",
-          "title": "Hefty Strong 30 Gallon Trash Bags, Large Trash Bags 30 Gallon Size, Durable Drawstring Enclosure, Resists Punctures, Leaks, and Tears, Black, Unscented, 56 Bags",
-          "url": "https://www.amazon.com/dp/B00HNW8CXA?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 13.37,
-          "newPrice": 17.99,
-          "oldPercentOff": 26,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B00T7PCQBK",
-          "title": "MRS. MEYER'S CLEAN DAY All-Purpose Cleaner Spray, Lavender, 16 fl. oz",
-          "url": "https://www.amazon.com/dp/B00T7PCQBK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 1.95,
-          "newPrice": 4.99,
-          "oldPercentOff": 70,
-          "newPercentOff": 23,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B00I8YAT42",
-          "title": "OxiClean Versatile Stain Remover Powder, 5 lb | 101+ Household Uses, Tough Stain Removal, Laundry Booster, Multi-Surface Cleaning, Color Safe, Chlorine Free",
-          "url": "https://www.amazon.com/dp/B00I8YAT42?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 9.06,
-          "newPrice": 11.79,
-          "oldPercentOff": 23,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B000HM9UDO",
-          "title": "Nordic Ware Original Bundt, 12-Cup, Graphite | Bakeware, Cake Pans, Aluminum Bakeware, Nonstick Bakeware, Aluminum, Carded, Nordic Ware 10.38 in",
-          "url": "https://www.amazon.com/dp/B000HM9UDO?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 28.49,
-          "newPrice": 27.74,
-          "oldPercentOff": 21,
-          "newPercentOff": 23,
-          "action": "unavailable",
-          "reason": "out of stock or unavailable"
-        },
-        {
-          "asin": "B089GN2KBT",
-          "title": "RK ROYAL KLUDGE RK61 Wired 60% Mechanical Gaming Keyboard, Compact PC Game Keyboards with QMK/VIA Programmable RGB Backlit, Hot Swappable Custom Keyboard for Win/MAC, Pre-lubed Red Switch, White",
-          "url": "https://www.amazon.com/dp/B089GN2KBT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 39.99,
-          "newPrice": 49.99,
-          "oldPercentOff": 20,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0055QAD8I",
-          "title": "Florida Water Cologne 7.5 Oz - Three (3) Plastic Bottles",
-          "url": "https://www.amazon.com/dp/B0055QAD8I?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 11.99,
-          "newPrice": 14.99,
-          "oldPercentOff": 30,
-          "newPercentOff": 12,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0H1FQTTN4",
-          "title": "JODEVI 5'' x 4'' Small Baking Dishes, Set of 4 Mini Ceramic Baking Pans | Fits most 1-cup freezer tray portions plus JoDeVi 1.4-cup, Lead-free ceramic, Meal prep friendly, Oven microwave safe",
-          "url": "https://www.amazon.com/dp/B0H1FQTTN4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 19.94,
-          "newPrice": 27.06,
-          "oldPercentOff": 30,
-          "newPercentOff": 5,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0HF8D3TBJ",
-          "title": "UIRWAY Permanent Outdoor Lights S3, Removable Press-Fit Clip, 100ft 60 LEDs | IP68 Waterproof, Smart Outdoor Eaves Lights, 60lm, 111 Modes for Christmas, Everyday Lighting, App, Voice & Remote Control",
-          "url": "https://www.amazon.com/dp/B0HF8D3TBJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 134.99,
-          "newPrice": 189.99,
-          "oldPercentOff": 21,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0D1GC5XJ4",
-          "title": "PowerA Enhanced Wireless Controller for Nintendo Switch - Pikachu Garden, Nintendo Switch - OLED Model, Nintendo Switch Lite, Gamepad, game controller, Bluetooth controller",
-          "url": "https://www.amazon.com/dp/B0D1GC5XJ4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 28.99,
-          "newPrice": 33.69,
-          "oldPercentOff": 52,
-          "newPercentOff": 44,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0D79HHW99",
-          "title": "PowerA Enhanced Wireless Controller for Nintendo Switch/Switch 2 / Switch Lite/OLED Model - Color Splash Heros - Gamepad, game controller, Officially Licensed",
-          "url": "https://www.amazon.com/dp/B0D79HHW99?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 47.99,
-          "newPrice": 44.02,
-          "oldPercentOff": 31,
-          "newPercentOff": 37,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0FP1TRW4L",
-          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
-          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 68.15,
-          "newPrice": 68.35,
-          "oldPercentOff": 32,
-          "newPercentOff": 32,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B003BYQ16O",
-          "title": "Armarkat Cat Tree Model A6501, Real Wood Cat Condo,30 inches L X28 inches W X 65 inches H",
-          "url": "https://www.amazon.com/dp/B003BYQ16O?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 142.26,
-          "newPrice": 140.42,
-          "oldPercentOff": 45,
-          "newPercentOff": 46,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0HFBP7W3Z",
-          "title": "Pet Memorial Gifts for Loss of Dog Cat, Remembrance & Sympathy Ornament | Christmas Tree Ornament, Dog Passing Away Gift, Hanging Heart Ceramic Keepsake Decoration, Pet Loss Bereavement Gift, Flowers",
-          "url": "https://www.amazon.com/dp/B0HFBP7W3Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 7.99,
-          "newPrice": 9.99,
-          "oldPercentOff": 20,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0DP3JV2WB",
-          "title": "Kodiak Protein Granola, Honey Oat,High Protein Whole Grain Breakfast, 5pk",
-          "url": "https://www.amazon.com/dp/B0DP3JV2WB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 17.41,
-          "newPrice": 17.41,
-          "oldPercentOff": 30,
-          "newPercentOff": 6,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0C6GZSWQY",
-          "title": "2-Set Boys Thermal Underwear Set Fleece Lined Compression Long Johns 2B L | Ultra-Soft Warmth, High Elasticity, Quick-Dry Fabric, Base Layer, Leggings, Shirt, Soccer, Skiing, Hockey, Campus, Youth, Kid",
-          "url": "https://www.amazon.com/dp/B0C6GZSWQY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 19.99,
-          "newPrice": 23.98,
-          "oldPercentOff": 33,
-          "newPercentOff": 20,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0GVSC9LZS",
-          "title": "TENLAMP USB Gaming Microphone for Streaming & Podcast, Gain Control | Capture clear voice with cardioid condenser sound, noise reduction, RGB lighting, touch mute and headphone monitoring",
-          "url": "https://www.amazon.com/dp/B0GVSC9LZS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 29.98,
-          "newPrice": 29.99,
-          "oldPercentOff": 40,
-          "newPercentOff": 40,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0CLLJC6QC",
-          "title": "Wireless Gaming Headset for PC PS5 PS4 Mac Switch 7.1 Surround Sound 100-Hr | 2.4Ghz USB Gaming Headphones, Bluetooth 5.4 & Type-C, Noise Canceling Mic, RGB Light, Ideal for FPS, RPG Gamers, Not for Xbox",
-          "url": "https://www.amazon.com/dp/B0CLLJC6QC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 35.97,
-          "newPrice": 35.98,
-          "oldPercentOff": 20,
-          "newPercentOff": 20,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B072PY2WZG",
-          "title": "Melissa & Doug Star Diner Restaurant Pretend Play Set | 41 Pieces, Kitchen Toys, Frying Pan, Play Food, Plates, Utensils, Play Money, Menu, Apron, Preschool Toys for Kids, Ages 3+",
-          "url": "https://www.amazon.com/dp/B072PY2WZG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 16.22,
-          "newPrice": 21.99,
-          "oldPercentOff": 61,
-          "newPercentOff": 48,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 15
-    },
-    {
-      "checkedAt": "2026-11-18T20:43:16.781Z",
-      "checked": 131,
-      "unchanged": 125,
-      "updated": 4,
-      "removed": 1,
-      "unavailable": 1,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B0DWYNY698",
-          "title": "Farberware Disney Bake with Mickey Mouse Nonstick Bakeware Cake Decorating/Baking Dish, 3D Cake Pan - Gray",
-          "url": "https://www.amazon.com/dp/B0DWYNY698?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 29.37,
-          "newPrice": 29.67,
-          "oldPercentOff": 27,
-          "newPercentOff": 26,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0F3MMK1J4",
-          "title": "AOC 16\" Portable Monitor FHD 60Hz USB-C IPS Ultra Slim Smart Cover 16T20 | 1920×1080 Computer Monitor, USB-C, Mini HDMI, Built-in Speakers, Smart Cover, Ultra Slim, VESA Mount, Low Blue Light",
-          "url": "https://www.amazon.com/dp/B0F3MMK1J4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 47.48,
-          "newPrice": 47.48,
-          "oldPercentOff": 32,
-          "newPercentOff": 32,
-          "action": "unavailable",
-          "reason": "out of stock or unavailable"
-        },
-        {
-          "asin": "B0HGGCLYJT",
-          "title": "Wixzet 14\" Laptop Screen Extender, Ultra-Thin FHD 1080P Portable Monitor | 2.2lbs Lightweight, USB-C/HDMI Plug & Play, Travel Monitor for 13”-17” Laptops, Compatible with Wins/Mac/Android/Chrome",
-          "url": "https://www.amazon.com/dp/B0HGGCLYJT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 209.99,
-          "newPrice": 209.99,
-          "oldPercentOff": 30,
-          "newPercentOff": 5,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0CD87HL46",
-          "title": "Victoria's Secret Bare Eau de Parfum, Bare Rose - 3.4 fl oz",
-          "url": "https://www.amazon.com/dp/B0CD87HL46?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 59.96,
-          "newPrice": 55.96,
-          "oldPercentOff": 25,
-          "newPercentOff": 30,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0D79HHW99",
-          "title": "PowerA Enhanced Wireless Controller for Nintendo Switch/Switch 2 / Switch Lite/OLED Model - Color Splash Heros - Gamepad, game controller, Officially Licensed",
-          "url": "https://www.amazon.com/dp/B0D79HHW99?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 44.02,
-          "newPrice": 45,
-          "oldPercentOff": 37,
-          "newPercentOff": 36,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0FP1TRW4L",
-          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
-          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 68.35,
-          "newPrice": 68.51,
-          "oldPercentOff": 32,
-          "newPercentOff": 31,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 14
-    },
-    {
       "checkedAt": "2026-11-18T23:43:10.628Z",
       "checked": 129,
       "unchanged": 123,
@@ -9112,6 +8769,139 @@
           "newPercentOff": 34,
           "action": "updated",
           "reason": "price changed"
+        }
+      ],
+      "requests": 15
+    },
+    {
+      "checkedAt": "2026-12-18T20:54:29.264Z",
+      "checked": 142,
+      "unchanged": 131,
+      "updated": 6,
+      "removed": 4,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0BDGMNF6V",
+          "title": "HyperX Cloud Stinger 2 Core Wired Gaming Headset for PlayStation | Wired Connectivity | 40mm Drivers | Swivel-to-Mute Mic | Lightweight",
+          "url": "https://www.amazon.com/dp/B0BDGMNF6V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 24.99,
+          "newPrice": 24.99,
+          "oldPercentOff": 38,
+          "newPercentOff": 38,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0DKGG71PN",
+          "title": "TEDDY GRAHAMS Honey Graham Snacks, 40 Kids Snack Packs (4 Boxes) | Good Source of Calcium, 8g of Whole Grain Per 30g Serving, No High Fructose Corn Syrup, Artificial Flavor or Colors",
+          "url": "https://www.amazon.com/dp/B0DKGG71PN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 20,
+          "newPrice": 30.27,
+          "oldPercentOff": 33,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0G62KZ2T2",
+          "title": "Converse, Unisex, Chuck Taylor All Star Camo High-Top Sneakers, Miso Glaze/Warm Quarry, Men's 12, Women's 14 Medium",
+          "url": "https://www.amazon.com/dp/B0G62KZ2T2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 37.93,
+          "newPrice": 38.36,
+          "oldPercentOff": 46,
+          "newPercentOff": 45,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DT1L1NCG",
+          "title": "Under Armour Girls' Pre School Charged+ Assert 11, 002 BLACK, 11K | Alternate Closure, Running Shoes",
+          "url": "https://www.amazon.com/dp/B0DT1L1NCG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 38.18,
+          "newPrice": 39.51,
+          "oldPercentOff": 31,
+          "newPercentOff": 28,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FMS81CZK",
+          "title": "LEGO Marvel Miles Morales Mech vs. Spider-Man 2099 76337 | Building Toys for Boys & Girls, Ages 6+, Super Hero Mech for Pretend Play, 2 Minifigures, 135 Pieces, Gift for Birthdays",
+          "url": "https://www.amazon.com/dp/B0FMS81CZK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 11.99,
+          "newPrice": 8.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 40,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B001QVI94G",
+          "title": "Melissa & Doug Vehicles Wooden Peg Puzzle (8 pcs)",
+          "url": "https://www.amazon.com/dp/B001QVI94G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 7.49,
+          "newPrice": 10.99,
+          "oldPercentOff": 32,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.15,
+          "newPrice": 67.31,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GR6M1Q5C",
+          "title": "Finish Quantum Dishwasher Pods, Dish Detergent, Fresh Scent, 100ct | Dishwasher Detergent Dish Soap, Dishwasher Tabs, Dish Detergent Pods, Removes 24HR Dried-On Stains & Grease",
+          "url": "https://www.amazon.com/dp/B0GR6M1Q5C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.85,
+          "newPrice": 14.85,
+          "oldPercentOff": 31,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0719DKT3P",
+          "title": "PLANTERS Deluxe Mixed Nuts, Plant Based Protein, 5.25 Oz (1 Ct) | Mixed Nuts: Cashews, Almonds, Pecans. Snacks for Adults. Resealable Canister. Party Snack",
+          "url": "https://www.amazon.com/dp/B0719DKT3P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 10.47,
+          "newPrice": 13.99,
+          "oldPercentOff": 24,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B081LMW4VH",
+          "title": "Renegade Game Studios Power Rangers Zeo Ranger Pack Board Game Expansion | Expansion for Heroes of the Grid, Includes 5 Playable Figures, Character Decks, Zords, for Ages 14+, 2-5 Players",
+          "url": "https://www.amazon.com/dp/B081LMW4VH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.63,
+          "newPrice": 29.99,
+          "oldPercentOff": 34,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FK18R12Z",
+          "title": "​Mattel Games UNO Disney and Pixar Toy Story 5 Card Game | Movie-Inspired Deck with Special Movie Rule, For Kid & Family Nights, Parties, Travel & Camping, Gift for Game Lover",
+          "url": "https://www.amazon.com/dp/B0FK18R12Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 8.49,
+          "newPrice": 11.45,
+          "oldPercentOff": 29,
+          "newPercentOff": 5,
+          "action": "removed",
+          "reason": "discount below the minimum"
         }
       ],
       "requests": 15
