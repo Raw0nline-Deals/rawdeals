@@ -2,6 +2,377 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0HPK999SF",
+      "title": "Wireless Gaming Headset for Xbox Series X|S/One, PS5 PS4 PC, 100H Playtime | Xbox Adapter, 2.4GHz Low Latency & Bluetooth, Game/Music Modes, 3D Surround, ENC Mic, Rotatable Comfort for Racing & FPS",
+      "image": "https://m.media-amazon.com/images/I/41TT0+weqVL._SL500_.jpg",
+      "price": 42.99,
+      "percentOff": 39,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HPK999SF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "features": [
+        "🎮【Seamless Wireless Connected to The Official Xbox Controller】① The wireless gaming headset equipped with Dual-Lock Dongle technology, offers seamless wireless connectivity for official Xbox controllers — compatible with Xbox Series X/S, Xbox One, and Xbox 360. ②It is also compatible with PC, PS5/4",
+        "⚡【2.4G Wireless Low-Latency & Stable Connection】Enjoy smooth and responsive with ultra-low latency and stable connection with this bluetooth gaming headphone. Experience smooth, responsive gameplay with no interruptions — just pure gaming action, keeping you ahead of the competition."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0034EDMCW",
+      "title": "KIND Healthy Snacks Bars, Almond & Coconut, Gluten Free, Low Sodium Snacks, 4g Protein, 12 Count",
+      "image": "https://m.media-amazon.com/images/I/41G9YSXuiiL._SL500_.jpg",
+      "price": 14.89,
+      "percentOff": 40,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B0034EDMCW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.69,
+      "features": [
+        "Twelve 1.4 oz KIND Snack Bars, Coconut Almond gluten-free bars",
+        "Almonds, toasted coconut and honey combine for uncompromisingly delicious nutrition bars"
+      ]
+    },
+    {
+      "id": "B0CGXYQ548",
+      "title": "For Bare Feet NFL Classic Philadelphia Eagles MVP Crew Socks, Adult Large | Officially Licensed Football Fan Gear & Apparel, Fits Men's US Shoe Size 10-13, Game Day Gifts for Men",
+      "image": "https://m.media-amazon.com/images/I/41M4qtYPMVL._SL500_.jpg",
+      "price": 10.08,
+      "percentOff": 50,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0CGXYQ548?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 20,
+      "expires": "2026-12-29",
+      "features": [
+        "These officially licensed NFL Philadelphia Eagles socks are size Large and fit men's US shoe sizes 10-13 and women's US shoe sizes 11-14, so fans with bigger feet get socks that fit right the first time.",
+        "One of the easiest Philadelphia Eagles gifts for men and women to get right: everyone wears socks, so this is Eagles merch that gets worn every week. A go-to stocking stuffer, birthday or Father's Day gift, or Secret Santa pick."
+      ]
+    },
+    {
+      "id": "B0GR27VHPV",
+      "title": "Carter's Nouveau Khaki 5 M",
+      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
+      "price": 22.3,
+      "percentOff": 47,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0GR27VHPV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "expires": "2026-12-20",
+      "features": [
+        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
+        "Easy-on design for quick, fuss-free wear"
+      ]
+    },
+    {
+      "id": "B0BDGMNF6V",
+      "title": "HyperX Cloud Stinger 2 Core Wired Gaming Headset for PlayStation | Wired Connectivity | 40mm Drivers | Swivel-to-Mute Mic | Lightweight",
+      "image": "https://m.media-amazon.com/images/I/31P+wV8+1TL._SL500_.jpg",
+      "price": 24.99,
+      "percentOff": 38,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BDGMNF6V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "Lightweight comfort: Soft ear cushions provide a comfortable fit, and the flexible mic can be positioned just as you like.",
+        "Crisp, clear in-game sound: Cloud Stinger 2 Core’s 40mm directional drivers are tuned to provide enhanced bass for impactful, immersive game audio."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B000R96C9C",
+      "title": "Nature Valley Sweet & Salty Nut Granola Bars, Roasted Peanuts, 6 Bars | Made with Real Roasted Peanuts, Dipped in Peanut & Almond Butter Coating, No Artificial Flavors or Colors",
+      "image": "https://m.media-amazon.com/images/I/51W5ezb2k6L._SL500_.jpg",
+      "price": 2.97,
+      "percentOff": 34,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B000R96C9C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 4.48,
+      "features": [
+        "Satisfyingly sweet, salty, and nutty chewy granola bars",
+        "Goodness made simple with roasted peanuts as the first ingredient"
+      ]
+    },
+    {
+      "id": "B0BN7SYKQP",
+      "title": "MAGCOMSEN Men's Flannel Jacket Sherpa Lined Cotton Casual Plaid Jackets | Long Sleeve, Button Up, Sherpa, Thick, Casual, Warm, 5 Pockets, Brushed, Shacket, For Daily Work Outdoor Holiday",
+      "image": "https://m.media-amazon.com/images/I/41uP1p2NuuL._SL500_.jpg",
+      "price": 44.99,
+      "percentOff": 44,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0BN7SYKQP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.98,
+      "expires": "2026-12-20",
+      "features": [
+        "Material: Cotton shell with fleece Lining, great flannel fabric Keep you Warm, Lightweight, Windproof and Comfortable.",
+        "Warm: This flannel shirt features a heavyweight fleece lining design, allows you to feel warm and comfortable even in cold weather."
+      ]
+    },
+    {
+      "id": "B0GR26FDMC",
+      "title": "Carter's Nouveau Khaki 12 M",
+      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
+      "price": 23.8,
+      "percentOff": 43,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0GR26FDMC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "expires": "2026-12-20",
+      "features": [
+        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
+        "Easy-on design for quick, fuss-free wear"
+      ]
+    },
+    {
+      "id": "B0HGR4SDYC",
+      "title": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr, White | Bluetooth 6.0 Gaming Headphones with Noise Canceling Mic, 7.1 Virtual Surround, Great for Fortnite & Call of Duty/FPS Gamers",
+      "image": "https://m.media-amazon.com/images/I/41nmhrq68kL._SL500_.jpg",
+      "price": 39.98,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HGR4SDYC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2026-12-28",
+      "features": [
+        "Zero-Latency Audio for Competitive Edge: Dominate your matches with the AOC wireless gaming headset. Featuring ultra-fast 2.4GHz lossless technology (≤20ms latency), this ps5 headset ensures your audio is always perfectly synced with the action. Tuned 50mm drivers deliver clear gaming sound for foot",
+        "Crystal-Clear Squad Communication: Coordinate strategies flawlessly using the detachable, omni-directional noise-canceling microphone. Whether you are gaming in a lively dorm room or a busy living room, this ps5 headset wireless filters out background distractions, transmitting your voice with absol"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B000R96CMY",
+      "title": "Nature Valley Trail Mix Chewy Fruit & Nut Granola Bar, 6 ct, 7.4 oz | Almonds, Peanuts, Raisins & Cranberries, Whole Grain Oats, No Artificial Flavors or Hfcs",
+      "image": "https://m.media-amazon.com/images/I/51AgK5paBOL._SL500_.jpg",
+      "price": 2.97,
+      "percentOff": 33,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B000R96CMY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 4.43,
+      "features": [
+        "QUALITY INGREDIENTS: Made without artificial flavors, artificial colors, or high fructose corn syrup",
+        "MADE WITH REAL FRUIT: A delicous combination of savory almonds, peanuts, succulent raisins and dried cranberries, plus whole grain oats"
+      ]
+    },
+    {
+      "id": "B0D9M9VP62",
+      "title": "SURGETIDE Men's Funny Novelty Crew Socks, Stars and Stripes, 3 Pairs | Three matching pairs with a cartoon character portrait and star-and-stripe pattern; made with 49% combed cotton.",
+      "image": "https://m.media-amazon.com/images/I/51T2zy4mpVL._SL500_.jpg",
+      "price": 9.99,
+      "percentOff": 38,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0D9M9VP62?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.99,
+      "features": [
+        "3 matching pairs: Includes 3 pairs (6 individual socks) in the same Stars and Stripes design. Gift box not included.",
+        "Knitted portrait design: A cartoon character portrait with golden hair, stars and red-and-white stripes. The portrait and hair are part of the knit pattern."
+      ]
+    },
+    {
+      "id": "B0GR2FYVVR",
+      "title": "Carter's Nouveau Khaki 11 M",
+      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
+      "price": 26.1,
+      "percentOff": 38,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0GR2FYVVR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "expires": "2026-12-20",
+      "features": [
+        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
+        "Easy-on design for quick, fuss-free wear"
+      ]
+    },
+    {
+      "id": "B0FJFQJ57B",
+      "title": "FIFINE AmpliTank TANK6 USB/XLR Dynamic Podcast Microphone for Vocal | Home Studio Streaming Mic, Mute Button, Monitoring Headphone Jack, Gain Knob, Metal Material, for Broadcast Recording",
+      "image": "https://m.media-amazon.com/images/I/41YcghGx84L._SL500_.jpg",
+      "price": 84.99,
+      "percentOff": 26,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FJFQJ57B?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 114.99,
+      "features": [
+        "[Award-Winning Studio Voice] The Red Dot winning podcast microphone delivers camera-ready styling for streaming and pro-grade recording clarity that sounds rich and full. It rounds off all the harsh tones while bringing out warm natural podcast vocals. Off-axis rejection from the dynamic microphone",
+        "[USB & XLR Ready] The USB microphone covers every creative stage. The USB end offers plug-and-play daily use for quick Zoom calls or meetings. You can switch to XLR as your setup expands into a professional studio. From home recording and broadcast, the XLR microphone adapts to any workflow-ready wh"
+      ]
+    },
+    {
+      "id": "B01B395DDA",
+      "title": "Love Crunch Dark Chocolate & Peanut Butter Granola, 11.5 oz (Pack of 1) | Fair Trade Italian Dark Chocolate, 13g Whole Grains, Premium Organic Granola, Non-GMO, Vegan, Family Owned Company",
+      "image": "https://m.media-amazon.com/images/I/41IYwwTqobL._SL500_.jpg",
+      "price": 4.97,
+      "percentOff": 23,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B01B395DDA?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 6.47,
+      "features": [
+        "Contains: 1 Pouch of Love Crunch Dark Chocolate & Peanut Butter Granola, 11.5 ounces",
+        "The chocolate chunks, roasted peanuts and great hearty crunch is the perfect blend for a go getter’s morning. If you’re a peanut butter kind of person, we’ve found the perfect match for your taste buds."
+      ]
+    },
+    {
+      "id": "B0FF8X55LH",
+      "title": "Capecage Long Wearable Blanket Hoodie with Big Pocket,Gift for Women or Men | Pumpkin1 wearable blanket hoodie offers full coverage for cozy lounging, reading, TV time, naps and everyday relaxation.",
+      "image": "https://m.media-amazon.com/images/I/41PJGGxEtZL._SL500_.jpg",
+      "price": 19.58,
+      "percentOff": 35,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0FF8X55LH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "expires": "2026-12-19",
+      "features": [
+        "This oversized hoodie blanket provides extended coverage while leaving your hands free. Designed for adults to wear while watching TV, reading, gaming, relaxing at home or camping in dry weather.",
+        "Made from soft flannel for a cozy feel. The long sleeves, roomy hood and extended length help cover your shoulders, arms, head and legs during cold evenings and indoor lounging."
+      ]
+    },
+    {
+      "id": "B0GR2DR27L",
+      "title": "Carter's Nouveau Khaki 6 M",
+      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
+      "price": 29.1,
+      "percentOff": 31,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0GR2DR27L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "expires": "2026-12-20",
+      "features": [
+        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
+        "Easy-on design for quick, fuss-free wear"
+      ]
+    },
+    {
+      "id": "B08YP25F8F",
+      "title": "Lazy One Oversized Hoodie Sweatshirt, Comfortable Sleepwear Get Lost, S/M | Sweater Dresses For Women",
+      "image": "https://m.media-amazon.com/images/I/41Ar50-wC+L._SL500_.jpg",
+      "price": 34.99,
+      "percentOff": 30,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B08YP25F8F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "features": [
+        "OVERSIZED SWEATER DRESS: Can't decide between a hoodie or a nightdress? Why not wear both? This comfortable hoodie dress for women gives you warmth and length for wearing around the house without taking away any mobility.",
+        "WARM WINTER NIGHTGOWN: Lounge and relax all winter long without getting cold. Our hooded dress with pockets keeps you warm and ready to snuggle at any moment! Keep toasty night and day with these comfy pajamas."
+      ]
+    },
+    {
+      "id": "B0G27TT31H",
+      "title": "Skechers Bounder - Quantarun Athletic Sneakers - Lightweight Mesh Boys Shoes with Adaptive Closure, Black Textile/Synthetic/Black Trim, 12H",
+      "image": "https://m.media-amazon.com/images/I/41IjQ0ZdQ2L._SL500_.jpg",
+      "price": 28,
+      "percentOff": 26,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0G27TT31H?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 38,
+      "features": [
+        "ADAPTIVE COMFORT: Easy-on, easy-off adaptive closure system with stretch laces and adjustable strap delivers a customized fit for active boys shoes",
+        "LIGHTWEIGHT CONSTRUCTION: Mesh and synthetic upper combines with shock-absorbing midsole to create lightweight kids sneakers perfect for all-day wear"
+      ]
+    },
+    {
+      "id": "B012TVLQXW",
+      "title": "For Bare Feet NFL 4 Stripe Deuce Crew Sock, New England Patriots, Large",
+      "image": "https://m.media-amazon.com/images/I/410UdH3NWeL._SL500_.jpg",
+      "price": 14.95,
+      "percentOff": 25,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B012TVLQXW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 20,
+      "features": [
+        "These officially licensed NFL New England Patriots socks are size Large and fit men's US shoe sizes 10-13 and women's US shoe sizes 11-14, so fans with bigger feet get socks that fit right the first time.",
+        "One of the easiest New England Patriots gifts for men and women to get right: everyone wears socks, so this is Patriots merch that gets worn every week. A go-to stocking stuffer, birthday or Father's Day gift, or Secret Santa pick."
+      ]
+    },
+    {
+      "id": "B0GR24GNC6",
+      "title": "Carter's Nouveau Khaki 8 M",
+      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
+      "price": 32.61,
+      "percentOff": 22,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0GR24GNC6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-18",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "features": [
+        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
+        "Easy-on design for quick, fuss-free wear"
+      ]
+    },
+    {
       "id": "B0HSXJDTZS",
       "title": "Gvyugke 2.4GHz Wireless Gaming Headphones for PS5/PS4/Switch/PC- MatteBlack | 20ms Low Latency Gaming Headset for FPS, Bluetooth 5.3, Noise-Canceling Mic, 7.1 Surround Sound, 70H Playtime, Foldable",
       "image": "https://m.media-amazon.com/images/I/41+CWqntUgL._SL500_.jpg",
@@ -155,8 +526,7 @@
         "Plug N Play audio recording with USB-C connection: Get quality audio recordings with this easy-to-use USB condenser microphone. The cardioid polar pattern is most sensitive to sound sources in front of the microphone, and reduces background noise.",
         "Hi-Res 24-bit/96 kHz recording: SoloCast supports a high, studio-level bit depth and sampling rate."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B08V3KG5PN",
@@ -234,8 +604,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B0FMS81CZK",
@@ -737,8 +1106,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B0035BTQ06",
@@ -816,8 +1184,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B0DQYR6X8R",
@@ -894,8 +1261,7 @@
         "These lightweight gaming headphones, weighing under 300 g, are designed for exceptional comfort with their ultra-light, class-leading build",
         "The 48 kHz high-resolution microphone on this HD gaming headset with mic features Blue VO!CE customization for crystal-clear sound and personalized audio settings"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B0FLFR269F",
@@ -970,8 +1336,7 @@
       "features": [
         "Legendary Blue broadcast sound: Yeti Nano features 2 custom mic capsules to give your voice exceptional presence and detail for professional-level recording and streaming",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B0F1PFDFQB",
@@ -1086,8 +1451,7 @@
         "Multi-Platform Compatibility: Works seamlessly across multiple devices including PC and Mac, consoles such as PlayStation (PS4/PS5), Nintendo (Switch 1/Switch 2), and mobile. The ROG Pelta is also the top choice as a ROG xbox Ally / Ally X accessories and headset."
       ],
       "priority": true,
-      "checkoutDiscount": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "checkoutDiscount": true
     },
     {
       "id": "B0HG9B58F6",
@@ -1150,7 +1514,7 @@
       "id": "B0FP1TRW4L",
       "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
       "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
-      "price": 67.11,
+      "price": 67.15,
       "percentOff": 33,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -1163,8 +1527,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B0HH8T1W95",
@@ -1241,8 +1604,7 @@
         "Premium, Noise-Isolating Ear Cushions",
         "On-Ear Volume Control"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B0BVVHZLN5",
@@ -1301,8 +1663,7 @@
       "features": [
         "Premium Dynamic Capsule, Speech Optimized: captures exceptional detail and clarity, warm, true-to-life sound character.",
         "Works with any interface: any XLR preamp or audio interface, no signal booster required"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B0DRW8L7HY",
@@ -1453,8 +1814,7 @@
       "features": [
         "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B0CFG7JSW7",
@@ -1493,8 +1853,7 @@
       "features": [
         "[Convenient Setup] Plug and play recording USB microphone for PC, with 5.9-Foot USB cable included for computer PC laptop, is connected directly to USB-A port for recording music, computer singing or podcast. The office condenser microphone for computer is easy to use and install. (NOT compatible wi",
         "[Durable Metal Design] Solid sturdy metal construction design, the computer microphone for Zoom meetings with stable tripod stand is convenient when you are doing voice overs or livestreams on YouTube. Durable material extends the service life of the voice-over microphone."
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B00E0HQA7G",
@@ -1552,8 +1911,7 @@
       "features": [
         "Up to 15m wireless range: Removing the boundaries of wires, the 2.4 GHz wireless signal provides a range of up to 15m",
         "Cross-platform connectivity: With our new USB transmitter, you can easily connect cross-platform between console and PC; separately sold console-specific USB transmitters allow for cross-console compatibility using the same headset"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B003NLV6W4",
@@ -1612,8 +1970,7 @@
       "features": [
         "[Clean Sound Quality] Featured with durability and adaptability, the metal-build podcast microphone, with SPL of 130dB, will not distort the audio from vocal, video or music recording to keep its originality. Quite directional cardioid pattern deals with background noise, like hard drives or compute",
         "[Upgrade XLR Output] XLR microphone reduces circuit noise interference and enhances the sense of audio space. Worked with S/N Ratio higher than 80dB, the dynamic microphone upgrades dynamics and details to makes your vocal easier to resonate. Use the streaming mic with sound card or mixer equipment"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B0055QAD8I",
@@ -1651,8 +2008,7 @@
       "features": [
         "OBS CERTIFIED MICROPHONE: The MV7+ dynamic microphone delivers top-tier audio with seamless OBS integration. Voice Isolation Technology and built-in DSP ensure crystal-clear sound for podcasting, live streaming, YouTube, and content creation.",
         "LED TOUCH PANEL WITH MUTE CONTROL: Customize your mic with a multi-color LED touch panel and choose from 16.8 million hues, monitor levels, or enable pulse effects. Tap anywhere to instantly mute during streaming, gaming, or recording sessions."
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B0F5LG1YKL",
@@ -1867,8 +2223,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B07Q5VHD6V",
@@ -1981,8 +2336,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B096Z9B5CJ",
@@ -2118,8 +2472,7 @@
       "features": [
         "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
         "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B0CLYX9PQ7",
@@ -2198,320 +2551,6 @@
       "lastChecked": "2026-12-18T07:58:42.090Z"
     },
     {
-      "id": "B0GGBNRM34",
-      "title": "MAONO DGM20WS Wireless Gaming Microphone for PC, Noise Reduction Boom Mic | USB-C Receiver, Clear Voice, Mute, Gain, Monitoring, Software, RGB, Desktop Mic for Vocal, Streaming, Discord, PS5/PS4",
-      "image": "https://m.media-amazon.com/images/I/41RLjrWFO2L._SL500_.jpg",
-      "price": 54.99,
-      "percentOff": 31,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0GGBNRM34?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 79.99,
-      "expires": "2026-12-24",
-      "features": [
-        "Wireless Freedom, Clutter-Free Desktop: Cut messy cords and embrace true wireless recording. The DGM20W wireless usb gaming microphone eliminates cable mess with a minimalist design, freeing content creators to record anytime, anywhere without interference or space restrictions, enjoying total freed",
-        "Dual-Mode Connectivity & Broad Compatibility: Plug-and-play 2.4G wireless and USB wired modes. The included USB-C receiver and USB adapter cable meet the different interface connection needs of various devices.The wireless gaming mic works smoothly with your computer, laptop, iphone, android phone a"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0DDPYQTXR",
-      "title": "Cutluxe Butcher Knife Set, Brisket, Breaking & Boning Knife for Meat | BBQ Carving & Slicing Blades, Ultra Sharp German Steel, Full Tang Ergonomic Handles – Grilling Gift",
-      "image": "https://m.media-amazon.com/images/I/51fnm9Oo7UL._SL500_.jpg",
-      "price": 64.99,
-      "percentOff": 52,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0DDPYQTXR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 134.99,
-      "expires": "2026-12-21",
-      "features": [
-        "BUTCHER KNIFE SET OF 3: Includes a 12\" brisket knife, a 10\" breaking cimeter knife, and a 6\" boning knife for meat cutting. The perfect BBQ knife set for any pitmaster.",
-        "VERSATILE BBQ KNIFE SET: breaking down primals with the breaking knife, trimming fat or filleting with the deboning knife, portioning briskets with the slicing knife. The right meat cutting knife for each job."
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B07N3GLX93",
-      "title": "Franco Kids Bedding Super Soft Sheet Set, 4 Piece Full Size, Trolls(Print May Vary)",
-      "image": "https://m.media-amazon.com/images/I/51rTptSw2gL._SL500_.jpg",
-      "price": 32,
-      "percentOff": 20,
-      "category": "Home",
-      "url": "https://www.amazon.com/dp/B07N3GLX93?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "features": [
-        "4 PIECE FULL SIZE LINEN SET INCLUDES (PRINTS MAY VARY1): 1 fitted sheet 54\" (W) x 75\" (L). 1 flat sheet 81\" (W) x 96\" (L). 2 standard pillow cases 20\" x 30\". Designed to fit a standard full size bed.",
-        "SUPER SOFT CHILDREN’S BED SHEETS: Crafted for comfort, the microfiber material is super soft and long lasting, keeping kids warm and cozy all night. This high-quality sheet set is an enduring choice that's sure to become a favorite in any collection."
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B01GJVBJ58",
-      "title": "Disney Dog Leash | Mickey Mouse Poses Scattered Red Black White Durable Stylish For Walks",
-      "image": "https://m.media-amazon.com/images/I/51g07kASphL._SL500_.jpg",
-      "price": 19.95,
-      "percentOff": 20,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B01GJVBJ58?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.95,
-      "features": [
-        "This leash is 4 feet long and 1\" wide.",
-        "The durable components and beautiful printing ensure that the colors will continue to pop for years to come! It is made of high-density polyester and metal hardware."
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0BSJSFY1M",
-      "title": "Tide PODS Free & Gentle Laundry Detergent, 76 Count, Trusted, Gentle Laundry Detergent Pods, 100% Free of Irritating Residues: No Added Dyes and Perfumes",
-      "image": "https://m.media-amazon.com/images/I/41sapRO99jL._SL500_.jpg",
-      "price": 13.42,
-      "percentOff": 33,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0BSJSFY1M?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.99,
-      "features": [
-        "3-IN-1 CLEANING POWER: Tide PODS Free & Gentle laundry detergent tackles stain, odor, and dinge for outstanding results. Keep your clothes brighter for longer* with Tide laundry pods(*versus the leading free detergent)",
-        "TRUSTED GENTLENESS: 100% free of irritating residues: no added dyes and perfumes for gentle laundry care by Tide"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0HNRSRX9V",
-      "title": "AOC Wireless Gaming Headset for PS5, PS4, Switch, PC- Black | Bluetooth 5.4 & 2.4GHz Gaming Headphones with Noise Canceling Mic, RGB, Type-C, 20ms Latency, 45H, 7.1 Virtual Surround",
-      "image": "https://m.media-amazon.com/images/I/41t+QhvnY3L._SL500_.jpg",
-      "price": 39.98,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HNRSRX9V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "expires": "2026-12-24",
-      "features": [
-        "【Dual-Mode Wireless with Ultra-Low Latency】Enjoy both 2.4 GHz and Bluetooth 5.4 connectivity with a guaranteed maximum latency of 20 ms. Whether you’re on devices, you get rock-solid audio synchronization for split-second reactions.",
-        "【4-in-1 Universal Connectivity】AOC PS5 Headset is equipped with USB-A, Type-C, Bluetooth 5.4, and 3.5 mm wired modes, this single gaming headset wireless plugs into consoles, mobile devices, and more—eliminating the need for multiple adapters or extra purchases. * Bluetooth modes are incompatible wi"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0CB6MR12S",
-      "title": "Cutluxe Carving Knife Set, Brisket Slicing & Boning Knife for Meat & BBQ | Razor Sharp German Steel, Full Tang Ergonomic Handle – Grilling Gift for Men, Artisan Series",
-      "image": "https://m.media-amazon.com/images/I/41jeCvWtTfL._SL500_.jpg",
-      "price": 47.49,
-      "percentOff": 45,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0CB6MR12S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 86.99,
-      "expires": "2026-12-21",
-      "features": [
-        "PREMIUM PERFORMANCE: This BBQ knife set includes a 12\" brisket slicing knife and a 6\" boning knife, designed for precise meat cutting, ensuring a perfect slice every time.",
-        "RAZOR-SHARP GRANTON BLADE EDGE: Experience premium performance with razor-sharp granton blades on both knives, reducing friction and preventing meat from sticking, making slicing effortless."
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B09P4P4PFJ",
-      "title": "Dawn Platinum Powerwash Dish Spray, Dish Soap Cleaning Spray, Apple Scent Refill, Dish Soap Liquid, 16 Fl Oz (Pack of 6)",
-      "image": "https://m.media-amazon.com/images/I/51guxLWLe1L._SL500_.jpg",
-      "price": 16.64,
-      "percentOff": 28,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B09P4P4PFJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 23.04,
-      "features": [
-        "1. FAST & EFFICIENT CLEANING: Dawn Platinum Powerwash Dish Spray, a dish soap liquid, gets dishes done faster in 3 easy steps: just spray, wipe, and rinse to achieve 5X FASTER* Grease Cleaning (*vs. Dawn Non-concentrated)",
-        "2. INNOVATIVE SPRAY TECHNOLOGY: Fully squeeze trigger and allow the innovative nozzle to continuously spray directly on dishes, suds will activate instantly on contact without water"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0DFPKHNBH",
-      "title": "Astercook 22 Piece Kitchen Knife Set with Block and Sharpener, Pink | Dishwasher Safe, Space-Saving Clear Knife Block",
-      "image": "https://m.media-amazon.com/images/I/41HBOz5qNLL._SL500_.jpg",
-      "price": 29.98,
-      "percentOff": 40,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0DFPKHNBH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "expires": "2026-12-22",
-      "features": [
-        "Built for Everyday Reliability: This knife set with block is designed for consistent, everyday use in real home kitchens — reliable performance you can count on for daily meal prep, not knives meant only for occasional or professional use",
-        "Dishwasher Safe & Low Maintenance：Built for busy households, this dishwasher safe knife set makes cleanup fast and effortless. Easy to clean and low maintenance, it saves time after every meal"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0CQKSXHKJ",
-      "title": "Tide Power PODs + Downy Laundry Detergent Pods, 63 Count, Soft Boosters + April Fresh",
-      "image": "https://m.media-amazon.com/images/I/41RfJBzF7-L._SL500_.jpg",
-      "price": 19.86,
-      "percentOff": 28,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0CQKSXHKJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 27.49,
-      "features": [
-        "Tide with Downy Power PODs, now with upgraded softness",
-        "Cleans and conditions in one step, helping to protect clothes from stretching and fading in wash"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0C1YBPJ43",
-      "title": "Astercook Knife Set for Kitchen with Block and Sharpener 15pcs German | Stainless Steel Kitchen Utensils Set Dishwasher Safe",
-      "image": "https://m.media-amazon.com/images/I/417qPLCzukL._SL500_.jpg",
-      "price": 39.97,
-      "percentOff": 33,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0C1YBPJ43?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 59.99,
-      "expires": "2026-12-22",
-      "features": [
-        "【15 Pieces Multipurpose Knife Set】 15 pieces knife set includes: 8\" Chef knife, 8\" Slicing knife, 7\" Santoku knife, 8\" Serrated bread knife, 5\" Utility knife, 3.5\" Paring knife, 6 Pcs 4.5\" serrated steak knife, 1 Pc kitchen shear, and Black hard wood Knife Block with built-in Knife Sharpener.",
-        "【Black Non-Stick & Anti-Rust Coating】 The black coating on the stainless steel surface does a good job of stopping the knives from oxidizing in contact with oxygen in the air, so the kitchen knife set will remain non-stick and rust-proof for years to come."
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0H1NVQ64P",
-      "title": "Dawn Ultra EZ Squeeze Dish Soap, Dishwashing Liquid, Tough Grease Removal, Apple Blossom, 22oz (Pack of 3)",
-      "image": "https://m.media-amazon.com/images/I/5106nZtS2FL._SL500_.jpg",
-      "price": 8.92,
-      "percentOff": 25,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0H1NVQ64P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 11.82,
-      "features": [
-        "BETTER GREASE GETTER*: Dawn dishwashing liquid breaks down grease with ease, so dishes are clean in less time (*vs. Dawn Non-Concentrated)",
-        "REMOVES GREASE ON CONTACT: Dawn Ultra packs a powerful punch of grease-fighting power for a deep, sparkling clean"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0D9B96TBX",
-      "title": "Astercook Knife Set, 13 Pieces Kitchen Knives Set with Healthy Anti-Rust Coating, Dishwasher Safe, Stainless Steel Chef Knife Sets with 6 Blade Guards, Perfect Holiday Gifts for Kitchen",
-      "image": "https://m.media-amazon.com/images/I/41TYDhehQAL._SL500_.jpg",
-      "price": 19.98,
-      "percentOff": 33,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0D9B96TBX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.98,
-      "expires": "2026-12-22",
-      "features": [
-        "Multipurpose Knife Set: This kitchen knives set includes 8\" Chef Knife, 8\" Slicing Knife, 7\" Santoku Knife, 8\" Serrated Bread Knife, 5\" Utility Knife, 3.5\" Paring Knife, Kitchen Shears and 6 pcs Blade Guards",
-        "Anti-rust coating: The healthy anti-rust coating protects the knife from oxidation and dishwasher safe, while the non-stick coating ensures the blades stay clean all day long"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B09W69G979",
-      "title": "Tide Hygienic Clean Power PODS Laundry Detergent Pacs, Original Scent, 63 Count, Removes Visible and Invisible Dirt, Laundry Soap Detergent Pacs",
-      "image": "https://m.media-amazon.com/images/I/41zTHE0UKVL._SL500_.jpg",
-      "price": 20.99,
-      "percentOff": 24,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B09W69G979?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 27.49,
-      "features": [
-        "TACKLES TOUGH, SET-IN STAINS: Tide Power Pods provide powerful stain fighting, with the power of Hygienic Clean in this laundry detergent pac",
-        "DEEP, HYGIENIC CLEAN: Tide Power Pods laundry detergent gets between fibers to clean the hidden dirt"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0DLWLN8FL",
-      "title": "CAROTE Kitchen Knife Set, 6 Floral Knives with 6 Blade Guards, 12-Piece | Stainless Steel Blades, Ceramic Nonstick Coating, Long-Lasting Sharpness, Rust-Resistant, Non-Slip, Dishwasher Safe",
-      "image": "https://m.media-amazon.com/images/I/415tatr8shL._SL500_.jpg",
-      "price": 19.98,
-      "percentOff": 33,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0DLWLN8FL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "expires": "2026-12-22",
-      "features": [
-        "Razor-Sharp & Durable Stainless Steel: Crafted from high-quality stainless steel, these blades achieve a razor-sharp edge for effortless cutting, bringing efficiency and durability to daily food prep.",
-        "Chip & Stain-Resistant Ceramic Coating: The multicolored ceramic coating provides a hard, protective layer that effectively resists chipping, stains, and corrosion, ensuring long-lasting performance and food safety."
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B06Y3BKFFZ",
-      "title": "Spray 'n Wash Stain Remover Spray, Laundry Pre-Treat, 22oz (6-Count) | Spray and wash stain remover for clothes; pre-treat everyday stains before washing, 22oz bottles, 6-count pack",
-      "image": "https://m.media-amazon.com/images/I/51svl5tR3cL._SL500_.jpg",
-      "price": 11.52,
-      "percentOff": 30,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B06Y3BKFFZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.47,
-      "features": [
-        "Powerful Everyday Stain Removal – Tackles 100+ common stains like food, dirt, and greasy messes the first time",
-        "1st Time Stain Removal – Boosts cleaning power for everyday laundry stains better than detergent alone"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
       "id": "B0CN493YHF",
       "title": "MAONO PD200XS XLR/USB Dynamic Microphone Kit, PC Gaming Mic with Software | Streaming Mic with Mute, Headphone Jack, Volume Control, Boom Arm for Gaming, Recording, Podcast, Voice-Over",
       "image": "https://m.media-amazon.com/images/I/4165LmGnm4L._SL500_.jpg",
@@ -2529,8 +2568,7 @@
         "Superior Sound Quality: Capture crystal-clear audio with PD200X USB dynamic microphone. The built-in dynamic mic capsule helps you to capture deep lows, delicate highs, and crisp mid-tones. Ultra-wide frequency response of 40Hz-16kHz presents a warm and smooth sound. Cardioid polar pattern reduces u",
         "Advanced Software Control: MAONO Link software takes your audio customization to the next level, allowing you to adjust various parameters and optimize your sound effortlessly setting the perfect vocal tone. And you can turn on/off the RGB light or switch in 9 different colors, also supports EQ, lim"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B0HSXP3G6Q",
@@ -2550,8 +2588,7 @@
         "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headset wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enjoy",
         "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headset helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B0C74GYW3J",
@@ -2571,8 +2608,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B07Y1C6GDS",
@@ -2591,27 +2627,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for vocals, podcasts and guitar recording. Studio microphone for music recording is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
-    },
-    {
-      "id": "B0B1VVM7WF",
-      "title": "Tide Odor Defense + Oxi Laundry Detergent Pacs, Original Scent, 63 Count, Advanced Odor + Stain Fighter, laudry soap washing detergent pacs",
-      "image": "https://m.media-amazon.com/images/I/51eKTVMpDDL._SL500_.jpg",
-      "price": 20.18,
-      "percentOff": 27,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0B1VVM7WF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 27.49,
-      "features": [
-        "TACKLES TOUGH, SET-IN STAINS: skip pretreating with Tide Odor Defense + Oxi Laundry Detergent PODs",
-        "TOUGH ON ODORS: Tide's best laundry detergent for tough odors"
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B00SAYCXWG",
@@ -2621,7 +2637,7 @@
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00SAYCXWG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
+      "added": "2026-12-18",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2630,8 +2646,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B081415GCS",
@@ -2641,7 +2656,7 @@
       "percentOff": 38,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B081415GCS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-11",
+      "added": "2026-12-18",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2650,8 +2665,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2662,14 +2676,13 @@
       "percentOff": 8,
       "category": "Home",
       "url": "https://www.amazon.com/dp/B09XF23WY2?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-12-11",
+      "added": "2026-12-18",
       "sample": false,
       "source": "api",
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2708,8 +2721,7 @@
         "Connectivity Technology: Wired",
         "Cable Length: 9.84 ft"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-18T07:58:42.090Z"
+      "priority": true
     }
   ]
 }
