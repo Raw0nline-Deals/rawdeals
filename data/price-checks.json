@@ -1,84 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-11-18T23:43:10.628Z",
-      "checked": 129,
-      "unchanged": 123,
-      "updated": 4,
-      "removed": 1,
-      "unavailable": 1,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B07TMJ5Q6V",
-          "title": "Rachael Ray Yum-o! Bakeware Oven Lovin' Nonstick Loaf Pan, 9-Inch by 5-Inch Steel Pan, Gray with Marine Blue Handles",
-          "url": "https://www.amazon.com/dp/B07TMJ5Q6V?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 9.79,
-          "newPrice": 13.99,
-          "oldPercentOff": 30,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B092LK5NSN",
-          "title": "Logitech G713 Wired Gaming Keyboard with LIGHTSYNC RGB Lighting, Tactile Switches (GX Brown), and Keyboard Palm Rest, PC and Mac Compatible, White Mist",
-          "url": "https://www.amazon.com/dp/B092LK5NSN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 132.21,
-          "newPrice": 129,
-          "oldPercentOff": 22,
-          "newPercentOff": 24,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0CD87HL46",
-          "title": "Victoria's Secret Bare Eau de Parfum, Bare Rose - 3.4 fl oz",
-          "url": "https://www.amazon.com/dp/B0CD87HL46?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 55.96,
-          "newPrice": 56.89,
-          "oldPercentOff": 30,
-          "newPercentOff": 29,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0FP1TRW4L",
-          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
-          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 68.51,
-          "newPrice": 68.41,
-          "oldPercentOff": 31,
-          "newPercentOff": 32,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0HPFM2T2W",
-          "title": "100FT Permanent Outdoor Lights for House, RGB+IC Smart Christmas Lights IP67 Waterproof Eaves Light with App and Remote Control for House, DIY Scene Modes for Roof, Holiday, Party, Christmas Decor",
-          "url": "https://www.amazon.com/dp/B0HPFM2T2W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 49.99,
-          "newPrice": null,
-          "oldPercentOff": 29,
-          "newPercentOff": null,
-          "action": "unavailable",
-          "reason": "out of stock or unavailable"
-        },
-        {
-          "asin": "B0HP6VQLZ5",
-          "title": "Ecoeve Permanent Outdoor Lights for House, 200ft RGB+IC Christmas LED Light | App & Remote Control with Guest Mode, 16 Million Colors, 50+ Scenes, Music Sync, IP67 Waterproof Seasonal Rope Lights",
-          "url": "https://www.amazon.com/dp/B0HP6VQLZ5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 149.99,
-          "newPrice": 149.99,
-          "oldPercentOff": 74,
-          "newPercentOff": 40,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 13
-    },
-    {
       "checkedAt": "2026-11-19T02:47:57.750Z",
       "checked": 127,
       "unchanged": 121,
@@ -8921,6 +8843,73 @@
           "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
           "oldPrice": 67.31,
           "newPrice": 67.2,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 14
+    },
+    {
+      "checkedAt": "2026-12-19T01:56:14.111Z",
+      "checked": 137,
+      "unchanged": 132,
+      "updated": 4,
+      "removed": 1,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0034EDMCW",
+          "title": "KIND Healthy Snacks Bars, Almond & Coconut, Gluten Free, Low Sodium Snacks, 4g Protein, 12 Count",
+          "url": "https://www.amazon.com/dp/B0034EDMCW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.89,
+          "newPrice": 16.79,
+          "oldPercentOff": 40,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09BBH7LHJ",
+          "title": "Dickies Women's Dri-Tech Moisture Control Crew Socks Multipack, Black Dotted (6 Pairs), Shoe Size: 9-13",
+          "url": "https://www.amazon.com/dp/B09BBH7LHJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 9.84,
+          "newPrice": 15.99,
+          "oldPercentOff": 38,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0G62KZ2T2",
+          "title": "Converse, Unisex, Chuck Taylor All Star Camo High-Top Sneakers, Miso Glaze/Warm Quarry, Men's 12, Women's 14 Medium",
+          "url": "https://www.amazon.com/dp/B0G62KZ2T2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 38.36,
+          "newPrice": 49,
+          "oldPercentOff": 45,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B099DCHF55",
+          "title": "BOSS Parkour Runn Sneakers Black Onyx",
+          "url": "https://www.amazon.com/dp/B099DCHF55?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 119.4,
+          "newPrice": 146.85,
+          "oldPercentOff": 40,
+          "newPercentOff": 26,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.2,
+          "newPrice": 67.31,
           "oldPercentOff": 33,
           "newPercentOff": 33,
           "action": "updated",
