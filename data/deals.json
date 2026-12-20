@@ -2,6 +2,371 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0HLL8FK69",
+      "title": "Ordtop 2.4GHz Wireless Gaming Headset for PS5/PS4/PC/Switch, 45H RGB Lights | Gaming Headphones with ENC Mic, 7.1 Surround Sound, 40mm Drivers, <20ms Low Latency, 276g Lightweight, Memory Foam 2026",
+      "image": "https://m.media-amazon.com/images/I/41jkrL4MsXL._SL500_.jpg",
+      "price": 59.99,
+      "percentOff": 40,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HLL8FK69?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
+        "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0DYKRNT9K",
+      "title": "PUMA Men's Softride Enzo 5 Chivas Shoes, Navy-White AH25, 14",
+      "image": "https://m.media-amazon.com/images/I/31yamrTGGrL._SL500_.jpg",
+      "price": 55.99,
+      "percentOff": 36,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0DYKRNT9K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 88,
+      "features": [
+        "PUMA X CHIVAS: Celebrate your passion for soccer with this exclusive collection that combines PUMA's innovative design with Chivas' rich heritage and vibrant colors, perfect for fans who live for every match.",
+        "COMFORT AND SUPPORT: Utilizes PUMA's SoftFoam+, a step-in comfort sockliner designed to provide soft cushioning thanks to its extra thick heel."
+      ]
+    },
+    {
+      "id": "B0GY419LSK",
+      "title": "Bemkiru 7-in-1 USB C Hub, Magnetic Compact Hub for Laptop, 4K HDMI, 100W PD | Magnetic Body, Built-in Cable Storage, 4K@60Hz HDMI, 100W PD, SD/TF 3.0 Reader, One-Touch Display Off, Travel-Ready",
+      "image": "https://m.media-amazon.com/images/I/412-jafTeiL._SL500_.jpg",
+      "price": 23.99,
+      "percentOff": 40,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GY419LSK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "【𝗖𝗼𝗺𝗽𝗮𝗰𝘁 𝗠𝗮𝗴𝗻𝗲𝘁𝗶𝗰 𝗗𝗲𝘀𝗶𝗴𝗻 𝘄𝗶𝘁𝗵 𝗖𝗮𝗯𝗹𝗲 𝗦𝘁𝗼𝗿𝗮𝗴𝗲】Keep your setup clean wherever you work. This compact usb c hub attaches to compatible with MagSafe-compatible devices. While the built-in cable storage keeps the attached USB-C cable neatly tucked away. An included adh",
+        "【𝟰𝗞 𝟲𝟬𝗛𝘇 𝗛𝗗𝗠𝗜 𝘄𝗶𝘁𝗵 𝗢𝗻𝗲-𝗧𝗼𝘂𝗰𝗵 𝗗𝗶𝘀𝗽𝗹𝗮𝘆 𝗢𝗳𝗳】Connect to a monitor, TV, or projector with resolution up to 4K at 60Hz for presentations, extended workspaces, streaming, and gaming. Press the dedicated button to quickly turn off the HDMI display when privacy is needed, then"
+      ]
+    },
+    {
+      "id": "B0DJDZG9KJ",
+      "title": "Razer Barracuda X Chroma, Wireless RGB Multi-Platform Gaming Headset, Black | 70-Hour Battery, 40mm Drivers, HyperClear Mic, 2.4GHz, Bluetooth 5.3, For PC, Mac, PS5, Switch 2, Smartphone",
+      "image": "https://m.media-amazon.com/images/I/31pLlwPLsSL._SL500_.jpg",
+      "price": 99.99,
+      "percentOff": 23,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0DJDZG9KJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 129.99,
+      "features": [
+        "SEAMLESSLY SWITCH BETWEEN DEVICES – Move from PC or console gaming to mobile calls instantly with Razer SmartSwitch Dual Wireless, allowing simultaneous 2.4 GHz and Bluetooth pairing for uninterrupted gaming, streaming, and everyday use",
+        "STAY COMFORTABLE THROUGH LONG SESSIONS – Enjoy all-day gaming and commuting with a lightweight 285 g ergonomic design featuring breathable memory foam ear cushions, adjustable headband support, and swiveling earcups for a secure fit"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0DWZ3GFSH",
+      "title": "Puma Men's Softride Frequence Shoes, Clyde Royal-Navy-Warm White AH25, 10",
+      "image": "https://m.media-amazon.com/images/I/41VC98rYtYL._SL500_.jpg",
+      "price": 54.95,
+      "percentOff": 31,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0DWZ3GFSH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 80,
+      "features": [
+        "SUPERIOR CUSHIONING: Featuring SOFTRIDE technology, these shoes provide exceptional cushioning and comfort for all-day wear.",
+        "INNOVATIVE DESIGN: The Frequence negative space design language amplifies the cushioning effect, enhancing overall comfort and support."
+      ]
+    },
+    {
+      "id": "B0H9CMCCLB",
+      "title": "UANTIN USB C Hub, 7 in 1 Multiport Adapter for Laptop/Mac Type C Devices | USBC Adapter with 4K HDMI Dongle, 100W PD, Card Reader, 3 USB-A, Docking Station for MacBook Neo, Dell, HP, ASUS (Indigo)",
+      "image": "https://m.media-amazon.com/images/I/41VAO3PTY+L._SL500_.jpg",
+      "price": 9.99,
+      "percentOff": 38,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0H9CMCCLB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.99,
+      "features": [
+        "【7-in-1 Mass Expansion】USB C hub for laptops easily expands USB-C/Thunderbolt 3-4 ports into 1 HDMI port, 3 USB-A ports, 1 SD/TF card reader slot, and 1 USB-C PD port, providing excellent connectivity to meet all of your expansion needs at the same time, and greatly improving work efficiency.",
+        "【4K Visual Feast - USB C to HDMI Hub】Easily connect 4K@30Hz HD video to any monitor, TV or projector by mirroring or expanding the screen with the USB Type C to HDMI adapter. Compatible with 1080p@120Hz high refresh rate, the clear and smooth video transmission will bring the ultimate viewing experi"
+      ]
+    },
+    {
+      "id": "B0F7X7JK3Q",
+      "title": "MechLands Aula F108 100% Wireless Gaming Keyboard, Full Size Custom Gasket Mechanical Keyboard, 4000mAh Battery, Programmable 108 Keys, Hot-Swappable, for Win/Mac (Black Gradient)",
+      "image": "https://m.media-amazon.com/images/I/41tL2t2VZWL._SL500_.jpg",
+      "price": 64.99,
+      "percentOff": 35,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F7X7JK3Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "【100% Layout for Work & Game】Offering the same smooth acoustics and outstanding functionality as the F75, the F108 is a full size mechanical keyboard designed with an improved layout. Its 108 anti-ghosting keys provide superior accuracy and flexible control options, making it well-suited for multita",
+        "【3 Modes Wireless & 4000mAh Battery】Equipped with an impressive 4000mAh rechargeable battery, the F108 wireless keyboard delivers double the power of typical gaming keyboards, enabling up to 100 hours of uninterrupted gameplay without backlights. Its adaptable Bluetooth mode allows for quick switchi"
+      ]
+    },
+    {
+      "id": "B07ZVKTP53",
+      "title": "Anker USB C Hub, 7-in-1 Multi-Port USBC Hub, 4K HDMI USB-C Adapter | 1 USB-C and 2 USB-A 5Gbps Ports, 85W Max PD, SD/TF, for MacBook Air, MacBook Pro, XPS and More (Charger Not Included)",
+      "image": "https://m.media-amazon.com/images/I/41SfemNZeDL._SL500_.jpg",
+      "price": 26.46,
+      "percentOff": 34,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B07ZVKTP53?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "expires": "2026-12-22",
+      "features": [
+        "7-IN-1 USB-C HUB: Replace dongle clutter—expand one USB-C laptop port into 1× 4K HDMI, 2× USB-A 3.0, 1× USB-C data, SD & microSD slots, and 100W PD input. Slim and lightweight, it slips effortlessly into any bag for desk or travel work.",
+        "85W PASS-THROUGH CHARGING: Keep your laptop powered at up to 85W while running your monitor, drives, and peripherals—just plug in a 100W PD wall charger and cable (not included). Note: Data ports do not support charging."
+      ]
+    },
+    {
+      "id": "B07QLNYBG9",
+      "title": "Logitech for Creators Blue Yeti Nano USB Microphone for Gaming, Streaming, Podcasting, Twitch, YouTube, Discord, Recording for PC and Mac, Plug & Play -Blackout",
+      "image": "https://m.media-amazon.com/images/I/31iHEugSZ6L._SL500_.jpg",
+      "price": 79.99,
+      "percentOff": 33,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B07QLNYBG9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 119.99,
+      "features": [
+        "Legendary Blue broadcast sound: Yeti Nano features 2 custom mic capsules to give your voice exceptional presence and detail for professional-level recording and streaming",
+        "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
+      ]
+    },
+    {
+      "id": "B06XXL2H6F",
+      "title": "RIITOP Short USB 3.0 Extension Cable USB-A Extender Male to Female 5Gbps (1FT,2-Pack)",
+      "image": "https://m.media-amazon.com/images/I/41U-nILKoQL._SL500_.jpg",
+      "price": 9.99,
+      "percentOff": 29,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B06XXL2H6F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 13.99,
+      "features": [
+        "Enjoy SuperSpeed USB 3.0 data transfer rate up to 5 Gbps, 10x faster than USB 2.0",
+        "Thick Cable (OD=6.0mm) with AWG#28 wires."
+      ]
+    },
+    {
+      "id": "B0F6XTH9ZX",
+      "title": "MechLands Aula F75 PRO 75% Wireless Gaming Keyboard, Gasket Mechanical Custom Keyboard with Five-Layer Padding, BT/2.4GHz/USB-C, Hot Swappable, Knob, RGB, Reaper Switches (Gradient Black)",
+      "image": "https://m.media-amazon.com/images/I/415ziHmPCfL._SL500_.jpg",
+      "price": 55.99,
+      "percentOff": 30,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F6XTH9ZX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.99,
+      "features": [
+        "【Compact 75% Layout & Ergonomic Gasket Structure】 Embrace a more efficient workspace with the F75 Pro keyboard, which offers full capabilities while taking up 25% less room on your desk, making it perfect for those who use dual monitors or enjoy gaming. This groundbreaking gasket-mounted structure u",
+        "【Tri-Mode Connectivity & 4000mAh Battery】 With support for BT 5.0, 2.4GHz wireless, and USB wired connections, the AULA F75 Pro wireless mechanical keyboard can connect to five devices at once and switch seamlessly via shortcut keys or a side button. It's perfect for maintaining a tidy wireless envi"
+      ]
+    },
+    {
+      "id": "B00XMD7KPU",
+      "title": "Anker USB Hub, 4-in-1 USB Splitter, 4 USB-A Ports with 5Gbps Data Transfer | Extender for USB-A Port Laptop, PC, Desktop and More (0.7ft USB-A Connector, Charging Not Supported)",
+      "image": "https://m.media-amazon.com/images/I/31qb81QlmRL._SL500_.jpg",
+      "price": 10.99,
+      "percentOff": 27,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B00XMD7KPU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "expires": "2026-12-22",
+      "features": [
+        "The Anker Advantage: Join the 65 million+ powered by our leading technology.",
+        "SuperSpeed Data: Sync data at blazing speeds up to 5Gbps—fast enough to transfer an HD movie in seconds."
+      ]
+    },
+    {
+      "id": "B0FY38XQMW",
+      "title": "YUNZII B75 PRO MAX 75% Mechanical Keyboard (White Heart,Milk Switch) | QMK/VIA, Wireless Keyboard with Screen and Knob, Custom Hot Swap, Gasket Mount, Creamy Switches, RGB for Gaming/Win/Mac",
+      "image": "https://m.media-amazon.com/images/I/412oCIj5uFL._SL500_.jpg",
+      "price": 59.48,
+      "percentOff": 30,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FY38XQMW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 84.99,
+      "expires": "2026-12-22",
+      "features": [
+        "75% Mechanical Keyboard with Screen & Knob: YUNZII B75 PRO Max is a refined evolution of B75 Pro keyboard. Featuring a compact 75 percent keyboard layout with knob, the pc keyboard is equipped with an upgraded customizable screen,showing clear overview of all status indicators,including battery leve",
+        "QMK/VIA Custom Keyboard: This wireless gaming keyboard is fully customizable, featuring QMK/VIA open-source firmware and a multi-function knob. Unleash your creativity by remapping keys, creating macros, adjusting RGB effects, and customizing the rotary knob (default: volume). You can also easily co"
+      ]
+    },
+    {
+      "id": "B0G4TQHFW5",
+      "title": "20FT USB C Cable Long,USBC 3.2 Gen 2 Charge/Data/Video Cord(100W,10Gbps,4K) | C to C Fast Charging/Data/Display Cable for Portable Monitor,iPhone 15/16/17,MacBook Neo/Pro/Air,iPad Pro/Air,Galaxy,Macmini",
+      "image": "https://m.media-amazon.com/images/I/410jgnq-nWL._SL500_.jpg",
+      "price": 22.49,
+      "percentOff": 25,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0G4TQHFW5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "【FULL‑FEATURED USB‑C CABLE 20FT WITH E‑MARKER】Use this 20FT USB-C 3.2 gen 2 cable to link your laptop or tablet to a USB‑C hub or docking station and still enjoy up to 100W PD charging, 10Gbps data transfer and 4K@60Hz video output; the extra‑long length lets you place your dock, monitor and accesso",
+        "【100W FAST CHARGING FOR LAPTOPS & TABLETS, EVEN OUTDOORS】Long USB C cable fast charging 100w delivers up to 100W PD, ideal for MacBook and USB‑C laptops/tablets; the extra‑long 20FT length lets you comfortably use your device on the sofa, in bed or outside while connected to a wall charger or portab"
+      ]
+    },
+    {
+      "id": "B0HD76XXV5",
+      "title": "YUNZII IF75 QMK VIA Wireless Mechanical Keyboard(Pink,Candy Switch) | 75% Gaming Keyboard with TFT Screen and Knob, 8000mAh, BT/2.4GHz/USB, RGB, NKRO Hot-Swap, Gasket Mount Keybaord for Mac/Win",
+      "image": "https://m.media-amazon.com/images/I/41b9E5D1hOL._SL500_.jpg",
+      "price": 63.74,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HD76XXV5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 84.99,
+      "features": [
+        "75% Keyboard with Screen & Knob: The wireless mechanical keyboard YUNZII IF75 is fitted with a fully customizable full‑color TFT display to show battery status, time, GIFs and custom photos. Its multi‑function knob enables quick volume control and customizable function, offering satisfying tactile f",
+        "QMK/VIA Keyboard with 16.8M RGB Lighting: The wireless IF75 custom keyboard with screen supports QMK/VIA open‑source firmware for in‑depth customization. Remap keys, set up macros, configure layers and implement advanced automation to tailor your keyboard exactly to your workflow. Equipped with 16.8"
+      ]
+    },
+    {
+      "id": "B0BS8GL2Q8",
+      "title": "SmartQ H302 4-Port 3.0 Hub with 2ft Long Cable, Multi-Port Expander with Type-C Charging, Fast Data Transfer Splitter for Laptop, Compatible with Windows PC, Mac, Printer, Mobile HDD",
+      "image": "https://m.media-amazon.com/images/I/41Fgmkbb3NL._SL500_.jpg",
+      "price": 9.99,
+      "percentOff": 23,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0BS8GL2Q8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 12.99,
+      "features": [
+        "Multiple USB Ports: This USB hub is equipped with four USB 3.0 ports, allowing you to expand the number of USB ports available on your computer. It's an excellent solution for laptops or desktops with limited built-in USB ports.",
+        "Extended Cable Length: The included 2 ft extended cable provides flexibility and convenience when connecting your devices. This extra length allows you to place the hub in a more accessible or convenient location on your desk."
+      ]
+    },
+    {
+      "id": "B0DMTTDSTG",
+      "title": "CHERRY XTRFY K4V2 TKL, Tenkeyless Mechanical Gaming Keyboard, Black | Wired (USB-A Connection), Adjustable RGB Lighting Without Software, 1000 Hz Polling Rate, Original Cherry MX2A RED Switches",
+      "image": "https://m.media-amazon.com/images/I/41vJD8rx0mL._SL500_.jpg",
+      "price": 49.99,
+      "percentOff": 22,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0DMTTDSTG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 63.99,
+      "features": [
+        "High-performance wired gaming keyboard: Featuring a metal plate construction and durable housing - delivering powerful performance without unnecessary frills",
+        "Compact tenkeyless design: By eliminating the number pad, this wired keyboard not only frees up more desk space but also gives you greater freedom of movement for your mouse"
+      ]
+    },
+    {
+      "id": "B0FG8DKV2N",
+      "title": "CORSAIR K55 CORE TKL RGB Gaming Keyboard – Black | QWERTY NA, Tenkeyless, 8-Zone RGB, Quiet Membrane Keys, Spill Resistant, Media Keys, 1000Hz Polling",
+      "image": "https://m.media-amazon.com/images/I/416D3R--ARL._SL500_.jpg",
+      "price": 34.99,
+      "percentOff": 22,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FG8DKV2N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 44.99,
+      "features": [
+        "More Room to Make Big Plays: A compact, space-saving layout designed to give players more room for sweeping mouse movements that can lead to big wins.",
+        "Eight Zone RGB Backlighting: Create personalized lighting as dazzling as your clutch plays with 8 zones of brilliant RGB lighting."
+      ]
+    },
+    {
+      "id": "B0FLX78XVF",
+      "title": "YUNZII C75 Cute 75% Wireless Mechanical Keyboard (Beige, Candy Switch) | Creamy Cake Keyboard, BT5.0/2.4G/USB-C, Hot-Swap, NKRO, PBT MOA Keycaps,5500mAh RGB Gasket Mount for Mac/Win/Gaming/Office",
+      "image": "https://m.media-amazon.com/images/I/41zQhk-CWYL._SL500_.jpg",
+      "price": 73.59,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FLX78XVF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 91.99,
+      "features": [
+        "Cute Cake Keyboard 75% LAYOUT: The new YUNZI C75 cute mechanical keyboard series, a sweet addition to desk accessories with colorful keyboard design. Boasting all the beloved features—high-quality mechanical keyboard, compact 75% layout Keyboard, wireless, BT and wired connectivity, and creamy typin",
+        "Creamy Keyboard with Gasket Structure: This cute mechanical gaming keyboard takes gasket structure and multiple layers of sound-absorbing fillings, pre-lubed mechanical switches, stabilizers and solid silicone eliminate typing noise, creating a solid creamy mechanical keyboard. Enjoy smooth and cons"
+      ]
+    },
+    {
+      "id": "B0HCNSGNDR",
+      "title": "TaskTurbo T91 75% Gaming Keyboard, Pink Creamy Cute Silent Wired Keyboard | RGB Backlit,Dedicated Multimedia Button,USB,Quiet Membrane Keyboard,Anti-Ghosting No-Conflict 81 Keys with Mechanical Feel",
+      "image": "https://m.media-amazon.com/images/I/41yjMNNJg6L._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HCNSGNDR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-20",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.99,
+      "features": [
+        "75% Compact Design:T91 usb keyboard uses an 81-key compact layout,and saves space for your mouse and other desktop accessories.This mini keyboard is great for both work and gaming,and it's more easier to carry around and put into the backpack.",
+        "Silent Membrane Keyboard:Typing without the noise. The quiet keyboard has soft, quiet keystrokes with no loud \"click\" sound, making them perfect for offices, libraries, dorms, and any other places where you need to keep things quiet.They reduce noise with sound-dampening technology to make sure you"
+      ]
+    },
+    {
       "id": "B0GX5XQG45",
       "title": "ROCOCO Easy Handle Meat Cleaver - Effort Saving Chef Knife | Unique Laser Dasmascus Texture, Kitchen, BBQ, Birthday Gifts Men Women",
       "image": "https://m.media-amazon.com/images/I/51DnnHv8-ML._SL500_.jpg",
@@ -16,8 +381,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B086PKMZ21",
@@ -37,8 +401,7 @@
         "ADVANCED PASSIVE NOISE CANCELLATION — sturdy closed earcups fully cover ears to prevent noise from leaking into the headset, with its cushions providing a closer seal for more sound isolation.",
         "7.1 SURROUND SOUND FOR POSITIONAL AUDIO — Outfitted with custom-tuned 50 mm drivers, capable of software-enabled surround sound. *Only available on Windows 10 64-bit"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B0FYMF9C6Z",
@@ -367,8 +730,7 @@
         "🎮【Seamless Wireless Connected to The Official Xbox Controller】① The wireless gaming headset equipped with Dual-Lock Dongle technology, offers seamless wireless connectivity for official Xbox controllers — compatible with Xbox Series X/S, Xbox One, and Xbox 360. ②It is also compatible with PC, PS5/4",
         "⚡【2.4G Wireless Low-Latency & Stable Connection】Enjoy smooth and responsive with ultra-low latency and stable connection with this bluetooth gaming headphone. Experience smooth, responsive gameplay with no interruptions — just pure gaming action, keeping you ahead of the competition."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B0034EDMCW",
@@ -544,8 +906,7 @@
       "features": [
         "[Award-Winning Studio Voice] The Red Dot winning podcast microphone delivers camera-ready styling for streaming and pro-grade recording clarity that sounds rich and full. It rounds off all the harsh tones while bringing out warm natural podcast vocals. Off-axis rejection from the dynamic microphone",
         "[USB & XLR Ready] The USB microphone covers every creative stage. The USB end offers plug-and-play daily use for quick Zoom calls or meetings. You can switch to XLR as your setup expands into a professional studio. From home recording and broadcast, the XLR microphone adapts to any workflow-ready wh"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B01B395DDA",
@@ -837,8 +1198,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B0FMS81CZK",
@@ -973,8 +1333,7 @@
         "OPEN -BACK WIRED GAMING HEADSET FOR PC & PS5: Open‑back acoustic gaming headset delivers a wide, natural soundstage with accurate positional audio. Reduces internal sound reflections for realistic, creator‑intended game sound.",
         "HD DRIVERS INSPIRED BY PROFESSIONAL STUDIO MONITOR HEADPHONES: Features high‑definition 40mm driver units adapted from Sony MDR‑MV1 open back monitor headphones. Delivers deep bass, clear mids, and detailed highs for immersive PC and console gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B000BYNTYY",
@@ -1071,8 +1430,7 @@
       "features": [
         "C44-USB, Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver. Ultra-hd quality audio - 24-bit/192khz high-resolution converters. adaptive capsule array - four-capsule",
         "Complete Production Solution: Includes Ableton Live 10 Lite audio production software. Modern Design and Vintage Appeal: Camera-ready styling for great on-screen presence."
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B0CJJPJ9XH",
@@ -1320,8 +1678,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B0035BTQ06",
@@ -1399,8 +1756,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B0DQYR6X8R",
@@ -1638,7 +1994,7 @@
       "id": "B0FP1TRW4L",
       "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
       "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
-      "price": 67.12,
+      "price": 67,
       "percentOff": 33,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -1651,8 +2007,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B0HH8T1W95",
@@ -1729,8 +2084,7 @@
         "Premium, Noise-Isolating Ear Cushions",
         "On-Ear Volume Control"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B0BVVHZLN5",
@@ -1789,8 +2143,7 @@
       "features": [
         "Premium Dynamic Capsule, Speech Optimized: captures exceptional detail and clarity, warm, true-to-life sound character.",
         "Works with any interface: any XLR preamp or audio interface, no signal booster required"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B0DRW8L7HY",
@@ -1907,25 +2260,6 @@
       "lastChecked": "2026-12-20T07:51:39.348Z"
     },
     {
-      "id": "B0GR6M1Q5C",
-      "title": "Finish Quantum Dishwasher Pods, Dish Detergent, Fresh Scent, 100ct | Dishwasher Detergent Dish Soap, Dishwasher Tabs, Dish Detergent Pods, Removes 24HR Dried-On Stains & Grease",
-      "image": "https://m.media-amazon.com/images/I/51L0hcDbaSL._SL500_.jpg",
-      "price": 14.85,
-      "percentOff": 31,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0GR6M1Q5C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 21.61,
-      "features": [
-        "QUANTUM DISHWASHER PODS: Finish Quantum delivers an effortless clean for tough loads, from the #1 Auto Dishwashing Global Brand1.",
-        "ADVANCED DISHWASHER PODS: Unleash the Quantum Leap with Finish Quantum dishwasher tabs that deliver 2X GREASE FIGHTING POWER*, making them powerful dishwasher detergent pods."
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
-    },
-    {
       "id": "B00N1YPXW2",
       "title": "Logitech Creators Blue Yeti USB Microphone for PC, Mac, Gaming, Recording, Streaming, Podcasting, Studio and Computer Condenser Mic with Blue VO!CE effects, 4 Pickup Patterns, Plug and Play - Blackout",
       "image": "https://m.media-amazon.com/images/I/31pNbKm0grL._SL500_.jpg",
@@ -1933,7 +2267,7 @@
       "percentOff": 50,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00N1YPXW2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
+      "added": "2026-12-20",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1941,28 +2275,7 @@
       "features": [
         "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
-    },
-    {
-      "id": "B0CFG7JSW7",
-      "title": "Scrub Daddy Kitchen Sponge (6) + Daddy Caddy Sponge Holder for Kitchen Sink | FlexTexture Dish Scrubber, Sponge Holder Included, Non-Scratch on 25+ Surfaces, Odor-Resistant, Dishwasher Safe, BPA-Free",
-      "image": "https://m.media-amazon.com/images/I/41e0oCbbAZL._SL500_.jpg",
-      "price": 17.58,
-      "percentOff": 20,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0CFG7JSW7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 21.97,
-      "expires": "2026-12-25",
-      "features": [
-        "Complete Scrub Daddy Set: Includes 6 Scrub Daddy sponges plus a Daddy Caddy sponge holder for your kitchen sink, the perfect home for your dish scrub. Safe on over 25+ surfaces, these scrubbers tackle dishes, pots and pans without leaving a mark.",
-        "You Control the Scrub: FlexTexture foam firms up in cold water for baked-on messes and softens in warm water for light cleaning, while the signature smiley face grips your fingers and its mouth cleans both sides of spoons and utensils."
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B06XCKGLTP",
@@ -1972,7 +2285,7 @@
       "percentOff": 35,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B06XCKGLTP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
+      "added": "2026-12-20",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1981,47 +2294,7 @@
       "features": [
         "[Convenient Setup] Plug and play recording USB microphone for PC, with 5.9-Foot USB cable included for computer PC laptop, is connected directly to USB-A port for recording music, computer singing or podcast. The office condenser microphone for computer is easy to use and install. (NOT compatible wi",
         "[Durable Metal Design] Solid sturdy metal construction design, the computer microphone for Zoom meetings with stable tripod stand is convenient when you are doing voice overs or livestreams on YouTube. Durable material extends the service life of the voice-over microphone."
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
-    },
-    {
-      "id": "B00E0HQA7G",
-      "title": "Oxbow Vitamin C Guinea Pig Supplement, High-Fiber Timothy Hay, 4.2 oz | Stabilized Vitamin C, High Fiber, Guinea Pig Vitamin C, Timothy Hay, Immune Health, Small Pet Supplies, Vet Recommended",
-      "image": "https://m.media-amazon.com/images/I/41Bxw4Rk8vL._SL500_.jpg",
-      "price": 7.99,
-      "percentOff": 20,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B00E0HQA7G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.99,
-      "features": [
-        "PREMIUM INGREDIENTS: This high-fiber supplement is formulated with stabilized Vitamin C and other vital ingredients to support the health of your guinea pig, rabbits, and other small pets; A perfect addition to guinea pig food and pet vitamins",
-        "DIGESTIVE SYSTEM SUPPORT: High-fiber Timothy hay, a great source of natural vitamin C, supports a healthy digestive system in guinea pigs and other small animals; Ideal for pets that need digestive and immune support along with essential vitamin C"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
-    },
-    {
-      "id": "B0FWFGD7Q6",
-      "title": "Scrub Daddy Mickey & Minnie Mouse Dish Sponges - Includes 2 Scrub Daddy Kitchen Sponges & 2 Scrub Mommy Dish Scrubbers - Dual-Sided, Odor-Resistant & Scratch-Free - Special Edition Set (4 Count)",
-      "image": "https://m.media-amazon.com/images/I/51mq6f15TgL._SL500_.jpg",
-      "price": 14.79,
-      "percentOff": 20,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0FWFGD7Q6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 18.49,
-      "expires": "2026-12-25",
-      "features": [
-        "4 Count Pack - Includes four special edition Disney Mickey & Minnie Mouse shaped sponges; 2 Minnie Scrub Mommy sponges and 2 Mickey Scub Daddy scrubbers.",
-        "Scratch-Free - Safe to use on 25+ surfaces including non-stick cookware, stainless steel, glass, and more."
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B08DHH74JQ",
@@ -2031,7 +2304,7 @@
       "percentOff": 26,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B08DHH74JQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
+      "added": "2026-12-20",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2040,48 +2313,7 @@
       "features": [
         "Up to 15m wireless range: Removing the boundaries of wires, the 2.4 GHz wireless signal provides a range of up to 15m",
         "Cross-platform connectivity: With our new USB transmitter, you can easily connect cross-platform between console and PC; separately sold console-specific USB transmitters allow for cross-console compatibility using the same headset"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
-    },
-    {
-      "id": "B003NLV6W4",
-      "title": "Lancôme Miracle Eau de Parfum - Spicy & Floral Women's Perfume - 3.4 Fl Oz | Perfume for Women - With Notes of Magnolia, Lychee, Ginger, Jasmine & Amber - Long Lasting Fragrance",
-      "image": "https://m.media-amazon.com/images/I/31dMqRdaWoL._SL500_.jpg",
-      "price": 95.9,
-      "percentOff": 30,
-      "category": "Fragrances",
-      "url": "https://www.amazon.com/dp/B003NLV6W4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 137,
-      "expires": "2026-12-24",
-      "features": [
-        "A joyful, empowering and inspiring eau de parfum that captures the feeling that life is extraordinary. This vibrant spicy floral fragrance opens with fresh, dewy notes of lychee and freesia for a sparkling scent that feels like the dawning of a new day. It is luminous, feminine and uplifting, with a",
-        "Bursting with brilliant freesia, peppered with ginger and balanced by warm amber notes, this scent offers all day wear with a luminous floral signature. It feels vibrant, sparkling and uplifting, making everyday moments feel more joyful and extraordinary. Wear it when you want a fragrance that feels"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
-    },
-    {
-      "id": "B0GGYZVFXT",
-      "title": "Scrub Daddy Scrub Mommy Toy Story Rocket Ship FlexTexture + ResoFoam Cleaning Sponges - Non-Scratch Sponges for Everyday Cleaning - Kitchen, Bathroom & Outdoor - Kitchen Sponges for Dishes (4 Count)",
-      "image": "https://m.media-amazon.com/images/I/51VhbUUifCL._SL500_.jpg",
-      "price": 14.39,
-      "percentOff": 20,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0GGYZVFXT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 17.99,
-      "expires": "2026-12-25",
-      "features": [
-        "Toy Story Design with Everyday Function - This special edition 4-pack includes Buzz Lightyear and Alien character sponges in a collectible rocket ship box, bringing fun personality to daily cleaning while still working as practical kitchen sponges for the home.",
-        "Dual-Sided Sponge for Scrubbing and Wiping - Each dish sponge combines FlexTexture foam for scrubbing with ResoFoam for absorbency, helping clean dishes, utensils, counters, and other surfaces with the versatility shoppers expect from Scrub Daddy sponges."
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B0B8SNVK5K",
@@ -2091,7 +2323,7 @@
       "percentOff": 21,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0B8SNVK5K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
+      "added": "2026-12-20",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2100,27 +2332,7 @@
       "features": [
         "[Clean Sound Quality] Featured with durability and adaptability, the metal-build podcast microphone, with SPL of 130dB, will not distort the audio from vocal, video or music recording to keep its originality. Quite directional cardioid pattern deals with background noise, like hard drives or compute",
         "[Upgrade XLR Output] XLR microphone reduces circuit noise interference and enhances the sense of audio space. Worked with S/N Ratio higher than 80dB, the dynamic microphone upgrades dynamics and details to makes your vocal easier to resonate. Use the streaming mic with sound card or mixer equipment"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
-    },
-    {
-      "id": "B0055QAD8I",
-      "title": "Florida Water Cologne 7.5 Oz - Three (3) Plastic Bottles",
-      "image": "https://m.media-amazon.com/images/I/41Lv595cZrL._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 42,
-      "category": "Fragrances",
-      "url": "https://www.amazon.com/dp/B0055QAD8I?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 17.12,
-      "features": [
-        "Refreshing and leaves the skin fragrant",
-        "Faint and elusive, yet delightful scent"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B0CTJ8BSWN",
@@ -2130,7 +2342,7 @@
       "percentOff": 20,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0CTJ8BSWN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
+      "added": "2026-12-20",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2139,27 +2351,7 @@
       "features": [
         "OBS CERTIFIED MICROPHONE: The MV7+ dynamic microphone delivers top-tier audio with seamless OBS integration. Voice Isolation Technology and built-in DSP ensure crystal-clear sound for podcasting, live streaming, YouTube, and content creation.",
         "LED TOUCH PANEL WITH MUTE CONTROL: Customize your mic with a multi-color LED touch panel and choose from 16.8 million hues, monitor levels, or enable pulse effects. Tap anywhere to instantly mute during streaming, gaming, or recording sessions."
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
-    },
-    {
-      "id": "B0F5LG1YKL",
-      "title": "Sol de Janeiro Cheirosa 59 Hair & Body Perfume Mist Home and Away Bundle | Full Size and Travel Size Fragrance Mist Set, 8.1 & 3 fl oz Duo",
-      "image": "https://m.media-amazon.com/images/I/31210C+ia8L._SL500_.jpg",
-      "price": 48.75,
-      "percentOff": 25,
-      "category": "Fragrances",
-      "url": "https://www.amazon.com/dp/B0F5LG1YKL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-13",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 65,
-      "expires": "2026-12-25",
-      "features": [
-        "This product is a bundle of 2 items Sol de Janeiro Cheirosa Hair & Body Mist 240 ml/8.1 fl oz Sol de Janeiro Cheirosa Hair & Body Mist 90 ml/3 fl oz"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B0FDPM6DWH",
@@ -2178,8 +2370,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B0FLKC5JN4",
@@ -2197,8 +2388,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B0HCVSQDXD",
@@ -2217,8 +2407,7 @@
       "features": [
         "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
         "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B0CN493YHF",
@@ -2259,8 +2448,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B07Y1C6GDS",
@@ -2279,8 +2467,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for vocals, podcasts and guitar recording. Studio microphone for music recording is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B00SAYCXWG",
@@ -2299,8 +2486,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B081415GCS",
@@ -2319,8 +2505,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2337,14 +2522,13 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
       "title": "HyperX SoloCast 2 USB Condenser Gaming Microphone | 24-bit | 96kHz | Cardioid | USB-C | Tap-to-Mute | PC Compatible",
       "image": "https://m.media-amazon.com/images/I/31PWz6pDdjL._SL500_.jpg",
-      "price": 44.98,
+      "price": 44.99,
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FLKJ7FH7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -2357,8 +2541,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-20T07:51:39.348Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
