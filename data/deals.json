@@ -2,6 +2,368 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B09C13PZX7",
+      "title": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26K DPI Optical Sensor, 11 Programmable Buttons, HyperScroll Tilt Wheel",
+      "image": "https://m.media-amazon.com/images/I/31N1BZUZLwL._SL500_.jpg",
+      "price": 34.99,
+      "percentOff": 50,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B09C13PZX7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "features": [
+        "ICONIC ERGONOMIC DESIGN WITH THUMB REST — PC gaming mouse favored by millions worldwide with a form factor that perfectly supports the hand while its buttons are optimally positioned for quick and easy access",
+        "11 PROGRAMMABLE BUTTONS — Assign macros and secondary functions across 11 programmable buttons to execute essential actions like push-to-talk, ping, and more"
+      ]
+    },
+    {
+      "id": "B00000JHQ6",
+      "title": "Duracell Alkaline Powerboost AA4 Battery, 4 Count",
+      "image": "https://m.media-amazon.com/images/I/41xD-hnOfUL._SL500_.jpg",
+      "price": 5.25,
+      "percentOff": 40,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B00000JHQ6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 8.79,
+      "features": [
+        "Sold as 4/PK.",
+        "Get long-lasting, reliable power for the devices your business uses most. CopperTop batteries are engineered to deliver just the right level of power for most electronic needs."
+      ]
+    },
+    {
+      "id": "B0DWYNY698",
+      "title": "Farberware Disney Bake with Mickey Mouse Nonstick Bakeware Cake Decorating/Baking Dish, 3D Cake Pan - Gray",
+      "image": "https://m.media-amazon.com/images/I/31sy1KlhyYL._SL500_.jpg",
+      "price": 24.47,
+      "percentOff": 39,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0DWYNY698?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "DETAILED MOLDS: Pans feature 3D details for everything from Mickey’s nose to his playful smile, making it easy to create cakes that look like the beloved character",
+        "EASY-RELEASE NONSTICK: A durable nonstick surface helps all of the details of Mickey cakes release effortlessly, so you can focus on fun"
+      ]
+    },
+    {
+      "id": "B0F8HB654Q",
+      "title": "TECKNET Wired Gaming Mouse 12800 DPI 8 Buttons 13 RGB Backlit Optical Mouse | Programmable Control, Ergonomic Design, Custom Software, Precision Sensor for Laptop, PC and Gaming Setup",
+      "image": "https://m.media-amazon.com/images/I/417LUkBUb3L._SL500_.jpg",
+      "price": 15.99,
+      "percentOff": 47,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F8HB654Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "[12,800 DPI Superior Precision] This gaming mouse can be customized via software to 6 DPI settings, allowing gamers to quickly switch between them while gaming. The 12,800 DPI sensor delivers exceptional accuracy and responsiveness, capturing every subtle movement and making gaming effortless",
+        "[8 Programmable Buttons] This wired gaming mouse has 8 programmable buttons can be programmed to your preferred style and habits for any game or task. A rapid-fire button and two side macro buttons provide an enhanced gaming and productivity experience"
+      ]
+    },
+    {
+      "id": "B07MVZQXRZ",
+      "title": "Fender Professional Instrument Cable, Guitar Cable, Anti-Kink, 10ft, Black | Electric guitar cable, stage-ready, anti-kinking design, durable connectors, low noise, live performance, 10 foot",
+      "image": "https://m.media-amazon.com/images/I/413wvF-RcAL._SL500_.jpg",
+      "price": 18.99,
+      "percentOff": 37,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B07MVZQXRZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "One 10 foot Fender Instrument Cable guitar cords to use as electric guitar cord or amp cable with other instruments",
+        "Quality Fender Cable - Engineered to avoid twisting, kinking, and any \"physical memory,\" these instrument cables have resilient 95% oxygen-free spiral shielding that is flexible and aids in eliminating handling noise"
+      ]
+    },
+    {
+      "id": "B001K2058E",
+      "title": "Wilton Gold Non-Stick Loaf Pan, Made Without PFAS, 9 x 5 in. | Non-Stick Steel with Scratch-Resistant Coating, Resists Warping & Extended Handles, Dishwasher Safe, Perfect for Breads",
+      "image": "https://m.media-amazon.com/images/I/41kxa1n1qOL._SL500_.jpg",
+      "price": 8.97,
+      "percentOff": 31,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B001K2058E?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 12.99,
+      "features": [
+        "Premium Loaf Pan: The Wilton Gold Premium Non-Stick Bakeware Large Loaf Pan is a heavy-duty, non-stick loaf pan ideal for baking bread and pound cakes; it measures 9.25 inches long, 5.25 inches wide, and 2.75 inches deep",
+        "Dependable Results: This bakeware is oven safe to 450°F and resists warping; it also ensures even-heat distribution for consistent browning"
+      ]
+    },
+    {
+      "id": "B0C84ZD7L6",
+      "title": "Logitech G309 Lightspeed Wireless Gaming Mouse | Optical Switches, 68g w/ PowerPlay Wireless Charging & 86g w/ AA Battery, 300+ Hr Battery Life, 6 Buttons, PC/Mac Compatible",
+      "image": "https://m.media-amazon.com/images/I/318U2jlieCL._SL500_.jpg",
+      "price": 49.99,
+      "percentOff": 44,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0C84ZD7L6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 89.99,
+      "features": [
+        "Max Play: Switch between the robust yet low latency LIGHTSPEED wireless and Bluetooth connectivity on this wireless gaming mouse for total wireless flexibility",
+        "Min Weight: Logitech G309 LIGHTSPEED is a lightweight gaming mouse that weighs just 86 g with the included AA battery or 68 g (battery-free) with use of POWERPLAY wireless charging system"
+      ]
+    },
+    {
+      "id": "B08SGM6F79",
+      "title": "STREBITO Electronics Precision Screwdriver Sets 142-Piece with 120 Bits | Magnetic Repair Tool Kit for iPhone, MacBook, Computer, Laptop, PC, Tablet, PS4, Xbox, Nintendo, Game Console",
+      "image": "https://m.media-amazon.com/images/I/51flTTTGdML._SL500_.jpg",
+      "price": 25.19,
+      "percentOff": 34,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B08SGM6F79?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 37.99,
+      "expires": "2026-12-24",
+      "features": [
+        "【Wide Application】This precision screwdriver set has 120 bits, complete with every driver bit you’ll need to tackle any repair or DIY project. In addition, this repair kit has 22 practical accessories, such as magnetizer, magnetic mat, ESD tweezers, suction cup, spudger, cleaning brush, etc. Whether",
+        "【Humanized Design】This electronic screwdriver set has been professionally designed to maximize your repair capabilities. The screwdriver features a particle grip and rubberized, ergonomic handle with swivel top, provides a comfort grip and smoothly spinning. Magnetic bit holder transmits magnetism t"
+      ]
+    },
+    {
+      "id": "B09HSQWB4D",
+      "title": "Nordic Ware Original Bundt, 12-Cup, Silver",
+      "image": "https://m.media-amazon.com/images/I/31hS+-KY1yL._SL500_.jpg",
+      "price": 29.99,
+      "percentOff": 29,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B09HSQWB4D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "features": [
+        "Genuine Bundt pans are made of durable cast aluminum to achieve the most crisp, intricate cake detail possible",
+        "Cast aluminum’s superior heat conductivity ensures controlled, even browning of cakes and treats"
+      ]
+    },
+    {
+      "id": "B07GBZ4Q68",
+      "title": "Logitech G502 Hero Wired Gaming Mouse, Hero 25K Sensor for PC/Mac | High Performance, 25,600 DPI, RGB, Adjustable Weights, 11 programmable Buttons, on-Board Memory, programmable Mouse",
+      "image": "https://m.media-amazon.com/images/I/315LLa+0edL._SL500_.jpg",
+      "price": 39.98,
+      "percentOff": 43,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B07GBZ4Q68?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "features": [
+        "Adjustable weights: Match your playing style with our PC gaming mouse. Arrange up to five 3.6 g weights for a personalized weight and balance configuration",
+        "HERO Gaming Sensor: Next generation HERO mouse sensor in this PC mouse delivers precision tracking up to 25600 DPI with zero smoothing, filtering or acceleration"
+      ]
+    },
+    {
+      "id": "B00FRODUR4",
+      "title": "Cablelera Power Cord Extension and Splitter, NEMA 5-15P to NEMA 5-15R x 2, 16 AWG, 13A, 125V (ZWACPQAG-14) Black",
+      "image": "https://m.media-amazon.com/images/I/41p5asBvsnL._SL500_.jpg",
+      "price": 6.49,
+      "percentOff": 28,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B00FRODUR4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 8.99,
+      "features": [
+        "Short Power Splitter Adapter – This product is a 14-inch power cord splitter designed to create two NEMA 5-15R outlets from a single NEMA 5-15P plug for short-distance power sharing.",
+        "Very Short Length – 14 Inches Only – This is a 14-inch (35.5 cm) short adapter, intended for close-proximity connections. Not designed to extend power over distance or replace a standard extension cord."
+      ]
+    },
+    {
+      "id": "B005NWTQ3W",
+      "title": "Wilton Gold Non-Stick Muffin Top Pan, Made Without PFAS, 11 x 16 in | Non-Stick Steel with Scratch-Resistant Coating, Resists Warping, Extended Handles, Dishwasher Safe, Perfect for Muffin Tops",
+      "image": "https://m.media-amazon.com/images/I/412KarsG6pL._SL500_.jpg",
+      "price": 18.73,
+      "percentOff": 28,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B005NWTQ3W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 25.99,
+      "features": [
+        "Premium Baking Pan: Designed for passionate home bakers, the Muffin Top Pan offers professional-level results in both baking and decorating; it measures 11 inches long and 16 inches wide",
+        "Reliable Non-Stick Release: Our pan uses a premium non-stick coating for hassle-free cleaning and quick-release results"
+      ]
+    },
+    {
+      "id": "B0FCVF8CCV",
+      "title": "Razer Cobra Wired Gaming Mouse, 58g, Pokémon Edition | Gen-3 Optical Switches, Chroma RGB Lighting, Precise 8500 DPI Optical Sensor, 100% PTFE Mouse Feet, Speedflex Cable",
+      "image": "https://m.media-amazon.com/images/I/4190RJKi8GL._SL500_.jpg",
+      "price": 37.99,
+      "percentOff": 37,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FCVF8CCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 59.99,
+      "features": [
+        "OFFICIALLY LICENSED BY POKÉMON — From Pikachu and Bulbasaur, to Charmander and Squirtle, get a dream start to your adventure with our eye-catching Cobra gaming mouse officially licensed by Pokémon—specially designed for the aspiring Pokémon Master",
+        "58G LIGHTWEIGHT DESIGN — Built to fit most grip styles, the mouse allows for fast, precise control and feels comfortable to use during long gaming sessions"
+      ]
+    },
+    {
+      "id": "B00IA8M42G",
+      "title": "Energizer MAX Alkaline 9V Batteries 4 Pack, 9volt Batteries | 9V Battery for Safety Devices, with up to 5-Year Storage Life and Backup for Everyday Electronics",
+      "image": "https://m.media-amazon.com/images/I/51rLjsfq1rL._SL500_.jpg",
+      "price": 11.49,
+      "percentOff": 25,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B00IA8M42G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.37,
+      "features": [
+        "This 4 Pack of Energizer MAX 9V Alkaline Batteries include the 9 Volt battery for smoke alarms and powering toys",
+        "ALKALINE 9V BATTERIES: Our 9V battery for smoke detector use also provides long lasting power for everyday devices, including portable electronics and toys"
+      ]
+    },
+    {
+      "id": "B07CMS5Q6P",
+      "title": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Black | 12,000 DPI, Lightweight, 6 programmable Buttons, 250h Battery Life, on-Board Memory, PC/Mac, Lightweight Gaming Mouse",
+      "image": "https://m.media-amazon.com/images/I/31zy93Vq31L._SL500_.jpg",
+      "price": 26.99,
+      "percentOff": 33,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B07CMS5Q6P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "expires": "2026-12-28",
+      "features": [
+        "Ultra-fast LIGHTSPEED wireless technology in this wireless mouse gives you a lag-free gaming experience, delivering incredible responsiveness and reliability with 1 ms report rate for competition-level performance",
+        "G305 wireless computer mouse boasts an incredible 250 hours of continuous gameplay on just 1 AA battery; switch to Endurance mode via Logitech G HUB software and extend battery life up to 9 months"
+      ]
+    },
+    {
+      "id": "B0HCVSQDXD",
+      "title": "NEEWER Dynamic Microphone for PC Gaming, USB XLR, AI Noise Cancelling, DM04 | Cuts Keyboard & Fan Sounds, App EQ, Podcast Streaming Mic for Computer Desktop Laptop PS5 Phone Mac, RGB Light, One Tap Mute",
+      "image": "https://m.media-amazon.com/images/I/31nFUdqZMrL._SL500_.jpg",
+      "price": 46.99,
+      "percentOff": 33,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HCVSQDXD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "features": [
+        "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
+        "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
+      ]
+    },
+    {
+      "id": "B0C51J2ZXN",
+      "title": "Razer Cobra Wired Gaming Mouse, Gen-3 Optical Switches, 58g, Black | Chroma RGB Lighting with Underglow, Precise 8500 DPI Optical Sensor, 100% PTFE Mouse Feet",
+      "image": "https://m.media-amazon.com/images/I/31x9+o4UFdL._SL500_.jpg",
+      "price": 29.99,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0C51J2ZXN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "58G LIGHTWEIGHT DESIGN — Built to fit most grip styles, the mouse allows for fast, precise control and feels comfortable to use during long gaming sessions",
+        "GEN-3 OPTICAL MOUSE SWITCHES — Unrivalled durability and speed with switches that have an extended 90-million click lifecycle and eliminate double-clicking issues, boasting a blistering 0.2 ms actuation time without debounce delay"
+      ]
+    },
+    {
+      "id": "B0FSG67VPX",
+      "title": "Razer Viper V3 Pro SE Wireless Gaming Mouse, 95 Hr Battery, 54g, Black | 35K DPI Optical Sensor, Gen3 Optical Switches, 8 Programmable Controls, 95 Hr Battery, 1000 Hz Polling Rate, for PC & Mac",
+      "image": "https://m.media-amazon.com/images/I/41kllSpVcXL._SL500_.jpg",
+      "price": 74.99,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FSG67VPX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "54 G ULTRA-LIGHTWEIGHT DESIGN — Move faster with a perfectly balanced 54 g wireless gaming mouse developed alongside world-class esports professionals, delivering exceptional control, effortless handling, and precise flicks for FPS, tactical shooters, and competitive esports play",
+        "FOCUS PRO 35K OPTICAL SENSOR GEN-2 — Achieve pro-level precision with a 35,000 DPI optical sensor featuring 99.8% resolution accuracy, glass surface tracking, intelligent sensor functions, and 1-DPI step adjustments for highly refined aim and consistent tracking performance"
+      ]
+    },
+    {
+      "id": "B0H331RY7K",
+      "title": "TECKNET Wireless Gaming Mouse,2.4GHz/USB-C, 1000Hz,7 Custom Buttons 13 RGB | 12800 DPI, 700mAh Rechargeable Battery, 13 RGB Modes, Macro Support, Ergonomic Design",
+      "image": "https://m.media-amazon.com/images/I/31NovFOPLYL._SL500_.jpg",
+      "price": 22.99,
+      "percentOff": 23,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0H331RY7K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "【2.4G Wireless + USB-C Wired Dual Mode | 700mAh Battery, Up to 75 Hours】 This gaming mouse wireless supports 2.4G and USB-C wired connections for gaming, work, and study. The rechargeable 700mAh battery delivers up to 75 hours with RGB off, making it a reliable rechargeable wireless mouse. Store up",
+        "【12,800 DPI + 1000Hz Polling Rate | Precise, Fast Response】 This high DPI PC gaming mouse offers 6 DPI levels: 800/1200/2400/3200/4800/8000 DPI, expandable to 12,800 DPI through Windows software. Choose 125/250/500/1000Hz polling for fast tracking. As a gaming mouse wireless users can rely on, it su"
+      ]
+    },
+    {
+      "id": "B0885632M9",
+      "title": "Razer Gigantus V2 Cloth Gaming Mouse Pad (3XL), Thick, Classic Black | Textured MicroWeave Cloth Surface, Thick, High-Density Rubber Foam, Non Slip Base",
+      "image": "https://m.media-amazon.com/images/I/21bt-8tlWiL._SL500_.jpg",
+      "price": 39.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0885632M9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-21",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "features": [
+        "Optimized across all mouse sensors: Calibrated with pixel-precise accuracy and total tracking responsiveness. Reducing the need to lift and reposition mice during high-leverage gaming.",
+        "Micro-weave surface: Glide the mouse with ease across the mat for quick, fluid swipes with both fast and controlled playstyles."
+      ]
+    },
+    {
       "id": "B0HLL8FK69",
       "title": "Ordtop 2.4GHz Wireless Gaming Headset for PS5/PS4/PC/Switch, 45H RGB Lights | Gaming Headphones with ENC Mic, 7.1 Surround Sound, 40mm Drivers, <20ms Low Latency, 276g Lightweight, Memory Foam 2026",
       "image": "https://m.media-amazon.com/images/I/41jkrL4MsXL._SL500_.jpg",
@@ -18,8 +380,7 @@
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0DYKRNT9K",
@@ -76,8 +437,7 @@
         "SEAMLESSLY SWITCH BETWEEN DEVICES – Move from PC or console gaming to mobile calls instantly with Razer SmartSwitch Dual Wireless, allowing simultaneous 2.4 GHz and Bluetooth pairing for uninterrupted gaming, streaming, and everyday use",
         "STAY COMFORTABLE THROUGH LONG SESSIONS – Enjoy all-day gaming and commuting with a lightweight 285 g ergonomic design featuring breathable memory foam ear cushions, adjustable headband support, and swiveling earcups for a secure fit"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0DWZ3GFSH",
@@ -172,8 +532,7 @@
       "features": [
         "Legendary Blue broadcast sound: Yeti Nano features 2 custom mic capsules to give your voice exceptional presence and detail for professional-level recording and streaming",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B06XXL2H6F",
@@ -401,8 +760,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B0FYMF9C6Z",
@@ -731,8 +1089,7 @@
         "🎮【Seamless Wireless Connected to The Official Xbox Controller】① The wireless gaming headset equipped with Dual-Lock Dongle technology, offers seamless wireless connectivity for official Xbox controllers — compatible with Xbox Series X/S, Xbox One, and Xbox 360. ②It is also compatible with PC, PS5/4",
         "⚡【2.4G Wireless Low-Latency & Stable Connection】Enjoy smooth and responsive with ultra-low latency and stable connection with this bluetooth gaming headphone. Experience smooth, responsive gameplay with no interruptions — just pure gaming action, keeping you ahead of the competition."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0034EDMCW",
@@ -774,26 +1131,6 @@
       "lastChecked": "2026-12-21T08:42:15.024Z"
     },
     {
-      "id": "B0GR27VHPV",
-      "title": "Carter's Nouveau Khaki 5 M",
-      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
-      "price": 30.55,
-      "percentOff": 27,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0GR27VHPV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-18",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 42,
-      "expires": "2026-12-20",
-      "features": [
-        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
-        "Easy-on design for quick, fuss-free wear"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
-    },
-    {
       "id": "B000R96C9C",
       "title": "Nature Valley Sweet & Salty Nut Granola Bars, Roasted Peanuts, 6 Bars | Made with Real Roasted Peanuts, Dipped in Peanut & Almond Butter Coating, No Artificial Flavors or Colors",
       "image": "https://m.media-amazon.com/images/I/51W5ezb2k6L._SL500_.jpg",
@@ -809,26 +1146,6 @@
       "features": [
         "Satisfyingly sweet, salty, and nutty chewy granola bars",
         "Goodness made simple with roasted peanuts as the first ingredient"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
-    },
-    {
-      "id": "B0GR26FDMC",
-      "title": "Carter's Nouveau Khaki 12 M",
-      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
-      "price": 30.33,
-      "percentOff": 28,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0GR26FDMC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-18",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 42,
-      "expires": "2026-12-20",
-      "features": [
-        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
-        "Easy-on design for quick, fuss-free wear"
       ],
       "lastChecked": "2026-12-21T08:42:15.024Z"
     },
@@ -873,26 +1190,6 @@
       "lastChecked": "2026-12-21T08:42:15.024Z"
     },
     {
-      "id": "B0GR2FYVVR",
-      "title": "Carter's Nouveau Khaki 11 M",
-      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
-      "price": 32.58,
-      "percentOff": 22,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0GR2FYVVR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-18",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 42,
-      "expires": "2026-12-20",
-      "features": [
-        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
-        "Easy-on design for quick, fuss-free wear"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
-    },
-    {
       "id": "B0FJFQJ57B",
       "title": "FIFINE AmpliTank TANK6 USB/XLR Dynamic Podcast Microphone for Vocal | Home Studio Streaming Mic, Mute Button, Monitoring Headphone Jack, Gain Knob, Metal Material, for Broadcast Recording",
       "image": "https://m.media-amazon.com/images/I/41YcghGx84L._SL500_.jpg",
@@ -908,8 +1205,7 @@
       "features": [
         "[Award-Winning Studio Voice] The Red Dot winning podcast microphone delivers camera-ready styling for streaming and pro-grade recording clarity that sounds rich and full. It rounds off all the harsh tones while bringing out warm natural podcast vocals. Off-axis rejection from the dynamic microphone",
         "[USB & XLR Ready] The USB microphone covers every creative stage. The USB end offers plug-and-play daily use for quick Zoom calls or meetings. You can switch to XLR as your setup expands into a professional studio. From home recording and broadcast, the XLR microphone adapts to any workflow-ready wh"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B01B395DDA",
@@ -927,26 +1223,6 @@
       "features": [
         "Contains: 1 Pouch of Love Crunch Dark Chocolate & Peanut Butter Granola, 11.5 ounces",
         "The chocolate chunks, roasted peanuts and great hearty crunch is the perfect blend for a go getter’s morning. If you’re a peanut butter kind of person, we’ve found the perfect match for your taste buds."
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
-    },
-    {
-      "id": "B0GR2DR27L",
-      "title": "Carter's Nouveau Khaki 6 M",
-      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
-      "price": 29.87,
-      "percentOff": 29,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0GR2DR27L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-18",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 42,
-      "expires": "2026-12-20",
-      "features": [
-        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
-        "Easy-on design for quick, fuss-free wear"
       ],
       "lastChecked": "2026-12-21T08:42:15.024Z"
     },
@@ -1201,8 +1477,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0FMS81CZK",
@@ -1394,8 +1669,7 @@
       "features": [
         "C44-USB, Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver. Ultra-hd quality audio - 24-bit/192khz high-resolution converters. adaptive capsule array - four-capsule",
         "Complete Production Solution: Includes Ableton Live 10 Lite audio production software. Modern Design and Vintage Appeal: Camera-ready styling for great on-screen presence."
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B0CJJPJ9XH",
@@ -1623,8 +1897,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B0035BTQ06",
@@ -1702,8 +1975,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0DQYR6X8R",
@@ -1877,8 +2149,7 @@
         "Multi-Platform Compatibility: Works seamlessly across multiple devices including PC and Mac, consoles such as PlayStation (PS4/PS5), Nintendo (Switch 1/Switch 2), and mobile. The ROG Pelta is also the top choice as a ROG xbox Ally / Ally X accessories and headset."
       ],
       "priority": true,
-      "checkoutDiscount": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "checkoutDiscount": true
     },
     {
       "id": "B09JKVKC47",
@@ -1922,7 +2193,7 @@
       "id": "B0FP1TRW4L",
       "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
       "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
-      "price": 67.31,
+      "price": 67.15,
       "percentOff": 33,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -1935,8 +2206,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0HH8T1W95",
@@ -1994,8 +2264,7 @@
         "Premium, Noise-Isolating Ear Cushions",
         "On-Ear Volume Control"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0HHLTJQCS",
@@ -2015,8 +2284,7 @@
         "Zero-Latency Audio for Competitive Edge: Dominate your matches with the AOC wireless gaming headset. Featuring ultra-fast 2.4GHz lossless technology (≤20ms latency), this ps5 headset ensures your audio is always perfectly synced with the action. Tuned 50mm drivers deliver clear gaming sound for foot",
         "Crystal-Clear Squad Communication: Coordinate strategies flawlessly using the detachable, omni-directional noise-canceling microphone. Whether you are gaming in a lively dorm room or a busy living room, this ps5 headset wireless filters out background distractions, transmitting your voice with absol"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0B8GRCXB6",
@@ -2167,8 +2435,7 @@
       "features": [
         "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B06XCKGLTP",
@@ -2187,8 +2454,7 @@
       "features": [
         "[Convenient Setup] Plug and play recording USB microphone for PC, with 5.9-Foot USB cable included for computer PC laptop, is connected directly to USB-A port for recording music, computer singing or podcast. The office condenser microphone for computer is easy to use and install. (NOT compatible wi",
         "[Durable Metal Design] Solid sturdy metal construction design, the computer microphone for Zoom meetings with stable tripod stand is convenient when you are doing voice overs or livestreams on YouTube. Durable material extends the service life of the voice-over microphone."
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B08DHH74JQ",
@@ -2207,8 +2473,7 @@
       "features": [
         "Up to 15m wireless range: Removing the boundaries of wires, the 2.4 GHz wireless signal provides a range of up to 15m",
         "Cross-platform connectivity: With our new USB transmitter, you can easily connect cross-platform between console and PC; separately sold console-specific USB transmitters allow for cross-console compatibility using the same headset"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B0B8SNVK5K",
@@ -2247,8 +2512,7 @@
       "features": [
         "OBS CERTIFIED MICROPHONE: The MV7+ dynamic microphone delivers top-tier audio with seamless OBS integration. Voice Isolation Technology and built-in DSP ensure crystal-clear sound for podcasting, live streaming, YouTube, and content creation.",
         "LED TOUCH PANEL WITH MUTE CONTROL: Customize your mic with a multi-color LED touch panel and choose from 16.8 million hues, monitor levels, or enable pulse effects. Tap anywhere to instantly mute during streaming, gaming, or recording sessions."
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B0FDPM6DWH",
@@ -2267,8 +2531,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0FLKC5JN4",
@@ -2286,8 +2549,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B0CN493YHF",
@@ -2307,8 +2569,7 @@
         "Superior Sound Quality: Capture crystal-clear audio with PD200X USB dynamic microphone. The built-in dynamic mic capsule helps you to capture deep lows, delicate highs, and crisp mid-tones. Ultra-wide frequency response of 40Hz-16kHz presents a warm and smooth sound. Cardioid polar pattern reduces u",
         "Advanced Software Control: MAONO Link software takes your audio customization to the next level, allowing you to adjust various parameters and optimize your sound effortlessly setting the perfect vocal tone. And you can turn on/off the RGB light or switch in 9 different colors, also supports EQ, lim"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0C74GYW3J",
@@ -2328,8 +2589,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B07Y1C6GDS",
@@ -2348,8 +2608,7 @@
       "features": [
         "[USB Output] Enables simple setup. USB studio recording microphone kit provides a direct convenient plug-and-play connection to pc and laptop without any additional hardware or drivers for vocals, podcasts and guitar recording. Studio microphone for music recording is never been easier to get high-q",
         "[Excellent Sound Quality] With rugged construction for durable performance, the vocal recording microphone, USB condenser mic for PC,offers a wide frequency response and handles high SPLs with ease. Ideal for project/home-studio applications. The cardioid condenser capsule captures crystal-clear aud"
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B00SAYCXWG",
@@ -2368,8 +2627,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B081415GCS",
@@ -2388,8 +2646,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2406,8 +2663,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2426,8 +2682,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-21T08:42:15.024Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
