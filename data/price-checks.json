@@ -1,51 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-11-21T02:46:31.302Z",
-      "checked": 135,
-      "unchanged": 132,
-      "updated": 2,
-      "removed": 1,
-      "unavailable": 0,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B0D54QFW77",
-          "title": "Poppi Prebiotic Soda, Wild Berry, 12 Oz, 12 Pack | Prebiotic Soda, Sparkling Water & Fruit Juice, 5g Sugar",
-          "url": "https://www.amazon.com/dp/B0D54QFW77?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 9.82,
-          "newPrice": 10.64,
-          "oldPercentOff": 56,
-          "newPercentOff": 53,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B00T7PCQBK",
-          "title": "MRS. MEYER'S CLEAN DAY All-Purpose Cleaner Spray, Lavender, 16 fl. oz",
-          "url": "https://www.amazon.com/dp/B00T7PCQBK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 4.99,
-          "newPrice": 5.27,
-          "oldPercentOff": 23,
-          "newPercentOff": 19,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0HF191VSF",
-          "title": "Permanent Outdoor Lights for House, 500FT RGB+IC Smart Christmas Lights | App & Remote Control,IP67 Waterproof,16 Million Colors,70+Scenes,Music Sync,Holiday Party Halloween Decor,Outdoor Lights",
-          "url": "https://www.amazon.com/dp/B0HF191VSF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 159.99,
-          "newPrice": 132.99,
-          "oldPercentOff": 20,
-          "newPercentOff": 34,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 14
-    },
-    {
       "checkedAt": "2026-11-21T17:37:05.475Z",
       "checked": 140,
       "unchanged": 134,
@@ -8397,6 +8352,139 @@
           "newPercentOff": 25,
           "action": "updated",
           "reason": "price changed"
+        }
+      ],
+      "requests": 14
+    },
+    {
+      "checkedAt": "2026-12-21T08:42:15.024Z",
+      "checked": 133,
+      "unchanged": 122,
+      "updated": 4,
+      "removed": 6,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B086PKMZ21",
+          "title": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black | Triforce Titanium 50 mm Drivers, HyperClear Cardioid Mic, 240 g Lightweight, Noise-Isolating Earcups, 3.5 mm, PS4, Switch",
+          "url": "https://www.amazon.com/dp/B086PKMZ21?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.99,
+          "newPrice": 39.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 61.9,
+          "newPrice": 61.91,
+          "oldPercentOff": 44,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FXFHVL4K",
+          "title": "Cozople Boys Swim Trunks Size 10 Funny Alligator Swim Shorts Quick Dry Summer Beach Boardshorts Hawaiia Bathing Suits with Mesh Lining Swimwear",
+          "url": "https://www.amazon.com/dp/B0FXFHVL4K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.99,
+          "newPrice": 14.24,
+          "oldPercentOff": 21,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0034EDMCW",
+          "title": "KIND Healthy Snacks Bars, Almond & Coconut, Gluten Free, Low Sodium Snacks, 4g Protein, 12 Count",
+          "url": "https://www.amazon.com/dp/B0034EDMCW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.89,
+          "newPrice": 16.79,
+          "oldPercentOff": 40,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GT6CX8MV",
+          "title": "Sony INZONE H6 Air Wired Open-Back Gaming Headset with Mic, Black | Ultra‑Lightweight for All Day Comfort, For PC/PS5/Mobile, Detachable High-Fidelity Mic, Audiophile, USB‑C Audio Box",
+          "url": "https://www.amazon.com/dp/B0GT6CX8MV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 158,
+          "newPrice": 168,
+          "oldPercentOff": 21,
+          "newPercentOff": 16,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0C6GZSWQY",
+          "title": "2-Set Boys Thermal Underwear Set Fleece Lined Compression Long Johns 2B L | Ultra-Soft Warmth, High Elasticity, Quick-Dry Fabric, Base Layer, Leggings, Shirt, Soccer, Skiing, Hockey, Campus, Youth, Kid",
+          "url": "https://www.amazon.com/dp/B0C6GZSWQY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.98,
+          "newPrice": 23.98,
+          "oldPercentOff": 33,
+          "newPercentOff": 20,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0GXF72GJJ",
+          "title": "AsperX Portable Charger Power Bank, 45W 10,000mAh, Retractable USB-C Cable | TFT Smart Display, Compact Travel Battery Pack, Fast Charging Battery Pack for iPhone 18/17 Series, iPad, Galaxy, Pixel",
+          "url": "https://www.amazon.com/dp/B0GXF72GJJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.98,
+          "newPrice": 29.99,
+          "oldPercentOff": 40,
+          "newPercentOff": 40,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0H6FBPLZY",
+          "title": "ASPERX Laptop Power Bank Built-in C-Cable TFT Display PD3.1 140W 27600mAh | Fast Charging Battery Bank Portable Charger Power Bank for MacBook Pro/Air/iPhone 18/iPad Pro/S26 Ultra/Dell/HP(TSA-Approved)",
+          "url": "https://www.amazon.com/dp/B0H6FBPLZY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 79.98,
+          "newPrice": 109.99,
+          "oldPercentOff": 27,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B00AU56C5W",
+          "title": "PicassoTiles 100 Piece Magnetic Tiles, Clear 3D Building Blocks for Kids 3+ | No-limit scalable builds, hands-on magnet polarity fun, family group play, quick assemble & store, shape & color recognition",
+          "url": "https://www.amazon.com/dp/B00AU56C5W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.99,
+          "newPrice": 39.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0BVVHZLN5",
+          "title": "PicassoTiles Clear Transparent Magnetic Tile Expansion Set STEM Educational Construction Toy Kit for Kids Age 3 Plus Magnet Building Blocks Preschool Learning Creativity and Skill Development PTE13",
+          "url": "https://www.amazon.com/dp/B0BVVHZLN5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 11.24,
+          "newPrice": 14.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0HCVSQDXD",
+          "title": "NEEWER Dynamic Microphone for PC Gaming, USB XLR, AI Noise Cancelling, DM04 | Cuts Keyboard & Fan Sounds, App EQ, Podcast Streaming Mic for Computer Desktop Laptop PS5 Phone Mac, RGB Light, One Tap Mute",
+          "url": "https://www.amazon.com/dp/B0HCVSQDXD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 46.99,
+          "newPrice": 69.99,
+          "oldPercentOff": 33,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
         }
       ],
       "requests": 14
