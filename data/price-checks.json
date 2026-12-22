@@ -1,107 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-11-22T17:36:55.227Z",
-      "checked": 148,
-      "unchanged": 145,
-      "updated": 3,
-      "removed": 0,
-      "unavailable": 0,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B0HDRBFNYF",
-          "title": "Charmin Toilet Paper Ultra Strong, 6 Mega Rolls = 24 Regular Rolls, 2-ply Bath Tissue",
-          "url": "https://www.amazon.com/dp/B0HDRBFNYF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 8.49,
-          "newPrice": 7.99,
-          "oldPercentOff": 23,
-          "newPercentOff": 27,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0DWYNY698",
-          "title": "Farberware Disney Bake with Mickey Mouse Nonstick Bakeware Cake Decorating/Baking Dish, 3D Cake Pan - Gray",
-          "url": "https://www.amazon.com/dp/B0DWYNY698?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 29.74,
-          "newPrice": 29.25,
-          "oldPercentOff": 26,
-          "newPercentOff": 27,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0BF976MJY",
-          "title": "2-Pack LED Video Light Kit, NiceVeedi Studio Light, 2800-6500K Dimmable Photography Lighting Kit with Tripod Stand&Phone Holder, 73\" Stream Light for Video Recording, Game Streaming, YouTube",
-          "url": "https://www.amazon.com/dp/B0BF976MJY?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-          "oldPrice": 47.49,
-          "newPrice": 45.59,
-          "oldPercentOff": 5,
-          "newPercentOff": 9,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 15
-    },
-    {
-      "checkedAt": "2026-11-22T20:35:01.774Z",
-      "checked": 148,
-      "unchanged": 144,
-      "updated": 3,
-      "removed": 1,
-      "unavailable": 0,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B00146I32G",
-          "title": "Melissa & Doug Safari Social Jumbo Floor Puzzle (24 Pieces, 2 x 3 Feet), Jigsaw Puzzle for Preschoolers and Kids Ages 3+ - FSC Certified",
-          "url": "https://www.amazon.com/dp/B00146I32G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 5.94,
-          "newPrice": 11.89,
-          "oldPercentOff": 50,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0085MIONU",
-          "title": "Melissa & Doug Search and Find Beneath The Waves Floor Puzzle (48 pcs, Over 4 feet Long) - FSC Certified",
-          "url": "https://www.amazon.com/dp/B0085MIONU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 8.49,
-          "newPrice": 12.49,
-          "oldPercentOff": 50,
-          "newPercentOff": 26,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0HDRBFNYF",
-          "title": "Charmin Toilet Paper Ultra Strong, 6 Mega Rolls = 24 Regular Rolls, 2-ply Bath Tissue",
-          "url": "https://www.amazon.com/dp/B0HDRBFNYF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 7.99,
-          "newPrice": 8.69,
-          "oldPercentOff": 27,
-          "newPercentOff": 21,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B00WT6QLI8",
-          "title": "Lysol Disinfecting Wipes To-Go Pack, Lemon Scent, 15 Count (Pack of 2)",
-          "url": "https://www.amazon.com/dp/B00WT6QLI8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 6.99,
-          "newPrice": 7.17,
-          "oldPercentOff": 30,
-          "newPercentOff": 28,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 15
-    },
-    {
       "checkedAt": "2026-11-22T23:35:40.188Z",
       "checked": 147,
       "unchanged": 142,
@@ -8708,6 +8607,84 @@
         }
       ],
       "requests": 14
+    },
+    {
+      "checkedAt": "2026-12-22T21:45:05.041Z",
+      "checked": 142,
+      "unchanged": 136,
+      "updated": 5,
+      "removed": 0,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0DWYNY698",
+          "title": "Farberware Disney Bake with Mickey Mouse Nonstick Bakeware Cake Decorating/Baking Dish, 3D Cake Pan - Gray",
+          "url": "https://www.amazon.com/dp/B0DWYNY698?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 25.87,
+          "newPrice": 24.32,
+          "oldPercentOff": 35,
+          "newPercentOff": 39,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07GBZ4Q68",
+          "title": "Logitech G502 Hero Wired Gaming Mouse, Hero 25K Sensor for PC/Mac | High Performance, 25,600 DPI, RGB, Adjustable Weights, 11 programmable Buttons, on-Board Memory, programmable Mouse",
+          "url": "https://www.amazon.com/dp/B07GBZ4Q68?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 39.98,
+          "newPrice": 39.99,
+          "oldPercentOff": 43,
+          "newPercentOff": 43,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07MWQBMDR",
+          "title": "Apogee Hype Mic - USB Microphone with Analog Compression for Capturing Vocals and Instruments, Streaming, Podcasting, and Gaming",
+          "url": "https://www.amazon.com/dp/B07MWQBMDR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 149,
+          "newPrice": 149,
+          "oldPercentOff": 63,
+          "newPercentOff": 63,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 61.9,
+          "newPrice": 62.44,
+          "oldPercentOff": 44,
+          "newPercentOff": 43,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0F344KRJL",
+          "title": "Under Armour Girls' Grade School Charged+ Assert 11, 464 Blue, 6",
+          "url": "https://www.amazon.com/dp/B0F344KRJL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 46.07,
+          "newPrice": 46.13,
+          "oldPercentOff": 23,
+          "newPercentOff": 23,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 69.61,
+          "newPrice": 67.51,
+          "oldPercentOff": 30,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 15
     }
   ]
 }
