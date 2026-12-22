@@ -2,6 +2,382 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0HKS8TCPG",
+      "title": "MRSDY Gaming Microphone for PC, USB Condenser Mic with AI Noise Reduction | Mute, Gain, Headphone Jack, RGB, Pop Filter, Shock Mount, Clear Sound, Suitable for PS4, PS5, Mac, Computer, Podcasting",
+      "image": "https://m.media-amazon.com/images/I/41c1ymHGsTL._SL500_.jpg",
+      "price": 23.97,
+      "percentOff": 27,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HKS8TCPG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 32.99,
+      "expires": "2026-12-29",
+      "features": [
+        "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
+        "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0752ZJ5LF",
+      "title": "Rubbermaid Brilliance 16-Cup Airtight Food Storage Container with Lid Clear/Grey - optimal for pantry organization flour sugar and food storage",
+      "image": "https://m.media-amazon.com/images/I/31CeUbQl7oL._SL500_.jpg",
+      "price": 11.99,
+      "percentOff": 40,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0752ZJ5LF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "Modular Design: Rubbermaid Storage Containers are compact and stackable, optimizing your kitchen storage space.",
+        "High Capacity: With a 16-cup volume, it is perfect for maintaining large quantities of flour, sugar, and other baking ingredients."
+      ]
+    },
+    {
+      "id": "B0FT7S42X1",
+      "title": "Gifts for Mom Christmas, Mom Birthday Gifts, Moms Blanket from Son Daughter | Mommy Throw 80\"x60\" Presents for Christmas, Valentines, Anniversary, Mothers Day, Best Mom Ever",
+      "image": "https://m.media-amazon.com/images/I/517XH4PtxmL._SL500_.jpg",
+      "price": 27.91,
+      "percentOff": 30,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0FT7S42X1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.88,
+      "expires": "2027-01-02",
+      "features": [
+        "Perfect Gift for Mom: Our Mom Blanket can be used to celebrate any occasion that is special to mom. Whether it's a birthday, Mother's Day, anniversary, Christmas, Thanksgiving and more. This gift will wrap her in warmth and comfort.",
+        "Words of Gratitude and Love: The intent of this blanket is not only to bring warmth but also bring smile, joy and feeling of love. It's a special way to remind your mom how much she means to you all, and she'll be so happy to receive this gift!"
+      ]
+    },
+    {
+      "id": "B0FJFYJKVF",
+      "title": "FIFINE AmpliGame H13P Wired RGB Gaming Headset for PC, Mac, PS4, PS5 | 50mm Drivers, 7.1 Surround Sound, Solid Metal Frame, AI Noise Canceling Mic, Game/chat Balance, for gaming/streaming",
+      "image": "https://m.media-amazon.com/images/I/41xegR06NTL._SL500_.jpg",
+      "price": 44.19,
+      "percentOff": 22,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FJFYJKVF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 56.99,
+      "expires": "2027-01-01",
+      "features": [
+        "Immerse yourself into the stereo sound to enjoy the meticulously crafted audio, Fifine H13 gaming headset delivers 360° audio with 7.1 virtual surround technology，offering you better audio experience of the game. You can hear footsteps from all directions clearly, allowing you to stay ahead of the g",
+        "Equip with a detachable noise-cancelling microphone, aujust it to the best angle to start an team communication with Fifine H13 usb headset for gaming. Activate the AI noise-cancelling function to eliminate environmental noise and delivers accurate battlefield information to your teammates. One-touc"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B087D6RB5Q",
+      "title": "Zulay Kitchen Glass Storage Containers with Lids, Premium BPA Free 36oz | 5 Piece Large Borosilicate Glass Food Storage Containers - Leak-Proof Meal Prep - Microwave, Freezer & Oven Safe - Gray",
+      "image": "https://m.media-amazon.com/images/I/51MJQMVlGGL._SL500_.jpg",
+      "price": 36,
+      "percentOff": 28,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B087D6RB5Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2027-01-03",
+      "features": [
+        "Glass food storage containers with lids: Replace your old and flimsy plastic containers that stain easily with the Zulay Kitchen glass meal prep containers. Made from high-quality borosilicate glass that is sturdy, durable, and aesthetically pleasing. It works great for storing leftovers, packing lu",
+        "Premium Borosilicate Glass Food Storage Containers: Featuring a 100% BPA free thick glass that can withstand heat up to 600 degrees Fahrenheit making this glass container best for microwave, oven and freezer. Package comes with 5 rectangular container pieces with 36oz capacity that is perfect for pa"
+      ]
+    },
+    {
+      "id": "B09Q2ZZGH2",
+      "title": "FIFINE AmpliGame A6T USB Gaming Microphone Kit, Condenser Mic for Streaming | Mute Button, RGB Indicator, Boom Arm, Gain Control, Pop Filter, Shock Mount, for PC PS4/5 Discord Twitch Podcasts YouTube",
+      "image": "https://m.media-amazon.com/images/I/41B+stBkkiL._SL500_.jpg",
+      "price": 39.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B09Q2ZZGH2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2027-01-01",
+      "features": [
+        "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
+        "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B01JCNEJVQ",
+      "title": "Rubbermaid Brilliance Plastic Leak-Proof Food Storage Container, 9.6-Cup | Airtight and Leakproof, 9.6 Cup Capacity, Shatter-Resistant and Durable, Splatter-Free Microwaving",
+      "image": "https://m.media-amazon.com/images/I/41ISGlBo1aL._SL500_.jpg",
+      "price": 10.99,
+      "percentOff": 23,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B01JCNEJVQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.34,
+      "features": [
+        "The Brilliance Food Storage Container from Rubbermaid is a convenient way to store and heat leftovers",
+        "Leak-proof design"
+      ]
+    },
+    {
+      "id": "B0F1C7PJZR",
+      "title": "Sonix x Sanrio Carrying Case for Nintendo Switch 2, Switch 1, Lite, OLED, Protective Travel Case with Game Cartridge Storage | Good Morning Hello Kitty",
+      "image": "https://m.media-amazon.com/images/I/41jTpC4V8xL._SL500_.jpg",
+      "price": 24.99,
+      "percentOff": 38,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F1C7PJZR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "UNIVERSAL COMPATIBILITY: Designed for Nintendo Switch 2, with backwards compatibility for Nintendo Switch 1, Nintendo Switch Lite, and Switch OLED models—your all-in-one gaming storage case solution",
+        "STURDY & LIGHTWEIGHT PROTECTION: Soft shell exterior, handle, durable dual zipper, this sleek travel case safeguards your console, cables, and accessories"
+      ]
+    },
+    {
+      "id": "B0CWH74GDS",
+      "title": "Veken Coffee Canister with Window, Airtight Stainless Steel Container, 22OZ | Kitchen Food Storage Pantry Organizers for Beans,Ground,Espresso,Rice,Tea,Sugar,Bar Accessories,Gifts,Lids,Jars, Scoop,Copper",
+      "image": "https://m.media-amazon.com/images/I/41hPp-gMfLL._SL500_.jpg",
+      "price": 24.98,
+      "percentOff": 22,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0CWH74GDS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 31.99,
+      "expires": "2027-01-01",
+      "features": [
+        "Freshness Is Everything: Our coffee canister helps maintain the freshness of your coffee beans by keeping air out and helping reduce oxidation with a one-way CO2 valve and silicone rubber seal",
+        "Gifts for Coffee Lovers: This elegantly designed jar is a stylish and functional gift for coffee lovers, friends, and family. It keeps coffee fresh and countertops tidy, making it a perfect choice for Christmas, Mother’s, or Father’s Day. Ideal for kitchen organization and holiday gifting"
+      ]
+    },
+    {
+      "id": "B0F3YXTMPF",
+      "title": "Game Traveler Deluxe Licensed Travel Case for Nintendo Switch, Nintendo Switch 2, OLED, Black Medium - R.D.S. INDUSTRIES, INC. (NS230)",
+      "image": "https://m.media-amazon.com/images/I/51NfDorQkVL._SL500_.jpg",
+      "price": 18.99,
+      "percentOff": 30,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F3YXTMPF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 26.99,
+      "features": [
+        "Travel case",
+        "Protection Library holds 12 game cards and offers full screen and analog stick protection"
+      ]
+    },
+    {
+      "id": "B09B8SR69P",
+      "title": "48 Sets Plastic Food Storage Deli Containers w/ Lids 16oz Pint & 32oz Quart | Leak Proof, Microwaveable, Dishwasher & Freezer Safe - Plastic Food Storage, Meal Prep, Restaurant & Soup Containers",
+      "image": "https://m.media-amazon.com/images/I/51yKoA1ETxL._SL500_.jpg",
+      "price": 21.98,
+      "percentOff": 21,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B09B8SR69P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 27.89,
+      "expires": "2026-12-25",
+      "features": [
+        "2 Convenient Sizes –48 Total Containers Includes 24 × 16oz, and 24 × 32oz deli containers with lids (quart containers with lids included). Perfect food prep containers for portion control, leftovers, and bulk meal planning. Useful for Holiday Food Storage and Thanksgiving Leftover Containers after l",
+        "Leakproof & Airtight Lids These soup containers with lids are designed with secure snap-on tops to prevent spills. Ideal to go food containers for transporting soups, sauces, and meals without leaks."
+      ]
+    },
+    {
+      "id": "B0F3ZQ3HTW",
+      "title": "Game Traveler Deluxe Licensed System Case for Nintendo Switch 2 and OLED, Black, Large - R.D.S. INDUSTRIES, INC. (NS262)",
+      "image": "https://m.media-amazon.com/images/I/51rzeNpkMRL._SL500_.jpg",
+      "price": 29.75,
+      "percentOff": 26,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F3ZQ3HTW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "Hard shell case protects & is compatible with Nintendo Switch 2, Nintendo Switch OLED, & Nintendo Switch",
+        "Sectioned compartments secure Charging Dock, Pro Controller or Joy-Con Grip"
+      ]
+    },
+    {
+      "id": "B0DZ6Q9NDP",
+      "title": "Veken Coffee Canister,39OZ, 2.2lbs,Large Airtight Stainless Steel Container | Date Tracker, Kitchen Food Storage Jars for Beans,Ground, Espresso, Rice,Tea, Sugar, Cereal, Cookie,Gifts, Lids, Scoop, Black",
+      "image": "https://m.media-amazon.com/images/I/41ueF2yOeGL._SL500_.jpg",
+      "price": 33.98,
+      "percentOff": 21,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0DZ6Q9NDP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42.99,
+      "expires": "2027-01-01",
+      "features": [
+        "【Perfect for 2.2lbs Package Storage】This 39OZ coffee canister is specifically designed to accommodate 2.2lbs coffee beans storage. It eliminates the trouble of having to use clip - sealed secondary packaging for leftover beans due to insufficient capacity. For whole bean, hold a minimum of 35.5oz |",
+        "【Sunlight Blocked, Freshness Locked】 Our window-free design blocks sunlight to protect coffee beans from spoilage, while the one-way CO2 valve plus silicone rubber seal releases air without harmful oxidation. Experience original aroma preserved, every morning’s brew tastes like first grind."
+      ]
+    },
+    {
+      "id": "B0DRX5SZQZ",
+      "title": "daydayup Switch Carrying Case Compatible with Nintendo Switch 2 - Fits Official AC Adapter - with 24 Games Cartridges Protective Travel Carrying Pouch for Console & Accessories Playstation Vita Case",
+      "image": "https://m.media-amazon.com/images/I/51vmYA55-DL._SL500_.jpg",
+      "price": 21.98,
+      "percentOff": 24,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0DRX5SZQZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 28.99,
+      "expires": "2027-01-02",
+      "features": [
+        "【CUSTOM FIT FOR NINTENDO SWITCH 2】— Designed specifically for Nintendo Switch 2 (2025). The custom-shaped base, four support grooves and secure hook-and-loop strap help keep the console stable, while the pull tab makes it easier to lift out. Not compatible with the original Switch, Switch OLED or Sw",
+        "【FITS THE ORIGINAL NINTENDO SWITCH 2 CHARGER】— Unlike many standard carrying cases that only hold the console and accessories, our case features extra storage space designed to accommodate the original Nintendo Switch 2 AC adapter. Keep your console, charger, and essential accessories organized in o"
+      ]
+    },
+    {
+      "id": "B0F5BDD62J",
+      "title": "Doasuwish Silicone Freezer Tray for Soup with Lid – 1-Cup Soup Container Cube Style Ice Cube Trays for Freezer, Meal Prep & Food Storage, Freeze 250mL/125mL Portions – 2 Pack",
+      "image": "https://m.media-amazon.com/images/I/415tyiyvurL._SL500_.jpg",
+      "price": 15.19,
+      "percentOff": 20,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0F5BDD62J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 18.99,
+      "expires": "2027-01-05",
+      "features": [
+        "✅ Safe Food-Grade Material:Crafted from premium, food-grade silicone, this silicone freezer tray is odorless, BPA-free, and completely safe for storing food. It’s freezer-safe and heat-resistant up to 428°F, making it good for both freezing and baking. The smooth silicone surface is easy to clean, n",
+        "✅ Accurate Portion Control:Each tray features of souper storage clearly marked measurement lines for 1/2 cup (125 ml) and 1 cup (250 ml), helping you manage portion sizes with ease. With 8 trays included, you can freeze up to 16 portions at once—ideal for meal prep, portion control, and organized fo"
+      ]
+    },
+    {
+      "id": "B0BMFQP2ZZ",
+      "title": "FIFINE AmpliGame AM8 USB/XLR Dynamic Microphone for Gaming Streaming | Podcast Mic with RGB Light, Mute Button, Headphones Jack, Desktop Stand, for Vocal Recording Singing YouTube",
+      "image": "https://m.media-amazon.com/images/I/31vZkgLpKmL._SL500_.jpg",
+      "price": 44.99,
+      "percentOff": 21,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BMFQP2ZZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 56.99,
+      "expires": "2027-01-01",
+      "features": [
+        "[Natural Audio Clarity] Operated with frequency response of 50Hz-16KHz, the podcasting XLR mic delivers balanced audio range, likely to resonate with your audience. Directional cardioid dynamic microphone corded will not exaggerate your voice, while rejects unwanted off-axis noise for vocal original",
+        "[XLR Connection Upgrade-Ability] To use XLR connection, connect the podcast microphone to an audio interface (or mixer) using a separate XLR cable (NOT Included) . Well-connected and smooth operation improves audio flexibility to make you explore various types of music recording singing. The streami"
+      ]
+    },
+    {
+      "id": "B0DLGBGH3R",
+      "title": "FIFINE AmpliTank K688CTW Dynamic Microphone with Boom Arm, XLR/USB Mic | Studio Vocal Podcast Mic Kit for PC, with Mute Button, Volume Knob, Headphone Jack, for Streaming Recording, White",
+      "image": "https://m.media-amazon.com/images/I/31yBg2ADICL._SL500_.jpg",
+      "price": 65.59,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0DLGBGH3R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 81.99,
+      "expires": "2027-01-01",
+      "features": [
+        "[Studio Sound, Immersive Audio Quality] Immerse your audience in studio-quality audio with XLR dynamic microphone. The rich, detailed sound from the USB podcast microphone makes every podcast, video or live stream feel like a face-to-face conversation. Your viewers and listeners feeling like they're",
+        "[Dual Ports for Seamless Integration] No matter your setup, the studio mic kit adapts effortlessly. Plug the vocal mic into your computer's USB port for easy digital recording or switch to the XLR for upgraded mixing with audio interface mixer. The USB microphone for PC with boom arm is decent for c"
+      ]
+    },
+    {
+      "id": "B0FBQBY7P7",
+      "title": "Belkin Nintendo Switch 2 Case, Slim Carrying Travel Bag with AirTag Holder | Hard Shell Slim Carrying Case with AirTag Pocket, Soft Interior, 12 Game Card Slot, 2 in 1 Strap/Handle, Travel Protection",
+      "image": "https://m.media-amazon.com/images/I/417UjqbVXBL._SL500_.jpg",
+      "price": 23.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FBQBY7P7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "NINTENDO CASE - SWITCH 2 COMPATIBLE: Our premium Nintendo Switch case is custom fit for your Switch 2, shielding your console with anti scratch velvet lining and shock absorbing materials—perfect for daily storage, commutes, or long travel days",
+        "TRAVEL READY DESIGN: This compact portable Nintendo Switch 2 carrying case fits easily in a backpack or carry-on or can simply be carried by itself with a wristlet handle for secure handling without risk of drops—great for on-the-go everyday players"
+      ]
+    },
+    {
+      "id": "B0FR9MHY3P",
+      "title": "PowerA Protection Case for Nintendo Switch 2 - Black, Officially Licensed, Protective Storage, Holds up to 9 Game Cards and 2 microSD Express Cards, Integrated Play Stand",
+      "image": "https://m.media-amazon.com/images/I/41AYO1e3daL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FR9MHY3P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.99,
+      "features": [
+        "Reliable Protection: Keep your system safe on the go with a sturdy outer shell featuring zipper pull and a molded interior with soft plush lining fitting your system perfectly",
+        "Game Card Storage: Removable Game Card holder securely stores 9 Game Cards and 2 microSD Express Cards"
+      ]
+    },
+    {
+      "id": "B0H98XMGB3",
+      "title": "FIFINE K688S XLR/USB Podcast Dynamic Microphone with Desktop Stand | Vocal Mic for Streaming, with Tap-to-Mute, Monitoring, Gain Knob, Recording Mic for Content Creation, Meeting",
+      "image": "https://m.media-amazon.com/images/I/31XiG+XIq3L._SL500_.jpg",
+      "price": 63.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0H98XMGB3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-22",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.99,
+      "expires": "2027-01-01",
+      "features": [
+        "[Pure Sound Performance] The dynamic microphone features 80dB SNR for ultra-low self-noise, delivering hiss-free voice for real podcasts. With 120dB SPL, it covers a full dynamic range from soft lows to loud highs. You can speak close to the gaming mic without plosives. Even during intense game shou",
+        "[Grow With One Mic] This streaming mic supports both USB and XLR connections. Quick USB connection works instantly with computer or phone for gaming, streaming or meeting voice calls-no drivers, no extra steps. When you're ready for more, start XLR on the studio mic into an audio interface or mixer"
+      ]
+    },
+    {
       "id": "B09C13PZX7",
       "title": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26K DPI Optical Sensor, 11 Programmable Buttons, HyperScroll Tilt Wheel",
       "image": "https://m.media-amazon.com/images/I/31N1BZUZLwL._SL500_.jpg",
@@ -304,8 +680,7 @@
       "features": [
         "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
         "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B0C51J2ZXN",
@@ -400,8 +775,7 @@
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B0DYKRNT9K",
@@ -458,8 +832,7 @@
         "SEAMLESSLY SWITCH BETWEEN DEVICES – Move from PC or console gaming to mobile calls instantly with Razer SmartSwitch Dual Wireless, allowing simultaneous 2.4 GHz and Bluetooth pairing for uninterrupted gaming, streaming, and everyday use",
         "STAY COMFORTABLE THROUGH LONG SESSIONS – Enjoy all-day gaming and commuting with a lightweight 285 g ergonomic design featuring breathable memory foam ear cushions, adjustable headband support, and swiveling earcups for a secure fit"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B0DWZ3GFSH",
@@ -554,8 +927,7 @@
       "features": [
         "Legendary Blue broadcast sound: Yeti Nano features 2 custom mic capsules to give your voice exceptional presence and detail for professional-level recording and streaming",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B06XXL2H6F",
@@ -783,8 +1155,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B0FYMF9C6Z",
@@ -1172,8 +1543,7 @@
       "features": [
         "[Award-Winning Studio Voice] The Red Dot winning podcast microphone delivers camera-ready styling for streaming and pro-grade recording clarity that sounds rich and full. It rounds off all the harsh tones while bringing out warm natural podcast vocals. Off-axis rejection from the dynamic microphone",
         "[USB & XLR Ready] The USB microphone covers every creative stage. The USB end offers plug-and-play daily use for quick Zoom calls or meetings. You can switch to XLR as your setup expands into a professional studio. From home recording and broadcast, the XLR microphone adapts to any workflow-ready wh"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B01B395DDA",
@@ -1424,8 +1794,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B0FMS81CZK",
@@ -1658,26 +2027,6 @@
       "lastChecked": "2026-12-22T08:41:38.607Z"
     },
     {
-      "id": "B0GXF72GJJ",
-      "title": "AsperX Portable Charger Power Bank, 45W 10,000mAh, Retractable USB-C Cable | TFT Smart Display, Compact Travel Battery Pack, Fast Charging Battery Pack for iPhone 18/17 Series, iPad, Galaxy, Pixel",
-      "image": "https://m.media-amazon.com/images/I/410y0bMEfmL._SL500_.jpg",
-      "price": 29.99,
-      "percentOff": 40,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0GXF72GJJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "expires": "2026-12-21",
-      "features": [
-        "𝙋𝙪𝙡𝙡, 𝙋𝙡𝙪𝙜, 𝙋𝙤𝙬𝙚𝙧, 𝘽𝙪𝙞𝙡𝙩-𝙞𝙣 𝙍𝙚𝙩𝙧𝙖𝙘𝙩𝙖𝙗𝙡𝙚 𝘾𝙖𝙗𝙡𝙚: The AsperX 45W Portable Charger—crafted from 2 million fans' voices and 376 competitor studies—features a game-changing built-in retractable cable for instant charging anywhere. No more frantic searches for cords, jus",
-        "45𝙒 𝙎𝙪𝙥𝙚𝙧𝙁𝙖𝙨𝙩 𝙋𝙤𝙬𝙚𝙧 𝘽𝙖𝙣𝙠: Engineered specifically for iPhone 17 series & Galaxy series. Packing 10,000mAh and a blazing 45W max output, it unlocks the fastest charge your phone can handle – 50% in 25 minutes, a full 4× faster than standard power banks. It can also recharge at 30W"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
-    },
-    {
       "id": "B0FP2GX8D9",
       "title": "ODODOS Women's Dual-Layer Bonded Fleece Thermal Leggings, High Waisted, 28\" | Soft Fleece Lining, Side Pocket, Flexible Stretch, Insulating Comfort, Winter Warmth, Yoga Pants, Black, Large",
       "image": "https://m.media-amazon.com/images/I/31qwsxfoMtL._SL500_.jpg",
@@ -1827,8 +2176,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B0035BTQ06",
@@ -1906,8 +2254,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B0DQYR6X8R",
@@ -2052,7 +2399,7 @@
       "percentOff": 50,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0DNTLYK6Z?tag=eddie060-20",
-      "added": "2026-12-15",
+      "added": "2026-12-22",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2062,56 +2409,17 @@
         "Multi-Platform Compatibility: Works seamlessly across multiple devices including PC and Mac, consoles such as PlayStation (PS4/PS5), Nintendo (Switch 1/Switch 2), and mobile. The ROG Pelta is also the top choice as a ROG xbox Ally / Ally X accessories and headset."
       ],
       "priority": true,
-      "checkoutDiscount": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
-    },
-    {
-      "id": "B09JKVKC47",
-      "title": "LEGO Classic Green Baseplate 11023 | Square 32x32 Stud Foundation, Ages 4+, Build, Play & Display",
-      "image": "https://m.media-amazon.com/images/I/51eu6sXVh6L._SL500_.jpg",
-      "price": 5.79,
-      "percentOff": 28,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B09JKVKC47?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 7.99,
-      "features": [
-        "A foundation for creative play – This 32x32-stud baseplate provides an open landscape for all kinds of LEGO creations",
-        "Sturdy and durable – 1,024 aligned studs provide builders with a firm and durable grip for their LEGO building bricks"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
-    },
-    {
-      "id": "B0FL6B5D82",
-      "title": "BIG ELEPHANT Boys Fleece Lined Zip Up Hoodie, Cotton Sweatshirt Jacket Red | Soft Cotton Feel, Cozy Fleece Interior, Lightweight Warmth, Easy Layering, Kangaroo Pocket",
-      "image": "https://m.media-amazon.com/images/I/41G+mEvI7ZL._SL500_.jpg",
-      "price": 14.24,
-      "percentOff": 53,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0FL6B5D82?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "【UNMATCHED COMFORT】BIG ELEPHANT boys' zip up hoodie sweatshirt is crafted with a cotton-blend outer layer and a cozy fleece interior, creating the ultimate comfort experience for everyday wear. This carefully selected fabric combination provides cloud-like softness and dependable warmth without feel",
-        "【ALL-DAY THERMAL WARMTH】Keep your child warm and comfortable with the kids cotton zip up fleece hoodie, crafted with a thick fleece-lined interior that traps and retains body heat on chilly days. This boys zip up outerwear delivers cozy insulation without the bulk of heavy coats, offering lightweigh"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "checkoutDiscount": true
     },
     {
       "id": "B0FP1TRW4L",
       "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
       "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
-      "price": 67.12,
-      "percentOff": 33,
+      "price": 69.61,
+      "percentOff": 30,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
+      "added": "2026-12-22",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2120,27 +2428,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
-    },
-    {
-      "id": "B0HH8T1W95",
-      "title": "VIISHARE Disposable Toilet Brush: Toilet Wand Kit with 48 Refills | 360° Swivel Head Hands-Free Wall-Mounted Auto Open & Close for Easy Under-Rim Cleaning",
-      "image": "https://m.media-amazon.com/images/I/41rna+NU+fL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 20,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0HH8T1W95?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.99,
-      "features": [
-        "Complete Toilet Cleaning Kit: Our all-in-one system includes an 17\" (44 cm) long-handle toilet brush, storage caddy, 48 disposable toilet bowl cleaner wands, 1 strong sticky adhesive wall pads, enough supply for 3‑4 months of everyday toilet‑bowl cleaning",
-        "360°Cleaning: The flexible rotating head can reaches under the rim, corners, drain area, thoroughly clean the inner walls of the toilet bowl without scratching the porcelain"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B0CWS6V29J",
@@ -2150,7 +2438,7 @@
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0CWS6V29J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
+      "added": "2026-12-22",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2159,8 +2447,7 @@
         "Premium, Noise-Isolating Ear Cushions",
         "On-Ear Volume Control"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B0HHLTJQCS",
@@ -2170,7 +2457,7 @@
       "percentOff": 20,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0HHLTJQCS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
+      "added": "2026-12-22",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2180,8 +2467,7 @@
         "Zero-Latency Audio for Competitive Edge: Dominate your matches with the AOC wireless gaming headset. Featuring ultra-fast 2.4GHz lossless technology (≤20ms latency), this ps5 headset ensures your audio is always perfectly synced with the action. Tuned 50mm drivers deliver clear gaming sound for foot",
         "Crystal-Clear Squad Communication: Coordinate strategies flawlessly using the detachable, omni-directional noise-canceling microphone. Whether you are gaming in a lively dorm room or a busy living room, this ps5 headset wireless filters out background distractions, transmitting your voice with absol"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B0B8GRCXB6",
@@ -2191,7 +2477,7 @@
       "percentOff": 20,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0B8GRCXB6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
+      "added": "2026-12-22",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2199,103 +2485,7 @@
       "features": [
         "Premium Dynamic Capsule, Speech Optimized: captures exceptional detail and clarity, warm, true-to-life sound character.",
         "Works with any interface: any XLR preamp or audio interface, no signal booster required"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
-    },
-    {
-      "id": "B0DRW8L7HY",
-      "title": "LEGO Bluey: Bluey’s Family House 11203 | Building Toy for Boys & Girls, Ages 4+, 382 Pieces, Preschooler Toy for Pretend Play, House Playset w/ Bluey & 5 Characters",
-      "image": "https://m.media-amazon.com/images/I/51Q1nwR71rL._SL500_.jpg",
-      "price": 55.99,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0DRW8L7HY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 69.99,
-      "features": [
-        "FUN AT BLUEY'S HOUSE – Kids can recreate all the fun of the house from the Bluey TV show with the Bluey’s Family House building kit, designed especially for boys and girls ages 4 and up",
-        "KICK-START BUILDING FUN – A large Starter Brick, 1 buildable model per bag, and simple instructions help little builders gain confidence in their construction skills"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
-    },
-    {
-      "id": "B0FNXM77MD",
-      "title": "LEGO Editions Cristiano Ronaldo – Soccer Highlights 43012 | Building Toys for Boys & Girls, Ages 10+, Collectible Soccer Set w/ Plaque, Bedroom Decor, 490 Pieces, Gift for Birthdays",
-      "image": "https://m.media-amazon.com/images/I/51JrhHBVtyL._SL500_.jpg",
-      "price": 23.95,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0FNXM77MD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "COLLECTIBLE FOR SOCCER FANS – The LEGO Editions Cristiano Ronaldo – Soccer Highlights (43012) building toy for boys and girls ages 10 years old and up lets young fans build a displayable tribute to their favorite player",
-        "DETAILED DISPLAY BASE – Kids can construct a scene with a base that forms Ronaldo's initials, the colors of Portugal's national team, his iconic CR7 logo and a collectible plaque with player stats and a signature"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
-    },
-    {
-      "id": "B0G2SZ4DKD",
-      "title": "LEGO Bluey Brick-Built Bluey Family 11217 | Bluey Building Toys for Girls & Boys, Ages 5+, Sturdy Build for Pretend Play, 466 pieces, Gift Idea for Birthdays",
-      "image": "https://m.media-amazon.com/images/I/51o1nYlo6GL._SL500_.jpg",
-      "price": 55.95,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0G2SZ4DKD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 69.99,
-      "features": [
-        "LEGO BLUEY BUILDING TOY – The LEGO Bluey Brick-Built Bluey Family (11217) building toy for girls and boys ages 5 years old and up lets kids build and customize all 4 members of the Heeler family from the Bluey TV show",
-        "4 CUSTOMIZABLE BLUEY FIGURES – Kids can build Bluey, Bingo, Mum and Dad figures with posable arms, hands and tails, then personalize their looks with adjustable eyebrows and swappable eyes and snouts"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
-    },
-    {
-      "id": "B0G2T1VJH5",
-      "title": "LEGO Harry Potter Hogwarts House Crest 76462 | Collectible Building Toy for Girls & Boys, Ages 12+, Display as Bedroom or Book Shelf Decor, W/ Stand, 545 pieces, Gifts Idea",
-      "image": "https://m.media-amazon.com/images/I/51HULplAsmL._SL500_.jpg",
-      "price": 39.99,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0G2T1VJH5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "features": [
-        "LEGO HARRY POTTER DECOR – Create an enchanting tribute to Gryffindor, Hufflepuff, Ravenclaw and Slytherin with the LEGO Harry Potter Hogwarts House Crest (76462) building toy for girls and boys ages 12 years old and up",
-        "AUTHENTIC DETAILS – Build the crest, which features LEGO brick recreations of the Gryffindor, Slytherin, Hufflepuff and Ravenclaw house animals"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
-    },
-    {
-      "id": "B0G2T3JF5X",
-      "title": "LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 77262 | Building Toy for Boys & Girls, Ages 9+, Detailed Toy Car for Kids, Play or Display Model, 345 pieces, Gift for Birthdays",
-      "image": "https://m.media-amazon.com/images/I/51yRHx082bL._SL500_.jpg",
-      "price": 23.99,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0G2T3JF5X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "CUSTOM MUSTANG RACE CAR – This LEGO Speed Champions Ken Block's '65 Ford Mustang Hoonicorn V1 (77262) building toy for boys and girls ages 9 years old and up lets kids recreate the viral YouTube sensation's iconic custom vehicle",
-        "AUTHENTIC DETAILS – Builders will recognize cool features from the car's debut in the 2014 Gymkhana SEVEN film, including exposed velocity stacks on the hood, custom wheels and Ken Block's number 43 logo"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B00N1YPXW2",
@@ -2313,8 +2503,7 @@
       "features": [
         "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B0B8SNVK5K",
@@ -2353,8 +2542,7 @@
       "features": [
         "OBS CERTIFIED MICROPHONE: The MV7+ dynamic microphone delivers top-tier audio with seamless OBS integration. Voice Isolation Technology and built-in DSP ensure crystal-clear sound for podcasting, live streaming, YouTube, and content creation.",
         "LED TOUCH PANEL WITH MUTE CONTROL: Customize your mic with a multi-color LED touch panel and choose from 16.8 million hues, monitor levels, or enable pulse effects. Tap anywhere to instantly mute during streaming, gaming, or recording sessions."
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B0FDPM6DWH",
@@ -2373,8 +2561,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B0FLKC5JN4",
@@ -2392,8 +2579,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B0CN493YHF",
@@ -2424,18 +2610,17 @@
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0C74GYW3J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-15",
+      "added": "2026-12-22",
       "sample": false,
       "source": "api",
       "discovered": true,
       "originalPrice": 72.99,
-      "expires": "2026-12-22",
+      "expires": "2027-01-01",
       "features": [
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
@@ -2454,8 +2639,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B081415GCS",
@@ -2474,8 +2658,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2492,8 +2675,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2512,8 +2694,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-22T08:41:38.607Z"
+      "priority": true
     },
     {
       "id": "B0D9MCK4R8",
