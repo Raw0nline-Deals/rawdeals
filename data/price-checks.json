@@ -8509,6 +8509,205 @@
         }
       ],
       "requests": 14
+    },
+    {
+      "checkedAt": "2026-12-22T08:41:38.607Z",
+      "checked": 137,
+      "unchanged": 120,
+      "updated": 11,
+      "removed": 4,
+      "unavailable": 2,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0DWYNY698",
+          "title": "Farberware Disney Bake with Mickey Mouse Nonstick Bakeware Cake Decorating/Baking Dish, 3D Cake Pan - Gray",
+          "url": "https://www.amazon.com/dp/B0DWYNY698?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 23.2,
+          "newPrice": 25.87,
+          "oldPercentOff": 42,
+          "newPercentOff": 35,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07ZVKTP53",
+          "title": "Anker USB C Hub, 7-in-1 Multi-Port USBC Hub, 4K HDMI USB-C Adapter | 1 USB-C and 2 USB-A 5Gbps Ports, 85W Max PD, SD/TF, for MacBook Air, MacBook Pro, XPS and More (Charger Not Included)",
+          "url": "https://www.amazon.com/dp/B07ZVKTP53?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 26.46,
+          "newPrice": 26.99,
+          "oldPercentOff": 34,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00XMD7KPU",
+          "title": "Anker USB Hub, 4-in-1 USB Splitter, 4 USB-A Ports with 5Gbps Data Transfer | Extender for USB-A Port Laptop, PC, Desktop and More (0.7ft USB-A Connector, Charging Not Supported)",
+          "url": "https://www.amazon.com/dp/B00XMD7KPU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 10.99,
+          "newPrice": 9.99,
+          "oldPercentOff": 27,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FLX78XVF",
+          "title": "YUNZII C75 Cute 75% Wireless Mechanical Keyboard (Beige, Candy Switch) | Creamy Cake Keyboard, BT5.0/2.4G/USB-C, Hot-Swap, NKRO, PBT MOA Keycaps,5500mAh RGB Gasket Mount for Mac/Win/Gaming/Office",
+          "url": "https://www.amazon.com/dp/B0FLX78XVF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 73.59,
+          "newPrice": 64.39,
+          "oldPercentOff": 20,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 61.89,
+          "newPrice": 61.9,
+          "oldPercentOff": 44,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HPK999SF",
+          "title": "Wireless Gaming Headset for Xbox Series X|S/One, PS5 PS4 PC, 100H Playtime | Xbox Adapter, 2.4GHz Low Latency & Bluetooth, Game/Music Modes, 3D Surround, ENC Mic, Rotatable Comfort for Racing & FPS",
+          "url": "https://www.amazon.com/dp/B0HPK999SF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 42.99,
+          "newPrice": 69.99,
+          "oldPercentOff": 39,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0FJFQJ57B",
+          "title": "FIFINE AmpliTank TANK6 USB/XLR Dynamic Podcast Microphone for Vocal | Home Studio Streaming Mic, Mute Button, Monitoring Headphone Jack, Gain Knob, Metal Material, for Broadcast Recording",
+          "url": "https://www.amazon.com/dp/B0FJFQJ57B?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 84.99,
+          "newPrice": 79.99,
+          "oldPercentOff": 26,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HSXJDTZS",
+          "title": "Gvyugke 2.4GHz Wireless Gaming Headphones for PS5/PS4/Switch/PC- MatteBlack | 20ms Low Latency Gaming Headset for FPS, Bluetooth 5.3, Noise-Canceling Mic, 7.1 Surround Sound, 70H Playtime, Foldable",
+          "url": "https://www.amazon.com/dp/B0HSXJDTZS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 37.49,
+          "newPrice": 49.99,
+          "oldPercentOff": 46,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GVSC9LZS",
+          "title": "tenlamp USB Gaming Microphone for Streaming & Podcast, Gain Control | Capture Clear Voice with Cardioid Condenser Sound, Noise Reduction, RGB Lighting, Touch Mute and Headphone Monitoring",
+          "url": "https://www.amazon.com/dp/B0GVSC9LZS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.97,
+          "newPrice": 49.99,
+          "oldPercentOff": 40,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0GLFPN4F5",
+          "title": "SIXTHGU Laptop Power Bank, 20,000mAh Travel Essential, 200W Fast Charging | 3-Ports Portable Charger, Smart Display, PD3.1 Battery Pack, TSA-Approved, for iPhone 17, 18 Series, MacBook Pro 16, and More",
+          "url": "https://www.amazon.com/dp/B0GLFPN4F5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 80.99,
+          "newPrice": 96.99,
+          "oldPercentOff": 46,
+          "newPercentOff": 35,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GWHQQTFG",
+          "title": "Jumbo Floor Puzzles for Kids Ages 3-5, 48 Piece Solar System Planet | Large Jigsaw Puzzles for Kids Ages 4-6, Large Preschool Educational Space Puzzle Learning Educational Toys for Boys and Girls",
+          "url": "https://www.amazon.com/dp/B0GWHQQTFG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 9.99,
+          "newPrice": 9.99,
+          "oldPercentOff": 50,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.11,
+          "newPrice": 67.12,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B06XCKGLTP",
+          "title": "FIFINE K669B USB Microphone, Condenser Recording Mic for Vocals, Meeting | Metal Cardioid Laptop Mic for MAC OS, Windows, Voice Overs, Streaming, Online Meeting and YouTube Videos",
+          "url": "https://www.amazon.com/dp/B06XCKGLTP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 23.93,
+          "newPrice": null,
+          "oldPercentOff": 35,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B08DHH74JQ",
+          "title": "Logitech G ASTRO Gaming A20 Gen 2 Wireless Headset PlayStation - White/Blue | Compatible with PlayStation 5, PlayStation 4, PC, Mac",
+          "url": "https://www.amazon.com/dp/B08DHH74JQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 89,
+          "newPrice": 87.5,
+          "oldPercentOff": 26,
+          "newPercentOff": 27,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0B8SNVK5K",
+          "title": "FIFINE K688 USB/XLR Dynamic Microphone for PC, Gaming, Podcast, Streaming | Studio Recording Computer Mic with Mute, Headphone Jack, Monitoring Volume Control, Windscreen, for Vocal Voice-Over, Metal",
+          "url": "https://www.amazon.com/dp/B0B8SNVK5K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 57.79,
+          "newPrice": 51.08,
+          "oldPercentOff": 21,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0C74GYW3J",
+          "title": "FIFINE AmpliGame AM8T XLR/USB Gaming Microphone Set, Dynamic PC Mic | Streaming RGB Mic Kit with Boom Arm Stand, Mute Button, Headphones Jack, for Podcasting Recording Vocal Voice-Over",
+          "url": "https://www.amazon.com/dp/B0C74GYW3J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 57.74,
+          "newPrice": 54.99,
+          "oldPercentOff": 21,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07Y1C6GDS",
+          "title": "FIFINE T669 Studio Condenser USB Microphone for Musical Vocal Recording | Computer Microphone Kit for Voice Overs, Boom Arm Stand, Shock Mount for Instruments, Acoustic Guitar, Electronic Keyboard",
+          "url": "https://www.amazon.com/dp/B07Y1C6GDS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 41.99,
+          "newPrice": 52.99,
+          "oldPercentOff": 21,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        }
+      ],
+      "requests": 14
     }
   ]
 }
