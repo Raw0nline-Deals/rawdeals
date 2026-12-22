@@ -1,62 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-11-21T23:30:52.618Z",
-      "checked": 138,
-      "unchanged": 134,
-      "updated": 3,
-      "removed": 1,
-      "unavailable": 0,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B0H29BLYZ7",
-          "title": "HomeSync Microfiber Cleaning Cloth Roll 75 Pack, Reusable Tear Away Kitchen Towels, 12\"x12\", Washable, Scratch Free, Ultra Absorbent Dish Rags for Kitchen, Car, Home, Garage or Shop, Pink",
-          "url": "https://www.amazon.com/dp/B0H29BLYZ7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 20.51,
-          "newPrice": 20.51,
-          "oldPercentOff": 24,
-          "newPercentOff": 16,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B00WT6QLI8",
-          "title": "Lysol Disinfecting Wipes To-Go Pack, Lemon Scent, 15 Count (Pack of 2)",
-          "url": "https://www.amazon.com/dp/B00WT6QLI8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 7.17,
-          "newPrice": 6.99,
-          "oldPercentOff": 28,
-          "newPercentOff": 30,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B00OV7UKDU",
-          "title": "SAFAVIEH Greek Key Table Lamp Set of 2, 29\" LIT4305A-SET2 | Metal Base, Fabric Shade, 2-Piece Set, On/Off Switch, E26 Base, Bulb Included, nightstand, console table, Assembly Required",
-          "url": "https://www.amazon.com/dp/B00OV7UKDU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 75.29,
-          "newPrice": 75.29,
-          "oldPercentOff": 50,
-          "newPercentOff": 48,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0FP1TRW4L",
-          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
-          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 68.9,
-          "newPrice": 68.12,
-          "oldPercentOff": 31,
-          "newPercentOff": 32,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 14
-    },
-    {
       "checkedAt": "2026-11-22T02:49:33.292Z",
       "checked": 137,
       "unchanged": 133,
@@ -8542,6 +8486,62 @@
         }
       ],
       "requests": 15
+    },
+    {
+      "checkedAt": "2026-12-22T01:55:41.369Z",
+      "checked": 138,
+      "unchanged": 134,
+      "updated": 3,
+      "removed": 0,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 61.89,
+          "newPrice": 61.9,
+          "oldPercentOff": 44,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FDWZHZKZ",
+          "title": "New Balance Unisex-Adult 740, White/Metallic Silver/Black, Men 6.5 / Women 8",
+          "url": "https://www.amazon.com/dp/B0FDWZHZKZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 51.43,
+          "newPrice": 89.95,
+          "oldPercentOff": 55,
+          "newPercentOff": 22,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0815M5DDL",
+          "title": "New Balance Men's Fresh Foam 3000 V5 Metal Baseball Shoe, Red/White, 13",
+          "url": "https://www.amazon.com/dp/B0815M5DDL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 47.66,
+          "newPrice": null,
+          "oldPercentOff": 22,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.32,
+          "newPrice": 67.11,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 14
     }
   ]
 }
