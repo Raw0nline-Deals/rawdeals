@@ -8718,6 +8718,106 @@
         }
       ],
       "requests": 14
+    },
+    {
+      "checkedAt": "2026-12-23T08:37:27.890Z",
+      "checked": 137,
+      "unchanged": 129,
+      "updated": 6,
+      "removed": 2,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0DZ6Q9NDP",
+          "title": "Veken Coffee Canister,39OZ, 2.2lbs,Large Airtight Stainless Steel Container | Date Tracker, Kitchen Food Storage Jars for Beans,Ground, Espresso, Rice,Tea, Sugar, Cereal, Cookie,Gifts, Lids, Scoop, Black",
+          "url": "https://www.amazon.com/dp/B0DZ6Q9NDP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 33.98,
+          "newPrice": 33.97,
+          "oldPercentOff": 21,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DRX5SZQZ",
+          "title": "daydayup Switch Carrying Case Compatible with Nintendo Switch 2 - Fits Official AC Adapter - with 24 Games Cartridges Protective Travel Carrying Pouch for Console & Accessories Playstation Vita Case",
+          "url": "https://www.amazon.com/dp/B0DRX5SZQZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 21.98,
+          "newPrice": 19.99,
+          "oldPercentOff": 24,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DWYNY698",
+          "title": "Farberware Disney Bake with Mickey Mouse Nonstick Bakeware Cake Decorating/Baking Dish, 3D Cake Pan - Gray",
+          "url": "https://www.amazon.com/dp/B0DWYNY698?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 23.2,
+          "newPrice": 25.87,
+          "oldPercentOff": 42,
+          "newPercentOff": 35,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HCVSQDXD",
+          "title": "NEEWER Dynamic Microphone for PC Gaming, USB XLR, AI Noise Cancelling, DM04 | Cuts Keyboard & Fan Sounds, App EQ, Podcast Streaming Mic for Computer Desktop Laptop PS5 Phone Mac, RGB Light, One Tap Mute",
+          "url": "https://www.amazon.com/dp/B0HCVSQDXD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 46.99,
+          "newPrice": 44.99,
+          "oldPercentOff": 33,
+          "newPercentOff": 36,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 62.41,
+          "newPrice": 62.43,
+          "oldPercentOff": 43,
+          "newPercentOff": 43,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0F9FW71PK",
+          "title": "Ruikiyart Wooden Bunny Puzzles for Adults Kids 500Pieces | Unique Rabbit Wooden Jigsaw Puzzles for Adults,Creative Chrismas Bunny Gifts,Home Decoration,16.4\"x15.3\"",
+          "url": "https://www.amazon.com/dp/B0F9FW71PK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 15.99,
+          "newPrice": 31.99,
+          "oldPercentOff": 50,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67,
+          "newPrice": 67.39,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CN493YHF",
+          "title": "MAONO PD200XS XLR/USB Dynamic Microphone Kit, PC Gaming Mic with Software | Streaming Mic with Mute, Headphone Jack, Volume Control, Boom Arm for Gaming, Recording, Podcast, Voice-Over",
+          "url": "https://www.amazon.com/dp/B0CN493YHF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 71.99,
+          "newPrice": 79.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 11,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        }
+      ],
+      "requests": 14
     }
   ]
 }
