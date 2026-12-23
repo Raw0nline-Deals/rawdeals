@@ -2,6 +2,372 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0F6NZWPTC",
+      "title": "HyperX Cloud III S Wireless Gaming Headset | Multi-Platform Compatibility | Wireless Headphones | 2.4GHz + Bluetooth | 120-Hour Battery | Detachable Mic",
+      "image": "https://m.media-amazon.com/images/I/416-AXvC-BL._SL500_.jpg",
+      "price": 129.99,
+      "percentOff": 28,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F6NZWPTC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 179.99,
+      "features": [
+        "Up to 120 Hours of Gaming on a Single Charge: Achieve up to 120 hours of gameplay on 2.4GHz. Push the limits even further with up to 200 hours in Bluetooth Mode.",
+        "Works With PC, PS5, PS4, Nintendo Switch, Mac, and Mobile: Connect with the included USB-C or USB-A 2.4GHz dongle, Bluetooth, or Instant Pair with select OMEN laptops. Not compatible with Xbox."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0HT4JFK8D",
+      "title": "bantogogo Espresso Machine 20Bar Stainless Steel with Milk Frother for Home | Compact Stainless Steel Coffee Maker for Home, Warm Cup &Pre-Infusion, 57.5oz Tank &Self-Cleaning, Cappuccino, Latte, Silver",
+      "image": "https://m.media-amazon.com/images/I/41U1QeyeUvL._SL500_.jpg",
+      "price": 94.99,
+      "percentOff": 37,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0HT4JFK8D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 149.99,
+      "features": [
+        "Steady 20 Bar Extraction: The pump holds 20 bar through the shot instead of spiking then fading, so the puck saturates evenly and the shot lands with balanced acidity, thick crema and a body that holds up under milk. Set the volume yourself: press once for a 10-second concentrated shot, or hold the",
+        "NTC Sensor With PID Control: NTC thermistor reads the water temperature continuously, and the PID acts on that reading to correct the heater during the shot instead of cycling it in long bursts — a few degrees of drift is enough to turn a balanced shot sour. Pull the second shot right after the firs"
+      ]
+    },
+    {
+      "id": "B0HT2DT567",
+      "title": "Permanent Outdoor Lights for House, 200ft RGB+IC LED Christmas Lights | App & Remote Control, IP67 Waterproof, 16 Million Colors, 50+ Scenes, Music Sync, Seasonal Rope Lights& Year-Round Decoration",
+      "image": "https://m.media-amazon.com/images/I/51pSfhA4LgL._SL500_.jpg",
+      "price": 59.99,
+      "percentOff": 24,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0HT2DT567?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 78.99,
+      "expires": "2026-12-24",
+      "features": [
+        "【Smart App‑Enabled Control for Outdoor Lighting】: Manage your permanent outdoor lights conveniently via our dedicated smartphone app. Customize from 16 million colors, adjust brightness and toggle dynamic lighting effects effortlessly for your ideal outdoor ambiance.",
+        "【Unlimited Customization for Every Occasion】：Design custom lighting scenes for Christmas, parties, Halloween, or daily ambiance. Choose from 50+ dynamic modes (fade, jump, flash, strobe) and 16 million colors to create and save your own presets. Total creative freedom for any mood or holiday."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B003BYQ16O",
+      "title": "Armarkat Cat Tree Model A6501, Real Wood Cat Condo,30 inches L X28 inches W X 65 inches H",
+      "image": "https://m.media-amazon.com/images/I/31yg06KLE0L._SL500_.jpg",
+      "price": 134.7,
+      "percentOff": 48,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B003BYQ16O?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 259,
+      "features": [
+        "30L x 28W x 65H Inches",
+        "Covering Material: Faux Fur"
+      ]
+    },
+    {
+      "id": "B0BXSXPG7K",
+      "title": "Blue Yeti USB Microphone for PC, Mac, Gaming, Recording, Streaming, and Podcasting + Logitech Litra Glow Premium LED Streaming Light with TrueSoft, brightness & color temp settings - Silver",
+      "image": "https://m.media-amazon.com/images/I/31NvcK2pV-L._SL500_.jpg",
+      "price": 99.98,
+      "percentOff": 52,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BXSXPG7K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 209.98,
+      "features": [
+        "Custom Three-Capsule Array: Produces clear, powerful, broadcast-quality sound for YouTube, game streaming, podcasting, Zoom calls and music.",
+        "Blue VOICE Software: Craft the perfect broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples. Advanced Blue VOICE is compatible with Yeti, Yeti Nano and Yeti X. To access Blue VOICE, please download Logitech’s free G HUB software."
+      ]
+    },
+    {
+      "id": "B0BWH6BTLQ",
+      "title": "Hario V60 Plastic Coffee Dripper, Size 03, Clear",
+      "image": "https://m.media-amazon.com/images/I/31wKbRRdAxL._SL500_.jpg",
+      "price": 11,
+      "percentOff": 33,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0BWH6BTLQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 16.5,
+      "features": [
+        "Size (W x D x H): 6.2 x 5.4 x 4.8 inches (15.7 x 13.7 x 12.2 cm), Diameter: 5.4 inches (",
+        "Product Weight: Approx. 0.3 lbs (0.142 kg)"
+      ]
+    },
+    {
+      "id": "B082CWDHQQ",
+      "title": "Glocusent Reading Light,Pink Neck Light,80-hr Rechargeable Book Light | 3-Color&6-Brightness, USB-C,LED Neck Reading Light,Women, Travel,Portable, Repairing,Crochet, Christmas, Book Lovers Gifts",
+      "image": "https://m.media-amazon.com/images/I/41gaB9rRoqL._SL500_.jpg",
+      "price": 22.98,
+      "percentOff": 23,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B082CWDHQQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "expires": "2027-01-05",
+      "features": [
+        "[3 Colors & 6 Brightness Adjustable] This Glocusent reading light owns 3 useful color temperature modes: yellow(3000K), warm white(4000K) and cool white(6000K). Each neck light head owns an independent switch for 3 brightness levels dimmable. The perfect reading light for bed and neck light for croc",
+        "[Rechargeable & Long-Lasting] This bed reading light rechargeable with USB Type-C which is reversible and therefore easier to plug in compared with other neck lights for crafts charged with Micro-USB. Up to 80 hours (general reading, single head) in low-brightness single-light mode, 8–10 hours in hi"
+      ]
+    },
+    {
+      "id": "B0FJX6J2W7",
+      "title": "Globlazer 74in Gothic Heavy Duty Cat Tree Tower for Indoor Large Cats, S74 | Sturdy Cat Tower with Scratching Posts, Widened Padded Condos for Big Cats, Dual-Ear Baskets, Enlarged Perch",
+      "image": "https://m.media-amazon.com/images/I/41RVP+8K36L._SL500_.jpg",
+      "price": 89.99,
+      "percentOff": 47,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0FJX6J2W7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 169.99,
+      "features": [
+        "GOTHIC AESTHETIC & ROCK-SOLID STABILITY: Striking black and red color palette adds dramatic gothic elegance to your home; Standing 74 in tall with a 43.65 lbs heavy-duty build on an 18.8 in x 18.8 in double-layer reinforced baseboard; Four-column pyramid architecture and anti-tip wall strap ensure w",
+        "ENLARGED PADDED TOP OBSERVATION PERCH: Features an oversized 18.8 in x 18.8 in fan-shaped observation perch with ultra-plush raised bolsters; Provides ample space for large adult cats weighing up to 20+ lbs to stretch out fully and lounge comfortably at the highest vantage point; Soft cushioned edge"
+      ]
+    },
+    {
+      "id": "B08DHH74JQ",
+      "title": "Logitech G ASTRO Gaming A20 Gen 2 Wireless Headset PlayStation - White/Blue | Compatible with PlayStation 5, PlayStation 4, PC, Mac",
+      "image": "https://m.media-amazon.com/images/I/41RFDLcL4fL._SL500_.jpg",
+      "price": 89,
+      "percentOff": 26,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B08DHH74JQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 119.99,
+      "expires": "2026-12-28",
+      "features": [
+        "Up to 15m wireless range: Removing the boundaries of wires, the 2.4 GHz wireless signal provides a range of up to 15m",
+        "Cross-platform connectivity: With our new USB transmitter, you can easily connect cross-platform between console and PC; separately sold console-specific USB transmitters allow for cross-console compatibility using the same headset"
+      ]
+    },
+    {
+      "id": "B00NPZHX5M",
+      "title": "IMUSA 4 Cup Glass Replacement Carafe with Black Handle for Coffeemaker | Bare Glass Finish, Cool-Touch Black Handle with Lid, Ideal for Espresso, Perfect for Home or Office",
+      "image": "https://m.media-amazon.com/images/I/21mg1SqIT3L._SL500_.jpg",
+      "price": 11.99,
+      "percentOff": 27,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B00NPZHX5M?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 16.49,
+      "features": [
+        "CAPACITY: Capable of holding up to 4 cups of rich espresso, this carafe provides you have plenty of your favorite brew to satisfy your caffeine cravings",
+        "CLEAR AND COMPATIBLE DESIGN: Crafted from clear glass with a black handle, this carafe allows you to easily monitor the brewing process while providing compatibility with the models GAU-18202 and GAU-18215, guaranteeing a perfect fit and seamless brewing experience"
+      ]
+    },
+    {
+      "id": "B003BYQ1L4",
+      "title": "Armarkat B6802 68-Inch Cat Tree, Ivory",
+      "image": "https://m.media-amazon.com/images/I/31ub2s7+F8L._SL500_.jpg",
+      "price": 140.71,
+      "percentOff": 43,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B003BYQ1L4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 249,
+      "features": [
+        "31L x 25W x 68H Inches",
+        "Great unit for scratching, climbing, sleeping, and exercising"
+      ]
+    },
+    {
+      "id": "B00755F9Z4",
+      "title": "Hario V60 Drip Coffee Decanter, 700ml, Black",
+      "image": "https://m.media-amazon.com/images/I/31vl7x5-lvL._SL500_.jpg",
+      "price": 22.5,
+      "percentOff": 26,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B00755F9Z4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 30.5,
+      "features": [
+        "Hario's V60 dripper assists circulation and allows for maximum coffee expansion during brewing",
+        "The removable silicone band is cool to touch and easy to wash"
+      ]
+    },
+    {
+      "id": "B0FV1FPFJM",
+      "title": "PawHut Cat Tree 80\" Large Cat Tower, Indoor Kittens Dark Gray | 2 Spacious Condos, Sisal Scratching Posts, 2 Hanging Balls, Comfy Hammock, Perches, Bed",
+      "image": "https://m.media-amazon.com/images/I/31r4G0vreBL._SL500_.jpg",
+      "price": 62.99,
+      "percentOff": 43,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0FV1FPFJM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 110.99,
+      "features": [
+        "All-in-One Cat Playground: This cat tree features multiple platforms, cozy beds, jumping spots, and toys, making it both your cat's playground and a striking decor statement for your home style",
+        "Immersive Play Experience: Cleverly blending teaser balls and natural sisal scratching posts, the cat tower brings feline instincts alive—keeping cats joyful while your furniture stays protected"
+      ]
+    },
+    {
+      "id": "B0BH8LSQ72",
+      "title": "CEEFU 16oz Porcelain Tea Mug with Infuser, Lid and Coaster | Teaware with Filter, Loose Leaf Tea Cup Steeper Maker, Tea/Coffee/Milk/Women/Office/Home/Gift, Red",
+      "image": "https://m.media-amazon.com/images/I/316v4j6nKJL._SL500_.jpg",
+      "price": 15.99,
+      "percentOff": 20,
+      "category": "Kitchen",
+      "url": "https://www.amazon.com/dp/B0BH8LSQ72?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "[Elevate Your Tea Experience] Enjoy the full flavors and aromas of your favorite loose leaf teas with our premium ceramic tea cup and removable 304 stainless steel infuser. The included bamboo coaster adds a natural touch to your tea time ritual, while protecting your surfaces from heat damage.",
+        "[Safe, Durable, and Convenient] Made with high-quality ceramic, our tea cup is both dishwasher and microwave safe, making it easy to clean and reheat. Plus, the included lid keeps your tea hot for longer, so you can savor every sip."
+      ]
+    },
+    {
+      "id": "B0HFBP7W3Z",
+      "title": "Pet Memorial Gifts for Loss of Dog Cat, Remembrance & Sympathy Ornament | Christmas Tree Ornament, Dog Passing Away Gift, Hanging Heart Ceramic Keepsake Decoration, Pet Loss Bereavement Gift, Flowers",
+      "image": "https://m.media-amazon.com/images/I/41-EajJTE7L._SL500_.jpg",
+      "price": 5.99,
+      "percentOff": 40,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0HFBP7W3Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.99,
+      "features": [
+        "Premium Ceramic Keepsake with Meaningful Details - Crafted with a heart-shaped ceramic design, this pet memorial hanging ornament features double-sided printed artwork, a smooth ceramic finish, and includes 1 white ribbon and 1 gold cord for flexible hanging. Comes in an elegant gift box, combining",
+        "Heartfelt “When Tomorrow Starts Without Me” Memorial Message - Featuring the meaningful words “When Tomorrow Starts Without Me,” this heart-shaped ceramic keepsake honors the bond between pets and their families. Keep your beloved dog or cat’s memory close by displaying it near pet photos, keepsake"
+      ]
+    },
+    {
+      "id": "B0DGKR5MMP",
+      "title": "Globlazer F70 Pro Heavy Duty Cat Tree Tower for Indoor Cats Large Adult | 70in Sturdy Extra Large Cat Tower with Scratching Post, Cat Condo for Adult Cats Kittens, Hammock, Padded Perch, Light Grey",
+      "image": "https://m.media-amazon.com/images/I/41q5XA1Ax4L._SL500_.jpg",
+      "price": 94.98,
+      "percentOff": 32,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0DGKR5MMP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 138.99,
+      "expires": "2026-12-25",
+      "features": [
+        "ENLARGED HAMMOCK - This cat tree is Equipped with a sturdy and spacious square hammock, this large cat tree tower offers a comfortable resting spot for your adult cat. The hammock design allows large cats to lie down, providing a relaxing space for napping and rejuvenation",
+        "SPACIOUS AND COMFORTABLE CAT CONDO - This cat tower provides a spacious cat condo that allows cats to rest, hide, or play comfortably inside. The cat cave is a safe, private space that meets cats' needs"
+      ]
+    },
+    {
+      "id": "B0DJ9FY7V6",
+      "title": "Xiamiao Magic Forest Cat Tree Tower, 90 inches Tall, Real Solid Wood Cat Tree for Multi-Cat Household",
+      "image": "https://m.media-amazon.com/images/I/41Ut41SOD0L._SL500_.jpg",
+      "price": 339,
+      "percentOff": 32,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0DJ9FY7V6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 499,
+      "features": [
+        "Premium & Stable Base: At 90'' tall, this cat tree is a perfect, luxurious gift for your pet. Its robust, heavy-duty base with a 40'' diameter guarantees stability, so your cats can play and relax without worrying about it tipping over",
+        "Large Yet Space-Efficient: Though the cat tower is substantial, its sturdy base measures only 40'' in diameter, making it a space-efficient addition to your home. Its unique, modern design enhances both your home’s look and your cat’s enjoyment, offering great value for your investment"
+      ]
+    },
+    {
+      "id": "B0HJ29Y173",
+      "title": "SweetBin Christmas Cat Tunnel Bed Under Tree with Hanging Ball & Mouse Toy | Xmas-Themed 2-in-1 Donut Cat Tunnels & Christmas Tree Skirt, Cat Bed Tube for Indoor Cats Rabbit Dog, Peekaboo Cave Cat Toys",
+      "image": "https://m.media-amazon.com/images/I/517JTfTiRiL._SL500_.jpg",
+      "price": 25.99,
+      "percentOff": 26,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0HJ29Y173?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 34.99,
+      "features": [
+        "2-in-1 Cat Tunnel Bed - Perfectly combines playtime with rest for your pet. Suitable for cats weighing up to 15 pounds, as well as rabbits, ferrets and small dogs. Both openings feature plush hanging balls to add a touch of fun.",
+        "Cozy Selection - Colors are vibrant, and the fabric is very soft. Pet-friendly, quick to set up, easy to store, and comes with a comfortable bed. In just a few minutes, you can create a cozy resting spot and a fun play zone."
+      ]
+    },
+    {
+      "id": "B0DZWZF95W",
+      "title": "FourFurPets Gothic Cat Tree with Leaves, 67\" Tall Cat Tower, Anti-tip Kit | Modern Cat Tree with Scratching Post, Large Perch, Tunnels, Green Plant, Stable Base, Swing Ball, Self Groomer, Black&Red",
+      "image": "https://m.media-amazon.com/images/I/41p9l4YnfbL._SL500_.jpg",
+      "price": 149.99,
+      "percentOff": 25,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0DZWZF95W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199.99,
+      "features": [
+        "MID-CENTURY CASTLE STYLE CAT TREE: This gothic cat tree features striking black particleboard and blood-red cushions, exuding the beauty of a medieval castle and is perfect for adding a Gothic atmosphere to your home",
+        "STURDY AND SPACIOUS DESIGN: This heavy duty cat trees features an extra-thick, enlarged base plate for superior stability that won't tip over, even at the height of play. The multi-level structure includes climbing posts, platforms, and hiding places to encourage your cat's natural behaviors such as"
+      ]
+    },
+    {
+      "id": "B0GCJBLK3Z",
+      "title": "DEBANG HOME Cat Beds for Indoor Cats,Cat Houses,Cat Cave with Orthopedic Cushion,Foldable Cat Condos,Hideaway,Shelter,Beige Cat Tent for Small Dogs and Rabbit,Squirrel",
+      "image": "https://m.media-amazon.com/images/I/41P99r52azL._SL500_.jpg",
+      "price": 22.99,
+      "percentOff": 23,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0GCJBLK3Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-23",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "COMFORTABLE AND SOUND SLEEP: This cat house is made of eggshell foam on the bottom and super soft short plush on the inside, providing a cozy shelter for your pet to sleep soundly.",
+        "Easy Care & Assembly: This cat cube for indoor cats can be quickly assembled or folded flat for easy storage and travel. Portable and lightweight. The removable cushions , all-season comfort."
+      ]
+    },
+    {
       "id": "B0HKS8TCPG",
       "title": "MRSDY Gaming Microphone for PC, USB Condenser Mic with AI Noise Reduction | Mute, Gain, Headphone Jack, RGB, Pop Filter, Shock Mount, Clear Sound, Suitable for PS4, PS5, Mac, Computer, Podcasting",
       "image": "https://m.media-amazon.com/images/I/41c1ymHGsTL._SL500_.jpg",
@@ -19,8 +385,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B0752ZJ5LF",
@@ -120,8 +485,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B01JCNEJVQ",
@@ -297,8 +661,7 @@
       "features": [
         "[Natural Audio Clarity] Operated with frequency response of 50Hz-16KHz, the podcasting XLR mic delivers balanced audio range, likely to resonate with your audience. Directional cardioid dynamic microphone corded will not exaggerate your voice, while rejects unwanted off-axis noise for vocal original",
         "[XLR Connection Upgrade-Ability] To use XLR connection, connect the podcast microphone to an audio interface (or mixer) using a separate XLR cable (NOT Included) . Well-connected and smooth operation improves audio flexibility to make you explore various types of music recording singing. The streami"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      ]
     },
     {
       "id": "B0DLGBGH3R",
@@ -317,8 +680,7 @@
       "features": [
         "[Studio Sound, Immersive Audio Quality] Immerse your audience in studio-quality audio with XLR dynamic microphone. The rich, detailed sound from the USB podcast microphone makes every podcast, video or live stream feel like a face-to-face conversation. Your viewers and listeners feeling like they're",
         "[Dual Ports for Seamless Integration] No matter your setup, the studio mic kit adapts effortlessly. Plug the vocal mic into your computer's USB port for easy digital recording or switch to the XLR for upgraded mixing with audio interface mixer. The USB microphone for PC with boom arm is decent for c"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      ]
     },
     {
       "id": "B0FBQBY7P7",
@@ -375,8 +737,7 @@
       "features": [
         "[Pure Sound Performance] The dynamic microphone features 80dB SNR for ultra-low self-noise, delivering hiss-free voice for real podcasts. With 120dB SPL, it covers a full dynamic range from soft lows to loud highs. You can speak close to the gaming mic without plosives. Even during intense game shou",
         "[Grow With One Mic] This streaming mic supports both USB and XLR connections. Quick USB connection works instantly with computer or phone for gaming, streaming or meeting voice calls-no drivers, no extra steps. When you're ready for more, start XLR on the studio mic into an audio interface or mixer"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      ]
     },
     {
       "id": "B09C13PZX7",
@@ -643,8 +1004,7 @@
       "features": [
         "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
         "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      ]
     },
     {
       "id": "B0C51J2ZXN",
@@ -739,8 +1099,7 @@
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B0DYKRNT9K",
@@ -797,8 +1156,7 @@
         "SEAMLESSLY SWITCH BETWEEN DEVICES – Move from PC or console gaming to mobile calls instantly with Razer SmartSwitch Dual Wireless, allowing simultaneous 2.4 GHz and Bluetooth pairing for uninterrupted gaming, streaming, and everyday use",
         "STAY COMFORTABLE THROUGH LONG SESSIONS – Enjoy all-day gaming and commuting with a lightweight 285 g ergonomic design featuring breathable memory foam ear cushions, adjustable headband support, and swiveling earcups for a secure fit"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B0DWZ3GFSH",
@@ -858,26 +1216,6 @@
       "lastChecked": "2026-12-23T08:37:27.890Z"
     },
     {
-      "id": "B07ZVKTP53",
-      "title": "Anker USB C Hub, 7-in-1 Multi-Port USBC Hub, 4K HDMI USB-C Adapter | 1 USB-C and 2 USB-A 5Gbps Ports, 85W Max PD, SD/TF, for MacBook Air, MacBook Pro, XPS and More (Charger Not Included)",
-      "image": "https://m.media-amazon.com/images/I/41SfemNZeDL._SL500_.jpg",
-      "price": 26.99,
-      "percentOff": 33,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B07ZVKTP53?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "expires": "2026-12-22",
-      "features": [
-        "7-IN-1 USB-C HUB: Replace dongle clutter—expand one USB-C laptop port into 1× 4K HDMI, 2× USB-A 3.0, 1× USB-C data, SD & microSD slots, and 100W PD input. Slim and lightweight, it slips effortlessly into any bag for desk or travel work.",
-        "85W PASS-THROUGH CHARGING: Keep your laptop powered at up to 85W while running your monitor, drives, and peripherals—just plug in a 100W PD wall charger and cable (not included). Note: Data ports do not support charging."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
       "id": "B07QLNYBG9",
       "title": "Logitech for Creators Blue Yeti Nano USB Microphone for Gaming, Streaming, Podcasting, Twitch, YouTube, Discord, Recording for PC and Mac, Plug & Play -Blackout",
       "image": "https://m.media-amazon.com/images/I/31iHEugSZ6L._SL500_.jpg",
@@ -931,46 +1269,6 @@
       "features": [
         "【Compact 75% Layout & Ergonomic Gasket Structure】 Embrace a more efficient workspace with the F75 Pro keyboard, which offers full capabilities while taking up 25% less room on your desk, making it perfect for those who use dual monitors or enjoy gaming. This groundbreaking gasket-mounted structure u",
         "【Tri-Mode Connectivity & 4000mAh Battery】 With support for BT 5.0, 2.4GHz wireless, and USB wired connections, the AULA F75 Pro wireless mechanical keyboard can connect to five devices at once and switch seamlessly via shortcut keys or a side button. It's perfect for maintaining a tidy wireless envi"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B00XMD7KPU",
-      "title": "Anker USB Hub, 4-in-1 USB Splitter, 4 USB-A Ports with 5Gbps Data Transfer | Extender for USB-A Port Laptop, PC, Desktop and More (0.7ft USB-A Connector, Charging Not Supported)",
-      "image": "https://m.media-amazon.com/images/I/31qb81QlmRL._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 33,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B00XMD7KPU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 14.99,
-      "expires": "2026-12-22",
-      "features": [
-        "The Anker Advantage: Join the 65 million+ powered by our leading technology.",
-        "SuperSpeed Data: Sync data at blazing speeds up to 5Gbps—fast enough to transfer an HD movie in seconds."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0FY38XQMW",
-      "title": "YUNZII B75 PRO MAX 75% Mechanical Keyboard (White Heart,Milk Switch) | QMK/VIA, Wireless Keyboard with Screen and Knob, Custom Hot Swap, Gasket Mount, Creamy Switches, RGB for Gaming/Win/Mac",
-      "image": "https://m.media-amazon.com/images/I/412oCIj5uFL._SL500_.jpg",
-      "price": 59.48,
-      "percentOff": 30,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0FY38XQMW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 84.99,
-      "expires": "2026-12-22",
-      "features": [
-        "75% Mechanical Keyboard with Screen & Knob: YUNZII B75 PRO Max is a refined evolution of B75 Pro keyboard. Featuring a compact 75 percent keyboard layout with knob, the pc keyboard is equipped with an upgraded customizable screen,showing clear overview of all status indicators,including battery leve",
-        "QMK/VIA Custom Keyboard: This wireless gaming keyboard is fully customizable, featuring QMK/VIA open-source firmware and a multi-function knob. Unleash your creativity by remapping keys, creating macros, adjusting RGB effects, and customizing the rotary knob (default: volume). You can also easily co"
       ],
       "lastChecked": "2026-12-23T08:37:27.890Z"
     },
@@ -1103,8 +1401,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      ]
     },
     {
       "id": "B0FYMF9C6Z",
@@ -1473,8 +1770,7 @@
       "features": [
         "[Award-Winning Studio Voice] The Red Dot winning podcast microphone delivers camera-ready styling for streaming and pro-grade recording clarity that sounds rich and full. It rounds off all the harsh tones while bringing out warm natural podcast vocals. Off-axis rejection from the dynamic microphone",
         "[USB & XLR Ready] The USB microphone covers every creative stage. The USB end offers plug-and-play daily use for quick Zoom calls or meetings. You can switch to XLR as your setup expands into a professional studio. From home recording and broadcast, the XLR microphone adapts to any workflow-ready wh"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      ]
     },
     {
       "id": "B01B395DDA",
@@ -1569,27 +1865,6 @@
         "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
         "Easy-on design for quick, fuss-free wear"
       ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0HSXJDTZS",
-      "title": "Gvyugke 2.4GHz Wireless Gaming Headphones for PS5/PS4/Switch/PC- MatteBlack | 20ms Low Latency Gaming Headset for FPS, Bluetooth 5.3, Noise-Canceling Mic, 7.1 Surround Sound, 70H Playtime, Foldable",
-      "image": "https://m.media-amazon.com/images/I/41+CWqntUgL._SL500_.jpg",
-      "price": 49.99,
-      "percentOff": 29,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HSXJDTZS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 69.99,
-      "expires": "2026-12-22",
-      "features": [
-        "Versatile 4-in-1 Connectivity for Console, PC & Mobile Gaming: Keep your ps5 headphone wireless with the 2.4GHz USB-A + USB-C dongle system, delivering low-latency audio for PS5, PS4, PC, Switch and compatible USB-C mobile devices. From competitive console gaming to mobile battle royale matches, enj",
-        "Clear Squad Communication: The rotating noise-canceling microphone on this PC gaming headphone helps reduce background noise during multiplayer matches, Discord chats and online calls; adjust the mic position for clearer voice pickup"
-      ],
-      "priority": true,
       "lastChecked": "2026-12-23T08:37:27.890Z"
     },
     {
@@ -1725,8 +2000,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B0FMS81CZK",
@@ -1844,255 +2118,6 @@
       "lastChecked": "2026-12-23T08:37:27.890Z"
     },
     {
-      "id": "B000BYNTYY",
-      "title": "Melissa & Doug African Plains Safari Jumbo Jigsaw Floor Puzzle (100 pcs, Over 4 feet Long)",
-      "image": "https://m.media-amazon.com/images/I/51C6-ndRkQL._SL500_.jpg",
-      "price": 13.49,
-      "percentOff": 29,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B000BYNTYY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 18.99,
-      "expires": "2026-12-25",
-      "features": [
-        "Fit together 100 extra-thick cardboard jigsaw pieces to create a dramatic African safari scene",
-        "Easy-Clean surface keeps puzzle looking new"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B09X296HKS",
-      "title": "ODD SOX - Froot Loops Tie Dye Cereal Breakfast Crew Socks, Size Large | Officially Licensed. Fits Men's 8-12 / Women's 9.5-13.5. Soft & Breathable. A fun surprise for cereal lovers.",
-      "image": "https://m.media-amazon.com/images/I/51kyf7HSP3L._SL500_.jpg",
-      "price": 7.99,
-      "percentOff": 47,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B09X296HKS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 14.99,
-      "features": [
-        "BOLD FROOT LOOPS TIE DYE STYLE: ODD SOX crew socks with graphic artwork built for everyday outfits, fan looks, and sock-drawer personality.",
-        "SIZE & FIT: Gender-neutral Large fit. Large fits men's shoe sizes 8–12 and women's shoe sizes 9.5–13.5. Crew knit has an easy pull-on feel for casual wear, sneakers, boots, and lounging."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0GLFPN4F5",
-      "title": "SIXTHGU Laptop Power Bank, 20,000mAh Travel Essential, 200W Fast Charging | 3-Ports Portable Charger, Smart Display, PD3.1 Battery Pack, TSA-Approved, for iPhone 17, 18 Series, MacBook Pro 16, and More",
-      "image": "https://m.media-amazon.com/images/I/31jDFT+ePyL._SL500_.jpg",
-      "price": 96.99,
-      "percentOff": 35,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0GLFPN4F5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 149.99,
-      "expires": "2026-12-22",
-      "features": [
-        "140W Max Fast Charging: SIXTHGU power bank for laptop delivers up to 140W high-speed output when connected to a 5A cable. Charge a MacBook Pro (M4 Pro) to 50% in 28 minutes. Whether you're a remote worker on long workdays, a designer creating on computer, or a gamer for marathon sessions, this power",
-        "Airplane-Safe & Convenient: This portable laptop charger meets international air travel safety standards with TSA-Approved and FCC certifications, boasting professional-grade safety certifications, staying under the 100Wh aviation limit for easy flight carry-on. Compact at 6.2 x 2.6 x 1.6 inches and"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B07Y2PFM1W",
-      "title": "AKG Pro Audio Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver",
-      "image": "https://m.media-amazon.com/images/I/31lfg8cB0OL._SL500_.jpg",
-      "price": 62.4,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B07Y2PFM1W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 78,
-      "features": [
-        "C44-USB, Lyra Ultra-HD USB C Microphone for Recording, Streaming, Gaming, Podcasting, ASMR on PC and Mac, Condenser Mic for Laptop or Computer, Adjustable Stand, Plug and Play – Blue and Silver. Ultra-hd quality audio - 24-bit/192khz high-resolution converters. adaptive capsule array - four-capsule",
-        "Complete Production Solution: Includes Ableton Live 10 Lite audio production software. Modern Design and Vintage Appeal: Camera-ready styling for great on-screen presence."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0CJJPJ9XH",
-      "title": "Men's Basketball Single Leg Tight Sports Pants 1/2 One Leg Compression Pants Athletic Base Layer Underwear (White-Left-Long,M,Medium)",
-      "image": "https://m.media-amazon.com/images/I/31IgVPC7j9L._SL500_.jpg",
-      "price": 12.89,
-      "percentOff": 28,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0CJJPJ9XH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 17.99,
-      "features": [
-        "The Size is US Size.There are many sizes of this Compression Pants for men to choose: XS \"Chinese Tag S\", S\"Chinese Tag M\", M\"Chinese Tag L\" , L\"Chinese Tag XL\",XL\"Chinese Tag 2XL\",XXL\"Chinese Tag 3XL\",For baggy or tight fitting, please check the Size Chart and product description clearly before pur",
-        "One Leg style, dynamic and unique non-symmetrical design. High-performance compression pant designed for supporting and stabilizing active muscles."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0DVV6VJW3",
-      "title": "HEYDUDE Men's Wally Funk Zigzag Mesh Irish Cream/Wood Ashh 11 Medium",
-      "image": "https://m.media-amazon.com/images/I/31Qd-QNi1aL._SL500_.jpg",
-      "price": 40,
-      "percentOff": 38,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0DVV6VJW3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 64.99,
-      "features": [
-        "Your feet will thank you: The Hey Dude Wally Funk Zigzag Mesh is the perfect blend of style and support. Featuring a faux leather upper with a breathable cotton lining, these shoes offer a perfect balance of durability and flexibility."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0FP2GX8D9",
-      "title": "ODODOS Women's Dual-Layer Bonded Fleece Thermal Leggings, High Waisted, 28\" | Soft Fleece Lining, Side Pocket, Flexible Stretch, Insulating Comfort, Winter Warmth, Yoga Pants, Black, Large",
-      "image": "https://m.media-amazon.com/images/I/31qwsxfoMtL._SL500_.jpg",
-      "price": 29.76,
-      "percentOff": 20,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0FP2GX8D9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 36.98,
-      "features": [
-        "COLD-WEATHER PERFORMANCE: Designed for yoga, gym training, running, and winter wear, these thermal leggings balance warmth, stretch, and comfort without added bulk.",
-        "DUAL-LAYER BONDED FLEECE: Bonded construction combines a smooth outer layer with a soft fleece lining to deliver cozy warmth, flexible stretch, and lasting comfort."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B099DCHF55",
-      "title": "BOSS Parkour Runn Sneakers Black Onyx",
-      "image": "https://m.media-amazon.com/images/I/31gtVUWCEkL._SL500_.jpg",
-      "price": 146.85,
-      "percentOff": 26,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B099DCHF55?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 199,
-      "features": [
-        "100% Textile Leather Synthetic",
-        "Made in the USA"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0F66NH2ZX",
-      "title": "Anker Prime Power Bank, 20,100mAh 3-Port Portable Charger | 220W Max Output, Two-Way Charging, TSA-Approved, App Control, for MacBook, iPhone 17/16 Series (Base Not Included)",
-      "image": "https://m.media-amazon.com/images/I/21KNoQvZSkL._SL500_.jpg",
-      "price": 119.98,
-      "percentOff": 33,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0F66NH2ZX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 179.99,
-      "expires": "2026-12-28",
-      "features": [
-        "220W Total Output Power: Keep your office setup running strong with 220W total output from two USB-C ports and one USB-A port.",
-        "Flight-Ready 20K Power: Carry 20,100mAh (72.36Wh) of portable, TSA-approved power, enough for up to 4.2 days of video streaming on an iPhone 17 Pro Max."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B09SL3Q9NK",
-      "title": "Cole Haan Men's 5.Zerogrand Wing Oxfords, Black/Pavement/Stormcloud, 13-M US",
-      "image": "https://m.media-amazon.com/images/I/21PAFs-t8UL._SL500_.jpg",
-      "price": 167.61,
-      "percentOff": 29,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B09SL3Q9NK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 235,
-      "features": [
-        "36Ø DESIGN AND ENGINEERING ELEMENTS",
-        "Built for Ideal Fit Back pull tab allows for easy on and off"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0D98YZHF3",
-      "title": "Lacoste Mens L003 2K24 Sneaker, WHT/Gry, 9",
-      "image": "https://m.media-amazon.com/images/I/31PGKk468lL._SL500_.jpg",
-      "price": 95.99,
-      "percentOff": 40,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0D98YZHF3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 160,
-      "features": [
-        "Breathable Mesh Upper with Synthetic overlays",
-        "Mesh Lining"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0GL2Q66D1",
-      "title": "VRURC 4-Built-in-Cable Fast Charging 20000mAh Power Bank | Battery Protection,Flight-Approved,USB-C Cable,22.5W PD,Slim,Travel Essentials,Battery Pack for iPhone,iPad,Galaxy,Purple",
-      "image": "https://m.media-amazon.com/images/I/31f1tzXpveL._SL500_.jpg",
-      "price": 31.99,
-      "percentOff": 20,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0GL2Q66D1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "features": [
-        "【All Devices. One Power.】No more digging through tangled cords in your bag or juggling multiple chargers. With all essential connectors built in—Type-C, Phone, Micro USB, and USB Type-A—plus two extra ports (one USB, one Type-C) for added convenience, this all-in-one power bank keeps your devices or",
-        "【Fast. Safe. Balanced.】Tired of chargers that promise 20000mAh but barely reach 10000mAh? Our innovative dual premium cells deliver the full 20000mAh, providing stable, long-lasting power. Combined with smart 22.5W low-temperature fast charging, it’s fast enough to efficiently power your devices but"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0GX2MMZLL",
-      "title": "HEYDUDE Men's Wally Funk Margaritaville Slip On Shoe, Sand/Multi Size 11 | Breathable Canvas Upper, HEYCOMF Responsive EVA Insole, Flexible EVA Outsole, Machine Washable, Secure Elastic Laces",
-      "image": "https://m.media-amazon.com/images/I/31KroowALuL._SL500_.jpg",
-      "price": 56.24,
-      "percentOff": 25,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0GX2MMZLL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 74.99,
-      "features": [
-        "Lightweight by Design: Ultra lightweight slip on shoes with flexible EVA outsole, breathable canvas upper, and easy on elastic laces; perfect casual loafers for travel, beach days, and everyday wear with relaxed island inspired style.",
-        "Tropical Style: Margaritaville inspired print adds bold personality with vibrant colors and laid back vibes; these casual shoes bring standout summer energy to any outfit while keeping your look effortless and fun all day long."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
       "id": "B0GL2SQ479",
       "title": "ULANZI D100H Video Editing Keyboard with Dial Knob Wireless Bluetooth | 7 in 1 Power Customizable Macro Keypad Controller with Tactile Feedback for Beginners/Mac/PC, Photographers & Video Creators",
       "image": "https://m.media-amazon.com/images/I/31zDrDzgxfL._SL500_.jpg",
@@ -2101,54 +2126,14 @@
       "percentOff": 25,
       "category": "Tech",
       "url": "https://www.amazon.com/dp/B0GL2SQ479?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-12-16",
+      "added": "2026-12-23",
       "expires": "2026-12-24",
       "sample": false,
       "source": "api",
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0035BTQ06",
-      "title": "Scott Shop Towels Original, 55 Towels/Roll, 12 Rolls/Case",
-      "image": "https://m.media-amazon.com/images/I/41lQiJAHiGL._SL500_.jpg",
-      "price": 34.8,
-      "percentOff": 37,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0035BTQ06?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 54.99,
-      "features": [
-        "55 Towels/Roll; 12 Rolls of Scott Shop Towels Original/Case; 660 Towels/Case; Original Blue Shop Towels; 9.4\"x11\" sheets",
-        "These multi-purpose blue shop towels are designed for cleaning up grease, absorbing liquids, oils and spills in automotive repair shops and garages"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0HDT45QR5",
-      "title": "SUUKSESS Women Halter Neck Workout Sets Pilates Outfits Active Wear Gym Set | 2 Piece Matching Athleisure Sets, Padded Twist Backless Tops, Compression Butt Lifting Leggings, Pockets, Athletic Clothing",
-      "image": "https://m.media-amazon.com/images/I/41gW-SMqKvL._SL500_.jpg",
-      "price": 33.95,
-      "percentOff": 43,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0HDT45QR5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 59.99,
-      "expires": "2026-12-22",
-      "features": [
-        "Two piece matching workout sets: 80%Nylon, 20%Elastane, Breathable, Buttery soft, Moisture wicking, No camel toe, No see-through, Four-way stretch pilates outfits for mobility during workouts",
-        "Halter Longline Sports Bra: Twist Backless tank tops, Square Neck, Medium support gym tops, Built in bra, Removable Padded, Sleeveless pilates set"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      ]
     },
     {
       "id": "B00YXO5UKY",
@@ -2158,7 +2143,7 @@
       "percentOff": 29,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00YXO5UKY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
+      "added": "2026-12-23",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2167,143 +2152,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0DQYR6X8R",
-      "title": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
-      "image": "https://m.media-amazon.com/images/I/51FgIkrPypL._SL500_.jpg",
-      "price": 7.32,
-      "percentOff": 24,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0DQYR6X8R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.69,
-      "features": [
-        "Pack contains 2 Triple Rolls of white Bounty Select-A-Size Paper Towels",
-        "2 Triple Rolls = 6 Regular Rolls"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0HGFH8LHD",
-      "title": "SHARICCA Thermal Underwear Set for Women Long Johns Fleece Lined Base Layer | 280GSM Midweight, Winter Clothing, Long Sleeve Top & Leggings, Moisture-Wicking, Cozy Warm, Lounge, Pajama, Hiking, Outdoor",
-      "image": "https://m.media-amazon.com/images/I/314WN+xqAoL._SL500_.jpg",
-      "price": 14.99,
-      "percentOff": 25,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0HGFH8LHD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.99,
-      "features": [
-        "【Premium Midweight Warmth】Sharicca women’s midweight thermal set is constructed from 280 GSM fabric, perfect for cold climates. Thicker and warmer than lightweight daily base layers, this cold-weather thermal features moisture-wicking, breathable, skin-friendly material paired with a soft fleece lin",
-        "【4-Way Stretch for Effortless Comfort】Made with 4-way stretch fabric, this women’s thermal set moves seamlessly with your every motion. It gently hugs your curves to create a sleek tailored silhouette, with no bulky feel or restrictive fit. Enjoy all-day unrestricted freedom whether you stretch, res"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0FFXZ9XQ4",
-      "title": "Logitech G Astro A20 X Multi-Platform Wireless Gaming Headset - Black | Multi-Platform, for PS5, Xbox, PC, Switch 1 & 2, PLAYSYNC Audio switcher, 48 kHz mic, ps5 Headset - Black",
-      "image": "https://m.media-amazon.com/images/I/3139SZJhIvL._SL500_.jpg",
-      "price": 139,
-      "percentOff": 23,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0FFXZ9XQ4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 179.99,
-      "expires": "2026-12-28",
-      "features": [
-        "These lightweight gaming headphones, weighing under 300 g, are designed for exceptional comfort with their ultra-light, class-leading build",
-        "The 48 kHz high-resolution microphone on this HD gaming headset with mic features Blue VO!CE customization for crystal-clear sound and personalized audio settings"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0FLFR269F",
-      "title": "Charmin Ultra Soft Toilet Paper, 6 Mega Rolls = 24 Regular Rolls",
-      "image": "https://m.media-amazon.com/images/I/51sVM-tel0L._SL500_.jpg",
-      "price": 7.99,
-      "percentOff": 20,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0FLFR269F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.99,
-      "features": [
-        "6 MEGA ROLLS OF TOILET PAPER: Each roll features 208 sheets, equivalent to 24 regular rolls, ensuring your toilet paper supply lasts longer.",
-        "ENHANCED TEAR TECHNOLOGY: Features wavy edges for smoother, easier tears compared to ordinary squares, outperforming leading 1-ply bargain brands for a better wipe experience."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0F1PFDFQB",
-      "title": "Witch's Magic Halloween Jigsaw Puzzle 550 Piece by Vermont Christmas Company - Fully Interlocking & Randomly Shaped Pieces - 24\" x 18\" - Family Halloween Puzzles",
-      "image": "https://m.media-amazon.com/images/I/51D1Mm-Ja0L._SL500_.jpg",
-      "price": 10.99,
-      "percentOff": 35,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0F1PFDFQB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.95,
-      "features": [
-        "Halloween jigsaw puzzle includes 550 pieces & measures 24\" x 18\" when completed. Halloween puzzles that are fun for the whole family!",
-        "Large puzzle pieces make for easy handling. Piece sizes vary but typically measure around 1\" x 1-1/2\"."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "0735383928",
-      "title": "Mudpuppy - Unicorn Magic 100 Piece Jigsaw Puzzle for Kids | Ages 5+, Fantasy Adventure, Rainbows, Butterflies, Family Fun, Screen-Free Play, FSC Certified, Finished Size 23\" X 16\"",
-      "image": "https://m.media-amazon.com/images/I/51IoMKPwmpL._SL500_.jpg",
-      "price": 11.89,
-      "percentOff": 30,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/0735383928?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.99,
-      "features": [
-        "100 PIECE PUZZLE – Embark on a magical journey through the cosmos with Mudpuppy's enchanting Unicorn Magic 100-Piece Puzzle! Immerse yourself in a celestial dreamscape where majestic unicorns frolic among the twinkling stars, shimmering diamonds, other cosmic wonders. The large, easy-to-handle piece",
-        "PERFECT FOR GIFTING – With sturdy pieces and vibrant artwork, The Unicorn Magic Puzzle ensures durability and visual appeal, making it a long-lasting and enjoyable gift. Whether it's a rainy day at home or a family game night, \"Unicorn Magic\" is sure to captivate young minds and inspire a love for l"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "0735384533",
-      "title": "Galison - Cats in the Houseplants 500 Piece Jigsaw Puzzle for Adults | Illustrated by Holly Maguire, Cozy Home, Feline Friends, Challenging, Recycled Paper, No Dust, Finished Size 20\" x 20\"",
-      "image": "https://m.media-amazon.com/images/I/51of9qrek3L._SL500_.jpg",
-      "price": 11.89,
-      "percentOff": 30,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/0735384533?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.99,
-      "features": [
-        "500 PIECE PUZZLE – Enjoy a delightful journey into the world of feline companionship and lush greenery with Galison's charming 500-piece puzzle featuring artwork of all kinds of cats and houseplants. Each piece of this puzzle is a playful vignette, showcasing the unique personalities of cats alongsi",
-        "BRIGHT AND BOLD ARTWORK – The artwork features an array of cats and all kinds of houseplants, making the puzzle not only a fun activity but also a great piece of art that can be displayed once completed. The mesmerizing scene evokes feelings of creativity and relaxation, making it a perfect gift for"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B0DNTLYK6Z",
@@ -2323,14 +2172,13 @@
         "Multi-Platform Compatibility: Works seamlessly across multiple devices including PC and Mac, consoles such as PlayStation (PS4/PS5), Nintendo (Switch 1/Switch 2), and mobile. The ROG Pelta is also the top choice as a ROG xbox Ally / Ally X accessories and headset."
       ],
       "priority": true,
-      "checkoutDiscount": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "checkoutDiscount": true
     },
     {
       "id": "B0FP1TRW4L",
       "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
       "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
-      "price": 67.39,
+      "price": 67.22,
       "percentOff": 33,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
@@ -2343,8 +2191,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B0CWS6V29J",
@@ -2363,8 +2210,7 @@
         "Premium, Noise-Isolating Ear Cushions",
         "On-Ear Volume Control"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B0HHLTJQCS",
@@ -2384,8 +2230,7 @@
         "Zero-Latency Audio for Competitive Edge: Dominate your matches with the AOC wireless gaming headset. Featuring ultra-fast 2.4GHz lossless technology (≤20ms latency), this ps5 headset ensures your audio is always perfectly synced with the action. Tuned 50mm drivers deliver clear gaming sound for foot",
         "Crystal-Clear Squad Communication: Coordinate strategies flawlessly using the detachable, omni-directional noise-canceling microphone. Whether you are gaming in a lively dorm room or a busy living room, this ps5 headset wireless filters out background distractions, transmitting your voice with absol"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B0B8GRCXB6",
@@ -2426,26 +2271,6 @@
       "lastChecked": "2026-12-23T08:37:27.890Z"
     },
     {
-      "id": "B0B8SNVK5K",
-      "title": "FIFINE K688 USB/XLR Dynamic Microphone for PC, Gaming, Podcast, Streaming | Studio Recording Computer Mic with Mute, Headphone Jack, Monitoring Volume Control, Windscreen, for Vocal Voice-Over, Metal",
-      "image": "https://m.media-amazon.com/images/I/319T1FNtxxL._SL500_.jpg",
-      "price": 51.08,
-      "percentOff": 30,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0B8SNVK5K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 72.99,
-      "expires": "2026-12-22",
-      "features": [
-        "[Clean Sound Quality] Featured with durability and adaptability, the metal-build podcast microphone, with SPL of 130dB, will not distort the audio from vocal, video or music recording to keep its originality. Quite directional cardioid pattern deals with background noise, like hard drives or compute",
-        "[Upgrade XLR Output] XLR microphone reduces circuit noise interference and enhances the sense of audio space. Worked with S/N Ratio higher than 80dB, the dynamic microphone upgrades dynamics and details to makes your vocal easier to resonate. Use the streaming mic with sound card or mixer equipment"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
       "id": "B0CTJ8BSWN",
       "title": "Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black | OBS-Certified USB-C and XLR Dynamic mic with Stand, LED Touch Panel, auto Level and pop Filter for podcasting",
       "image": "https://m.media-amazon.com/images/I/212+jXZ4iZL._SL500_.jpg",
@@ -2482,8 +2307,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B0FLKC5JN4",
@@ -2501,8 +2325,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      ]
     },
     {
       "id": "B0C74GYW3J",
@@ -2522,8 +2345,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
@@ -2542,8 +2364,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B081415GCS",
@@ -2562,8 +2383,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2580,8 +2400,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2591,7 +2410,7 @@
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FLKJ7FH7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
+      "added": "2026-12-23",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2600,28 +2419,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
-    },
-    {
-      "id": "B0D9MCK4R8",
-      "title": "HyperX QuadCast 2 USB Gaming Microphone | 24-bit | 96kHz | 4 Polar Patterns | USB-C | Removable Shock Mount | For PC, Mac, PS5 & Switch | LED Lighting | On-Board Controls",
-      "image": "https://m.media-amazon.com/images/I/31v2asog0qL._SL500_.jpg",
-      "price": 117.4,
-      "percentOff": 22,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0D9MCK4R8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-16",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 149.99,
-      "features": [
-        "Connectivity Technology: Wired",
-        "Cable Length: 9.84 ft"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-23T08:37:27.890Z"
+      "priority": true
     }
   ]
 }
