@@ -2,6 +2,390 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0GYF7PRYR",
+      "title": "Niceveedi Softbox Lighting Kit, 3000K-6500K LED Photography Lighting with 18” Quick-Release Softbox/Bowens Mount/Cooling System/Remote/Tripod, Video Light for Video Recording/Streaming/Portraits",
+      "image": "https://m.media-amazon.com/images/I/41hlGS-NLzL._SL500_.jpg",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "percentOff": 20,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GYF7PRYR?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
+        "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
+      ]
+    },
+    {
+      "id": "B0HLX5TKV3",
+      "title": "FIFINE AmpliGame AMX3W XLR/USB Gaming Microphone, Dynamic mic for Streaming | RGB Streaming Mic with Base Stand, Gain Knob, Touch Mute, RGB Control, Monitoring, for PS5 Discord Twitch Podcasts, White",
+      "image": "https://m.media-amazon.com/images/I/31A9TRIwB+L._SL500_.jpg",
+      "price": 90.09,
+      "percentOff": 35,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HLX5TKV3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 138.99,
+      "expires": "2026-12-28",
+      "features": [
+        "[Studio-Grade Voice Capture] The dynamic microphone delivers 192kHz/24-bit high-resolution audio with 107dB max SPL, capturing natural vocal detail from soft narration to loud game chat. Its cardioid pickup isolates your voice from keyboard clicks and room noise, making it ideal for podcasting, stre",
+        "[Dual USB and XLR Output] Use the USB connection for instant, plug-and-play setup on PC, Mac, smart phone or PS5. The balanced XLR output lets you connect to audio interfaces and mixers for a cleaner recording chain—ideal for gaming, streaming, and studio recording. (Note: XLR Cable Not Included)"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0CGY55GHN",
+      "title": "Martha Stewart Ryder 4.5 Gallon Mesh Metal Wastebasket, Gold | Steel Mesh, Gold Finish",
+      "image": "https://m.media-amazon.com/images/I/51uSvtEzDzL._SL500_.jpg",
+      "price": 17.48,
+      "percentOff": 28,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0CGY55GHN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.19,
+      "features": [
+        "Organization is flawlessly elegant with this Martha Stewart Wastebasket perfectly suited to help maintain a neat and tidy work space",
+        "Lightweight but durable design with non-slip feet"
+      ]
+    },
+    {
+      "id": "B0HDXCKNZ7",
+      "title": "Bedsure Super Soft Dog Blanket for Small Dogs Puppy Cat Fleece 3-Pack 23x16 | Washable Fuzzy Flannel Mini Pet Throw Blanket,Cozy Kitten Carrier & Dog Bed Crate Liner,Cute Paw Doggy Gift Accessory Pink",
+      "image": "https://m.media-amazon.com/images/I/41N7vRWcaIL._SL500_.jpg",
+      "price": 9.49,
+      "percentOff": 53,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0HDXCKNZ7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "Super Soft Calming Pet Blanket: Is your new pet shaking in a strange environment or having trouble sleeping? Designed specifically for emotional support, our super soft flannel fleece pet blanket is the ultimate calming solution. We focused on extreme softness—the fuzzy and butter-soft fabric mimics",
+        "Convenient 3-Pack: This bulk set is designed for busy pet owners. Keep one on your couch or furniture, toss one in the wash, and save the third as a clean backup! Thanks to our deliberately thin and lightweight fabric, these fully machine-washable puppy blanket dry incredibly fast. Perfect for trave"
+      ]
+    },
+    {
+      "id": "B000E7STLQ",
+      "title": "DKNY Be Delicious Eau de Parfum Perfume Spray For Women, 3.4 Fl. Oz. | Floral fruity scent with notes of apple, magnolia & sandalwood, offering long-lasting wear.",
+      "image": "https://m.media-amazon.com/images/I/31g+e++1xcL._SL500_.jpg",
+      "price": 60,
+      "percentOff": 40,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B000E7STLQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 100,
+      "features": [
+        "Fragrance Story: A floral fruity fragrance that is juicy and irresistible",
+        "Olfactive Family: Floral Fruity"
+      ]
+    },
+    {
+      "id": "B01M3PPSQG",
+      "title": "Café Bustelo Espresso Ground Coffee, Dark Roast, 36 Oz. Canister | Delicious dark blend with a robust flavor. Ideal for drip coffee, espressos, and cappuccinos.",
+      "image": "https://m.media-amazon.com/images/I/416U4jzucfL._SL500_.jpg",
+      "price": 17.99,
+      "percentOff": 43,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B01M3PPSQG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 31.56,
+      "features": [
+        "Contains 1 (one) 36-Ounce Canister of Café Bustelo Espresso Ground Coffee, Dark Roast",
+        "Delicious dark blend with a robust flavor and captivating aroma"
+      ]
+    },
+    {
+      "id": "B0FFMR3KPS",
+      "title": "PUPGSIS Gaming Microphone for PC, Noise Cancellation Condenser Mic with RGB Lights, Mute, Monitoring, Pop Filter, Desktop-Mic for Streaming/Podcasting/Recording/Gaming Equipment, Plug & Play-Black",
+      "image": "https://m.media-amazon.com/images/I/41ye0wU96FL._SL500_.jpg",
+      "price": 23.59,
+      "percentOff": 28,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FFMR3KPS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 32.99,
+      "features": [
+        "Pure Vocals and Noise Reduction: The gaming microphone with 96kHz sampling rate and the built-in noise-canceling chipset delivers naturally detailed audio and reducing background noise interference.It features a cardioid polar pattern, greater than 85dB SNR offer dual support for pure voice.Whether",
+        "Live Monitoring:This usb microphone offers direct, latency-free monitoring via a 3.5mm headphone jack. Adjust the desired monitoring level using the volume control, whether you're gaming, recording content for TikTok, YouTube, Zoom, or Facebook live streams"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0C8DJD29C",
+      "title": "VOLCANOES CLUB Oui Yogurt Jar Lids Silicone | 12 Pack Colorful Covers Fit For 5 Oz Oui Yogurt Glass Jars | Perfect For Oui Yogurt Bottle with Label | Lids Only | Food-Grade/Leakproof/Reusable",
+      "image": "https://m.media-amazon.com/images/I/41XJ1hm33KL._SL500_.jpg",
+      "price": 7.99,
+      "percentOff": 20,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0C8DJD29C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.99,
+      "features": [
+        "[LIDS THAT FIT OUI YOGURT JARS]: Air-Tight Lids fit for oui jars securely with no leaking. Easy to snap on and perfect for storage liquid (Sauce/Juice) and all dry items (Spices/Snack/Office items).",
+        "[VOLCANOES CLUB COVERS FOR OUI YOGURT JARS]: Be made of Food-Grade silicone, BPA-Free. Durable & Reusable. Don't break as easily as plastic."
+      ]
+    },
+    {
+      "id": "B0DLCJ7L74",
+      "title": "StadiumSpot Officially Licensed NCAA Premium Oval Dog Bed (Colorado, Small)",
+      "image": "https://m.media-amazon.com/images/I/41yZIsIabSL._SL500_.jpg",
+      "price": 83.3,
+      "percentOff": 30,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0DLCJ7L74?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 119,
+      "features": [
+        "ONE-OF-A-KIND - Patented stadium dog bed; stadium & field graphics with hi-definition, sublimated printing. There’s nothing else like it",
+        "BUILT TO LAST - Heavy-duty fabric construction with pet bumper guard for wear and tear. Comfortable closed cell, egg-crate orthopedic foam inside. We only use dog friendly materials"
+      ]
+    },
+    {
+      "id": "B0055QAD8I",
+      "title": "Florida Water Cologne 7.5 Oz - Three (3) Plastic Bottles",
+      "image": "https://m.media-amazon.com/images/I/41Lv595cZrL._SL500_.jpg",
+      "price": 10.99,
+      "percentOff": 36,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0055QAD8I?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 17.12,
+      "features": [
+        "Refreshing and leaves the skin fragrant",
+        "Faint and elusive, yet delightful scent"
+      ]
+    },
+    {
+      "id": "B09WRV6QBW",
+      "title": "Folgers Black Silk Dark Roast Coffee, 9.6 Oz. (Pack of 6) | Velvety smooth with bold & full-bodied flavor",
+      "image": "https://m.media-amazon.com/images/I/415nBCdL2YL._SL500_.jpg",
+      "price": 28.01,
+      "percentOff": 27,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B09WRV6QBW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 38.59,
+      "features": [
+        "Contains six (6) 9.6 ounce AromaSeal canister of Folgers Black Silk coffee",
+        "Distinctively dark coffee with a blend of bold and smooth flavors"
+      ]
+    },
+    {
+      "id": "B07MWQBMDR",
+      "title": "Apogee Hype Mic - USB Microphone with Analog Compression for Capturing Vocals and Instruments, Streaming, Podcasting, and Gaming",
+      "image": "https://m.media-amazon.com/images/I/411gMxKJt4L._SL500_.jpg",
+      "price": 149,
+      "percentOff": 63,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B07MWQBMDR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 399,
+      "features": [
+        "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
+        "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
+      ]
+    },
+    {
+      "id": "B0D15Q7HJT",
+      "title": "Souper Cubes Silicone Freezer Molds Gift Set, Blueberry, 4-Pack | 2 Tbsp, 1/2 Cup, 1 Cup and 2 Cup Silicone Molds for Food Set, Perfect for Freezing Soup, Grains, Proteins, Herbs and More",
+      "image": "https://m.media-amazon.com/images/I/51SC3e91OKL._SL500_.jpg",
+      "price": 63.19,
+      "percentOff": 20,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0D15Q7HJT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 78.99,
+      "features": [
+        "SAVE TIME & MONEY: Freeze the right portion for every food so less goes to waste. Use 1 cup & 2 cup trays for soups, casseroles, rice & leftovers, and ½ cup & 2 tbsp trays for sauces, smoothie ingredients, pesto, herbs, tomato paste & lemon juice. Each tray comes with a lifetime guarantee.",
+        "PORTION, FREEZE & REHEAT WITH EASE: Keep homemade meals, broth, curries & more ready to reheat. Oven safe to 415°F (without lid) & dishwasher safe for easy cleanup. Ideal for busy parents, meal prep, postpartum recovery, singles & empty nesters."
+      ]
+    },
+    {
+      "id": "B0H1YLWPZS",
+      "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Lavender 2ft x 3ft",
+      "image": "https://m.media-amazon.com/images/I/51WjyCRnPpL._SL500_.jpg",
+      "price": 28.09,
+      "percentOff": 24,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0H1YLWPZS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 36.96,
+      "expires": "2027-01-02",
+      "features": [
+        "[ MUD & DIRT-FREE FLOORS ] Keep your entryway clean and clutter-free with this microfiber entrance rug from Muddy Mat — The Official Anti-Mud Mat of the American Kennel Club — the ideal welcome trapper mat essential to wipe any messy paw prints and sludge from boots and shoes. Gone are the days of g",
+        "[ SOFT and COZY TO STEP ON ] Experience the height of comfort as your feet touch our plush chenille mat — Clean Paws in One Step. Great to use not only for your bathroom and shower but also for your kitchen, patio, living room, and bedroom. You may also use this as a pet mat for your furry dogs and"
+      ]
+    },
+    {
+      "id": "B00P4WXAAG",
+      "title": "JOVAN MUSK by Jovan - After Shave/Cologne 8 oz",
+      "image": "https://m.media-amazon.com/images/I/31LkST0ScsL._SL500_.jpg",
+      "price": 22.99,
+      "percentOff": 36,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B00P4WXAAG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 35.99,
+      "features": [
+        "Packaging for this product may vary from that shown in the image above",
+        "This item is not for sale in Catalina Island"
+      ]
+    },
+    {
+      "id": "B0D458QDVN",
+      "title": "FIFINE AmpliTank K688CT Podcast Microphone Kit, USB/XLR Dynamic Vocal Mic | Streaming Mic with Boom Arm for PC/XLR Mixer, with Mute Button, Headphone Jack, Gain Knob, for Gaming Voice-Over Recording",
+      "image": "https://m.media-amazon.com/images/I/41WQG5fyf7L._SL500_.jpg",
+      "price": 63.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0D458QDVN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.99,
+      "expires": "2027-01-01",
+      "features": [
+        "[Authentic Sound Integrity] Experience natural sound reproduction with the podcast microphone with boom arm, preserving audio without distortion. The XLR dynamic microphone boasts a SPL of 120dB-handling extreme instrument sound pressure and sharp transients—delivering original and consistent record",
+        "[Flexible Connectivity Options] Equipped with both USB and XLR connections, recording studio microphone kit offers versatility to suit your streaming/gaming needs. Seamlessly transition between plug-and-play USB convenience or enhanced XLR connectivity, providing flexibility and studio-grade sound r"
+      ]
+    },
+    {
+      "id": "B0FXMMMF4J",
+      "title": "Shonmogar Glass Sticky Note Holder,2 Slots Post It Note Dispenser,Gold Desk Organizer for 3 x 3 Sticky Notes/Paper Clips/Book Clips,Stylish Post it Holder for Home Office Desk",
+      "image": "https://m.media-amazon.com/images/I/41KF+F3XI2L._SL500_.jpg",
+      "price": 15.99,
+      "percentOff": 20,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B0FXMMMF4J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "High Quality - Sleek and chic sticky note holder is made from high quality glass and metal material: All glass parts are neatly enclosed within metal frames; And all metal frames are finished with gold-copper paint, combining durability with decorative.",
+        "Fit for 3 x 3 Inches Sticky Notes: Small and compact post it note dispenser is suitable for standard 3 x 3\" size post it notes, fun sticky notes, mini memo sheets, memo cube paper, memo cube pads or self-stick notes. Please make sure to measure your post it notes/sticky notes size before placing ord"
+      ]
+    },
+    {
+      "id": "B0G54HKM6X",
+      "title": "Best Friends by Sheri Comfy Crate Dog Bed Washable, Oyster, 42\" x 28\" | Dog Crate Pad & Mat, Orthopedic Support, Low-Pile Plush, Herringbone, XL & XXL Crates, Large Breeds Up to 100 lbs",
+      "image": "https://m.media-amazon.com/images/I/41nJjrMkXmL._SL500_.jpg",
+      "price": 35.99,
+      "percentOff": 20,
+      "category": "Pets",
+      "url": "https://www.amazon.com/dp/B0G54HKM6X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 44.99,
+      "features": [
+        "Dog Crate Sleeper Mat: Cozy 42\" x 28\" dog bed fits most XL and XXL crates; ideal for large breeds up to 100 lbs",
+        "Cushy Comfort: Soft, textured low-pile plush with premium polyfill offers year-round comfort and supportive cushioning"
+      ]
+    },
+    {
+      "id": "B003NLV6W4",
+      "title": "Lancôme Miracle Eau de Parfum - Spicy & Floral Women's Perfume - 3.4 Fl Oz | Perfume for Women - With Notes of Magnolia, Lychee, Ginger, Jasmine & Amber - Long Lasting Fragrance",
+      "image": "https://m.media-amazon.com/images/I/31dMqRdaWoL._SL500_.jpg",
+      "price": 95.9,
+      "percentOff": 30,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B003NLV6W4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 137,
+      "expires": "2026-12-25",
+      "features": [
+        "A joyful, empowering and inspiring eau de parfum that captures the feeling that life is extraordinary. This vibrant spicy floral fragrance opens with fresh, dewy notes of lychee and freesia for a sparkling scent that feels like the dawning of a new day. It is luminous, feminine and uplifting, with a",
+        "Bursting with brilliant freesia, peppered with ginger and balanced by warm amber notes, this scent offers all day wear with a luminous floral signature. It feels vibrant, sparkling and uplifting, making everyday moments feel more joyful and extraordinary. Wear it when you want a fragrance that feels"
+      ]
+    },
+    {
+      "id": "B000C219QA",
+      "title": "Ralph Lauren Polo Blue Eau de Toilette Fresh Cologne for Men - 4.2 Fl Oz | Long-lasting with Fresh Melon, Cool Sage & Smooth Suede - An Aquatic Men's Fragrance for Casual Excellence",
+      "image": "https://m.media-amazon.com/images/I/31pJxUDvrjL._SL500_.jpg",
+      "price": 87,
+      "percentOff": 25,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B000C219QA?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 116,
+      "expires": "2026-12-25",
+      "features": [
+        "An invigorating and intensely seductive aquatic fragrance, Polo Blue Eau de Toilette blends juicy cantaloupe melon, aromatic basil verbena, and sophisticated washed suede, embodying a cool, fresh, and powerful allure.",
+        "Ideal for both active days and sophisticated evenings, this high-intensity, fresh aquatic scent offers invigorating confidence for sport, seduction, or casual elegance."
+      ]
+    },
+    {
+      "id": "B0HM25N4FW",
+      "title": "Harry's Hearth Cologne, 1.7 Fl Oz 50 ml (Pack of 1)",
+      "image": "https://m.media-amazon.com/images/I/31+Xac+U4BL._SL500_.jpg",
+      "price": 29.74,
+      "percentOff": 24,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B0HM25N4FW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-24",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39,
+      "features": [
+        "CLEAN, LONG-LASTING SCENT: Harry's Hearth Cologne is built around the deep glow of smoldering woods and captures the quiet pull of a fire burning low in a centuries-old estate; Same viral scent as Harry's Hearth Body Wash; Back for another season and now in cologne and extra-strength antiperspirant",
+        "SMOKY, SPICED CHARACTER: Cracked mulling spices, maple wood, and suede create a warm, tactile fragrance with smoky allure; Fir balsam brings an unexpected fresh note, while cashmere and geranium stay behind after the flame has calmed"
+      ]
+    },
+    {
       "id": "B0F6NZWPTC",
       "title": "HyperX Cloud III S Wireless Gaming Headset | Multi-Platform Compatibility | Wireless Headphones | 2.4GHz + Bluetooth | 120-Hour Battery | Detachable Mic",
       "image": "https://m.media-amazon.com/images/I/416-AXvC-BL._SL500_.jpg",
@@ -134,8 +518,7 @@
       "features": [
         "Up to 15m wireless range: Removing the boundaries of wires, the 2.4 GHz wireless signal provides a range of up to 15m",
         "Cross-platform connectivity: With our new USB transmitter, you can easily connect cross-platform between console and PC; separately sold console-specific USB transmitters allow for cross-console compatibility using the same headset"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      ]
     },
     {
       "id": "B00NPZHX5M",
@@ -306,8 +689,7 @@
       "features": [
         "2-in-1 Cat Tunnel Bed - Perfectly combines playtime with rest for your pet. Suitable for cats weighing up to 15 pounds, as well as rabbits, ferrets and small dogs. Both openings feature plush hanging balls to add a touch of fun.",
         "Cozy Selection - Colors are vibrant, and the fabric is very soft. Pet-friendly, quick to set up, easy to store, and comes with a comfortable bed. In just a few minutes, you can create a cozy resting spot and a fun play zone."
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      ]
     },
     {
       "id": "B0DZWZF95W",
@@ -365,8 +747,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B0752ZJ5LF",
@@ -409,7 +790,7 @@
     },
     {
       "id": "B0FJFYJKVF",
-      "title": "FIFINE AmpliGame H13P Wired RGB Gaming Headset for PC, Mac, PS4, PS5 | 50mm Drivers, 7.1 Surround Sound, Solid Metal Frame, AI Noise Canceling Mic, Game/chat Balance, for gaming/streaming",
+      "title": "FIFINE AmpliGame H13P Wired RGB Gaming Headset for PC, Mac, PS4, PS5 | 50mm Drivers, 7.1 Surround Sound, Solid Metal Frame, AI Noise Canceling Mic, Game/Chat Balance, for Gaming/Streaming",
       "image": "https://m.media-amazon.com/images/I/41xegR06NTL._SL500_.jpg",
       "price": 44.19,
       "percentOff": 22,
@@ -425,8 +806,7 @@
         "Immerse yourself into the stereo sound to enjoy the meticulously crafted audio, Fifine H13 gaming headset delivers 360° audio with 7.1 virtual surround technology，offering you better audio experience of the game. You can hear footsteps from all directions clearly, allowing you to stay ahead of the g",
         "Equip with a detachable noise-cancelling microphone, aujust it to the best angle to start an team communication with Fifine H13 usb headset for gaming. Activate the AI noise-cancelling function to eliminate environmental noise and delivers accurate battlefield information to your teammates. One-touc"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B087D6RB5Q",
@@ -466,8 +846,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B0F1C7PJZR",
@@ -604,8 +983,7 @@
       "features": [
         "[Natural Audio Clarity] Operated with frequency response of 50Hz-16KHz, the podcasting XLR mic delivers balanced audio range, likely to resonate with your audience. Directional cardioid dynamic microphone corded will not exaggerate your voice, while rejects unwanted off-axis noise for vocal original",
         "[XLR Connection Upgrade-Ability] To use XLR connection, connect the podcast microphone to an audio interface (or mixer) using a separate XLR cable (NOT Included) . Well-connected and smooth operation improves audio flexibility to make you explore various types of music recording singing. The streami"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      ]
     },
     {
       "id": "B0DLGBGH3R",
@@ -950,8 +1328,7 @@
       "features": [
         "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
         "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      ]
     },
     {
       "id": "B0C51J2ZXN",
@@ -1046,8 +1423,7 @@
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B0DYKRNT9K",
@@ -1104,8 +1480,7 @@
         "SEAMLESSLY SWITCH BETWEEN DEVICES – Move from PC or console gaming to mobile calls instantly with Razer SmartSwitch Dual Wireless, allowing simultaneous 2.4 GHz and Bluetooth pairing for uninterrupted gaming, streaming, and everyday use",
         "STAY COMFORTABLE THROUGH LONG SESSIONS – Enjoy all-day gaming and commuting with a lightweight 285 g ergonomic design featuring breathable memory foam ear cushions, adjustable headband support, and swiveling earcups for a secure fit"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B0DWZ3GFSH",
@@ -1350,8 +1725,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      ]
     },
     {
       "id": "B0FYMF9C6Z",
@@ -1642,8 +2016,7 @@
         "Zero-Latency Audio for Competitive Edge: Dominate your matches with the AOC wireless gaming headset. Featuring ultra-fast 2.4GHz lossless technology (≤20ms latency), this ps5 headset ensures your audio is always perfectly synced with the action. Tuned 50mm drivers deliver clear gaming sound for foot",
         "Crystal-Clear Squad Communication: Coordinate strategies flawlessly using the detachable, omni-directional noise-canceling microphone. Whether you are gaming in a lively dorm room or a busy living room, this ps5 headset wireless filters out background distractions, transmitting your voice with absol"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B0D9M9VP62",
@@ -1779,82 +2152,6 @@
       "lastChecked": "2026-12-24T08:38:12.985Z"
     },
     {
-      "id": "B09PGHFH28",
-      "title": "TUBBZ: Jurassic World - Dr Ellie Sattler First Edition Rubber Duck Toy 3.5\" | Officially Licensed Jurassic World Merchandise – Dr Ellie Sattler Vinyl Figure, Movie Character, Fan Gift & Display Decor",
-      "image": "https://m.media-amazon.com/images/I/41UUdndk7VL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 41,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B09PGHFH28?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 34,
-      "features": [
-        "Spirited palaeobotanist Dr. Ellie Sattler is ready to fight for survival against the turmoil of Jurassic Park in a wonderful new duck form",
-        "Comes in a limited edition stackable bathtub display case, featuring the Jurassic World logo - ONLY 3000 AVAILABLE!"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
-      "id": "B0G62KZ2T2",
-      "title": "Converse, Unisex, Chuck Taylor All Star Camo High-Top Sneakers, Miso Glaze/Warm Quarry, Men's 12, Women's 14 Medium",
-      "image": "https://m.media-amazon.com/images/I/41A5Kn4g+aL._SL500_.jpg",
-      "price": 49,
-      "percentOff": 30,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0G62KZ2T2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 70,
-      "features": [
-        "Canvas upper for that classic Chucks look and feel",
-        "Archival Hodgman camo print stands out from the pack"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
-      "id": "B0DT1L1NCG",
-      "title": "Under Armour Girls' Pre School Charged+ Assert 11, 002 BLACK, 11K | Alternate Closure, Running Shoes",
-      "image": "https://m.media-amazon.com/images/I/31rkCILGefL._SL500_.jpg",
-      "price": 39.51,
-      "percentOff": 28,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0DT1L1NCG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 55,
-      "features": [
-        "Lightweight, breathable mesh upper with synthetic overlays for added durability & support",
-        "Hook & loop strap for easy on & off"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
-      "id": "B08V3KG5PN",
-      "title": "Mega Brands Masters of the Universe MCX Heroes Online Bundle",
-      "image": "https://m.media-amazon.com/images/I/61qlQdDzaZS._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 20,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B08V3KG5PN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.99,
-      "features": [
-        "Country Of Origin :China",
-        "Package Dimensions :1.5\" L X11.6882\" W X6.313\" H"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
       "id": "B0HKFQSNFQ",
       "title": "BENGOO 60H Wireless Gaming Headset with RGB Lights for PS5 PS4 PC | 7.1 Surround Sound, Noise Cancelling Mic, Bluetooth 5.3, Memory Foam Ear Cushions, Compatible with Switch Mac",
       "image": "https://m.media-amazon.com/images/I/41cl8hA+KNL._SL500_.jpg",
@@ -1862,7 +2159,7 @@
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0HKFQSNFQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
+      "added": "2026-12-24",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1872,123 +2169,7 @@
         "【Triple Connectivity Modes for Flexible Gaming Setup】Connect through 2.4GHz wireless, Bluetooth 5.3, or 3.5mm wired mode. The 2.4GHz connection provides low-latency audio for PC, PS5, PS4, and laptops, while Bluetooth supports mobile devices and Mac. The wired connection allows compatibility with Xb",
         "【Up to 60 Hours of Battery Life for Extended Gaming】Enjoy up to 60 hours of playtime with RGB lighting off and up to 25 hours with RGB lighting enabled. The built-in rechargeable battery supports extended gaming sessions, streaming, and online communication with convenient USB charging."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
-      "id": "B0FMS81CZK",
-      "title": "LEGO Marvel Miles Morales Mech vs. Spider-Man 2099 76337 | Building Toys for Boys & Girls, Ages 6+, Super Hero Mech for Pretend Play, 2 Minifigures, 135 Pieces, Gift for Birthdays",
-      "image": "https://m.media-amazon.com/images/I/51Zilwni2hL._SL500_.jpg",
-      "price": 8.99,
-      "percentOff": 40,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0FMS81CZK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 14.99,
-      "features": [
-        "SUPERSIZED SPIDER-MAN ACTION – Kids gear up for epic mech battles with the LEGO Marvel Miles Morales Mech vs. Spider-Man 2099 (76337) building toy for boys and girls ages 6 years old and up",
-        "2 LEGO MARVEL MINIFIGURES – Includes Miles Morales and Spider-Man 2099 from Marvel Studios' Spider-Man: Across the Spider-Verse, both ready to swing into action"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
-      "id": "B0F344KRJL",
-      "title": "Under Armour Girls' Grade School Charged+ Assert 11, 464 Blue, 6",
-      "image": "https://m.media-amazon.com/images/I/31+eXZ2pdcL._SL500_.jpg",
-      "price": 46.13,
-      "percentOff": 23,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0F344KRJL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 60,
-      "features": [
-        "Lightweight, breathable mesh upper with synthetic overlays for added durability & support",
-        "Plush sockliner provides soft, step-in comfort"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
-      "id": "B0HLWY4WRV",
-      "title": "FIFINE AmpliGame AMX3 XLR/USB Dynamic Microphone Set for Gaming Streaming | 192kHz/24bit Mic with Base-Stand, 3-in-1 Volume knob, RGB Control, Touch Mute, Headphone Jack, for Streaming Podcast YouTube",
-      "image": "https://m.media-amazon.com/images/I/318+aQfXn0L._SL500_.jpg",
-      "price": 87.54,
-      "percentOff": 36,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HLWY4WRV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 136.99,
-      "expires": "2026-12-28",
-      "features": [
-        "[Studio Sound for Gaming] The AMX3 dynamic microphone delivers 192kHz/24-bit high-resolution audio with 107dB max SPL, keeping your voice clear from quiet whispers to loud game chat. Its cardioid capsule reduces keyboard and room noise, while 3-level smart noise suppression in FIFINE Control keeps y",
-        "[USB & XLR Connections] This streaming mic supports both USB and XLR connections. Plug in via USB for instant setup on your PC, laptop, smart phone or PS5, perfect for gaming, streaming, podcasting, and recording. When you're ready for a studio upgrade, connect the XLR output to an audio interface o"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
-      "id": "B0FDWZHZKZ",
-      "title": "New Balance Unisex-Adult 740, White/Metallic Silver/Black, Men 6.5 / Women 8",
-      "image": "https://m.media-amazon.com/images/I/31pI3rdneuL._SL500_.jpg",
-      "price": 89.95,
-      "percentOff": 22,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0FDWZHZKZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 114.99,
-      "features": [
-        "ABZORB midsole absorbs impact through a combination of cushioning and compression resistance",
-        "Molded TPU 'N' logo"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
-      "id": "B0HMZXG8X8",
-      "title": "JARO Origin M1 USB Condenser Microphone with Touchscreen & Built-in Tuner | Cardioid, 24bit/192 kHz, RGB; Gaming Streaming Podcasting Vocals & Instruments; Compatible with PC Mac Phone Tablet and PS5",
-      "image": "https://m.media-amazon.com/images/I/31l8eH0VyVL._SL500_.jpg",
-      "price": 139.99,
-      "percentOff": 30,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HMZXG8X8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 199.99,
-      "features": [
-        "Control Your Mic at a Touch: A 1.85-inch full-color touchscreen puts mic gain, headphone monitoring, mute, and audio settings at your fingertips. No software needed",
-        "Capture Every Detail in High Resolution: A 16 mm gold-sputtered cardioid capsule and 24-bit/192 kHz audio processing deliver detailed sound for vocals, instruments, and streaming"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
-    },
-    {
-      "id": "B0D4DDR8B9",
-      "title": "Native Shoes Unisex-Child Jefferson Bio-Bling Sneakers, Barely Pink Bling/Shell White, 6 Big Kid",
-      "image": "https://m.media-amazon.com/images/I/41+ecDCdKiL._SL500_.jpg",
-      "price": 48,
-      "percentOff": 20,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0D4DDR8B9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-17",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 59.95,
-      "features": [
-        "Bio-based EVA upper is lightweight and flexible",
-        "All over perforations control temperature and let your feet breathe"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B00YXO5UKY",
@@ -2007,8 +2188,7 @@
         "Lightweight & Comfortable – Play for hours in complete comfort.",
         "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B0DNTLYK6Z",
@@ -2028,15 +2208,14 @@
         "Multi-Platform Compatibility: Works seamlessly across multiple devices including PC and Mac, consoles such as PlayStation (PS4/PS5), Nintendo (Switch 1/Switch 2), and mobile. The ROG Pelta is also the top choice as a ROG xbox Ally / Ally X accessories and headset."
       ],
       "priority": true,
-      "checkoutDiscount": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "checkoutDiscount": true
     },
     {
       "id": "B0FP1TRW4L",
       "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
       "image": "https://m.media-amazon.com/images/I/31De+0rOPaL._SL500_.jpg",
-      "price": 67.26,
-      "percentOff": 33,
+      "price": 67.62,
+      "percentOff": 32,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-22",
@@ -2048,8 +2227,7 @@
         "Comfort is King Comfort’s in the Cloud III’s DNA. HyperX signature memory foam in the headband and ear cushions wrapped in soft, premium leatherette make for a plush, comfortable fit all around.",
         "Audio Tuned for Your Entertainment Angled 53mm drivers have been tuned by HyperX audio engineers to provide the optimal listening experience that accents the dynamic sounds of gaming."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B0CWS6V29J",
@@ -2068,8 +2246,7 @@
         "Premium, Noise-Isolating Ear Cushions",
         "On-Ear Volume Control"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B0HHLTJQCS",
@@ -2108,8 +2285,7 @@
       "features": [
         "Premium Dynamic Capsule, Speech Optimized: captures exceptional detail and clarity, warm, true-to-life sound character.",
         "Works with any interface: any XLR preamp or audio interface, no signal booster required"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      ]
     },
     {
       "id": "B00N1YPXW2",
@@ -2167,8 +2343,7 @@
         "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
         "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B0FLKC5JN4",
@@ -2186,8 +2361,7 @@
       "features": [
         "The Groundbreaking New Sound - Latest wireless over ear Bluetooth headphones from CMF by Nothing, Headphone Pro, Features LDAC and Dual Hi-Res Certification. with customized 40mm dynamic drivers to deliver a more remarkable listening experience than ever before",
         "Broad Compatibility, Simple to Use - An ideal headphone choice for iOS and Android, it supports various streaming devices via Bluetooth pairing or AUX and is also compatible with macOS & Windows. With built-in Google Fast Pair & Microsoft Swift Pair, it is ready to use right out of the box for most"
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      ]
     },
     {
       "id": "B0C74GYW3J",
@@ -2207,8 +2381,7 @@
         "USB/XLR Connectivity-AM8T comes with a dynamic microphone and a boom arm stand. Versatile PC gaming microphone kit with USB compatibility plug and play for PC in streaming or recording, without additional drivers. And also, while in XLR compatibility for mixer or sound card connection, the XLR studi",
         "Vibrant RGB Light-The streaming microphone RGB illuminates your gaming setup with customizable RGB lighting for a visually stunning game experience. You can easily control the RGB mode/colors or turn off by simply tapping the RGB button without making any complicated settings on specific software."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B00SAYCXWG",
@@ -2227,8 +2400,7 @@
         "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
         "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B081415GCS",
@@ -2247,8 +2419,7 @@
         "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
         "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     },
     {
       "id": "B09XF23WY2",
@@ -2265,8 +2436,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2285,8 +2455,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-24T08:38:12.985Z"
+      "priority": true
     }
   ]
 }
