@@ -1,162 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-11-24T17:48:13.640Z",
-      "checked": 155,
-      "unchanged": 147,
-      "updated": 5,
-      "removed": 3,
-      "unavailable": 0,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B0CFQGPZRT",
-          "title": "Puma Unisex-Child, Rebound Layup Synthetic Leather Hook and Loop, Puma Black-Puma Black, Little Kid 13",
-          "url": "https://www.amazon.com/dp/B0CFQGPZRT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 43.23,
-          "newPrice": 40.6,
-          "oldPercentOff": 25,
-          "newPercentOff": 30,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B06XD2RSZR",
-          "title": "Ravensburger - Disney Pretty Princesses - 24 Piece Jigsaw Floor Puzzle - Belle, Cinderella, Ariel and Rapunzel in Bold, Bright Colors - Premium Quality - Ideal Gift - Screen-Free Fun - Children Age 3+",
-          "url": "https://www.amazon.com/dp/B06XD2RSZR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 13.99,
-          "newPrice": 19.99,
-          "oldPercentOff": 30,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0DQYR6X8R",
-          "title": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
-          "url": "https://www.amazon.com/dp/B0DQYR6X8R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 6.99,
-          "newPrice": 6.97,
-          "oldPercentOff": 28,
-          "newPercentOff": 28,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0HMCWB6FZ",
-          "title": "COBEEK Ultrasonic Retainer Cleaner Machine, 52kHz Ultrasonic Denture Cleaner for Night Guards, Braces, Aligner, Toothbrush, Jewelry, Scaler Tips, Dental Cleaning Pod with Digital Timer & 250ML, White",
-          "url": "https://www.amazon.com/dp/B0HMCWB6FZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 37.98,
-          "newPrice": 34.99,
-          "oldPercentOff": 31,
-          "newPercentOff": 36,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0GH31VCJT",
-          "title": "Sodastream Pepsi, Starry & MTN Dew Variety Pack, Zero Sugar New Pour Bottle Drink Mix, for Sparkling Water Makers, Sugar Free Soda Syrup, Control Your Fizz with Sodastream Flavors, 3 x 14.9 Fl Oz (440ml) Makes about 72 Drinks Per Pack",
-          "url": "https://www.amazon.com/dp/B0GH31VCJT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 15.19,
-          "newPrice": 16,
-          "oldPercentOff": 25,
-          "newPercentOff": 21,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0C6Q1L59C",
-          "title": "Scrubby Soap by Dixie Belle Paint Co - Original Orange",
-          "url": "https://www.amazon.com/dp/B0C6Q1L59C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 11.04,
-          "newPrice": 14.99,
-          "oldPercentOff": 26,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0HF8193X3",
-          "title": "Bsahriy 100FT Permanent Outdoor Lights for House,Smart RGB+IC Eave LED Lighting,16 Million Colors, App/Remote Control,Music Sync,IP67 Outdoor Strip Lights for Christmas House Roof Party Holiday Decor",
-          "url": "https://www.amazon.com/dp/B0HF8193X3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 47.99,
-          "newPrice": 59.99,
-          "oldPercentOff": 20,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B08GP28B4N",
-          "title": "Razer Seiren Mini - USB Condenser Microphone for Streaming (Compact with Supercardioid Polar Pattern, Tiltable Stand, Integrated Shock Absorber) Quartz Pink",
-          "url": "https://www.amazon.com/dp/B08GP28B4N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 51.6,
-          "newPrice": 51.61,
-          "oldPercentOff": 26,
-          "newPercentOff": 26,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 16
-    },
-    {
-      "checkedAt": "2026-11-24T20:43:21.040Z",
-      "checked": 152,
-      "unchanged": 148,
-      "updated": 3,
-      "removed": 0,
-      "unavailable": 1,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B01BDI8HBG",
-          "title": "Ferrero Collection Premium Chocolate Candy Assortment of Hazelnut, Dark Chocolate and Coconut, 32 Count Holiday Gift Box, 12.7 oz",
-          "url": "https://www.amazon.com/dp/B01BDI8HBG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 12.69,
-          "newPrice": null,
-          "oldPercentOff": 27,
-          "newPercentOff": null,
-          "action": "unavailable",
-          "reason": "out of stock or unavailable"
-        },
-        {
-          "asin": "B0C3DLYY46",
-          "title": "Puma Kids' Caven 2.0 Puma White-Puma Silver-Puma Black Big Kid 4.5",
-          "url": "https://www.amazon.com/dp/B0C3DLYY46?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 32.99,
-          "newPrice": 40.62,
-          "oldPercentOff": 48,
-          "newPercentOff": 36,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0085MIONU",
-          "title": "Melissa & Doug Search and Find Beneath The Waves Floor Puzzle (48 pcs, Over 4 feet Long) - FSC Certified",
-          "url": "https://www.amazon.com/dp/B0085MIONU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 8.49,
-          "newPrice": 12.49,
-          "oldPercentOff": 50,
-          "newPercentOff": 26,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0GH31VCJT",
-          "title": "Sodastream Pepsi, Starry & MTN Dew Variety Pack, Zero Sugar New Pour Bottle Drink Mix, for Sparkling Water Makers, Sugar Free Soda Syrup, Control Your Fizz with Sodastream Flavors, 3 x 14.9 Fl Oz (440ml) Makes about 72 Drinks Per Pack",
-          "url": "https://www.amazon.com/dp/B0GH31VCJT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 16,
-          "newPrice": 16,
-          "oldPercentOff": 21,
-          "newPercentOff": 20,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 16
-    },
-    {
       "checkedAt": "2026-11-24T23:43:22.420Z",
       "checked": 151,
       "unchanged": 148,
@@ -8856,6 +8700,95 @@
           "oldPrice": 67.39,
           "newPrice": 67.26,
           "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 13
+    },
+    {
+      "checkedAt": "2026-12-24T21:45:26.646Z",
+      "checked": 129,
+      "unchanged": 122,
+      "updated": 6,
+      "removed": 1,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B00P4WXAAG",
+          "title": "JOVAN MUSK by Jovan - After Shave/Cologne 8 oz",
+          "url": "https://www.amazon.com/dp/B00P4WXAAG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 22.99,
+          "newPrice": 22.98,
+          "oldPercentOff": 36,
+          "newPercentOff": 36,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09B8SR69P",
+          "title": "48 Sets Plastic Food Storage Deli Containers w/ Lids 16oz Pint & 32oz Quart | Leak Proof, Microwaveable, Dishwasher & Freezer Safe - Plastic Food Storage, Meal Prep, Restaurant & Soup Containers",
+          "url": "https://www.amazon.com/dp/B09B8SR69P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 21.98,
+          "newPrice": 22.99,
+          "oldPercentOff": 21,
+          "newPercentOff": 18,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0DWYNY698",
+          "title": "Farberware Disney Bake with Mickey Mouse Nonstick Bakeware Cake Decorating/Baking Dish, 3D Cake Pan - Gray",
+          "url": "https://www.amazon.com/dp/B0DWYNY698?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 25.87,
+          "newPrice": 23.2,
+          "oldPercentOff": 35,
+          "newPercentOff": 42,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B07QLNYBG9",
+          "title": "Logitech for Creators Blue Yeti Nano USB Microphone for Gaming, Streaming, Podcasting, Twitch, YouTube, Discord, Recording for PC and Mac, Plug & Play -Blackout",
+          "url": "https://www.amazon.com/dp/B07QLNYBG9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 79.99,
+          "newPrice": 62,
+          "oldPercentOff": 33,
+          "newPercentOff": 48,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 62.41,
+          "newPrice": 59.62,
+          "oldPercentOff": 43,
+          "newPercentOff": 46,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0034EDMCW",
+          "title": "KIND Healthy Snacks Bars, Almond & Coconut, Gluten Free, Low Sodium Snacks, 4g Protein, 12 Count",
+          "url": "https://www.amazon.com/dp/B0034EDMCW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.89,
+          "newPrice": 14.69,
+          "oldPercentOff": 40,
+          "newPercentOff": 38,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.62,
+          "newPrice": 67.16,
+          "oldPercentOff": 32,
           "newPercentOff": 33,
           "action": "updated",
           "reason": "price changed"
