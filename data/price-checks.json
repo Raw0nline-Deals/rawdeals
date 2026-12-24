@@ -8751,6 +8751,117 @@
         }
       ],
       "requests": 13
+    },
+    {
+      "checkedAt": "2026-12-24T08:38:12.985Z",
+      "checked": 123,
+      "unchanged": 114,
+      "updated": 4,
+      "removed": 5,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0HT2DT567",
+          "title": "Permanent Outdoor Lights for House, 200ft RGB+IC LED Christmas Lights | App & Remote Control, IP67 Waterproof, 16 Million Colors, 50+ Scenes, Music Sync, Seasonal Rope Lights& Year-Round Decoration",
+          "url": "https://www.amazon.com/dp/B0HT2DT567?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 59.99,
+          "newPrice": 109.99,
+          "oldPercentOff": 24,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0DZ6Q9NDP",
+          "title": "Veken Coffee Canister,39OZ, 2.2lbs,Large Airtight Stainless Steel Container | Date Tracker, Kitchen Food Storage Jars for Beans,Ground, Espresso, Rice,Tea, Sugar, Cereal, Cookie,Gifts, Lids, Scoop, Black",
+          "url": "https://www.amazon.com/dp/B0DZ6Q9NDP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 33.97,
+          "newPrice": 42.99,
+          "oldPercentOff": 21,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B08SGM6F79",
+          "title": "STREBITO Electronics Precision Screwdriver Sets 142-Piece with 120 Bits | Magnetic Repair Tool Kit for iPhone, MacBook, Computer, Laptop, PC, Tablet, PS4, Xbox, Nintendo, Game Console",
+          "url": "https://www.amazon.com/dp/B08SGM6F79?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 25.19,
+          "newPrice": 27.99,
+          "oldPercentOff": 34,
+          "newPercentOff": 26,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 60.93,
+          "newPrice": 62.41,
+          "oldPercentOff": 45,
+          "newPercentOff": 43,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HDPMXKW1",
+          "title": "K&F CONCEPT 22\" Magic Arm C-Clamp Desk Mount with Magnetic Phone Holder | Overhead Desk Clamp Phone Mount Articulating Boom Arm Camera Mount Clamp for Cellphone Webcam Camera Light Microphone, TQ53",
+          "url": "https://www.amazon.com/dp/B0HDPMXKW1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 39.99,
+          "newPrice": 49.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0034EDMCW",
+          "title": "KIND Healthy Snacks Bars, Almond & Coconut, Gluten Free, Low Sodium Snacks, 4g Protein, 12 Count",
+          "url": "https://www.amazon.com/dp/B0034EDMCW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 14.69,
+          "newPrice": 14.89,
+          "oldPercentOff": 41,
+          "newPercentOff": 40,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CGXYQ548",
+          "title": "For Bare Feet NFL Classic Philadelphia Eagles MVP Crew Socks, Adult Large | Officially Licensed Football Fan Gear & Apparel, Fits Men's US Shoe Size 10-13, Game Day Gifts for Men",
+          "url": "https://www.amazon.com/dp/B0CGXYQ548?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 10.08,
+          "newPrice": 20,
+          "oldPercentOff": 50,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0GL2SQ479",
+          "title": "ULANZI D100H Video Editing Keyboard with Dial Knob Wireless Bluetooth | 7 in 1 Power Customizable Macro Keypad Controller with Tactile Feedback for Beginners/Mac/PC, Photographers & Video Creators",
+          "url": "https://www.amazon.com/dp/B0GL2SQ479?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+          "oldPrice": 29.99,
+          "newPrice": 39.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.39,
+          "newPrice": 67.26,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 13
     }
   ]
 }
