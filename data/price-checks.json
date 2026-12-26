@@ -1,73 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-11-25T23:43:26.545Z",
-      "checked": 153,
-      "unchanged": 148,
-      "updated": 4,
-      "removed": 0,
-      "unavailable": 1,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B0C3DLYY46",
-          "title": "Puma Kids' Caven 2.0 Puma White-Puma Silver-Puma Black Big Kid 4.5",
-          "url": "https://www.amazon.com/dp/B0C3DLYY46?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 47.35,
-          "newPrice": 32.99,
-          "oldPercentOff": 25,
-          "newPercentOff": 48,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0085MIONU",
-          "title": "Melissa & Doug Search and Find Beneath The Waves Floor Puzzle (48 pcs, Over 4 feet Long) - FSC Certified",
-          "url": "https://www.amazon.com/dp/B0085MIONU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 8.49,
-          "newPrice": 12.49,
-          "oldPercentOff": 50,
-          "newPercentOff": 26,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B079D72S2B",
-          "title": "Diet Pepsi Cola Soda, 12 Fl Oz Cans (Pack of 12)",
-          "url": "https://www.amazon.com/dp/B079D72S2B?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 6.97,
-          "newPrice": 8.97,
-          "oldPercentOff": 59,
-          "newPercentOff": 47,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0CQKNQ62N",
-          "title": "CloroxPro Pine-Sol Multi-Surface Cleaner, Original Pine, 80 fl. oz. | Professional Strength Clorox All Purpose Cleaner, Tackles Allergens, Odor, Dirt, Grime and Grease, Home and Commercial Use",
-          "url": "https://www.amazon.com/dp/B0CQKNQ62N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 11.28,
-          "newPrice": 11.84,
-          "oldPercentOff": 42,
-          "newPercentOff": 39,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B07DTTGZ7M",
-          "title": "Logitech for Creators Blue Yeti Nano USB Microphone for Gaming, Streaming, Podcasting,Twitch, YouTube, Discord, Recording for PC and Mac, Plug & Play - Shadow Grey",
-          "url": "https://www.amazon.com/dp/B07DTTGZ7M?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 89.99,
-          "newPrice": 57.19,
-          "oldPercentOff": 25,
-          "newPercentOff": 52,
-          "action": "unavailable",
-          "reason": "out of stock or unavailable"
-        }
-      ],
-      "requests": 16
-    },
-    {
       "checkedAt": "2026-11-26T02:50:32.131Z",
       "checked": 152,
       "unchanged": 149,
@@ -8987,6 +8920,73 @@
           "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
           "oldPrice": 67.19,
           "newPrice": 67.21,
+          "oldPercentOff": 33,
+          "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 13
+    },
+    {
+      "checkedAt": "2026-12-26T02:48:06.289Z",
+      "checked": 126,
+      "unchanged": 121,
+      "updated": 3,
+      "removed": 0,
+      "unavailable": 2,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07MWQBMDR",
+          "title": "Apogee Hype Mic - USB Microphone with Analog Compression for Capturing Vocals and Instruments, Streaming, Podcasting, and Gaming",
+          "url": "https://www.amazon.com/dp/B07MWQBMDR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 149,
+          "newPrice": 149,
+          "oldPercentOff": 63,
+          "newPercentOff": 63,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0DWYNY698",
+          "title": "Farberware Disney Bake with Mickey Mouse Nonstick Bakeware Cake Decorating/Baking Dish, 3D Cake Pan - Gray",
+          "url": "https://www.amazon.com/dp/B0DWYNY698?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 23.22,
+          "newPrice": 23.21,
+          "oldPercentOff": 42,
+          "newPercentOff": 42,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DYKRNT9K",
+          "title": "PUMA Men's Softride Enzo 5 Chivas Shoes, Navy-White AH25, 14",
+          "url": "https://www.amazon.com/dp/B0DYKRNT9K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 44.99,
+          "newPrice": null,
+          "oldPercentOff": 49,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 61.89,
+          "newPrice": 60.93,
+          "oldPercentOff": 44,
+          "newPercentOff": 45,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.21,
+          "newPrice": 67.34,
           "oldPercentOff": 33,
           "newPercentOff": 33,
           "action": "updated",
