@@ -2,6 +2,391 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0GYF7PRYR",
+      "title": "Niceveedi Softbox Lighting Kit, 3000K-6500K LED Photography Lighting with 18” Quick-Release Softbox/Bowens Mount/Cooling System/Remote/Tripod, Video Light for Video Recording/Streaming/Portraits",
+      "image": "https://m.media-amazon.com/images/I/41hlGS-NLzL._SL500_.jpg",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "percentOff": 20,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GYF7PRYR?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
+        "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
+      ]
+    },
+    {
+      "id": "B0HNS6QX8G",
+      "title": "Motast 2.4GHz Wireless Gaming Headset for PC PS5 PS4 Switch,80Hrs, BT6.0 | 7.1 Surround Sound Gaming Headphones with 50mm Drivers, ENC Noise Canceling Mic, RGB Light, 263g Lightweight Over Ear Headset",
+      "image": "https://m.media-amazon.com/images/I/41lbboF83fL._SL500_.jpg",
+      "price": 42.99,
+      "percentOff": 57,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HNS6QX8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "expires": "2026-12-28",
+      "features": [
+        "Dual Wireless 4-in-1 Connection Ways & Multi-platform Compatibility: Switch between 2.4GHz wireless, Bluetooth6.0, USB and 3.5mm wired modes for maximum flexibility. Whether you prefer the freedom of a wireless gaming headset or the stability of a wired gaming headset, this dual connection setup ada",
+        "Hear Every Move with 7.1 Surround Sound and 50mm Drivers: Dominate every battle that G6-A wireless game headset with immersive virtual 7.1 surround sound and powerful 50mm drivers. Enhanced directional audio helps you locate footsteps, enemy movements, reloads and gunfire faster, giving FPS, RPG and"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B07FK4C5YX",
+      "title": "Clinique My Happy Fragrance Spray, Peony Picnic | Notes of Peonies + Succulent Plum | Perfumes for Women, Mini Travel Size, 0.5 Fl Oz",
+      "image": "https://m.media-amazon.com/images/I/31N+O59xevL._SL500_.jpg",
+      "price": 27.75,
+      "percentOff": 25,
+      "category": "Fragrances",
+      "url": "https://www.amazon.com/dp/B07FK4C5YX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 37,
+      "features": [
+        "EXPLORE 6 CLINIQUE HAPPY FRAGRANCES: My Happy perfume by Clinique is a collection of 6 feel-good fragrance mists to wear alone or layer. Get one or get them all. Sold separately.",
+        "PEONY PICNIC: This floral perfume is romantic, like a stroll in the park, with notes of plush peonies and succulent plum."
+      ]
+    },
+    {
+      "id": "B0BDCR2Y3S",
+      "title": "Recess Mood Calm Drink, Grapefruit Tangerine, 12 Pack | Sparkling water with magnesium L-threonate to help you relax and unwind",
+      "image": "https://m.media-amazon.com/images/I/418KGmdl20L._SL500_.jpg",
+      "price": 22.97,
+      "percentOff": 30,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0BDCR2Y3S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 32.97,
+      "expires": "2027-01-09",
+      "features": [
+        "RELAX AND UNWIND: A magnesium and adaptogen-infused sparkling water to help you unwind.",
+        "NO FAKE STUFF: Brewed with real grapefruit and tangerine juice for a bright flavor that feels like sunshine."
+      ]
+    },
+    {
+      "id": "B09158614F",
+      "title": "Clorox Free & Clear Cleaning Wipes, Light Lemon Scent, 75 Count, 3 Pack | For Most Surfaces in Kitchen, Bathroom and High Touch Areas, Safe Around Kids, Pets and Food, Bleach Free, No Dyes or Ammonia",
+      "image": "https://m.media-amazon.com/images/I/51yFOfIMljL._SL500_.jpg",
+      "price": 13.97,
+      "percentOff": 33,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B09158614F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 20.97,
+      "features": [
+        "CLEANING WIPES: Safer Choice certified, Clorox Cleaning Wipes in a lemon scent are made from plant based fibers; Pack may vary",
+        "FAMILY FRIENDLY: Clorox Free & Clear Cleaning Wipes are formulated without dyes, bleach or ammonia to get the surface clean you want from the brand you trust"
+      ]
+    },
+    {
+      "id": "B0F3B7ZDYM",
+      "title": "Where The Wild Things Are 4 Piece Plush Set, Max, Moishe, Tzippy, Bernard | Stuffed Animals, Crinkle Feet, Bean Filled Bottom, Great Gift or Collectible",
+      "image": "https://m.media-amazon.com/images/I/51bO6JweUVL._SL500_.jpg",
+      "price": 22.49,
+      "percentOff": 40,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0F3B7ZDYM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 37.24,
+      "features": [
+        "Where the Wild Things Are 4-Piece Plush Set: Celebrate Maurice Sendak’s timeless classic with this four-piece plush collection featuring Max, Moishe, Tzippy, and Bernard, beautifully packaged in a keepsake box inspired by the beloved storybook.",
+        "Soft and Huggable Friends: Each plush is crafted from ultra-soft materials with beans in the bodies, giving them a comforting feel that makes them great for imaginative adventures, snuggles at bedtime, or comfort during quiet moments."
+      ]
+    },
+    {
+      "id": "B0BSBXLYXW",
+      "title": "Logitech G Yeti Orb Condenser RGB USB Gaming Microphone - Black | LIGHTSYNC, Cardioid, for streaming, plug and play for PC/Mac",
+      "image": "https://m.media-amazon.com/images/I/31X9klcxzhL._SL500_.jpg",
+      "price": 39.99,
+      "percentOff": 43,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0BSBXLYXW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69.99,
+      "expires": "2026-12-28",
+      "features": [
+        "It’s That Easy: The Logitech G Yeti Orb is a premium RGB gaming microphone with LIGHTSYNC that delivers best-in-class audio performance and ease of use via a simple USB connection",
+        "LIGHTSYNC RGB Lights: RGB logo and status light work with LIGHTSYNC in G HUB to enable custom illumination effects and adapt to your play for a more immersive gaming experience"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0CTVWBWRL",
+      "title": "Maison Perrier Forever Lime Flavored Sparkling Water, 11.15 Fl Oz Cans, 8 Count",
+      "image": "https://m.media-amazon.com/images/I/4123waZ7tfL._SL500_.jpg",
+      "price": 5.99,
+      "percentOff": 21,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0CTVWBWRL?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 7.56,
+      "features": [
+        "One pack of eight 11.15 fl oz cans of Maison Perrier Forever Lime Flavored Sparkling Water SNAP and EBT item in eligible states",
+        "An exciting new range of premium sparkling water beverages inspired by the iconic legacy of Perrier, Maison Perrier Forever Lime brings you a new product with the same uplifting experience you love"
+      ]
+    },
+    {
+      "id": "B00QIT9NDW",
+      "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+      "image": "https://m.media-amazon.com/images/I/41w0uD9S5FL._SL500_.jpg",
+      "price": 4.27,
+      "percentOff": 29,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 5.99,
+      "features": [
+        "ALL PURPOSE CLEANER KILLS 99.9% OF VIRUSES and BACTERIA: Lysol All Purpose disinfectant spray kills 99.9% of viruses and bacteria including the COVID-19 virus to help keep your family protected",
+        "KILLS 99.9% OF GERMS FOR A DEEP CLEAN: This disinfectant spray kills 99.9% of germs, removes soap scum and cuts through tough grease and grime — a versatile, multipurpose cleaner you can count on"
+      ]
+    },
+    {
+      "id": "B08RZ54JL6",
+      "title": "Manhattan Toy Playdate Friends Alex Machine Washable and Dryer Safe 14 Inch Doll with Mini Bear Stuffed Animal",
+      "image": "https://m.media-amazon.com/images/I/41tTqTsgE1L._SL500_.jpg",
+      "price": 25.91,
+      "percentOff": 35,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B08RZ54JL6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 40,
+      "features": [
+        "PLAY ALL DAY AND WASH AWAY: Part of Manhattan Toy's first ever washable doll collection, each doll, outfit, and animal companion in the Playdate Friends plush doll collection is machine washable and dryer safe. Kids can play all day, and wash them away.",
+        "14 INCH SOFT DOLL: Playdate Friends Alex measures 14 inches from head to toe, with fully embroidered facial features and sculpted, fabric hair. Alex is wearing orange pants, a blue jacket, hat and shoes with hook-n-loop closures."
+      ]
+    },
+    {
+      "id": "B0G64MXLS9",
+      "title": "XTUGA X-4 USB Condenser Microphone for PC,Podcast,Stream,4 Pickup Patterns | All-Metal,Plug & Play,Dual Outputs,Zero-Latency Monitoring,Gaming Mic for Mac,Content Creator,Studio,Music Recording",
+      "image": "https://m.media-amazon.com/images/I/417MUspqIeL._SL500_.jpg",
+      "price": 64.49,
+      "percentOff": 22,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0G64MXLS9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 82.44,
+      "expires": "2027-01-09",
+      "features": [
+        "One Mic, Four Patterns: Cardioid for solo streaming and gaming voice, Omnidirectional for multi-person podcasts and meetings, Bidirectional for two-person interviews, and Stereo for ASMR and music. Pick the right pattern for podcasting, streaming, or gaming in one click — one X-4 replaces four separ",
+        "Clean Sound, Controlled Sensitivity: 48kHz/16-bit studio capture with 125dB max SPL handles everything from whispers to loud guitar amps. A physical gain knob lets you dial down sensitivity to avoid keyboard clicks and desk vibration, while the cardioid pattern rejects off-axis room noise. A pop fil"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B07GKVBQDG",
+      "title": "Neutrogena Makeup Remover Towelettes, Daily Single Face Towelettes, 20 Ct | Makeup Remover, Makeup Removing Cleansing Wipes, Suitable for Dirt & Oil Removal, Alcohol-Free",
+      "image": "https://m.media-amazon.com/images/I/41ZZCDYrocL._SL500_.jpg",
+      "price": 5.97,
+      "percentOff": 28,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B07GKVBQDG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 8.29,
+      "features": [
+        "Tough on makeup, gentle on skin: Hypoallergenic makeup remover towelettes gently remove up to 99% of dirt, including waterproof mascara, and lift away oil and impurities",
+        "100% plant-based cloths: Patented cleansing technology formulated with hyaluronic acid, a triple emollient blend, and micellar water to lift away dirt and impurities with no disruption to the skin barrier"
+      ]
+    },
+    {
+      "id": "1579824307",
+      "title": "MerryMakers Stellaluna Plush Doll, 8-Inch",
+      "image": "https://m.media-amazon.com/images/I/31WlfYDPDgL._SL500_.jpg",
+      "price": 17.1,
+      "percentOff": 29,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/1579824307?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24,
+      "features": [
+        "A soft plush baby bat made to wrap up tight for sleep or stretch out with an 18” wingspan",
+        "Bat is meticulously designed to be as close to a real bat as a plush bat can be"
+      ]
+    },
+    {
+      "id": "B0FKC1CQXF",
+      "title": "Uzumaki Gaming Headset with Mic, Wired Headphones, Microphone, LED Lights | Uzumaki wired gaming headset, mic, LED lights, padded over-ear comfort, enhanced audio, PC gaming setup.",
+      "image": "https://m.media-amazon.com/images/I/41uERorsiXL._SL500_.jpg",
+      "price": 15.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FKC1CQXF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "Immersive Anime Gaming: Step into the action with a Uzumaki-themed gaming headset with mic that combines glowing LED lights with striking artwork. The padded ear cushions and headband of this pc headset with mic keep you comfortable through every mission.",
+        "Premium Comfort and Style: Level up your look with sleek gaming headphones with mic that deliver enhanced audio for competitive play. The wired design ensures consistent sound without interruptions."
+      ],
+      "priority": true
+    },
+    {
+      "id": "B00HSC9F2C",
+      "title": "Clorox Disinfecting Wipes Variety Pack Bleach Free 75 Count 3 Pack | Kills Cold and Flu Viruses, 100 Plus Surface Safe, Germ Hotspot Disinfectant, Bleach Free, 75 Count, 3 Pack",
+      "image": "https://m.media-amazon.com/images/I/51Qjc7JmLWL._SL500_.jpg",
+      "price": 10.98,
+      "percentOff": 27,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B00HSC9F2C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "features": [
+        "COLD AND FLU SEASON ESSENTIAL: These wipes kill 99.9% of viruses and bacteria (3), including cold and flu viruses, on hard non-porous surfaces when used as directed. Package May Vary",
+        "HOW MUCH MORE DO THEY CLEAN? Each wipe cleans 2x more than the other guys on soap scum for tough messes (1), so you get more clean with every single wipe"
+      ]
+    },
+    {
+      "id": "B00705XZ0K",
+      "title": "Wild Republic Black Bear Plush, Stuffed Animal, Plush Toy, Gifts for Kids, Cuddlekins 12 Inches",
+      "image": "https://m.media-amazon.com/images/I/41n5TasiJzL._SL500_.jpg",
+      "price": 17.95,
+      "percentOff": 25,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B00705XZ0K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 23.99,
+      "features": [
+        "You do not want to be the bearer of bad news by missing out on this black bear stuffed animal.",
+        "Approximate size of this stuffed toy is 12 inches, making the animal plush the perfect size to snuggle with."
+      ]
+    },
+    {
+      "id": "B0D27JH4M1",
+      "title": "Beats Solo4 with AppleCare+ for Headphones (2 Years) - Cloud Pink",
+      "image": "https://m.media-amazon.com/images/I/31+e-nzSDJL._SL500_.jpg",
+      "price": 118.95,
+      "percentOff": 48,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0D27JH4M1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 228.95,
+      "features": [
+        "BUY IT ONCE, KEEP IT FOR YEARS: AppleCare+ covers your Solo 4 for two years, with 24/7 technical support and accidental damage protection for up to two incidents every 12 months.",
+        "SOUND THAT LASTS ALL DAY: The custom acoustic architecture and updated drivers deliver powerful, balanced Beats sound, refined and retuned for a wider range than earlier Solo generations."
+      ]
+    },
+    {
+      "id": "B009R6442I",
+      "title": "Clorox Company 01599 Disinfectant Wipes-2-Pack, 1 Citrus Blend and 1 Fresh Scent(75ct each)",
+      "image": "https://m.media-amazon.com/images/I/61s7gW-6KKL._SL500_.jpg",
+      "price": 15.48,
+      "percentOff": 26,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B009R6442I?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 20.91,
+      "features": [
+        "Disinfects efficiently and effectively",
+        "Makes cleaning around the household more convenient"
+      ]
+    },
+    {
+      "id": "B0D4F7XXZW",
+      "title": "Squishmallows Original Sanrio 14in Pompompurin – Official Jazwares Plush (Large)",
+      "image": "https://m.media-amazon.com/images/I/3199avcTmZL._SL500_.jpg",
+      "price": 19.23,
+      "percentOff": 23,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0D4F7XXZW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.99,
+      "features": [
+        "Grow your Squish Squad with the Squishmallows Pompompurin plush, officially licensed by Sanrio.",
+        "Squishmallows are made with ultrasoft, high-quality material."
+      ]
+    },
+    {
+      "id": "B07RFNZYJZ",
+      "title": "Sennheiser HD 599SE Open-Back Wired Audiophile Headphones, Black | Premium Design, Balanced Audio, Comfortable Fit, Wired for Music",
+      "image": "https://m.media-amazon.com/images/I/41aQFPjcgPL._SL500_.jpg",
+      "price": 135,
+      "percentOff": 44,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B07RFNZYJZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 239.95,
+      "features": [
+        "Audiophile-Grade Open-Back Sound: Enjoy natural, balanced audio with a spacious soundstage for an immersive listening experience with Sennheiser open back headphones",
+        "Exceptional Clarity & Detail: These Sennheiser wired headphones capture every note with precise highs, rich mids, and controlled bass, perfect for classical, acoustic, and high-fidelity listening and audiophiles"
+      ]
+    },
+    {
+      "id": "B0D7G8PTWS",
+      "title": "Germ-X Advanced Single-Use Hand Sanitizer Wipes, 20 Soft Wipes (Pack of 10), Fast-Drying & No Rinse Plant-Based Alcohol, Moisturizing Hand Sanitizer with 70% Alcohol",
+      "image": "https://m.media-amazon.com/images/I/51kfAtxJuTL._SL500_.jpg",
+      "price": 19.01,
+      "percentOff": 21,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0D7G8PTWS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-26",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.04,
+      "features": [
+        "Seasonal Change Essential: Keep your hands germ-free this cough and cold season with Germ-X hand sanitizer. When used as directed, it kills 99.99% of many common germs. Convenient for use at home, work, school, or on the go.",
+        "Fast and Effective Plant-Based Wipes: Hand sanitizing on the go just got a lot easier. Germ-X Advanced Hand Sanitizer Wipes, enriched with aloe and free from synthetic plastic polymers, wipes out 99.99% of common germs in just 15 seconds without water"
+      ]
+    },
+    {
       "id": "B0GL2SQ479",
       "title": "ULANZI D100H Video Editing Keyboard with Dial Knob Wireless Bluetooth | 7 in 1 Power Customizable Macro Keypad Controller with Tactile Feedback for Beginners/Mac/PC, Photographers & Video Creators",
       "image": "https://m.media-amazon.com/images/I/31zDrDzgxfL._SL500_.jpg",
@@ -16,8 +401,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
+      ]
     },
     {
       "id": "B00YXO5U40",
@@ -284,8 +668,7 @@
       "features": [
         "Easy, intuitive operation for any application and wide-range 30–20, 000Hz frequency response delivers detailed, natural sound",
         "3-Capsule condenser microphone element, including single-point stereo, with 4 selectable polar patterns to customize your ideal recording (polar patterns: cardioid, figure-8, omnidirectional, and stereo)"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
+      ]
     },
     {
       "id": "B0B72Q41SB",
@@ -864,26 +1247,6 @@
       "lastChecked": "2026-12-26T08:29:09.050Z"
     },
     {
-      "id": "B0DGKR5MMP",
-      "title": "Globlazer F70 Pro Heavy Duty Cat Tree Tower for Indoor Cats Large Adult | 70in Sturdy Extra Large Cat Tower with Scratching Post, Cat Condo for Adult Cats Kittens, Hammock, Padded Perch, Light Grey",
-      "image": "https://m.media-amazon.com/images/I/41q5XA1Ax4L._SL500_.jpg",
-      "price": 99.99,
-      "percentOff": 28,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0DGKR5MMP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 138.99,
-      "expires": "2026-12-25",
-      "features": [
-        "ENLARGED HAMMOCK - This cat tree is Equipped with a sturdy and spacious square hammock, this large cat tree tower offers a comfortable resting spot for your adult cat. The hammock design allows large cats to lie down, providing a relaxing space for napping and rejuvenation",
-        "SPACIOUS AND COMFORTABLE CAT CONDO - This cat tower provides a spacious cat condo that allows cats to rest, hide, or play comfortably inside. The cat cave is a safe, private space that meets cats' needs"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
       "id": "B0DJ9FY7V6",
       "title": "Xiamiao Magic Forest Cat Tree Tower, 90 inches Tall, Real Solid Wood Cat Tree for Multi-Cat Household",
       "image": "https://m.media-amazon.com/images/I/41Ut41SOD0L._SL500_.jpg",
@@ -977,8 +1340,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-26T08:29:09.050Z"
+      "priority": true
     },
     {
       "id": "B0752ZJ5LF",
@@ -1078,8 +1440,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-26T08:29:09.050Z"
+      "priority": true
     },
     {
       "id": "B0F1C7PJZR",
@@ -1599,8 +1960,7 @@
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-26T08:29:09.050Z"
+      "priority": true
     },
     {
       "id": "B0GY419LSK",
@@ -1859,207 +2219,13 @@
       "percentOff": 6,
       "category": "Kitchen",
       "url": "https://www.amazon.com/dp/B0GX5XQG45?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-12-19",
+      "added": "2026-12-26",
       "sample": false,
       "source": "api",
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B0FYMF9C6Z",
-      "title": "Cozople Swim Short for Boys Swim Trunk Swim Short Bathing Suit Size 14-16 | Water‑Resistant Lightweight Board Shorts Perfect for Swimming, Beach Parties Surfing Hiking Vacation and Casual Daily wear",
-      "image": "https://m.media-amazon.com/images/I/41QoXaNlv-L._SL500_.jpg",
-      "price": 12.99,
-      "percentOff": 52,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0FYMF9C6Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 26.99,
-      "features": [
-        "Material:These boys swim trunks are made of polyester fabric with a silky, compression lining (more comfortable than mesh) – ultra-lightweight, breathable, and chaf-resistant, preventing rashes and allergies",
-        "Features:Boys swim shorts are waterproof and quick-drying, featuring a four-way stretch inner shirt fabric, an elastic waistband with an adjustable drawstring (for a comfortable fit), mesh side pockets (for quick sand/water drainage), and an inner pocket for freedom of movement while playing in the"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B096NNCFCB",
-      "title": "New Balance Kid's 990 V6 Sneaker, Black/Silver, 5 Medium US",
-      "image": "https://m.media-amazon.com/images/I/31LYV--G5tL._SL500_.jpg",
-      "price": 36.99,
-      "percentOff": 59,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B096NNCFCB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 89.99,
-      "features": [
-        "Leather upper",
-        "Reflective details throughout the upper"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B07C2Z21X5",
-      "title": "Canon EOS Rebel T7 DSLR Camera EF-S 18-55mm f/3.5-5.6 is II Lens Kit | 24.1 Megapixel CMOS (APS-C) Sensor, Full HD Videos, Built-in Wi-Fi, Beginner Photographers, Digital Camera",
-      "image": "https://m.media-amazon.com/images/I/41ZurL2c2rL._SL500_.jpg",
-      "price": 429,
-      "percentOff": 26,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B07C2Z21X5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 579,
-      "expires": "2026-12-28",
-      "features": [
-        "24.1 Megapixel CMOS (APS-C) sensor with is 100–6400 (H: 12800)",
-        "Built-in Wi-Fi and NFC technology"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B0D16JX7FJ",
-      "title": "Under Armour Men's Freedom Tech Big Flag Logo Shorts, 001 Black, LG",
-      "image": "https://m.media-amazon.com/images/I/3100opyHKCL._SL500_.jpg",
-      "price": 21,
-      "percentOff": 36,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0D16JX7FJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 33,
-      "expires": "2026-12-26",
-      "features": [
-        "Regular Fit: Classic, right-down-the-middle fit: not too tight, not too loose.",
-        "UA Tech fabric is quick-drying, ultra-soft & has a more natural feel"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B0DM5YP22D",
-      "title": "Insta360 Link 2 - PTZ 4K Webcam for PC/Mac, 1/2\" Sensor, AI Tracking, HDR, Streaming Computer Camera with AI Noise-Canceling Mic and Gesture Control for Video Calls, Gaming, Works with Zoom and Teams",
-      "image": "https://m.media-amazon.com/images/I/31q9st-QxJL._SL500_.jpg",
-      "price": 149.99,
-      "percentOff": 25,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0DM5YP22D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 199.99,
-      "features": [
-        "Premium Image Quality: Capture every detail with an impressive 1/2\" sensor, balanced, true-to-life 4K visuals with HDR and exceptional low light performance for quality videos in any light.",
-        "Professional Audio: Experience best-in-class audio with advanced AI noise-canceling algorithms. Filter out unwanted background noise for clear communication, even in busy environments."
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B09YG2KDSR",
-      "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
-      "image": "https://m.media-amazon.com/images/I/41rwvqBV5FL._SL500_.jpg",
-      "price": 61.91,
-      "percentOff": 44,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 109.99,
-      "features": [
-        "Fresh Foam X midsole delivers our most cushioned Fresh Foam experience for incredible comfort",
-        "Synthetic/Mesh Upper with TPU Reinforcement"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B0H94TVP9S",
-      "title": "Acer A740 4K Webcam, Detachable Magnetic Mount, Dual Ai Noise-Canceling Mic | Sony Sensor USB Webcam, PDAF Autofocus, 4K/30fps, 360° Rotation & 90° Tilt, A-to-C Adapter, Switch 2, Teams, Zoom, FaceTime",
-      "image": "https://m.media-amazon.com/images/I/41cPxLYEB5L._SL500_.jpg",
-      "price": 44.99,
-      "percentOff": 25,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0H94TVP9S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 59.99,
-      "expires": "2026-12-28",
-      "features": [
-        "4K UHD & Sony 1/2.8\"\" Sensor — Capture sharp, detailed video with a brand-new Sony 1/2.8-inch image sensor. Enjoy 4K video at 30fps or switch to 2K/1080p at 60fps for smoother streaming, video calls, and content creation with natural colors and fine detail",
-        "Fast PDAF Autofocus — Stay sharp without the distracting focus hunting common with standard webcams. Phase Detection Autofocus quickly locks onto your subject and continuously maintains focus, helping you stay clear and in focus during video calls, streaming, presentations, and recordings"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B0CLBBBBP3",
-      "title": "New Balance Men's Fresh Foam 3000 V7 Molded Baseball Shoe, Black/White, 11 M",
-      "image": "https://m.media-amazon.com/images/I/31Gy6b-wQ0L._SL500_.jpg",
-      "price": 59.98,
-      "percentOff": 37,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0CLBBBBP3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 94.99,
-      "features": [
-        "Fresh Foam midsole cushioning is precision engineered to deliver an ultra-cushioned, lightweight ride",
-        "TPU molded cleat outsole provides superior traction on both turf and natural surfaces"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B0FXFHVL4K",
-      "title": "Cozople Boys Swim Trunks Size 10 Funny Alligator Swim Shorts Quick Dry Summer Beach Boardshorts Hawaiia Bathing Suits with Mesh Lining Swimwear",
-      "image": "https://m.media-amazon.com/images/I/51K+kFKFF3L._SL500_.jpg",
-      "price": 14.24,
-      "percentOff": 25,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0FXFHVL4K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 18.99,
-      "features": [
-        "【Comfortable Wearing Experience】Boys swim trunks feature a quick-drying, tear-resistant outer layer that resists pilling and snags, with a soft, breathable mesh lining that stays smooth and non-irritating wet or dry. The lining shields skin from sand, seawater and pool impurities, while preventing t",
-        "【DESIGN】Boys bathing suit feature reinforced double stitching for durability and tear-resistance. The elastic waist with an adjustable drawstring ensures a secure, comfortable fit during activities. The mesh lining prevents sand from sticking to your boys' delicate skin, while side pockets offer con"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
-      "id": "B0GZ4T5B6S",
-      "title": "RUGGEDBUTTS Boys Performance Hybrid Swim Trunks - Boys Swim Trunks UPF 50+ | Polyester Blend, UPF 50+ Sun Protection, Premium Quality, Quick-Drying Fabric, Machine Washable",
-      "image": "https://m.media-amazon.com/images/I/41fHxy5qk8L._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 47,
-      "category": "Clothing",
-      "url": "https://www.amazon.com/dp/B0GZ4T5B6S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 38,
-      "features": [
-        "UPF 50+ sun protection",
-        "UPF 50+ protects against 98% of harmful UV rays"
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
+      ]
     },
     {
       "id": "B0FJFQJ57B",
@@ -2241,26 +2407,6 @@
       "lastChecked": "2026-12-26T08:29:09.050Z"
     },
     {
-      "id": "B0FDPM6DWH",
-      "title": "Razer BlackShark V3 X HyperSpeed Wireless PS5 Gaming Headset, Black | 50mm Drivers, Cardioid Mic, 2.4 GHz, Bluetooth, Works with PC, Mac, Nintendo Switch, Smartphone, 70 Hr Battery",
-      "image": "https://m.media-amazon.com/images/I/41SrlIYAGUL._SL500_.jpg",
-      "price": 79.99,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0FDPM6DWH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-19",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "features": [
-        "TRIFORCE 50MM DRIVERS GEN-2 — Tuned for improved clarity and positional performance, the Gen-2 drivers not only deliver more powerful audio, but have an improved soundstage to clearly hear every footstep and audio cue",
-        "DETACHABLE HYPERCLEAR CARDIOID 9.9MM MIC — The mic’s unidirectional pickup pattern ensures more voice and less noise, while its detachable design allows for easy removal when not in use"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-26T08:29:09.050Z"
-    },
-    {
       "id": "B0C74GYW3J",
       "title": "FIFINE AmpliGame AM8T XLR/USB Gaming Microphone Set, Dynamic PC Mic | Streaming RGB Mic Kit with Boom Arm Stand, Mute Button, Headphones Jack, for Podcasting Recording Vocal Voice-Over",
       "image": "https://m.media-amazon.com/images/I/41rKkw3TT2L._SL500_.jpg",
@@ -2325,19 +2471,19 @@
       "id": "B09XF23WY2",
       "title": "Lepro Clip on Desk Lamp, LED Reading Light with Clamp, 460LM 5W, Black | 3 Color Modes 10 Brightness, Dimmable, USB Small Desk Light with Gooseneck Swing Arm for Nail, Home Office and Dorm",
       "image": "https://m.media-amazon.com/images/I/31n1Qsepg+L._SL500_.jpg",
-      "price": 17.54,
+      "price": 16.14,
       "originalPrice": 18.99,
-      "percentOff": 8,
+      "percentOff": 15,
       "category": "Home",
       "url": "https://www.amazon.com/dp/B09XF23WY2?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
       "added": "2026-12-25",
+      "expires": "2026-12-27",
       "sample": false,
       "source": "api",
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-26T08:29:09.050Z"
+      ]
     },
     {
       "id": "B0FLKJ7FH7",
@@ -2356,8 +2502,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-26T08:29:09.050Z"
+      "priority": true
     }
   ]
 }
