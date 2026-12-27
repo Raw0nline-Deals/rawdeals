@@ -2,6 +2,403 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B09XF23WY2",
+      "title": "Lepro Clip on Desk Lamp, LED Reading Light with Clamp, 460LM 5W, Black | 3 Color Modes 10 Brightness, Dimmable, USB Small Desk Light with Gooseneck Swing Arm for Nail, Home Office and Dorm",
+      "image": "https://m.media-amazon.com/images/I/31n1Qsepg+L._SL500_.jpg",
+      "price": 17.54,
+      "originalPrice": 18.99,
+      "percentOff": 8,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B09XF23WY2?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
+        "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
+      ]
+    },
+    {
+      "id": "B0GYF7PRYR",
+      "title": "Niceveedi Softbox Lighting Kit, 3000K-6500K LED Photography Lighting with 18” Quick-Release Softbox/Bowens Mount/Cooling System/Remote/Tripod, Video Light for Video Recording/Streaming/Portraits",
+      "image": "https://m.media-amazon.com/images/I/41hlGS-NLzL._SL500_.jpg",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "percentOff": 20,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GYF7PRYR?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
+        "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
+      ]
+    },
+    {
+      "id": "B0FZB78TTK",
+      "title": "TOZO HT3 Hybrid Noise Cancelling Wireless Headphones, 90H Over Ear Headset | Hi Res Audio, AI Voice Assistant, Dual Device Connection, 32 Custom EQs, Built in 5 Mics, ANC, Foldable, Bluetooth 6.0 Pink",
+      "image": "https://m.media-amazon.com/images/I/41S1D+Qi-6L._SL500_.jpg",
+      "price": 33.99,
+      "percentOff": 32,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FZB78TTK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "features": [
+        "[45dB ANC & Hybrid Noise Cancellation] Enjoy unmatched tranquility with Adaptive ANC and Hybrid Noise Cancellation. Four high-sensitivity microphones continuously detect and adapt to your surroundings—whether you're on a noisy subway, airplane, or in a bustling café. A single press restores complete",
+        "[40mm Dynamic Drivers for Premium Sound] Immerse yourself in rich deep bass, clear mids, and crisp highs, all powered by 40mm dynamic drivers. Designed for music, movies, and gaming, these drivers deliver an expansive and detailed audio experience, ensuring you stay fully engaged with every sound."
+      ]
+    },
+    {
+      "id": "B0013OWAEQ",
+      "title": "Now Sports, Whey Protein Isolate 25 g with BCAAs, Vanilla Flavor, 5 lbs",
+      "image": "https://m.media-amazon.com/images/I/41XnVTK1sIL._SL500_.jpg",
+      "price": 117,
+      "percentOff": 41,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0013OWAEQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199.99,
+      "features": [
+        "NOW Sports products are comprehensively tested so you can trust that our products are pure and effective for every level of athletics",
+        "PROTEIN POWDER WITH BCAAs: NOW Whey Protein Isolate is ideal for active individuals. Whey protein is considered to have the highest biological value (BV) of any protein source - superior in essential amino acid content to beef, milk, casein, or soy"
+      ]
+    },
+    {
+      "id": "B0CYDBCSR7",
+      "title": "Clorox Disinfecting Wipes Cleaning Variety Pack, 75 Count, 4 Pack | Kills Cold and Flu Viruses, 100 Plus Surface Safe, Germ Hotspot Disinfectant, Bleach Free, 300 Count, 4 Pack",
+      "image": "https://m.media-amazon.com/images/I/51pS58ExUOL._SL500_.jpg",
+      "price": 12.7,
+      "percentOff": 24,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0CYDBCSR7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 16.79,
+      "features": [
+        "COLD AND FLU SEASON ESSENTIAL: These wipes kill 99.9% of viruses and bacteria (3), including cold and flu viruses, on hard non-porous surfaces when used as directed. Package May Vary",
+        "HOW MUCH MORE DO THEY CLEAN? Each wipe cleans 2x more than the other guys on soap scum for tough messes (1), so you get more clean with every single wipe"
+      ]
+    },
+    {
+      "id": "B09D41WW44",
+      "title": "Melissa & Doug Let's Explore Scavenger Hunt, Indoor & Outdoor Game Set | 80 Double-Sided Cards, Encourages Outdoor Exploration, Builds Observation Skills, Fun Seek-and-Find Gift for Kids Ages 4+",
+      "image": "https://m.media-amazon.com/images/I/51lwmMqcZ3L._SL500_.jpg",
+      "price": 10.41,
+      "percentOff": 53,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B09D41WW44?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 21.99,
+      "features": [
+        "A scavenger hunt game with cards listing 160 items to find both indoors and outdoors",
+        "Includes 80 double-sided item cards, 2 jumbo totes with see-through pockets to display cards, lots of room for collected items, and reusable ID tags, 10-minute timer, collectible medallion"
+      ]
+    },
+    {
+      "id": "B074H5BV1K",
+      "title": "365 by Whole Foods Market, Organic Fusilli Pasta, 16 Ounce",
+      "image": "https://m.media-amazon.com/images/I/41nLmZMenyL._SL500_.jpg",
+      "price": 1.36,
+      "percentOff": 32,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B074H5BV1K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 1.99,
+      "expires": "2027-01-10",
+      "features": [
+        "Organic fusilli pasta made in Italy",
+        "Spiral shape perfect for holding thick or creamy sauces"
+      ]
+    },
+    {
+      "id": "B09BBH7LHJ",
+      "title": "Dickies Women's Dri-Tech Moisture Control Crew Socks Multipack, Black Dotted (6 Pairs), Shoe Size: 9-13",
+      "image": "https://m.media-amazon.com/images/I/51AHzkPiFoL._SL500_.jpg",
+      "price": 11.67,
+      "percentOff": 27,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B09BBH7LHJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.99,
+      "features": [
+        "Moisture Wicking Fibers Keep Feet Dry with Ventilation Channels Engineered for Air Circulation and Moisture Control",
+        "Arch Compression Provides Added Support and Stability"
+      ]
+    },
+    {
+      "id": "B0GR26FDMC",
+      "title": "Carter's Nouveau Khaki 12 M",
+      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
+      "price": 28.48,
+      "percentOff": 32,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0GR26FDMC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "features": [
+        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
+        "Easy-on design for quick, fuss-free wear"
+      ]
+    },
+    {
+      "id": "B0C6N1NLB2",
+      "title": "eKids Bluey Bluetooth Headphones for Kids | Volume Reduced, Wireless Streaming, Built-in Microphone, Adjustable Headband, Rechargeable Battery, School & Travel use",
+      "image": "https://m.media-amazon.com/images/I/41ogbz+3uVL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0C6N1NLB2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.99,
+      "features": [
+        "Bluetooth Headphones for Kids: Connect smartphones, tablets, and computers to wirelessly stream high-quality, kid-friendly stereo sound for entertainment or education. Listen to music, audiobooks, watch movies, TV, YouTube, and more",
+        "Custom Fit: Comfortable headphones feature an adjustable headband and soft ear cushions for a custom fit. These foldable, portable, and rechargeable wireless headphones are ideal for school, gaming, home, and travel"
+      ]
+    },
+    {
+      "id": "B07J6YHRMQ",
+      "title": "Vega Protein + Nutrition Plant-Based Protein Powder, Chocolate, 30 Servings | 20g Plant Protein with Vitamins, Minerals, Greens & Fiber, Gluten-Free, Vegan, No Added Sugar Drink Mix",
+      "image": "https://m.media-amazon.com/images/I/41tDWVjRcYL._SL500_.jpg",
+      "price": 35.81,
+      "percentOff": 34,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B07J6YHRMQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 53.99,
+      "features": [
+        "Chocolate Daily Nutrition: 20g of plant-based protein plus at least 25% of the Daily Value of 11 vitamins and minerals in every scoop to help you start your day strong",
+        "Greens, Fruits & Veggies: Kale, spinach, broccoli, spirulina, quinoa sprout and marine algae plus a fruit and vegetable extract blend bring plant-based nutrition to every scoop"
+      ]
+    },
+    {
+      "id": "B0FK1P8K4N",
+      "title": "Barbie Bubble Sparkle Mermaid Doll including Color Streaked Hair | with Bubble-Making Feature and Solution, Tray and Hairbrush, Plus Long, Color-Streaked Blonde Hair",
+      "image": "https://m.media-amazon.com/images/I/31EMuWJUcDL._SL500_.jpg",
+      "price": 16.99,
+      "percentOff": 32,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0FK1P8K4N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.97,
+      "features": [
+        "Inspire seaside stories and bubble-filled fun with Barbie Bubble Sparkle Mermaid doll!",
+        "Barbie doll's bubble-making tail fin is easy to activate -- pour the bubble solution into the tray (both included), dip her tail fin in and pull the seashell-shaped tab…"
+      ]
+    },
+    {
+      "id": "B074H5ZHFH",
+      "title": "365 by Whole Foods Market, Organic Penne Rigate, 16 Ounce",
+      "image": "https://m.media-amazon.com/images/I/41saS8lFNmL._SL500_.jpg",
+      "price": 1.6,
+      "percentOff": 20,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B074H5ZHFH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 1.99,
+      "expires": "2027-01-10",
+      "features": [
+        "16 oz organic penne rigate",
+        "Premium Italian pasta made from organic durum wheat semolina"
+      ]
+    },
+    {
+      "id": "B0GR27VHPV",
+      "title": "Carter's Nouveau Khaki 5 M",
+      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
+      "price": 28.36,
+      "percentOff": 32,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0GR27VHPV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "features": [
+        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
+        "Easy-on design for quick, fuss-free wear"
+      ]
+    },
+    {
+      "id": "B0CH1RQXQ1",
+      "title": "Jocko Fuel Whey Protein Powder, Chocolate Milkshake | 26 Servings | 22g Clean, High Protein | Digestive Enzymes & Probiotics Aid Digestion | No Sugar Added & Low Carb | Essential Aminos Acids",
+      "image": "https://m.media-amazon.com/images/I/41QdTIZiwzL._SL500_.jpg",
+      "price": 34.99,
+      "percentOff": 30,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0CH1RQXQ1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2027-01-10",
+      "features": [
+        "JOCKO MÖLK: Designed and engineered with a time-release blend of whey concentrate, whey isolate, micellar casein, and egg. This whey isolate protein powder slowly digests in your system and fuels muscle growth and recovery all day long.",
+        "AMINO ACIDS: Blended with a plethora of amino acids, the building blocks of protein, these components help your body with building muscle and regulating immune function."
+      ]
+    },
+    {
+      "id": "B0GR2DR27L",
+      "title": "Carter's Nouveau Khaki 6 M",
+      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
+      "price": 29.2,
+      "percentOff": 30,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0GR2DR27L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "features": [
+        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
+        "Easy-on design for quick, fuss-free wear"
+      ]
+    },
+    {
+      "id": "B0013OWAB4",
+      "title": "Now Sports, Whey Protein Isolate 24 g with BCAAs, Unflavored Powder, 1.2 lb",
+      "image": "https://m.media-amazon.com/images/I/416pLURwa6L._SL500_.jpg",
+      "price": 44.14,
+      "percentOff": 29,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0013OWAB4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 61.99,
+      "features": [
+        "NOW Sports products are comprehensively tested so you can trust that our products are pure and effective for every level of athletics",
+        "PROTEIN POWDER WITH BCAAs: Whey Protein Isolate is a high-quality protein that is both bioavailable and easily digested"
+      ]
+    },
+    {
+      "id": "B0GR2FYVVR",
+      "title": "Carter's Nouveau Khaki 11 M",
+      "image": "https://m.media-amazon.com/images/I/41IC6IbFo0L._SL500_.jpg",
+      "price": 32.58,
+      "percentOff": 22,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0GR2FYVVR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42,
+      "features": [
+        "Hook-and-loop closure with elastic laces for a secure, adjustable fit",
+        "Easy-on design for quick, fuss-free wear"
+      ]
+    },
+    {
+      "id": "B00KYKLQ3Q",
+      "title": "Now Sports, Whey Protein Concentrate 24 g, Unflavored Powder, 1.5 lbs",
+      "image": "https://m.media-amazon.com/images/I/41c-cXAP2fL._SL500_.jpg",
+      "price": 33.9,
+      "percentOff": 25,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B00KYKLQ3Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 44.99,
+      "features": [
+        "NOW Sports products are comprehensively tested so you can trust that our products are pure and effective for every level of athletics",
+        "WHEY CONCENTRATE PROTEIN POWDER WITH BCAAs: Whey Protein Concentrate is a high-quality protein that is both bioavailable and easily digested"
+      ]
+    },
+    {
+      "id": "B079J12G8G",
+      "title": "Vega All in One Nutrition Organic Protein, French Vanilla, 43 Servings | 20g Organic Plant Protein Meal Replacement with Probiotics, Fiber & Greens, Gluten-Free, Vegan, No Added Sugar",
+      "image": "https://m.media-amazon.com/images/I/412kEjwcHOL._SL500_.jpg",
+      "price": 74.99,
+      "percentOff": 25,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B079J12G8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "French Vanilla Daily Nutrition: Each scoop delivers 20g of organic plant protein with fiber, probiotics, greens and vitamin C to support the immune system in one easy mix*",
+        "Gut-Friendly Formula: 6g of fiber and 1 billion CFU of probiotics per serving help support digestive health, using Bacillus subtilis that stays active on the shelf*"
+      ]
+    },
+    {
+      "id": "B0D8MBS6XX",
+      "title": "Atkins Strong High Protein Shake, Milk Chocolate, 30g Protein, 7g Prebiotic Fiber, 1g Sugar, GLP-1 Support, Muscle & Gut Health Support Complex, 12 Count",
+      "image": "https://m.media-amazon.com/images/I/51niypFINgL._SL500_.jpg",
+      "price": 23.14,
+      "percentOff": 25,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0D8MBS6XX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 30.99,
+      "features": [
+        "HIGH PROTEIN SHAKES – Get 30g protein in these ready-to-drink protein shakes, supporting your nutrition goals and making them a great choice for those on a low carb weight loss journey",
+        "MUSCLE + GUT HEALTH SUPPORT COMPLEX. Sustained absorption protein helps maintain lean muscle and support muscle health**, while prebiotic f iber helps support healthy digestion. Together, they work to keep you feeling full and energized throughout the day."
+      ]
+    },
+    {
+      "id": "B0G1CQMFTC",
+      "title": "Equip Prime Chocolate Mint Protein Powder - Gut-Friendly, No Sugar Protein Shake Powder with Grass-Fed Beef & Natural Collagen - Rich & Creamy Mix - 21g Per Serving - Whey & Dairy-Free (30 Scoops)",
+      "image": "https://m.media-amazon.com/images/I/41PQDRgwwGL._SL500_.jpg",
+      "price": 50.99,
+      "percentOff": 25,
+      "category": "Drinks",
+      "url": "https://www.amazon.com/dp/B0G1CQMFTC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-27",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 67.99,
+      "features": [
+        "Zero-Sugar Grass-Fed Beef Protein: Prime Protein delivers 21g of complete protein from grass-fed beef isolate, including all nine essential amino acids. A real-food protein powder alternative to whey built without dairy, gluten, or soy. Our zero-sugar formula is delicately sweetened with stevia, so",
+        "Gut-Friendly & Clean: Made from grass-fed beef, Prime Protein incorporates naturally occurring collagen and gelatin for a more complete alternative to typical protein powders. Free from gums, sugar alcohols, and artificial flavors, it's a bloat-free, clean protein powder option for sensitive digesti"
+      ]
+    },
+    {
       "id": "B0HNS6QX8G",
       "title": "Motast 2.4GHz Wireless Gaming Headset for PC PS5 PS4 Switch,80Hrs, BT6.0 | 7.1 Surround Sound Gaming Headphones with 50mm Drivers, ENC Noise Canceling Mic, RGB Light, 263g Lightweight Over Ear Headset",
       "image": "https://m.media-amazon.com/images/I/41lbboF83fL._SL500_.jpg",
@@ -19,8 +416,7 @@
         "Dual Wireless 4-in-1 Connection Ways & Multi-platform Compatibility: Switch between 2.4GHz wireless, Bluetooth6.0, USB and 3.5mm wired modes for maximum flexibility. Whether you prefer the freedom of a wireless gaming headset or the stability of a wired gaming headset, this dual connection setup ada",
         "Hear Every Move with 7.1 Surround Sound and 50mm Drivers: Dominate every battle that G6-A wireless game headset with immersive virtual 7.1 surround sound and powerful 50mm drivers. Enhanced directional audio helps you locate footsteps, enemy movements, reloads and gunfire faster, giving FPS, RPG and"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-27T08:35:43.574Z"
+      "priority": true
     },
     {
       "id": "B07FK4C5YX",
@@ -346,8 +742,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
+      ]
     },
     {
       "id": "B00YXO5U40",
@@ -1211,8 +1606,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-27T08:35:43.574Z"
+      "priority": true
     },
     {
       "id": "B0752ZJ5LF",
@@ -1312,8 +1706,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-27T08:35:43.574Z"
+      "priority": true
     },
     {
       "id": "B0F1C7PJZR",
@@ -1798,122 +2191,6 @@
       "lastChecked": "2026-12-27T08:35:43.574Z"
     },
     {
-      "id": "B0HLL8FK69",
-      "title": "Ordtop 2.4GHz Wireless Gaming Headset for PS5/PS4/PC/Switch, 45H RGB Lights | Gaming Headphones with ENC Mic, 7.1 Surround Sound, 40mm Drivers, <20ms Low Latency, 276g Lightweight, Memory Foam 2026",
-      "image": "https://m.media-amazon.com/images/I/41jkrL4MsXL._SL500_.jpg",
-      "price": 59.99,
-      "percentOff": 40,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HLL8FK69?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "features": [
-        "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
-        "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0GY419LSK",
-      "title": "Bemkiru 7-in-1 USB C Hub, Magnetic Compact Hub for Laptop, 4K HDMI, 100W PD | Magnetic Body, Built-in Cable Storage, 4K@60Hz HDMI, 100W PD, SD/TF 3.0 Reader, One-Touch Display Off, Travel-Ready",
-      "image": "https://m.media-amazon.com/images/I/412-jafTeiL._SL500_.jpg",
-      "price": 23.99,
-      "percentOff": 40,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0GY419LSK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "features": [
-        "【𝗖𝗼𝗺𝗽𝗮𝗰𝘁 𝗠𝗮𝗴𝗻𝗲𝘁𝗶𝗰 𝗗𝗲𝘀𝗶𝗴𝗻 𝘄𝗶𝘁𝗵 𝗖𝗮𝗯𝗹𝗲 𝗦𝘁𝗼𝗿𝗮𝗴𝗲】Keep your setup clean wherever you work. This compact usb c hub attaches to compatible with MagSafe-compatible devices. While the built-in cable storage keeps the attached USB-C cable neatly tucked away. An included adh",
-        "【𝟰𝗞 𝟲𝟬𝗛𝘇 𝗛𝗗𝗠𝗜 𝘄𝗶𝘁𝗵 𝗢𝗻𝗲-𝗧𝗼𝘂𝗰𝗵 𝗗𝗶𝘀𝗽𝗹𝗮𝘆 𝗢𝗳𝗳】Connect to a monitor, TV, or projector with resolution up to 4K at 60Hz for presentations, extended workspaces, streaming, and gaming. Press the dedicated button to quickly turn off the HDMI display when privacy is needed, then"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0DJDZG9KJ",
-      "title": "Razer Barracuda X Chroma, Wireless RGB Multi-Platform Gaming Headset, Black | 70-Hour Battery, 40mm Drivers, HyperClear Mic, 2.4GHz, Bluetooth 5.3, For PC, Mac, PS5, Switch 2, Smartphone",
-      "image": "https://m.media-amazon.com/images/I/31pLlwPLsSL._SL500_.jpg",
-      "price": 99.99,
-      "percentOff": 23,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0DJDZG9KJ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 129.99,
-      "features": [
-        "SEAMLESSLY SWITCH BETWEEN DEVICES – Move from PC or console gaming to mobile calls instantly with Razer SmartSwitch Dual Wireless, allowing simultaneous 2.4 GHz and Bluetooth pairing for uninterrupted gaming, streaming, and everyday use",
-        "STAY COMFORTABLE THROUGH LONG SESSIONS – Enjoy all-day gaming and commuting with a lightweight 285 g ergonomic design featuring breathable memory foam ear cushions, adjustable headband support, and swiveling earcups for a secure fit"
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0DWZ3GFSH",
-      "title": "Puma Men's Softride Frequence Shoes, Clyde Royal-Navy-Warm White AH25, 10",
-      "image": "https://m.media-amazon.com/images/I/41VC98rYtYL._SL500_.jpg",
-      "price": 54.95,
-      "percentOff": 31,
-      "category": "Shoes",
-      "url": "https://www.amazon.com/dp/B0DWZ3GFSH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 80,
-      "features": [
-        "SUPERIOR CUSHIONING: Featuring SOFTRIDE technology, these shoes provide exceptional cushioning and comfort for all-day wear.",
-        "INNOVATIVE DESIGN: The Frequence negative space design language amplifies the cushioning effect, enhancing overall comfort and support."
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0H9CMCCLB",
-      "title": "UANTIN USB C Hub, 7 in 1 Multiport Adapter for Laptop/Mac Type C Devices | USBC Adapter with 4K HDMI Dongle, 100W PD, Card Reader, 3 USB-A, Docking Station for MacBook Neo, Dell, HP, ASUS (Indigo)",
-      "image": "https://m.media-amazon.com/images/I/41VAO3PTY+L._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 38,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0H9CMCCLB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 15.99,
-      "features": [
-        "【7-in-1 Mass Expansion】USB C hub for laptops easily expands USB-C/Thunderbolt 3-4 ports into 1 HDMI port, 3 USB-A ports, 1 SD/TF card reader slot, and 1 USB-C PD port, providing excellent connectivity to meet all of your expansion needs at the same time, and greatly improving work efficiency.",
-        "【4K Visual Feast - USB C to HDMI Hub】Easily connect 4K@30Hz HD video to any monitor, TV or projector by mirroring or expanding the screen with the USB Type C to HDMI adapter. Compatible with 1080p@120Hz high refresh rate, the clear and smooth video transmission will bring the ultimate viewing experi"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0F7X7JK3Q",
-      "title": "MechLands Aula F108 100% Wireless Gaming Keyboard, Full Size Custom Gasket Mechanical Keyboard, 4000mAh Battery, Programmable 108 Keys, Hot-Swappable, for Win/Mac (Black Gradient)",
-      "image": "https://m.media-amazon.com/images/I/41tL2t2VZWL._SL500_.jpg",
-      "price": 64.99,
-      "percentOff": 35,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0F7X7JK3Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "features": [
-        "【100% Layout for Work & Game】Offering the same smooth acoustics and outstanding functionality as the F75, the F108 is a full size mechanical keyboard designed with an improved layout. Its 108 anti-ghosting keys provide superior accuracy and flexible control options, making it well-suited for multita",
-        "【3 Modes Wireless & 4000mAh Battery】Equipped with an impressive 4000mAh rechargeable battery, the F108 wireless keyboard delivers double the power of typical gaming keyboards, enabling up to 100 hours of uninterrupted gameplay without backlights. Its adaptable Bluetooth mode allows for quick switchi"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
       "id": "B07QLNYBG9",
       "title": "Logitech for Creators Blue Yeti Nano USB Microphone for Gaming, Streaming, Podcasting, Twitch, YouTube, Discord, Recording for PC and Mac, Plug & Play -Blackout",
       "image": "https://m.media-amazon.com/images/I/31iHEugSZ6L._SL500_.jpg",
@@ -1921,7 +2198,7 @@
       "percentOff": 48,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B07QLNYBG9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
+      "added": "2026-12-27",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -1929,141 +2206,7 @@
       "features": [
         "Legendary Blue broadcast sound: Yeti Nano features 2 custom mic capsules to give your voice exceptional presence and detail for professional-level recording and streaming",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B06XXL2H6F",
-      "title": "RIITOP Short USB 3.0 Extension Cable USB-A Extender Male to Female 5Gbps (1FT,2-Pack)",
-      "image": "https://m.media-amazon.com/images/I/41U-nILKoQL._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 29,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B06XXL2H6F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 13.99,
-      "features": [
-        "Enjoy SuperSpeed USB 3.0 data transfer rate up to 5 Gbps, 10x faster than USB 2.0",
-        "Thick Cable (OD=6.0mm) with AWG#28 wires."
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0F6XTH9ZX",
-      "title": "MechLands Aula F75 PRO 75% Wireless Gaming Keyboard, Gasket Mechanical Custom Keyboard with Five-Layer Padding, BT/2.4GHz/USB-C, Hot Swappable, Knob, RGB, Reaper Switches (Gradient Black)",
-      "image": "https://m.media-amazon.com/images/I/415ziHmPCfL._SL500_.jpg",
-      "price": 55.99,
-      "percentOff": 30,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0F6XTH9ZX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 79.99,
-      "features": [
-        "【Compact 75% Layout & Ergonomic Gasket Structure】 Embrace a more efficient workspace with the F75 Pro keyboard, which offers full capabilities while taking up 25% less room on your desk, making it perfect for those who use dual monitors or enjoy gaming. This groundbreaking gasket-mounted structure u",
-        "【Tri-Mode Connectivity & 4000mAh Battery】 With support for BT 5.0, 2.4GHz wireless, and USB wired connections, the AULA F75 Pro wireless mechanical keyboard can connect to five devices at once and switch seamlessly via shortcut keys or a side button. It's perfect for maintaining a tidy wireless envi"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0G4TQHFW5",
-      "title": "20FT USB C Cable Long,USBC 3.2 Gen 2 Charge/Data/Video Cord(100W,10Gbps,4K) | C to C Fast Charging/Data/Display Cable for Portable Monitor,iPhone 15/16/17,MacBook Neo/Pro/Air,iPad Pro/Air,Galaxy,Macmini",
-      "image": "https://m.media-amazon.com/images/I/410jgnq-nWL._SL500_.jpg",
-      "price": 22.49,
-      "percentOff": 25,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0G4TQHFW5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "【FULL‑FEATURED USB‑C CABLE 20FT WITH E‑MARKER】Use this 20FT USB-C 3.2 gen 2 cable to link your laptop or tablet to a USB‑C hub or docking station and still enjoy up to 100W PD charging, 10Gbps data transfer and 4K@60Hz video output; the extra‑long length lets you place your dock, monitor and accesso",
-        "【100W FAST CHARGING FOR LAPTOPS & TABLETS, EVEN OUTDOORS】Long USB C cable fast charging 100w delivers up to 100W PD, ideal for MacBook and USB‑C laptops/tablets; the extra‑long 20FT length lets you comfortably use your device on the sofa, in bed or outside while connected to a wall charger or portab"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0HD76XXV5",
-      "title": "YUNZII IF75 QMK VIA Wireless Mechanical Keyboard(Pink,Candy Switch) | 75% Gaming Keyboard with TFT Screen and Knob, 8000mAh, BT/2.4GHz/USB, RGB, NKRO Hot-Swap, Gasket Mount Keybaord for Mac/Win",
-      "image": "https://m.media-amazon.com/images/I/41b9E5D1hOL._SL500_.jpg",
-      "price": 63.74,
-      "percentOff": 25,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HD76XXV5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 84.99,
-      "features": [
-        "75% Keyboard with Screen & Knob: The wireless mechanical keyboard YUNZII IF75 is fitted with a fully customizable full‑color TFT display to show battery status, time, GIFs and custom photos. Its multi‑function knob enables quick volume control and customizable function, offering satisfying tactile f",
-        "QMK/VIA Keyboard with 16.8M RGB Lighting: The wireless IF75 custom keyboard with screen supports QMK/VIA open‑source firmware for in‑depth customization. Remap keys, set up macros, configure layers and implement advanced automation to tailor your keyboard exactly to your workflow. Equipped with 16.8"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0BS8GL2Q8",
-      "title": "SmartQ H302 4-Port 3.0 Hub with 2ft Long Cable, Multi-Port Expander with Type-C Charging, Fast Data Transfer Splitter for Laptop, Compatible with Windows PC, Mac, Printer, Mobile HDD",
-      "image": "https://m.media-amazon.com/images/I/41Fgmkbb3NL._SL500_.jpg",
-      "price": 9.99,
-      "percentOff": 23,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B0BS8GL2Q8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 12.99,
-      "features": [
-        "Multiple USB Ports: This USB hub is equipped with four USB 3.0 ports, allowing you to expand the number of USB ports available on your computer. It's an excellent solution for laptops or desktops with limited built-in USB ports.",
-        "Extended Cable Length: The included 2 ft extended cable provides flexibility and convenience when connecting your devices. This extra length allows you to place the hub in a more accessible or convenient location on your desk."
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0FG8DKV2N",
-      "title": "CORSAIR K55 CORE TKL RGB Gaming Keyboard – Black | QWERTY NA, Tenkeyless, 8-Zone RGB, Quiet Membrane Keys, Spill Resistant, Media Keys, 1000Hz Polling",
-      "image": "https://m.media-amazon.com/images/I/416D3R--ARL._SL500_.jpg",
-      "price": 34.99,
-      "percentOff": 22,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0FG8DKV2N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 44.99,
-      "features": [
-        "More Room to Make Big Plays: A compact, space-saving layout designed to give players more room for sweeping mouse movements that can lead to big wins.",
-        "Eight Zone RGB Backlighting: Create personalized lighting as dazzling as your clutch plays with 8 zones of brilliant RGB lighting."
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0HCNSGNDR",
-      "title": "TaskTurbo T91 75% Gaming Keyboard, Pink Creamy Cute Silent Wired Keyboard | RGB Backlit,Dedicated Multimedia Button,USB,Quiet Membrane Keyboard,Anti-Ghosting No-Conflict 81 Keys with Mechanical Feel",
-      "image": "https://m.media-amazon.com/images/I/41yjMNNJg6L._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HCNSGNDR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.99,
-      "features": [
-        "75% Compact Design:T91 usb keyboard uses an 81-key compact layout,and saves space for your mouse and other desktop accessories.This mini keyboard is great for both work and gaming,and it's more easier to carry around and put into the backpack.",
-        "Silent Membrane Keyboard:Typing without the noise. The quiet keyboard has soft, quiet keystrokes with no loud \"click\" sound, making them perfect for offices, libraries, dorms, and any other places where you need to keep things quiet.They reduce noise with sound-dampening technology to make sure you"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
+      ]
     },
     {
       "id": "B0GX5XQG45",
@@ -2080,8 +2223,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
+      ]
     },
     {
       "id": "B0FJFQJ57B",
@@ -2231,7 +2373,7 @@
       "percentOff": 50,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00N1YPXW2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
+      "added": "2026-12-27",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2239,28 +2381,7 @@
       "features": [
         "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
-    },
-    {
-      "id": "B0CTJ8BSWN",
-      "title": "Shure MV7+ USB-C & XLR Podcast Dynamic Mic with Stand - Black | OBS-Certified USB-C and XLR Dynamic mic with Stand, LED Touch Panel, auto Level and pop Filter for podcasting",
-      "image": "https://m.media-amazon.com/images/I/212+jXZ4iZL._SL500_.jpg",
-      "price": 255,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0CTJ8BSWN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-20",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 319,
-      "expires": "2026-12-31",
-      "features": [
-        "OBS CERTIFIED MICROPHONE: The MV7+ dynamic microphone delivers top-tier audio with seamless OBS integration. Voice Isolation Technology and built-in DSP ensure crystal-clear sound for podcasting, live streaming, YouTube, and content creation.",
-        "LED TOUCH PANEL WITH MUTE CONTROL: Customize your mic with a multi-color LED touch panel and choose from 16.8 million hues, monitor levels, or enable pulse effects. Tap anywhere to instantly mute during streaming, gaming, or recording sessions."
-      ],
-      "lastChecked": "2026-12-27T08:35:43.574Z"
+      ]
     },
     {
       "id": "B0C74GYW3J",
@@ -2340,8 +2461,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-27T08:35:43.574Z"
+      "priority": true
     }
   ]
 }
