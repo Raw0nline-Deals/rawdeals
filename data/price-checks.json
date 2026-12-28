@@ -1,40 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-11-27T23:46:18.555Z",
-      "checked": 147,
-      "unchanged": 145,
-      "updated": 2,
-      "removed": 0,
-      "unavailable": 0,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B07KXQX3S3",
-          "title": "SANDISK 128GB microSD Card, Super Mario Super Mushroom Edition | Officially Licensed for Nintendo-Switch, UHS-I, Up to 100MB/s Read Speeds - SDSQXAO-128G-GNCZN",
-          "url": "https://www.amazon.com/dp/B07KXQX3S3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 49.99,
-          "newPrice": 49.11,
-          "oldPercentOff": 23,
-          "newPercentOff": 24,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0DP2PJCHR",
-          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
-          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 132.95,
-          "newPrice": 130.96,
-          "oldPercentOff": 22,
-          "newPercentOff": 23,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 15
-    },
-    {
       "checkedAt": "2026-11-28T02:47:50.177Z",
       "checked": 147,
       "unchanged": 143,
@@ -9209,6 +9175,51 @@
           "newPrice": 67.25,
           "oldPercentOff": 33,
           "newPercentOff": 33,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 13
+    },
+    {
+      "checkedAt": "2026-12-28T02:42:44.908Z",
+      "checked": 123,
+      "unchanged": 120,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0BQD5K9HB",
+          "title": "hand2mind Numberblock Four and the Terrible Twos, 3 Pieces, Ages 3+ | Cartoon Action Figure Set, Toy Figures, Play Figure Playsets, Small Figurines for Kids, Number Toys, Math Toys for Kids 3-5",
+          "url": "https://www.amazon.com/dp/B0BQD5K9HB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 7.99,
+          "newPrice": null,
+          "oldPercentOff": 38,
+          "newPercentOff": null,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B00755F9Z4",
+          "title": "Hario V60 Drip Coffee Decanter, 700ml, Black",
+          "url": "https://www.amazon.com/dp/B00755F9Z4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 22.35,
+          "newPrice": 22.25,
+          "oldPercentOff": 27,
+          "newPercentOff": 27,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FP1TRW4L",
+          "title": "HyperX Cloud III Wired Gaming Headset for PC, PS5, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | 53mm Drivers | Ultra-Clear 10mm Mic | Memory Foam | Durable Frame",
+          "url": "https://www.amazon.com/dp/B0FP1TRW4L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.25,
+          "newPrice": 68.39,
+          "oldPercentOff": 33,
+          "newPercentOff": 32,
           "action": "updated",
           "reason": "price changed"
         }
