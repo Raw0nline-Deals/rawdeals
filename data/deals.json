@@ -2,6 +2,383 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0GYF7PRYR",
+      "title": "Niceveedi Softbox Lighting Kit, 3000K-6500K LED Photography Lighting with 18” Quick-Release Softbox/Bowens Mount/Cooling System/Remote/Tripod, Video Light for Video Recording/Streaming/Portraits",
+      "image": "https://m.media-amazon.com/images/I/41hlGS-NLzL._SL500_.jpg",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "percentOff": 20,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GYF7PRYR?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
+        "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
+      ]
+    },
+    {
+      "id": "B07MWQBMDR",
+      "title": "Apogee Hype Mic - USB Microphone with Analog Compression for Capturing Vocals and Instruments, Streaming, Podcasting, and Gaming",
+      "image": "https://m.media-amazon.com/images/I/411gMxKJt4L._SL500_.jpg",
+      "price": 149,
+      "percentOff": 63,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B07MWQBMDR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 399,
+      "features": [
+        "FIRST TAKE: First Take is a free podcast recording application that allows you to connect up to 4 different Apogee mics to a single computer or USB Hub. Get set up in seconds and instantly hear your recordings once you're finished. Recording a podcast has never been easier.",
+        "PODCAST READY: HypeMic is the only USB Microphone with a built-in analog compressor which helps your voice jump through the speaker. Ever wondered how some of your favorite podcast hosts sound so present. It’s because of compression that is usually done in post-production. With HypeMic, you don’t ha"
+      ]
+    },
+    {
+      "id": "B0035BTQ06",
+      "title": "Scott Shop Towels Original, 55 Towels/Roll, 12 Rolls/Case",
+      "image": "https://m.media-amazon.com/images/I/41lQiJAHiGL._SL500_.jpg",
+      "price": 34.8,
+      "percentOff": 37,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0035BTQ06?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 54.99,
+      "features": [
+        "55 Towels/Roll; 12 Rolls of Scott Shop Towels Original/Case; 660 Towels/Case; Original Blue Shop Towels; 9.4\"x11\" sheets",
+        "These multi-purpose blue shop towels are designed for cleaning up grease, absorbing liquids, oils and spills in automotive repair shops and garages"
+      ]
+    },
+    {
+      "id": "B00000IV35",
+      "title": "Five Crowns Rummy Style Card Game for Kids and Adults, Family Game Night | Unique Twist on Classic Rummy, Travel Games, Holiday Game, Playing Cards, Award-Winning, Holiday Gift",
+      "image": "https://m.media-amazon.com/images/I/51LOnrPPuoL._SL500_.jpg",
+      "price": 7.87,
+      "percentOff": 47,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B00000IV35?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 14.99,
+      "features": [
+        "FAMILY CARD GAME: It’s a unique twist on the classic rummy card game. A fifth suit of stars makes Five Crowns even more exciting than other family card games",
+        "EASY TO LEARN GAME: Make books and runs, knowing when to play your cards. But tread carefully! Rotating wild cards can change your luck in an instant"
+      ]
+    },
+    {
+      "id": "B0GGMXM2L6",
+      "title": "REESE’S Peanut Butter Candy Variety Pack, Bulk Candy Bars, 18ct​ | 18 Individually Wrapped Full Size Candy Bars for Parties, Sharing & Movie Night Snacks​",
+      "image": "https://m.media-amazon.com/images/I/51R92g5tvnL._SL500_.jpg",
+      "price": 20.5,
+      "percentOff": 20,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B0GGMXM2L6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 25.52,
+      "features": [
+        "18 FULL SIZE CANDY BARS: Peanut butter chocolate candy variety pack with REESE’S Peanut Butter Cups, REESE’S PIECES, REESE’S Big Cup Caramel, REESE’S TAKE 5 and REESE’S NUTRAGEOUS chocolate bars​",
+        "BULK CANDY INDIVIDUALLY WRAPPED: Enjoy this candy variety pack with peanut butter and milk chocolate candy during parties, game nights and movie marathons​"
+      ]
+    },
+    {
+      "id": "B0DG99STHP",
+      "title": "Bioworld Minecraft Characters & Icons Adult 5-Pair Crew Socks | Officially licensed video game merch, soft polyester-spandex stretch, everyday wear, stocking stuffer for gamers",
+      "image": "https://m.media-amazon.com/images/I/51H3W8zyI-L._SL500_.jpg",
+      "price": 14.99,
+      "percentOff": 25,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0DG99STHP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "Fan-Favorite Design: Celebrate Minecraft with this Characters & Icons Adult 5-Pair Crew Socks.",
+        "Classic Fit: Easy to pair with sneakers, boots or slippers for everyday wear and lounging."
+      ]
+    },
+    {
+      "id": "B07XSGT6CM",
+      "title": "New Balance Men's 460 V3 Umpire Baseball Shoe, MLB Black/Black, 15 XW US",
+      "image": "https://m.media-amazon.com/images/I/31aE4YvgNlL._SL500_.jpg",
+      "price": 92.01,
+      "percentOff": 46,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B07XSGT6CM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 169.99,
+      "features": [
+        "Abzorb Cushioning in the midfoot provides exceptional shock absorption",
+        "Lightweight EVA (Ethyl Vinyl Acetate) midsole provides flexible lightweight impact absorption"
+      ]
+    },
+    {
+      "id": "B0HDL172WW",
+      "title": "Goodluck 200 Pcs Christmas Santa Claus Disposable Paper Hand Towels for Bathroom, 2-Ply Soft Absorbent Holiday Guest Napkins for Christmas Party, Dinner, Kitchen and Guest Room",
+      "image": "https://m.media-amazon.com/images/I/51RTWpER02L._SL500_.jpg",
+      "price": 13.99,
+      "percentOff": 36,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0HDL172WW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 21.99,
+      "features": [
+        "Goodluck 200PC 2-Ply Paper",
+        "SOFT & ABSORBENT 2-PLY PAPER: Crafted from premium 2-ply paper, these disposable bathroom hand towels offer a soft feel and dependable absorbency for drying hands. The durable paper provides a comfortable guest experience while maintaining a neat and festive appearance."
+      ]
+    },
+    {
+      "id": "B0H433QGS8",
+      "title": "Exploding Kittens Sell Me a Sasquatch, 2-6 Players, Age 10+ Strategy Game | We've cornered the market on betrayal. Bluff, negotiate, and outsmart your friends in this Planet Money strategy game",
+      "image": "https://m.media-amazon.com/images/I/41PejgcSGqL._SL500_.jpg",
+      "price": 10.59,
+      "percentOff": 47,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0H433QGS8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "Finally, a game where streetsmarts and strategy merge. Can you tell an amazing deal from a hoax? As the buyer, you'll have to suss out how each of your friends is trying to scam you. Is an offer too good to be true, or is that what they want you to think? Choose the deal with the most points-scoring",
+        "Designed with NPR's Planet Money, this party game is all about timing, trickery and crafting deals that are just tempting enough. Your success in this market depends on how well you can read your friends . . . and if you can fool them! A lively choice for Christmas party games and holiday gatherings"
+      ]
+    },
+    {
+      "id": "B09YG2KDSR",
+      "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+      "image": "https://m.media-amazon.com/images/I/41rwvqBV5FL._SL500_.jpg",
+      "price": 61.89,
+      "percentOff": 44,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 109.99,
+      "features": [
+        "Fresh Foam X midsole delivers our most cushioned Fresh Foam experience for incredible comfort",
+        "Synthetic/Mesh Upper with TPU Reinforcement"
+      ]
+    },
+    {
+      "id": "B0DQYR6X8R",
+      "title": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
+      "image": "https://m.media-amazon.com/images/I/51FgIkrPypL._SL500_.jpg",
+      "price": 6.97,
+      "percentOff": 28,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0DQYR6X8R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.69,
+      "features": [
+        "Pack contains 2 Triple Rolls of white Bounty Select-A-Size Paper Towels",
+        "2 Triple Rolls = 6 Regular Rolls"
+      ]
+    },
+    {
+      "id": "B0CST7L75W",
+      "title": "Large 23 inches Horse Racing Board Game Foldable Horse Race Board Game with 11 Metal Horses 2 Dice 2 Decks of Cards and 100PCS Chip (Brown)",
+      "image": "https://m.media-amazon.com/images/I/51fHt8BX0SL._SL500_.jpg",
+      "price": 47.99,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0CST7L75W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 59.99,
+      "features": [
+        "[23 Inches Wooden Horse racing Board Game] Large size with 23 x 12 inches. The board is made of wood, the surface of the game board is coated with a waterproof layer that prevents deformation and corrosion",
+        "[Foldable Horse Racing Board] Foldable horse racing board game with storage function. The foldable feature reduces the size of this chessboard by half when folded, and it can also be transformed into a storage box. All the game accessories can be placed inside this box, making it very convenient for"
+      ]
+    },
+    {
+      "id": "B0BJ7KZ5P8",
+      "title": "New Balance Men's FuelCell 4040 V7 Metal Baseball Shoe, Raincloud/Optic White, 14 W",
+      "image": "https://m.media-amazon.com/images/I/31kK+GxsKYL._SL500_.jpg",
+      "price": 67.83,
+      "percentOff": 38,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0BJ7KZ5P8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 109.99,
+      "features": [
+        "FuelCell foam delivers a propulsive feel to help drive you forward",
+        "Vacuum pressed upper for a sleek look and long-lasting performance"
+      ]
+    },
+    {
+      "id": "B0G22HTXCG",
+      "title": "Viva Signature Cloth Paper Towels, 2 Family Triple, 141 Sheets per Roll | Task Size, Cloth-Like Towels, Soft, Absorbent, Durable",
+      "image": "https://m.media-amazon.com/images/I/419LzxOiDYL._SL500_.jpg",
+      "price": 5.44,
+      "percentOff": 27,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0G22HTXCG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 7.41,
+      "features": [
+        "WHAT'S INCLUDED: 2 Family Triple rolls of Viva Signature Cloth Paper Towels, 141 sheets per roll (2 Family Triple rolls = 6 regular rolls)",
+        "TASK SIZE: Viva Task size lets you pick the right sheet size for any task, big or small"
+      ]
+    },
+    {
+      "id": "B0D4C1S1Q3",
+      "title": "Asmodee Star Wars: The Deckbuilding Game: The Clone Wars Edition | Intense Galactic Battle Card Game, Strategy Game for Kids and Adults, Ages 12+, 2 Players, 30 Mins",
+      "image": "https://m.media-amazon.com/images/I/51j0nBH9QTL._SL500_.jpg",
+      "price": 30.39,
+      "percentOff": 20,
+      "category": "Toys",
+      "url": "https://www.amazon.com/dp/B0D4C1S1Q3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 37.99,
+      "features": [
+        "IMMERSIVE CLONE WARS EXPERIENCE: Dive into the epic conflict between the Galactic Republic and the Separatist Confederacy with this standalone edition of Star Wars: The Deckbuilding Game.",
+        "STRATEGIC DECKBUILDING MECHANICS: Enhance your gameplay with strategic deckbuilding elements. Start with a basic deck and expand your powers by acquiring new cards, battling to destroy your opponent’s bases."
+      ]
+    },
+    {
+      "id": "B0CLBBBBP3",
+      "title": "New Balance Men's Fresh Foam 3000 V7 Molded Baseball Shoe, Black/White, 11 M",
+      "image": "https://m.media-amazon.com/images/I/31Gy6b-wQ0L._SL500_.jpg",
+      "price": 59.98,
+      "percentOff": 37,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0CLBBBBP3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 94.99,
+      "features": [
+        "Fresh Foam midsole cushioning is precision engineered to deliver an ultra-cushioned, lightweight ride",
+        "TPU molded cleat outsole provides superior traction on both turf and natural surfaces"
+      ]
+    },
+    {
+      "id": "B00I4F1NLI",
+      "title": "Bounty Paper Napkins, White, 400 Count",
+      "image": "https://m.media-amazon.com/images/I/51hIfpsAoTL._SL500_.jpg",
+      "price": 6.38,
+      "percentOff": 20,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B00I4F1NLI?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 7.99,
+      "features": [
+        "Pack contains 400 Bounty Napkins",
+        "Thicker and More Absorbent vs. the leading 2-ply napkin"
+      ]
+    },
+    {
+      "id": "B0F4GRP1TB",
+      "title": "New Balance Kid's 574 V1 Lace-Up Sneaker, Shell Pink/Carnival Pink, 12 Little Kid",
+      "image": "https://m.media-amazon.com/images/I/31uGbfVj6aL._SL500_.jpg",
+      "price": 49.71,
+      "percentOff": 34,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0F4GRP1TB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 74.99,
+      "features": [
+        "Lightweight EVA foam cushioning",
+        "ENCAP midsole cushioning combines lightweight foam with a durable polyurethane rim to deliver all-day support"
+      ]
+    },
+    {
+      "id": "B0FLFR269F",
+      "title": "Charmin Ultra Soft Toilet Paper, 6 Mega Rolls = 24 Regular Rolls",
+      "image": "https://m.media-amazon.com/images/I/51sVM-tel0L._SL500_.jpg",
+      "price": 7.99,
+      "percentOff": 20,
+      "category": "Household",
+      "url": "https://www.amazon.com/dp/B0FLFR269F?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 9.99,
+      "features": [
+        "6 MEGA ROLLS OF TOILET PAPER: Each roll features 208 sheets, equivalent to 24 regular rolls, ensuring your toilet paper supply lasts longer.",
+        "ENHANCED TEAR TECHNOLOGY: Features wavy edges for smoother, easier tears compared to ordinary squares, outperforming leading 1-ply bargain brands for a better wipe experience."
+      ]
+    },
+    {
+      "id": "B09YBLM6WF",
+      "title": "New Balance Kids 515 V1 Lace-up Sneaker, Slate Grey/White, 6 M Big Kid (8-12 Years)",
+      "image": "https://m.media-amazon.com/images/I/31+Ydw0vOgL._SL500_.jpg",
+      "price": 50.79,
+      "percentOff": 22,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B09YBLM6WF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 64.99,
+      "features": [
+        "Sturdy synthetic upper",
+        "Durable rubber outsole"
+      ]
+    },
+    {
+      "id": "B0C34DQJJ6",
+      "title": "New Balance Kids 480 V1 Lace-up Sneaker, Black/White, 5 M Big Kid (8-12 Years)",
+      "image": "https://m.media-amazon.com/images/I/31nwKkmZAYL._SL500_.jpg",
+      "price": 62.35,
+      "percentOff": 22,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0C34DQJJ6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-28",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.99,
+      "features": [
+        "Authentic design inspired by the game-worn original",
+        "Durable rubber cup outsole for traction"
+      ]
+    },
+    {
       "id": "B09XF23WY2",
       "title": "Lepro Clip on Desk Lamp, LED Reading Light with Clamp, 460LM 5W, Black | 3 Color Modes 10 Brightness, Dimmable, USB Small Desk Light with Gooseneck Swing Arm for Nail, Home Office and Dorm",
       "image": "https://m.media-amazon.com/images/I/31n1Qsepg+L._SL500_.jpg",
@@ -16,8 +393,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      ]
     },
     {
       "id": "B0FZB78TTK",
@@ -73,8 +449,7 @@
       "features": [
         "COLD AND FLU SEASON ESSENTIAL: These wipes kill 99.9% of viruses and bacteria (3), including cold and flu viruses, on hard non-porous surfaces when used as directed. Package May Vary",
         "HOW MUCH MORE DO THEY CLEAN? Each wipe cleans 2x more than the other guys on soap scum for tough messes (1), so you get more clean with every single wipe"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      ]
     },
     {
       "id": "B074H5BV1K",
@@ -150,8 +525,7 @@
       "features": [
         "Bluetooth Headphones for Kids: Connect smartphones, tablets, and computers to wirelessly stream high-quality, kid-friendly stereo sound for entertainment or education. Listen to music, audiobooks, watch movies, TV, YouTube, and more",
         "Custom Fit: Comfortable headphones feature an adjustable headband and soft ear cushions for a custom fit. These foldable, portable, and rechargeable wireless headphones are ideal for school, gaming, home, and travel"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      ]
     },
     {
       "id": "B07J6YHRMQ",
@@ -396,13 +770,11 @@
       "source": "api",
       "discovered": true,
       "originalPrice": 99.99,
-      "expires": "2026-12-28",
       "features": [
         "Dual Wireless 4-in-1 Connection Ways & Multi-platform Compatibility: Switch between 2.4GHz wireless, Bluetooth6.0, USB and 3.5mm wired modes for maximum flexibility. Whether you prefer the freedom of a wireless gaming headset or the stability of a wired gaming headset, this dual connection setup ada",
         "Hear Every Move with 7.1 Surround Sound and 50mm Drivers: Dominate every battle that G6-A wireless game headset with immersive virtual 7.1 surround sound and powerful 50mm drivers. Enhanced directional audio helps you locate footsteps, enemy movements, reloads and gunfire faster, giving FPS, RPG and"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      "priority": true
     },
     {
       "id": "B07FK4C5YX",
@@ -653,8 +1025,7 @@
       "features": [
         "BUY IT ONCE, KEEP IT FOR YEARS: AppleCare+ covers your Solo 4 for two years, with 24/7 technical support and accidental damage protection for up to two incidents every 12 months.",
         "SOUND THAT LASTS ALL DAY: The custom acoustic architecture and updated drivers deliver powerful, balanced Beats sound, refined and retuned for a wider range than earlier Solo generations."
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      ]
     },
     {
       "id": "B0D4F7XXZW",
@@ -709,8 +1080,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      ]
     },
     {
       "id": "B00YXO5U40",
@@ -938,8 +1308,7 @@
       "features": [
         "Easy, intuitive operation for any application and wide-range 30–20, 000Hz frequency response delivers detailed, natural sound",
         "3-Capsule condenser microphone element, including single-point stereo, with 4 selectable polar patterns to customize your ideal recording (polar patterns: cardioid, figure-8, omnidirectional, and stereo)"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      ]
     },
     {
       "id": "B0B72Q41SB",
@@ -1478,8 +1847,7 @@
         "PROFESSIONAL SOUND FOR CONTENT CREATION: Equipped with a high-performance condenser capsule and cardioid pickup pattern, the MRSDY V1Pro-SD focuses on your voice while reducing unwanted sound from the sides and rear. Capture clear, powerful, broadcast-quality audio for gaming, podcasting, music reco",
         "3 SELECTABLE NOISE-CONTROL MODES: Choose the right mode for any environment. Noise Cancellation Off preserves a natural vocal tone in quiet rooms; Standard Noise Cancellation helps reduce wind and everyday ambient sounds; AI Noise Cancellation intelligently recognizes the human voice and filters dis"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      "priority": true
     },
     {
       "id": "B0752ZJ5LF",
@@ -1579,8 +1947,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      "priority": true
     },
     {
       "id": "B0F1C7PJZR",
@@ -1741,292 +2108,6 @@
       "lastChecked": "2026-12-28T09:37:42.029Z"
     },
     {
-      "id": "B09C13PZX7",
-      "title": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26K DPI Optical Sensor, 11 Programmable Buttons, HyperScroll Tilt Wheel",
-      "image": "https://m.media-amazon.com/images/I/31N1BZUZLwL._SL500_.jpg",
-      "price": 34.99,
-      "percentOff": 50,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B09C13PZX7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 69.99,
-      "features": [
-        "ICONIC ERGONOMIC DESIGN WITH THUMB REST — PC gaming mouse favored by millions worldwide with a form factor that perfectly supports the hand while its buttons are optimally positioned for quick and easy access",
-        "11 PROGRAMMABLE BUTTONS — Assign macros and secondary functions across 11 programmable buttons to execute essential actions like push-to-talk, ping, and more"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B0DWYNY698",
-      "title": "Farberware Disney Bake with Mickey Mouse Nonstick Bakeware Cake Decorating/Baking Dish, 3D Cake Pan - Gray",
-      "image": "https://m.media-amazon.com/images/I/31sy1KlhyYL._SL500_.jpg",
-      "price": 25.87,
-      "percentOff": 35,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0DWYNY698?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "features": [
-        "DETAILED MOLDS: Pans feature 3D details for everything from Mickey’s nose to his playful smile, making it easy to create cakes that look like the beloved character",
-        "EASY-RELEASE NONSTICK: A durable nonstick surface helps all of the details of Mickey cakes release effortlessly, so you can focus on fun"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B0F8HB654Q",
-      "title": "TECKNET Wired Gaming Mouse 12800 DPI 8 Buttons 13 RGB Backlit Optical Mouse | Programmable Control, Ergonomic Design, Custom Software, Precision Sensor for Laptop, PC and Gaming Setup",
-      "image": "https://m.media-amazon.com/images/I/417LUkBUb3L._SL500_.jpg",
-      "price": 15.99,
-      "percentOff": 47,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0F8HB654Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "[12,800 DPI Superior Precision] This gaming mouse can be customized via software to 6 DPI settings, allowing gamers to quickly switch between them while gaming. The 12,800 DPI sensor delivers exceptional accuracy and responsiveness, capturing every subtle movement and making gaming effortless",
-        "[8 Programmable Buttons] This wired gaming mouse has 8 programmable buttons can be programmed to your preferred style and habits for any game or task. A rapid-fire button and two side macro buttons provide an enhanced gaming and productivity experience"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B07MVZQXRZ",
-      "title": "Fender Professional Instrument Cable, Guitar Cable, Anti-Kink, 10ft, Black | Electric guitar cable, stage-ready, anti-kinking design, durable connectors, low noise, live performance, 10 foot",
-      "image": "https://m.media-amazon.com/images/I/413wvF-RcAL._SL500_.jpg",
-      "price": 18.99,
-      "percentOff": 37,
-      "category": "Tech",
-      "url": "https://www.amazon.com/dp/B07MVZQXRZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "One 10 foot Fender Instrument Cable guitar cords to use as electric guitar cord or amp cable with other instruments",
-        "Quality Fender Cable - Engineered to avoid twisting, kinking, and any \"physical memory,\" these instrument cables have resilient 95% oxygen-free spiral shielding that is flexible and aids in eliminating handling noise"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B001K2058E",
-      "title": "Wilton Gold Non-Stick Loaf Pan, Made Without PFAS, 9 x 5 in. | Non-Stick Steel with Scratch-Resistant Coating, Resists Warping & Extended Handles, Dishwasher Safe, Perfect for Breads",
-      "image": "https://m.media-amazon.com/images/I/41kxa1n1qOL._SL500_.jpg",
-      "price": 8.97,
-      "percentOff": 31,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B001K2058E?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 12.99,
-      "features": [
-        "Premium Loaf Pan: The Wilton Gold Premium Non-Stick Bakeware Large Loaf Pan is a heavy-duty, non-stick loaf pan ideal for baking bread and pound cakes; it measures 9.25 inches long, 5.25 inches wide, and 2.75 inches deep",
-        "Dependable Results: This bakeware is oven safe to 450°F and resists warping; it also ensures even-heat distribution for consistent browning"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B0C84ZD7L6",
-      "title": "Logitech G309 Lightspeed Wireless Gaming Mouse | Optical Switches, 68g w/ PowerPlay Wireless Charging & 86g w/ AA Battery, 300+ Hr Battery Life, 6 Buttons, PC/Mac Compatible",
-      "image": "https://m.media-amazon.com/images/I/318U2jlieCL._SL500_.jpg",
-      "price": 49.99,
-      "percentOff": 44,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0C84ZD7L6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 89.99,
-      "features": [
-        "Max Play: Switch between the robust yet low latency LIGHTSPEED wireless and Bluetooth connectivity on this wireless gaming mouse for total wireless flexibility",
-        "Min Weight: Logitech G309 LIGHTSPEED is a lightweight gaming mouse that weighs just 86 g with the included AA battery or 68 g (battery-free) with use of POWERPLAY wireless charging system"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B09HSQWB4D",
-      "title": "Nordic Ware Original Bundt, 12-Cup, Silver",
-      "image": "https://m.media-amazon.com/images/I/31hS+-KY1yL._SL500_.jpg",
-      "price": 29.99,
-      "percentOff": 29,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B09HSQWB4D?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 42,
-      "features": [
-        "Genuine Bundt pans are made of durable cast aluminum to achieve the most crisp, intricate cake detail possible",
-        "Cast aluminum’s superior heat conductivity ensures controlled, even browning of cakes and treats"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B005NWTQ3W",
-      "title": "Wilton Gold Non-Stick Muffin Top Pan, Made Without PFAS, 11 x 16 in | Non-Stick Steel with Scratch-Resistant Coating, Resists Warping, Extended Handles, Dishwasher Safe, Perfect for Muffin Tops",
-      "image": "https://m.media-amazon.com/images/I/412KarsG6pL._SL500_.jpg",
-      "price": 18.73,
-      "percentOff": 28,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B005NWTQ3W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 25.99,
-      "features": [
-        "Premium Baking Pan: Designed for passionate home bakers, the Muffin Top Pan offers professional-level results in both baking and decorating; it measures 11 inches long and 16 inches wide",
-        "Reliable Non-Stick Release: Our pan uses a premium non-stick coating for hassle-free cleaning and quick-release results"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B0FCVF8CCV",
-      "title": "Razer Cobra Wired Gaming Mouse, 58g, Pokémon Edition | Gen-3 Optical Switches, Chroma RGB Lighting, Precise 8500 DPI Optical Sensor, 100% PTFE Mouse Feet, Speedflex Cable",
-      "image": "https://m.media-amazon.com/images/I/4190RJKi8GL._SL500_.jpg",
-      "price": 37.99,
-      "percentOff": 37,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0FCVF8CCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 59.99,
-      "features": [
-        "OFFICIALLY LICENSED BY POKÉMON — From Pikachu and Bulbasaur, to Charmander and Squirtle, get a dream start to your adventure with our eye-catching Cobra gaming mouse officially licensed by Pokémon—specially designed for the aspiring Pokémon Master",
-        "58G LIGHTWEIGHT DESIGN — Built to fit most grip styles, the mouse allows for fast, precise control and feels comfortable to use during long gaming sessions"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B07CMS5Q6P",
-      "title": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Black | 12,000 DPI, Lightweight, 6 programmable Buttons, 250h Battery Life, on-Board Memory, PC/Mac, Lightweight Gaming Mouse",
-      "image": "https://m.media-amazon.com/images/I/31zy93Vq31L._SL500_.jpg",
-      "price": 26.99,
-      "percentOff": 33,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B07CMS5Q6P?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "expires": "2026-12-28",
-      "features": [
-        "Ultra-fast LIGHTSPEED wireless technology in this wireless mouse gives you a lag-free gaming experience, delivering incredible responsiveness and reliability with 1 ms report rate for competition-level performance",
-        "G305 wireless computer mouse boasts an incredible 250 hours of continuous gameplay on just 1 AA battery; switch to Endurance mode via Logitech G HUB software and extend battery life up to 9 months"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B0HCVSQDXD",
-      "title": "NEEWER Dynamic Microphone for PC Gaming, USB XLR, AI Noise Cancelling, DM04 | Cuts Keyboard & Fan Sounds, App EQ, Podcast Streaming Mic for Computer Desktop Laptop PS5 Phone Mac, RGB Light, One Tap Mute",
-      "image": "https://m.media-amazon.com/images/I/31nFUdqZMrL._SL500_.jpg",
-      "price": 44.99,
-      "percentOff": 36,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0HCVSQDXD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 69.99,
-      "features": [
-        "USB C or XLR, both at once: USB C to PC/Mac/PS5/PS4/phone via 2 in 1 cable; XLR to mixer/interface; USB runs noise cancelling, app, lights & buttons; XLR is analog only; Xbox needs USB C power & TRS/XLR to TRRS cable; XLR, TRRS cables sold separately",
-        "AI noise cancelling at one tap: Press once to cut keyboard clicks and fan hum from your voice, live, without software; the light ring shows the state: blue = normal, green = noise cancelling on, red = muted"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B0C51J2ZXN",
-      "title": "Razer Cobra Wired Gaming Mouse, Gen-3 Optical Switches, 58g, Black | Chroma RGB Lighting with Underglow, Precise 8500 DPI Optical Sensor, 100% PTFE Mouse Feet",
-      "image": "https://m.media-amazon.com/images/I/31x9+o4UFdL._SL500_.jpg",
-      "price": 29.99,
-      "percentOff": 25,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0C51J2ZXN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "features": [
-        "58G LIGHTWEIGHT DESIGN — Built to fit most grip styles, the mouse allows for fast, precise control and feels comfortable to use during long gaming sessions",
-        "GEN-3 OPTICAL MOUSE SWITCHES — Unrivalled durability and speed with switches that have an extended 90-million click lifecycle and eliminate double-clicking issues, boasting a blistering 0.2 ms actuation time without debounce delay"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B0FSG67VPX",
-      "title": "Razer Viper V3 Pro SE Wireless Gaming Mouse, 95 Hr Battery, 54g, Black | 35K DPI Optical Sensor, Gen3 Optical Switches, 8 Programmable Controls, 95 Hr Battery, 1000 Hz Polling Rate, for PC & Mac",
-      "image": "https://m.media-amazon.com/images/I/41kllSpVcXL._SL500_.jpg",
-      "price": 78.99,
-      "percentOff": 21,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0FSG67VPX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 99.99,
-      "features": [
-        "54 G ULTRA-LIGHTWEIGHT DESIGN — Move faster with a perfectly balanced 54 g wireless gaming mouse developed alongside world-class esports professionals, delivering exceptional control, effortless handling, and precise flicks for FPS, tactical shooters, and competitive esports play",
-        "FOCUS PRO 35K OPTICAL SENSOR GEN-2 — Achieve pro-level precision with a 35,000 DPI optical sensor featuring 99.8% resolution accuracy, glass surface tracking, intelligent sensor functions, and 1-DPI step adjustments for highly refined aim and consistent tracking performance"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B0H331RY7K",
-      "title": "TECKNET Wireless Gaming Mouse,2.4GHz/USB-C, 1000Hz,7 Custom Buttons 13 RGB | 12800 DPI, 700mAh Rechargeable Battery, 13 RGB Modes, Macro Support, Ergonomic Design",
-      "image": "https://m.media-amazon.com/images/I/31NovFOPLYL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 33,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0H331RY7K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "【2.4G Wireless + USB-C Wired Dual Mode | 700mAh Battery, Up to 75 Hours】 This gaming mouse wireless supports 2.4G and USB-C wired connections for gaming, work, and study. The rechargeable 700mAh battery delivers up to 75 hours with RGB off, making it a reliable rechargeable wireless mouse. Store up",
-        "【12,800 DPI + 1000Hz Polling Rate | Precise, Fast Response】 This high DPI PC gaming mouse offers 6 DPI levels: 800/1200/2400/3200/4800/8000 DPI, expandable to 12,800 DPI through Windows software. Choose 125/250/500/1000Hz polling for fast tracking. As a gaming mouse wireless users can rely on, it su"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
-      "id": "B0885632M9",
-      "title": "Razer Gigantus V2 Cloth Gaming Mouse Pad (3XL), Thick, Classic Black | Textured MicroWeave Cloth Surface, Thick, High-Density Rubber Foam, Non Slip Base",
-      "image": "https://m.media-amazon.com/images/I/21bt-8tlWiL._SL500_.jpg",
-      "price": 39.99,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0885632M9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-21",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.99,
-      "features": [
-        "Optimized across all mouse sensors: Calibrated with pixel-precise accuracy and total tracking responsiveness. Reducing the need to lift and reposition mice during high-leverage gaming.",
-        "Micro-weave surface: Glide the mouse with ease across the mat for quick, fluid swipes with both fast and controlled playstyles."
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
-    },
-    {
       "id": "B07QLNYBG9",
       "title": "Logitech for Creators Blue Yeti Nano USB Microphone for Gaming, Streaming, Podcasting, Twitch, YouTube, Discord, Recording for PC and Mac, Plug & Play -Blackout",
       "image": "https://m.media-amazon.com/images/I/31iHEugSZ6L._SL500_.jpg",
@@ -2042,8 +2123,7 @@
       "features": [
         "Legendary Blue broadcast sound: Yeti Nano features 2 custom mic capsules to give your voice exceptional presence and detail for professional-level recording and streaming",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      ]
     },
     {
       "id": "B0GX5XQG45",
@@ -2060,8 +2140,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      ]
     },
     {
       "id": "B0FJFQJ57B",
@@ -2186,8 +2265,8 @@
       "id": "B00N1YPXW2",
       "title": "Logitech Creators Blue Yeti USB Microphone for PC, Mac, Gaming, Recording, Streaming, Podcasting, Studio and Computer Condenser Mic with Blue VO!CE effects, 4 Pickup Patterns, Plug and Play - Blackout",
       "image": "https://m.media-amazon.com/images/I/31pNbKm0grL._SL500_.jpg",
-      "price": 69.99,
-      "percentOff": 50,
+      "price": 94.99,
+      "percentOff": 32,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B00N1YPXW2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-27",
@@ -2198,8 +2277,7 @@
       "features": [
         "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      ]
     },
     {
       "id": "B0C74GYW3J",
@@ -2279,8 +2357,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-28T09:37:42.029Z"
+      "priority": true
     }
   ]
 }
