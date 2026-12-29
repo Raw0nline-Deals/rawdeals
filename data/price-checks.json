@@ -1,151 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-11-29T17:39:41.008Z",
-      "checked": 153,
-      "unchanged": 146,
-      "updated": 5,
-      "removed": 1,
-      "unavailable": 1,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B08MV9FM8G",
-          "title": "Robe Factory LLC STAR WARS Darth Vader LED Light | Desk Lamp | Night Light | 24 Inches",
-          "url": "https://www.amazon.com/dp/B08MV9FM8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 38.96,
-          "newPrice": 39.13,
-          "oldPercentOff": 20,
-          "newPercentOff": 20,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B06Y5K5BP9",
-          "title": "DTOL DS Lite Charger Replacement for Nintendo DS Lite, AC Adapter (100-240v) 2 Pack",
-          "url": "https://www.amazon.com/dp/B06Y5K5BP9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 7.99,
-          "newPrice": 9.99,
-          "oldPercentOff": 20,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0DDPYQTXR",
-          "title": "Cutluxe Butcher Knife Set, Brisket, Breaking & Boning Knife for Meat | BBQ Carving & Slicing Blades, Ultra Sharp German Steel, Full Tang Ergonomic Handles – Grilling Gift",
-          "url": "https://www.amazon.com/dp/B0DDPYQTXR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 69.99,
-          "newPrice": 68.99,
-          "oldPercentOff": 48,
-          "newPercentOff": 49,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0DP2PJCHR",
-          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
-          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 130.96,
-          "newPrice": 134.99,
-          "oldPercentOff": 23,
-          "newPercentOff": 21,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B01LXCDPPK",
-          "title": "Logitech C922x HD Pro PC Webcam, Full HD 1080p/30fps or 720p/60fps Video, HD Light Correction, Works with Microsoft Teams, Google Meet, Zoom, Nintendo Switch 2’s new GameChat mode, Mac/Tablet- Black",
-          "url": "https://www.amazon.com/dp/B01LXCDPPK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 74.99,
-          "newPrice": null,
-          "oldPercentOff": 38,
-          "newPercentOff": null,
-          "action": "unavailable",
-          "reason": "out of stock or unavailable"
-        },
-        {
-          "asin": "B09KMH22T4",
-          "title": "adidas Kids Grand Court 2.0 Tennis Shoe - Unisex-Child Sneakers",
-          "url": "https://www.amazon.com/dp/B09KMH22T4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 37.63,
-          "newPrice": 37.68,
-          "oldPercentOff": 32,
-          "newPercentOff": 31,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B01GH0ZJMU",
-          "title": "Columbia Youth Boys' Backcast Short, Breathable, UPF 50 Sun Protection",
-          "url": "https://www.amazon.com/dp/B01GH0ZJMU?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 15.84,
-          "newPrice": 15.85,
-          "oldPercentOff": 37,
-          "newPercentOff": 37,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 16
-    },
-    {
-      "checkedAt": "2026-11-29T20:39:56.192Z",
-      "checked": 151,
-      "unchanged": 147,
-      "updated": 4,
-      "removed": 0,
-      "unavailable": 0,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B08MV9FM8G",
-          "title": "Robe Factory LLC STAR WARS Darth Vader LED Light | Desk Lamp | Night Light | 24 Inches",
-          "url": "https://www.amazon.com/dp/B08MV9FM8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 39.13,
-          "newPrice": 38.96,
-          "oldPercentOff": 20,
-          "newPercentOff": 20,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B07KXQX3S3",
-          "title": "SANDISK 128GB microSD Card, Super Mario Super Mushroom Edition | Officially Licensed for Nintendo-Switch, UHS-I, Up to 100MB/s Read Speeds - SDSQXAO-128G-GNCZN",
-          "url": "https://www.amazon.com/dp/B07KXQX3S3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 49.11,
-          "newPrice": 35.99,
-          "oldPercentOff": 24,
-          "newPercentOff": 45,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0DP2PJCHR",
-          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
-          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 134.99,
-          "newPrice": 130.96,
-          "oldPercentOff": 21,
-          "newPercentOff": 23,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0BSBVPWCV",
-          "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
-          "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 281.29,
-          "newPrice": 282.97,
-          "oldPercentOff": 26,
-          "newPercentOff": 26,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 16
-    },
-    {
       "checkedAt": "2026-11-29T23:39:32.058Z",
       "checked": 151,
       "unchanged": 148,
@@ -9484,6 +9339,117 @@
           "newPrice": 68.32,
           "oldPercentOff": 31,
           "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-29T22:32:31.461Z",
+      "checked": 115,
+      "unchanged": 106,
+      "updated": 7,
+      "removed": 2,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B07XSGT6CM",
+          "title": "New Balance Men's 460 V3 Umpire Baseball Shoe, MLB Black/Black, 15 XW US",
+          "url": "https://www.amazon.com/dp/B07XSGT6CM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 94.33,
+          "newPrice": 94.64,
+          "oldPercentOff": 45,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 61.9,
+          "newPrice": 61.89,
+          "oldPercentOff": 44,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GR26FDMC",
+          "title": "Carter's Nouveau Khaki 12 M",
+          "url": "https://www.amazon.com/dp/B0GR26FDMC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 28.48,
+          "newPrice": 28.52,
+          "oldPercentOff": 32,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FK1P8K4N",
+          "title": "Barbie Bubble Sparkle Mermaid Doll including Color Streaked Hair | with Bubble-Making Feature and Solution, Tray and Hairbrush, Plus Long, Color-Streaked Blonde Hair",
+          "url": "https://www.amazon.com/dp/B0FK1P8K4N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 16.99,
+          "newPrice": 16.99,
+          "oldPercentOff": 31,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HNS6QX8G",
+          "title": "Motast 2.4GHz Wireless Gaming Headset for PC PS5 PS4 Switch,80Hrs, BT6.0 | 7.1 Surround Sound Gaming Headphones with 50mm Drivers, ENC Noise Canceling Mic, RGB Light, 263g Lightweight Over Ear Headset",
+          "url": "https://www.amazon.com/dp/B0HNS6QX8G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 49.99,
+          "newPrice": 99.99,
+          "oldPercentOff": 50,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0D7G8PTWS",
+          "title": "Germ-X Advanced Single-Use Hand Sanitizer Wipes, 20 Soft Wipes (Pack of 10), Fast-Drying & No Rinse Plant-Based Alcohol, Moisturizing Hand Sanitizer with 70% Alcohol",
+          "url": "https://www.amazon.com/dp/B0D7G8PTWS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.12,
+          "newPrice": 19.12,
+          "oldPercentOff": 20,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CD8B3T37",
+          "title": "Victoria's Secret Bare Eau de Parfum, Bare Rose - 1.7 fl oz",
+          "url": "https://www.amazon.com/dp/B0CD8B3T37?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 35.97,
+          "newPrice": 38.99,
+          "oldPercentOff": 40,
+          "newPercentOff": 35,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0043P0IAK",
+          "title": "Scotch-Brite Zero Scratch Scrub Sponge, 6 Pack | Kitchen Sponges for Cleaning Home, Bathroom, Effective + Gentle Dish Scrubber, Safe on Nonstick surfaces",
+          "url": "https://www.amazon.com/dp/B0043P0IAK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 5.99,
+          "newPrice": 6.79,
+          "oldPercentOff": 25,
+          "newPercentOff": 15,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B09WRV6QBW",
+          "title": "Folgers Black Silk Dark Roast Coffee, 9.6 Oz. (Pack of 6) | Velvety smooth with bold & full-bodied flavor",
+          "url": "https://www.amazon.com/dp/B09WRV6QBW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 26.16,
+          "newPrice": 26.16,
+          "oldPercentOff": 32,
+          "newPercentOff": 31,
           "action": "updated",
           "reason": "price changed"
         }
