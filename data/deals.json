@@ -2,6 +2,387 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0GYF7PRYR",
+      "title": "Niceveedi Softbox Lighting Kit, 3000K-6500K LED Photography Lighting with 18” Quick-Release Softbox/Bowens Mount/Cooling System/Remote/Tripod, Video Light for Video Recording/Streaming/Portraits",
+      "image": "https://m.media-amazon.com/images/I/41hlGS-NLzL._SL500_.jpg",
+      "price": 79.99,
+      "originalPrice": 99.99,
+      "percentOff": 20,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GYF7PRYR?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "【Professional Lighting Modifiers】This photography lighting kit includes a softbox and a honeycomb grid. The softbox diffuses light into a soft, even base, while the honeycomb grid shapes the beam, reduces spill, and enhances subject separation for more dimensional lighting results. The softbox featu",
+        "【Powerful Video Light】Features with 3000K–6500K adjustable color temperature for flexible, stable lighting in any setup. Compared to traditional softbox lighting kit, it is brighter, more efficient, more stable during long shoots, making it more reliable for YouTube, TikTok, live streaming, intervie"
+      ]
+    },
+    {
+      "id": "B0055RSXWK",
+      "title": "Kellogg's Frosted Flakes Cold Breakfast Cereal Cup, 8 Vitamins and Minerals, Kids Snacks, Original, 2.1oz Cup (1 Cup)",
+      "image": "https://m.media-amazon.com/images/I/51BCPXsnjQL._SL500_.jpg",
+      "price": 0.79,
+      "percentOff": 21,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B0055RSXWK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 1,
+      "features": [
+        "Irresistibly crunchy and deliciously sweet; enjoy the satisfying crunch of golden corn flakes with a sparkle of sweet frosting",
+        "Start your morning off right with the classically crunchy taste of frosted corn flakes; a delicious golden corn cereal with a hint of sweet frosting in every bite"
+      ]
+    },
+    {
+      "id": "B0DH8D6XHP",
+      "title": "Carter's Boys' Heavyweight Adventure Parka Coat - Fleece-Lined Winter Jacket with Hood, Brown 4",
+      "image": "https://m.media-amazon.com/images/I/41xAESNLilL._SL500_.jpg",
+      "price": 34,
+      "percentOff": 37,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0DH8D6XHP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 54,
+      "features": [
+        "WARM AND DURABLE CONSTRUCTION: Made from 100% polyester with a soft fleece lining, this heavyweight parka ensures lasting warmth and comfort for boys in colder weather conditions.",
+        "FULL ZIPPER CLOSURE WITH SNAP BUTTONS: The zipper closure is reinforced with snap buttons for added security, making it easy for boys to stay warm and snug throughout the day."
+      ]
+    },
+    {
+      "id": "B0G33ZDRCT",
+      "title": "Nike Big Kid's Court Borough Print, White/Black, 6.5Y",
+      "image": "https://m.media-amazon.com/images/I/218iMGBlYpL._SL500_.jpg",
+      "price": 34.97,
+      "percentOff": 49,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0G33ZDRCT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 69,
+      "features": [
+        "Perforations on the toes and sides add breathability.",
+        "Synthetic leather upper is durable and comfortable."
+      ]
+    },
+    {
+      "id": "B0HR4M8Y27",
+      "title": "Open Ear Wireless Earbuds Bluetooth Headphones, 80H Playtime Stereo Ear Buds with ENC Noise Cancelling, Fast Charging, IPX7 Waterproof Sports Earphones with Earhook for Running/Workouts (Black)",
+      "image": "https://m.media-amazon.com/images/I/41NV-sviJeL._SL500_.jpg",
+      "price": 26.98,
+      "percentOff": 91,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HR4M8Y27?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 299.99,
+      "features": [
+        "【80H Ultra-Long Playtime】Experience up to 80 hours of total playtime with our wireless earbuds and portable charging case. Perfect for gym sessions, daily commutes, or relaxing at home, these earbuds provide crystal-clear sound without the need for frequent recharging. Compact and stylish, they are",
+        "【Active Fit & Open-Ear Design】Tailored for an active lifestyle, our stereo earbuds ensure a secure and comfortable fit that stays in place during any activity. The open-ear design keeps you aware of your surroundings, making them ideal for running, cycling, or working out. With crystal-clear sound a"
+      ]
+    },
+    {
+      "id": "B0F7X7JK3Q",
+      "title": "MechLands Aula F108 100% Wireless Gaming Keyboard, Full Size Custom Gasket Mechanical Keyboard, 4000mAh Battery, Programmable 108 Keys, Hot-Swappable, for Win/Mac (Black Gradient)",
+      "image": "https://m.media-amazon.com/images/I/41tL2t2VZWL._SL500_.jpg",
+      "price": 64.99,
+      "percentOff": 35,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F7X7JK3Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "【100% Layout for Work & Game】Offering the same smooth acoustics and outstanding functionality as the F75, the F108 is a full size mechanical keyboard designed with an improved layout. Its 108 anti-ghosting keys provide superior accuracy and flexible control options, making it well-suited for multita",
+        "【3 Modes Wireless & 4000mAh Battery】Equipped with an impressive 4000mAh rechargeable battery, the F108 wireless keyboard delivers double the power of typical gaming keyboards, enabling up to 100 hours of uninterrupted gameplay without backlights. Its adaptable Bluetooth mode allows for quick switchi"
+      ]
+    },
+    {
+      "id": "B097ZFCRH7",
+      "title": "Fruity PEBBLES Breakfast Cereal for Kids, Gluten Free, 19.5 oz Box | Sweetened Puffed Rice With Crunchy Texture And Colorful Pieces, Delivering Bold Flavor In Every Spoonful",
+      "image": "https://m.media-amazon.com/images/I/51hx9mUK19L._SL500_.jpg",
+      "price": 3.99,
+      "percentOff": 20,
+      "category": "Food",
+      "url": "https://www.amazon.com/dp/B097ZFCRH7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 4.97,
+      "features": [
+        "FRUITY FLAVORED BREAKFAST CEREAL: Contains one (1) 19.5 oz box of Fruity PEBBLES, a gluten free breakfast cereal with colorful fruity flavor and crispy rice crunch that brings fun to every bowl",
+        "GLUTEN FREE FRUITY FLAVORED CEREAL: This colorful gluten free breakfast cereal delivers fruity flavor and crispy rice cereal crunch, making breakfast and snack time more fun and enjoyable"
+      ]
+    },
+    {
+      "id": "B0B1QQY7QZ",
+      "title": "Columbia Youth Boys Steens Mountain II Fleece Jacket | Fleece Jacket, Lightweight, Machine Washable",
+      "image": "https://m.media-amazon.com/images/I/41fCB-rkY0L._SL500_.jpg",
+      "price": 20,
+      "percentOff": 29,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0B1QQY7QZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 28,
+      "features": [
+        "SOFT FLEECE WARMTH FOR CHILLY DAYS: Cozy MTR filament fleece provides lightweight warmth and a soft feel, keeping kids comfortable through school days, outdoor play, travel, and family adventures.",
+        "EASY TO WEAR ALONE OR AS A LAYER: The full-zip design works as a lightweight jacket in mild weather or layers comfortably under a coat when colder temperatures call for extra warmth."
+      ]
+    },
+    {
+      "id": "B0G2RGW6YB",
+      "title": "Nike Men's Giannis Immortality 5, 11 | Sail/Light Current Blue-Glacier Blue-Chalk",
+      "image": "https://m.media-amazon.com/images/I/31mOwtBMEaL._SL500_.jpg",
+      "price": 63.97,
+      "percentOff": 25,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0G2RGW6YB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 85,
+      "features": [
+        "Double-stacked cushioning provides heel support with forefoot bouncy responsiveness which fuels Giannis’ relentless pace.",
+        "The upper provides a stable, agile locked-in fit for control through explosive movements."
+      ]
+    },
+    {
+      "id": "B0HR58G6WB",
+      "title": "Wireless Earbuds, Sports Bluetooth 5.4 Headphones HiFi Stereo Over Ear Buds | 54H Playtime, LED Power Display, IPX7 Waterproof, Noise Cancelling Earphones with Soft Earhook for Workouts/Running, Black",
+      "image": "https://m.media-amazon.com/images/I/41kQlV2AIkL._SL500_.jpg",
+      "price": 22.98,
+      "percentOff": 91,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HR58G6WB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 259.99,
+      "expires": "2027-01-11",
+      "features": [
+        "【10-Minute Quick Charge & Long Playback】Enjoy up to 6 hours of playtime on a single charge, extended to 54 hours with the 400mAh charging case. The Type-C quick-charge fully charges the case in 1.5 hours, and a 10-minute quick charge provides 2 hours of playback. Easily monitor power status with the",
+        "【Instant Pairing & Seamless Connectivity】Experience effortless pairing with Bluetooth 5.4 and dual-channel transmission for faster speeds and better stability. Simply take the earbuds out of the charging case, and they will automatically power on and connect to your device. With support for HSP, HFP"
+      ]
+    },
+    {
+      "id": "B0FY38XQMW",
+      "title": "YUNZII B75 PRO MAX 75% Mechanical Keyboard (White Heart,Milk Switch) | QMK/VIA, Wireless Keyboard with Screen and Knob, Custom Hot Swap, Gasket Mount, Creamy Switches, RGB for Gaming/Win/Mac",
+      "image": "https://m.media-amazon.com/images/I/412oCIj5uFL._SL500_.jpg",
+      "price": 59.48,
+      "percentOff": 30,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FY38XQMW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 84.99,
+      "features": [
+        "75% Mechanical Keyboard with Screen & Knob: YUNZII B75 PRO Max is a refined evolution of B75 Pro keyboard. Featuring a compact 75 percent keyboard layout with knob, the pc keyboard is equipped with an upgraded customizable screen,showing clear overview of all status indicators,including battery leve",
+        "QMK/VIA Custom Keyboard: This wireless gaming keyboard is fully customizable, featuring QMK/VIA open-source firmware and a multi-function knob. Unleash your creativity by remapping keys, creating macros, adjusting RGB effects, and customizing the rotary knob (default: volume). You can also easily co"
+      ]
+    },
+    {
+      "id": "B08RSP1NZT",
+      "title": "Minecraft Creeper Little Boys Zip Up Winter Coat Puffer Jacket Black/Green 7-8",
+      "image": "https://m.media-amazon.com/images/I/41j8VYIDARL._SL500_.jpg",
+      "price": 38.99,
+      "percentOff": 21,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B08RSP1NZT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.17,
+      "features": [
+        "Officially licensed Minecraft little boys cute and stylish hooded puffer jacket, perfect for keeping warm during winter and adventure-ready no matter the weather",
+        "Contrast raglan sleeves; Zip up front for easy dressing; Comfortable hood lining and velcro closure at neck; Awesome sublimation print design; Functional pockets; Woven label where you can write your name and phone number"
+      ]
+    },
+    {
+      "id": "B0HTSHWPJK",
+      "title": "Wireless Earbuds, Bluetooth 5.4 Headphones 56Hrs Bass Stereo Mini Ear Buds | AI Translation & 48 EQ APP, 4 ENC Noise Cancelling Mics, LED Display, IP7 Waterproof in-Ear Sport Earphones for Android iOS",
+      "image": "https://m.media-amazon.com/images/I/41aEnufL3oL._SL500_.jpg",
+      "price": 21.99,
+      "percentOff": 78,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HTSHWPJK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.94,
+      "expires": "2027-01-13",
+      "features": [
+        "Superior Clear Call and Stereo Deep Bass: Wireless headphones adopt with DSR lossless HD rendering technology and equip with premium 13mm dynamic driver-the drive area is 4 times than the normal drive area, making the bass punchier and midrange full and textured. Headphones bluetooth worked great fo",
+        "2027 Advanced Bluetooth V5.4 and Quick Auto Pairing: Featuring advanced Bluetooth V5.4 technology, wireless earbud greatly improves transmission speed and reduces sound signal loss. There is almost no delay in the gaming/watching videos/listening music. Bring you much better using experience. After"
+      ]
+    },
+    {
+      "id": "B0D95YVWB4",
+      "title": "MechLands Aula F99 PRO 96% Mechanical Gaming Keyboard, BT5.0/USB-C/2.4GHz | Wireless Custom Keyboard w/ 8000mAH Battery, Creamy Gasket, Hot Swappable, Rotary Knob, RGB Backlit for Win/Mac (Grey)",
+      "image": "https://m.media-amazon.com/images/I/41IEdfbrP1L._SL500_.jpg",
+      "price": 67.49,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0D95YVWB4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 89.99,
+      "features": [
+        "【96% Layout + Rotary Knob】 Building on the foundation of the AULA F99, the F99 PRO keyboard features a 96% layout with the addition of a rotary knob and one extra key. This layout retains most of the keys found in a traditional 108-key keyboard but with a more compact size, saving valuable desk spac",
+        "【Gasket Structure】 The AULA F99 PRO employs a gasket mount, effectively dampening vibrations and reducing noise during key presses. The flexibility introduced by the gaskets enhances responsiveness, resulting in a more tactile and satisfying typing experience, making every keystroke feel smoother an"
+      ]
+    },
+    {
+      "id": "B0HVP8HZG4",
+      "title": "Wireless Earbuds, Bluetooth 6.1 Headphones Sport Over Ear Buds With ENC Mic | Noise Cancelling, 48H, Wireless Earphone with Earhooks, Stereo Deep Bass, IPX7 Waterproof Ear Bud for Workout Running, Black",
+      "image": "https://m.media-amazon.com/images/I/51kgPVk4x0L._SL500_.jpg",
+      "price": 24.99,
+      "percentOff": 75,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HVP8HZG4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "【𝑹𝒖𝒏𝒏𝒊𝒏𝒈 𝑬𝒂𝒓𝒃𝒖𝒅𝒔 𝑻𝒉𝒂𝒕 𝑺𝒕𝒂𝒚 𝑷𝒖𝒕】Unlike standard buds that rely on the ear tips alone, the wraparound hooks provide a second point of support. These earbuds with ear hooks are designed to stay in place through treadmill sprints, quick turns, and jump rope intervals. If you're",
+        "【𝑾𝒊𝒓𝒆𝒍𝒆𝒔𝒔 𝑩𝒍𝒖𝒆𝒕𝒐𝒐𝒕𝒉 𝑬𝒂𝒓𝒃𝒖𝒅𝒔 𝒘𝒊𝒕𝒉 𝑬𝒂𝒔𝒚 𝑷𝒂𝒊𝒓𝒊𝒏𝒈】Take both buds out of the case and select them in your device settings the first time. After setup, they can reconnect when you take them out again. Bluetooth 6.1 gives these true wireless earbuds up to 49 ft of ran"
+      ]
+    },
+    {
+      "id": "B0HD7249H3",
+      "title": "YUNZII IF75 QMK VIA Wireless Mechanical Keyboard(White,Candy Switch) | 75% Gaming Keyboard with TFT Screen and Knob, 8000mAh, BT/2.4GHz/USB, RGB, NKRO Hot-Swap, Gasket Mount Keybaord for Mac/Win",
+      "image": "https://m.media-amazon.com/images/I/41dMkxsEqtL._SL500_.jpg",
+      "price": 63.74,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HD7249H3?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 84.99,
+      "features": [
+        "75% Keyboard with Screen & Knob: The wireless mechanical keyboard YUNZII IF75 is fitted with a fully customizable full‑color TFT display to show battery status, time, GIFs and custom photos. Its multi‑function knob enables quick volume control and customizable function, offering satisfying tactile f",
+        "QMK/VIA Keyboard with 16.8M RGB Lighting: The wireless IF75 custom keyboard with screen supports QMK/VIA open‑source firmware for in‑depth customization. Remap keys, set up macros, configure layers and implement advanced automation to tailor your keyboard exactly to your workflow. Equipped with 16.8"
+      ]
+    },
+    {
+      "id": "B0HP9LW5S6",
+      "title": "Nanajorwa 2027 Bone Conduction Headphones Bluetooth 6.0, Open Ear Running Headphones with Mic, 26g IPX6 Waterproof, 10H Playtime Wireless Sports Earbuds for Workout, Cycling & Hiking",
+      "image": "https://m.media-amazon.com/images/I/31hQbdw2AjL._SL500_.jpg",
+      "price": 28.98,
+      "percentOff": 68,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HP9LW5S6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 89.99,
+      "expires": "2027-01-11",
+      "features": [
+        "[Nanajorwa X7 Bone Conduction Tech for Outdoor Activities]: These Nanajorwa X7 bone conduction headphones combine bone conduction tech with a fully enclosed cavity design to deliver clear sound through the cheekbones. The open-ear design lets runners, cyclists, hikers, and outdoor enthusiasts enjoy",
+        "[Advanced Bluetooth 6.0 & Immersive Audio]: Pair instantly with Bluetooth 6.0 for ultra-stable connectivity, about 60 ms low latency, and a reliable 33 ft wireless range with fewer dropouts. Large 16 mm bone conduction drivers with 90 dB sensitivity deliver rich, balanced audio—crisp highs, detailed"
+      ]
+    },
+    {
+      "id": "B0FG8DKV2N",
+      "title": "CORSAIR K55 CORE TKL RGB Gaming Keyboard – Black | QWERTY NA, Tenkeyless, 8-Zone RGB, Quiet Membrane Keys, Spill Resistant, Media Keys, 1000Hz Polling",
+      "image": "https://m.media-amazon.com/images/I/416D3R--ARL._SL500_.jpg",
+      "price": 34.99,
+      "percentOff": 22,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0FG8DKV2N?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 44.99,
+      "features": [
+        "More Room to Make Big Plays: A compact, space-saving layout designed to give players more room for sweeping mouse movements that can lead to big wins.",
+        "Eight Zone RGB Backlighting: Create personalized lighting as dazzling as your clutch plays with 8 zones of brilliant RGB lighting."
+      ]
+    },
+    {
+      "id": "B0CMZ3YTHK",
+      "title": "Beats Studio Pro with AppleCare+ for Headphones (2 Years) - Sandstone",
+      "image": "https://m.media-amazon.com/images/I/31S1uLmq80L._SL500_.jpg",
+      "price": 173.95,
+      "percentOff": 47,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0CMZ3YTHK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 328.99,
+      "features": [
+        "APPLECARE+ includes hardware coverage for your headphones, battery, and included charging cable.",
+        "INCREDIBLE SOUND: Custom acoustic platform delivers rich, balanced audio for music, calls and everyday listening."
+      ]
+    },
+    {
+      "id": "B0GL7NFMZ8",
+      "title": "YUNZII B98 PRO 96% Wireless Mechanical Keyboard (Black, Candy Switch) | QMK/VIA, with Numpad, Dual-Style Knob Design, Creamy Pre-Lubed Switches, Hot Swap, Gasket Mount, RGB for Gaming/Win/Mac",
+      "image": "https://m.media-amazon.com/images/I/4139RjKX8UL._SL500_.jpg",
+      "price": 73.59,
+      "percentOff": 20,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0GL7NFMZ8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 91.99,
+      "expires": "2027-01-04",
+      "features": [
+        "96% Layout and Dual-Style Knob Design: The YUNZII B98 PRO wireless keyboard merges office efficiency with gaming versatility. It compact 96% layout packs 100-key plus a dedicated numeric pad. Customize your creamy keyboard with two unique knobs – a playful 3D cat knob or a round metal knob – easily",
+        "QMK/VIA Custom Keyboard with RGB Backlight: B98 PRO full size keyboard with number pad, powered by open-source QMK/VIA firmware, offers deep customization for gamers and creators. Users can remap keys, record macros, and design intricate RGB lighting with 16.8 million colors (South-Facing LED). Adva"
+      ]
+    },
+    {
+      "id": "B0HSNTML5J",
+      "title": "Active Noise Cancelling Ear Buds Wireless Earbuds 90 Hrs Plaaytime Bluetooth Headphones with Power Display Case Hi-Fi Stereo Bass Over-Ear Earphones with Waterproof ANC/Transparency for Sports",
+      "image": "https://m.media-amazon.com/images/I/51GFoSaXLyL._SL500_.jpg",
+      "price": 99.99,
+      "percentOff": 47,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HSNTML5J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-30",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 190,
+      "features": [
+        "【Active Noise Cancelling & Transparency Mode】Gymsoul wireless bluetooth earbuds are equipped with the latest upgraded active noise cancelling (ANC) technology,which actively blocks surrounding noise—reducing it by up to 45dB and eliminating 90% of background sound.whether you're at the gym,on a plan",
+        "【90 Hours of Ultra-long Battery Life & LED Dual Display】 Each bluetooth ear bud provides up to 9 hours of continuous listening time on a single charge. When used with the portable charging case,the Gymsoul X19 wireless earbuds can offer up to 90 hours of uninterrupted music playback.Wireless earphon"
+      ]
+    },
+    {
       "id": "B0HNSBF4V5",
       "title": "Motast 2.4GHz Wireless Gaming Headset for PC PS5 PS4 Switch,80Hrs, BT6.0 | 7.1 Surround Sound Gaming Headphones with 50mm Drivers, ENC Noise Canceling Mic, RGB Light, 263g Lightweight Over Ear Headset",
       "image": "https://m.media-amazon.com/images/I/41gSkXXsKhL._SL500_.jpg",
@@ -76,8 +457,7 @@
         "Immersive Anime Gaming: Step into the action with a Uzumaki-themed gaming headset with mic that combines glowing LED lights with striking artwork. The padded ear cushions and headband of this pc headset with mic keep you comfortable through every mission.",
         "Premium Comfort and Style: Level up your look with sleek gaming headphones with mic that deliver enhanced audio for competitive play. The wired design ensures consistent sound without interruptions."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      "priority": true
     },
     {
       "id": "B0DMGVW66G",
@@ -148,12 +528,11 @@
       "sample": false,
       "source": "api",
       "discovered": true,
-      "originalPrice": 289.91,
+      "originalPrice": 289.27,
       "features": [
         "The Quintessential Gaming Mic: The Yeti Studio gaming microphone reinvents the traditional dynamic XLR microphone with advanced tech and a gamer-first design for a pro-quality gaming experience",
         "ClearAmp Active Preamp Inside: Built-in ClearAmp technology delivers +25dB additional gain for exceptional audio sound quality for your audience - no external mic booster required"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      ]
     },
     {
       "id": "B0FMS7CRHX",
@@ -742,8 +1121,7 @@
       "features": [
         "Bluetooth Headphones for Kids: Connect smartphones, tablets, and computers to wirelessly stream high-quality, kid-friendly stereo sound for entertainment or education. Listen to music, audiobooks, watch movies, TV, YouTube, and more",
         "Custom Fit: Comfortable headphones feature an adjustable headband and soft ear cushions for a custom fit. These foldable, portable, and rechargeable wireless headphones are ideal for school, gaming, home, and travel"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      ]
     },
     {
       "id": "B07J6YHRMQ",
@@ -1184,8 +1562,7 @@
       "features": [
         "BUY IT ONCE, KEEP IT FOR YEARS: AppleCare+ covers your Solo 4 for two years, with 24/7 technical support and accidental damage protection for up to two incidents every 12 months.",
         "SOUND THAT LASTS ALL DAY: The custom acoustic architecture and updated drivers deliver powerful, balanced Beats sound, refined and retuned for a wider range than earlier Solo generations."
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      ]
     },
     {
       "id": "B0D4F7XXZW",
@@ -1240,8 +1617,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      ]
     },
     {
       "id": "B00YXO5U40",
@@ -1608,255 +1984,6 @@
       "lastChecked": "2026-12-30T09:12:03.697Z"
     },
     {
-      "id": "B0F6NZWPTC",
-      "title": "HyperX Cloud III S Wireless Gaming Headset | Multi-Platform Compatibility | Wireless Headphones | 2.4GHz + Bluetooth | 120-Hour Battery | Detachable Mic",
-      "image": "https://m.media-amazon.com/images/I/416-AXvC-BL._SL500_.jpg",
-      "price": 129.99,
-      "percentOff": 28,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0F6NZWPTC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 179.99,
-      "features": [
-        "Up to 120 Hours of Gaming on a Single Charge: Achieve up to 120 hours of gameplay on 2.4GHz. Push the limits even further with up to 200 hours in Bluetooth Mode.",
-        "Works With PC, PS5, PS4, Nintendo Switch, Mac, and Mobile: Connect with the included USB-C or USB-A 2.4GHz dongle, Bluetooth, or Instant Pair with select OMEN laptops. Not compatible with Xbox."
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B0BWH6BTLQ",
-      "title": "Hario V60 Plastic Coffee Dripper, Size 03, Clear",
-      "image": "https://m.media-amazon.com/images/I/31wKbRRdAxL._SL500_.jpg",
-      "price": 11,
-      "percentOff": 33,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0BWH6BTLQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.5,
-      "features": [
-        "Size (W x D x H): 6.2 x 5.4 x 4.8 inches (15.7 x 13.7 x 12.2 cm), Diameter: 5.4 inches (",
-        "Product Weight: Approx. 0.3 lbs (0.142 kg)"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B082CWDHQQ",
-      "title": "Glocusent Reading Light,Pink Neck Light,80-hr Rechargeable Book Light | 3-Color&6-Brightness, USB-C,LED Neck Reading Light,Women, Travel,Portable, Repairing,Crochet, Christmas, Book Lovers Gifts",
-      "image": "https://m.media-amazon.com/images/I/41gaB9rRoqL._SL500_.jpg",
-      "price": 22.98,
-      "percentOff": 23,
-      "category": "Home",
-      "url": "https://www.amazon.com/dp/B082CWDHQQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "expires": "2027-01-05",
-      "features": [
-        "[3 Colors & 6 Brightness Adjustable] This Glocusent reading light owns 3 useful color temperature modes: yellow(3000K), warm white(4000K) and cool white(6000K). Each neck light head owns an independent switch for 3 brightness levels dimmable. The perfect reading light for bed and neck light for croc",
-        "[Rechargeable & Long-Lasting] This bed reading light rechargeable with USB Type-C which is reversible and therefore easier to plug in compared with other neck lights for crafts charged with Micro-USB. Up to 80 hours (general reading, single head) in low-brightness single-light mode, 8–10 hours in hi"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B0FJX6J2W7",
-      "title": "Globlazer 74in Gothic Heavy Duty Cat Tree Tower for Indoor Large Cats, S74 | Sturdy Cat Tower with Scratching Posts, Widened Padded Condos for Big Cats, Dual-Ear Baskets, Enlarged Perch",
-      "image": "https://m.media-amazon.com/images/I/41RVP+8K36L._SL500_.jpg",
-      "price": 89.99,
-      "percentOff": 47,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0FJX6J2W7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 169.99,
-      "features": [
-        "GOTHIC AESTHETIC & ROCK-SOLID STABILITY: Striking black and red color palette adds dramatic gothic elegance to your home; Standing 74 in tall with a 43.65 lbs heavy-duty build on an 18.8 in x 18.8 in double-layer reinforced baseboard; Four-column pyramid architecture and anti-tip wall strap ensure w",
-        "ENLARGED PADDED TOP OBSERVATION PERCH: Features an oversized 18.8 in x 18.8 in fan-shaped observation perch with ultra-plush raised bolsters; Provides ample space for large adult cats weighing up to 20+ lbs to stretch out fully and lounge comfortably at the highest vantage point; Soft cushioned edge"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B00NPZHX5M",
-      "title": "IMUSA 4 Cup Glass Replacement Carafe with Black Handle for Coffeemaker | Bare Glass Finish, Cool-Touch Black Handle with Lid, Ideal for Espresso, Perfect for Home or Office",
-      "image": "https://m.media-amazon.com/images/I/21mg1SqIT3L._SL500_.jpg",
-      "price": 11.99,
-      "percentOff": 27,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B00NPZHX5M?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 16.49,
-      "features": [
-        "CAPACITY: Capable of holding up to 4 cups of rich espresso, this carafe provides you have plenty of your favorite brew to satisfy your caffeine cravings",
-        "CLEAR AND COMPATIBLE DESIGN: Crafted from clear glass with a black handle, this carafe allows you to easily monitor the brewing process while providing compatibility with the models GAU-18202 and GAU-18215, guaranteeing a perfect fit and seamless brewing experience"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B003BYQ1L4",
-      "title": "Armarkat B6802 68-Inch Cat Tree, Ivory",
-      "image": "https://m.media-amazon.com/images/I/31ub2s7+F8L._SL500_.jpg",
-      "price": 140.71,
-      "percentOff": 43,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B003BYQ1L4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 249,
-      "features": [
-        "31L x 25W x 68H Inches",
-        "Great unit for scratching, climbing, sleeping, and exercising"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B00755F9Z4",
-      "title": "Hario V60 Drip Coffee Decanter, 700ml, Black",
-      "image": "https://m.media-amazon.com/images/I/31vl7x5-lvL._SL500_.jpg",
-      "price": 22.25,
-      "percentOff": 27,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B00755F9Z4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 30.5,
-      "features": [
-        "Hario's V60 dripper assists circulation and allows for maximum coffee expansion during brewing",
-        "The removable silicone band is cool to touch and easy to wash"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B0FV1FPFJM",
-      "title": "PawHut Cat Tree 80\" Large Cat Tower, Indoor Kittens Dark Gray | 2 Spacious Condos, Sisal Scratching Posts, 2 Hanging Balls, Comfy Hammock, Perches, Bed",
-      "image": "https://m.media-amazon.com/images/I/31r4G0vreBL._SL500_.jpg",
-      "price": 67.99,
-      "percentOff": 39,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0FV1FPFJM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 110.99,
-      "features": [
-        "All-in-One Cat Playground: This cat tree features multiple platforms, cozy beds, jumping spots, and toys, making it both your cat's playground and a striking decor statement for your home style",
-        "Immersive Play Experience: Cleverly blending teaser balls and natural sisal scratching posts, the cat tower brings feline instincts alive—keeping cats joyful while your furniture stays protected"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B0BH8LSQ72",
-      "title": "CEEFU 16oz Porcelain Tea Mug with Infuser, Lid and Coaster | Teaware with Filter, Loose Leaf Tea Cup Steeper Maker, Tea/Coffee/Milk/Women/Office/Home/Gift, Red",
-      "image": "https://m.media-amazon.com/images/I/316v4j6nKJL._SL500_.jpg",
-      "price": 15.99,
-      "percentOff": 20,
-      "category": "Kitchen",
-      "url": "https://www.amazon.com/dp/B0BH8LSQ72?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.99,
-      "features": [
-        "[Elevate Your Tea Experience] Enjoy the full flavors and aromas of your favorite loose leaf teas with our premium ceramic tea cup and removable 304 stainless steel infuser. The included bamboo coaster adds a natural touch to your tea time ritual, while protecting your surfaces from heat damage.",
-        "[Safe, Durable, and Convenient] Made with high-quality ceramic, our tea cup is both dishwasher and microwave safe, making it easy to clean and reheat. Plus, the included lid keeps your tea hot for longer, so you can savor every sip."
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B0HFBP7W3Z",
-      "title": "Pet Memorial Gifts for Loss of Dog Cat, Remembrance & Sympathy Ornament | Christmas Tree Ornament, Dog Passing Away Gift, Hanging Heart Ceramic Keepsake Decoration, Pet Loss Bereavement Gift, Flowers",
-      "image": "https://m.media-amazon.com/images/I/41-EajJTE7L._SL500_.jpg",
-      "price": 5.99,
-      "percentOff": 25,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0HFBP7W3Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 7.99,
-      "features": [
-        "Premium Ceramic Keepsake with Meaningful Details - Crafted with a heart-shaped ceramic design, this pet memorial hanging ornament features double-sided printed artwork, a smooth ceramic finish, and includes 1 white ribbon and 1 gold cord for flexible hanging. Comes in an elegant gift box, combining",
-        "Heartfelt “When Tomorrow Starts Without Me” Memorial Message - Featuring the meaningful words “When Tomorrow Starts Without Me,” this heart-shaped ceramic keepsake honors the bond between pets and their families. Keep your beloved dog or cat’s memory close by displaying it near pet photos, keepsake"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B0HJ29Y173",
-      "title": "SweetBin Christmas Cat Tunnel Bed Under Tree with Hanging Ball & Mouse Toy | Xmas-Themed 2-in-1 Donut Cat Tunnels & Christmas Tree Skirt, Cat Bed Tube for Indoor Cats Rabbit Dog, Peekaboo Cave Cat Toys",
-      "image": "https://m.media-amazon.com/images/I/517JTfTiRiL._SL500_.jpg",
-      "price": 25.99,
-      "percentOff": 26,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0HJ29Y173?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 34.99,
-      "features": [
-        "2-in-1 Cat Tunnel Bed - Perfectly combines playtime with rest for your pet. Suitable for cats weighing up to 15 pounds, as well as rabbits, ferrets and small dogs. Both openings feature plush hanging balls to add a touch of fun.",
-        "Cozy Selection - Colors are vibrant, and the fabric is very soft. Pet-friendly, quick to set up, easy to store, and comes with a comfortable bed. In just a few minutes, you can create a cozy resting spot and a fun play zone."
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B0DZWZF95W",
-      "title": "FourFurPets Gothic Cat Tree with Leaves, 67\" Tall Cat Tower, Anti-tip Kit | Modern Cat Tree with Scratching Post, Large Perch, Tunnels, Green Plant, Stable Base, Swing Ball, Self Groomer, Black&Red",
-      "image": "https://m.media-amazon.com/images/I/41p9l4YnfbL._SL500_.jpg",
-      "price": 149.99,
-      "percentOff": 25,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0DZWZF95W?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 199.99,
-      "features": [
-        "MID-CENTURY CASTLE STYLE CAT TREE: This gothic cat tree features striking black particleboard and blood-red cushions, exuding the beauty of a medieval castle and is perfect for adding a Gothic atmosphere to your home",
-        "STURDY AND SPACIOUS DESIGN: This heavy duty cat trees features an extra-thick, enlarged base plate for superior stability that won't tip over, even at the height of play. The multi-level structure includes climbing posts, platforms, and hiding places to encourage your cat's natural behaviors such as"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
-      "id": "B0GCJBLK3Z",
-      "title": "DEBANG HOME Cat Beds for Indoor Cats,Cat Houses,Cat Cave with Orthopedic Cushion,Foldable Cat Condos,Hideaway,Shelter,Beige Cat Tent for Small Dogs and Rabbit,Squirrel",
-      "image": "https://m.media-amazon.com/images/I/41P99r52azL._SL500_.jpg",
-      "price": 22.99,
-      "percentOff": 23,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0GCJBLK3Z?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 29.99,
-      "features": [
-        "COMFORTABLE AND SOUND SLEEP: This cat house is made of eggshell foam on the bottom and super soft short plush on the inside, providing a cozy shelter for your pet to sleep soundly.",
-        "Easy Care & Assembly: This cat cube for indoor cats can be quickly assembled or folded flat for easy storage and travel. Portable and lightweight. The removable cushions , all-season comfort."
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
       "id": "B09Q2ZZGH2",
       "title": "FIFINE AmpliGame A6T USB Gaming Microphone Kit, Condenser Mic for Streaming | Mute Button, RGB Indicator, Boom Arm, Gain Control, Pop Filter, Shock Mount, for PC PS4/5 Discord Twitch Podcasts YouTube",
       "image": "https://m.media-amazon.com/images/I/41B+stBkkiL._SL500_.jpg",
@@ -1874,8 +2001,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      "priority": true
     },
     {
       "id": "B07QLNYBG9",
@@ -1893,8 +2019,7 @@
       "features": [
         "Legendary Blue broadcast sound: Yeti Nano features 2 custom mic capsules to give your voice exceptional presence and detail for professional-level recording and streaming",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      ]
     },
     {
       "id": "B0GX5XQG45",
@@ -1911,8 +2036,7 @@
       "features": [
         "PREMIUM MATERIAL & CRAFT – ROCOCO refines traditional hand-forging with high-temperature treatment, quenching, edge sharpening, and wood handle assembly. Each knife is forged by skilled blacksmiths from premium stainless steel, offering sharpness, wear resistance, durability, and 60±2 HRC hardness.",
         "SHARP & PRETTY BLADE – The curved cleaver features a hand-polished 15° V-edge for low-resistance, precise cuts without crushing or juice loss. The rust-resistant stainless steel is easy to clean and ideal for board-to-pan use."
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      ]
     },
     {
       "id": "B0FJFQJ57B",
@@ -1934,26 +2058,6 @@
       "lastChecked": "2026-12-30T09:12:03.697Z"
     },
     {
-      "id": "B00YXO5UKY",
-      "title": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5, Xbox, PC | PlayStation, PS4, Xbox Series X|S, Xbox One, Mobile, Removable Mic, 40mm Speakers, In-Line Controls, Lightweight, Black Blue",
-      "image": "https://m.media-amazon.com/images/I/31jw+FO9orL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 29,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B00YXO5UKY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 27.99,
-      "features": [
-        "Lightweight & Comfortable – Play for hours in complete comfort.",
-        "40mm Speakers Hear every crisp high and thundering low with these 40mm over-ear speakers."
-      ],
-      "priority": true,
-      "lastChecked": "2026-12-30T09:12:03.697Z"
-    },
-    {
       "id": "B00N1YPXW2",
       "title": "Logitech Creators Blue Yeti USB Microphone for PC, Mac, Gaming, Recording, Streaming, Podcasting, Studio and Computer Condenser Mic with Blue VO!CE effects, 4 Pickup Patterns, Plug and Play - Blackout",
       "image": "https://m.media-amazon.com/images/I/31pNbKm0grL._SL500_.jpg",
@@ -1969,8 +2073,7 @@
       "features": [
         "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      ]
     },
     {
       "id": "B00SAYCXWG",
@@ -2016,11 +2119,11 @@
       "id": "B0FLKJ7FH7",
       "title": "HyperX SoloCast 2 USB Condenser Gaming Microphone | 24-bit | 96kHz | Cardioid | USB-C | Tap-to-Mute | PC Compatible",
       "image": "https://m.media-amazon.com/images/I/31PWz6pDdjL._SL500_.jpg",
-      "price": 44.99,
+      "price": 44.98,
       "percentOff": 25,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0FLKJ7FH7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-23",
+      "added": "2026-12-30",
       "sample": false,
       "source": "api",
       "discovered": true,
@@ -2029,8 +2132,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-30T09:12:03.697Z"
+      "priority": true
     }
   ]
 }
