@@ -9477,6 +9477,117 @@
         }
       ],
       "requests": 11
+    },
+    {
+      "checkedAt": "2026-12-30T09:12:03.697Z",
+      "checked": 109,
+      "unchanged": 100,
+      "updated": 6,
+      "removed": 2,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0FYMHBTHH",
+          "title": "Cozople Boys Swim Trunk Swim Short Swimsuit Bathing Suit Size 10-12 | Handy Side Pockets for Storing Small Essentials, Convenient for Beach, Pool and Outdoor Activities for Beach Parties Running",
+          "url": "https://www.amazon.com/dp/B0FYMHBTHH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 12.99,
+          "newPrice": 26.99,
+          "oldPercentOff": 52,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 61.89,
+          "newPrice": 61.9,
+          "oldPercentOff": 44,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09XF23WY2",
+          "title": "Lepro Clip on Desk Lamp, LED Reading Light with Clamp, 460LM 5W, Black | 3 Color Modes 10 Brightness, Dimmable, USB Small Desk Light with Gooseneck Swing Arm for Nail, Home Office and Dorm",
+          "url": "https://www.amazon.com/dp/B09XF23WY2?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+          "oldPrice": 17.54,
+          "newPrice": 18.99,
+          "oldPercentOff": 8,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0013OWAB4",
+          "title": "Now Sports, Whey Protein Isolate 24 g with BCAAs, Unflavored Powder, 1.2 lb",
+          "url": "https://www.amazon.com/dp/B0013OWAB4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 42.66,
+          "newPrice": 41.99,
+          "oldPercentOff": 31,
+          "newPercentOff": 32,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00KYKLQ3Q",
+          "title": "Now Sports, Whey Protein Concentrate 24 g, Unflavored Powder, 1.5 lbs",
+          "url": "https://www.amazon.com/dp/B00KYKLQ3Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 33.92,
+          "newPrice": 33.9,
+          "oldPercentOff": 25,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D7G8PTWS",
+          "title": "Germ-X Advanced Single-Use Hand Sanitizer Wipes, 20 Soft Wipes (Pack of 10), Fast-Drying & No Rinse Plant-Based Alcohol, Moisturizing Hand Sanitizer with 70% Alcohol",
+          "url": "https://www.amazon.com/dp/B0D7G8PTWS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.12,
+          "newPrice": 19.15,
+          "oldPercentOff": 20,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0HB5PVL52",
+          "title": "Sanwuta 30 Pcs Halloween Crayon Dog Bandanas Bulk, Pet Costume Scarves | Colorful Crayon-Shaped Pet Scarves for Halloween Parties, Groomers, Shelters, Classroom Events, Photos and Group Giveaways.",
+          "url": "https://www.amazon.com/dp/B0HB5PVL52?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.99,
+          "newPrice": 4.99,
+          "oldPercentOff": 67,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0CG51QWMP",
+          "title": "Gucci Flora Gorgeous Magnolia by Gucci for Women 3.3 oz Eau de Parfum Refillable Spray",
+          "url": "https://www.amazon.com/dp/B0CG51QWMP?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 74.99,
+          "newPrice": 74.99,
+          "oldPercentOff": 59,
+          "newPercentOff": 59,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0HDXCKNZ7",
+          "title": "Bedsure Super Soft Dog Blanket for Small Dogs Puppy Cat Fleece 3-Pack 23x16 | Washable Fuzzy Flannel Mini Pet Throw Blanket,Cozy Kitten Carrier & Dog Bed Crate Liner,Cute Paw Doggy Gift Accessory Pink",
+          "url": "https://www.amazon.com/dp/B0HDXCKNZ7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 8.98,
+          "newPrice": 9.29,
+          "oldPercentOff": 55,
+          "newPercentOff": 54,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 11
     }
   ]
 }
