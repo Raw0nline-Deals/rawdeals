@@ -9554,6 +9554,40 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2026-12-31T03:29:05.940Z",
+      "checked": 108,
+      "unchanged": 106,
+      "updated": 2,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0FKC1CQXF",
+          "title": "Uzumaki Gaming Headset with Mic, Wired Headphones, Microphone, LED Lights | Uzumaki wired gaming headset, mic, LED lights, padded over-ear comfort, enhanced audio, PC gaming setup.",
+          "url": "https://www.amazon.com/dp/B0FKC1CQXF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 12.99,
+          "newPrice": 9.99,
+          "oldPercentOff": 28,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GR27VHPV",
+          "title": "Carter's Nouveau Khaki 5 M",
+          "url": "https://www.amazon.com/dp/B0GR27VHPV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 28.36,
+          "newPrice": 29.66,
+          "oldPercentOff": 32,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 11
     }
   ]
 }
