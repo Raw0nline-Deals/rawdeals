@@ -2,6 +2,383 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B09XF23WY2",
+      "title": "Lepro Clip on Desk Lamp, LED Reading Light with Clamp, 460LM 5W, Black | 3 Color Modes 10 Brightness, Dimmable, USB Small Desk Light with Gooseneck Swing Arm for Nail, Home Office and Dorm",
+      "image": "https://m.media-amazon.com/images/I/31n1Qsepg+L._SL500_.jpg",
+      "price": 17.54,
+      "originalPrice": 18.99,
+      "percentOff": 8,
+      "category": "Home",
+      "url": "https://www.amazon.com/dp/B09XF23WY2?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "features": [
+        "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
+        "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
+      ]
+    },
+    {
+      "id": "B0HLL8FK69",
+      "title": "Ordtop 2.4GHz Wireless Gaming Headset for PS5/PS4/PC/Switch, 45H RGB Lights | Gaming Headphones with ENC Mic, 7.1 Surround Sound, 40mm Drivers, <20ms Low Latency, 276g Lightweight, Memory Foam 2026",
+      "image": "https://m.media-amazon.com/images/I/41jkrL4MsXL._SL500_.jpg",
+      "price": 59.99,
+      "percentOff": 40,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HLL8FK69?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 99.99,
+      "features": [
+        "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
+        "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
+      ],
+      "priority": true
+    },
+    {
+      "id": "B0FBWSF4DM",
+      "title": "G4Free Maternity Dress Pants Pregnancy Flare Leggings,Black,XL,Regular | Two Practical Pockets,Over the Belly,Stretchy,Buttery Soft,for Yoga,Office or Casual Lounge",
+      "image": "https://m.media-amazon.com/images/I/31RPXBcoCLL._SL500_.jpg",
+      "price": 14.99,
+      "percentOff": 58,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0FBWSF4DM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 35.99,
+      "features": [
+        "Designed for casual or yoga",
+        "BareFeel fabric, skin-like touch, extremely butter soft on body, feel barely there, matte finish"
+      ]
+    },
+    {
+      "id": "B0F643BB69",
+      "title": "adidas Mens Adistar 4 Running Sneakers Shoes - White - Size 11.5 M",
+      "image": "https://m.media-amazon.com/images/I/31a9YddU0RL._SL500_.jpg",
+      "price": 65,
+      "percentOff": 54,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0F643BB69?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 140,
+      "features": [
+        "Regular fit",
+        "Textile upper"
+      ]
+    },
+    {
+      "id": "B08PJ7JMQM",
+      "title": "JBL Clip 4 - Portable Mini Bluetooth Speaker, big audio and punchy bass, integrated carabiner, IP67 waterproof and dustproof, 10 hours of playtime, speaker for home, outdoor and travel (Black)",
+      "image": "https://m.media-amazon.com/images/I/41L8Ys8BGWL._SL500_.jpg",
+      "price": 39.95,
+      "percentOff": 38,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B08PJ7JMQM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 64.95,
+      "features": [
+        "SOUND TO GO - The JBL Clip 4 is an ultra-portable Bluetooth 5.1 speaker that’s small in size, but delivers surprisingly big sound. Simply press play and make the moment pop with improved sound quality & extended frequency range.",
+        "UP TO 10 HOURS OF PLAYTIME - This speaker features a built-in rechargeable Li-ion battery with up to 10 hours of battery life, plus a redesigned carabiner, so you can easily hook it to your clothes, backpack, or belt loop."
+      ]
+    },
+    {
+      "id": "B08LMWJM63",
+      "title": "Under Armour Boys' ColdGear Armour Baselayer Leggings, 001 BLACK, YLG",
+      "image": "https://m.media-amazon.com/images/I/31oTjbNCs5L._SL500_.jpg",
+      "price": 24.96,
+      "percentOff": 38,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B08LMWJM63?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 40,
+      "features": [
+        "Tight Fit: Snug & form-fitting without the squeeze of compression.",
+        "Dual-layer fabric with an ultra-warm, brushed interior & a smooth, fast-drying exterior"
+      ]
+    },
+    {
+      "id": "B0F341K2S4",
+      "title": "adidas Unisex League Fold-Over Tongue Artificial Ground, Black/White/Lucid Red, 12.5",
+      "image": "https://m.media-amazon.com/images/I/310a3L3zfFL._SL500_.jpg",
+      "price": 50.31,
+      "percentOff": 37,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0F341K2S4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 80,
+      "features": [
+        "DESIGNED FOR ARTIFICIAL GRASS PERFORMANCE: Built for turf surfaces with a synthetic outsole delivering circular traction patterns for quick rotations and sharp turns; Nanostrike mesh technology provides grip and fit to control the ball",
+        "MAXIMUM STRIKING ACCURACY: Innovative textile material creates a balance between softness and ball grip, giving kids the touch they need to improve their striking accuracy"
+      ]
+    },
+    {
+      "id": "B08X4VXF1M",
+      "title": "JBL Charge 5 - Portable Waterproof Speaker - Blue | Bold JBL Original Pro Sound, 20 Hours of Playtime, IP67 Waterproof and dustproof, Wireless Bluetooth Streaming",
+      "image": "https://m.media-amazon.com/images/I/31BW8Z7kDsL._SL500_.jpg",
+      "price": 119.95,
+      "percentOff": 33,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B08X4VXF1M?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 179.95,
+      "features": [
+        "BOLD JBL ORIGINAL PRO SOUND - Take the power of JBL with you. The JBL Charge 5 has an optimized long excursion driver, a separate tweeter & dual bass radiators, all delivering impressively rich, clear audio. Get big room sound, even when outdoors.",
+        "20 HOURS OF PLAYTIME - The fun doesn't have to stop. Packed with an incredible 20 hours of battery life, Charge 5 lets you party all day & into the night. Plus, a built-in powerbank lets you charge your devices without taking a break from the tunes."
+      ]
+    },
+    {
+      "id": "B0H6RNLRQH",
+      "title": "Aura Vane Girls Sweat Pants 4T Girl Clothes Leggings Ruffle Skirt for Girl | 3pcs girls green pink yellow leggings sweatpants joggers for girls 4t pants leggings cotton clothes outfits fall winter",
+      "image": "https://m.media-amazon.com/images/I/31EpoxlyXzL._SL500_.jpg",
+      "price": 26.98,
+      "percentOff": 25,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0H6RNLRQH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 35.98,
+      "features": [
+        "Material:Girls leggings are made of high 1uality 95%Cotton 5%Elastane,ensures the leggings are soft, comfy, warm, breathable,and stretchy. Your baby little girl will feel comfortable. A great gift for your little one",
+        "Exquisite style:Our girls tutu skirt pants with the fashionable ruffle design and cute print designs on the cuffs are classic and elegant, practical and beautiful, your children will like our leggings"
+      ]
+    },
+    {
+      "id": "B0FWY6RN3H",
+      "title": "adidas Women's Spiritain 2000, Black/Silver Metallic/White, 8.5",
+      "image": "https://m.media-amazon.com/images/I/41nfEGgcs4L._SL500_.jpg",
+      "price": 57.31,
+      "percentOff": 36,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0FWY6RN3H?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 90,
+      "features": [
+        "adidas Womens Spiritain 2000"
+      ]
+    },
+    {
+      "id": "B0HV3YYJ24",
+      "title": "Magnetic 2-in-1 Portable Bluetooth Speaker, 24W Split Stereo Sound with TWS, Bluetooth 5.4, IPX6 Waterproof, 20-Hour Playtime,7 LED Light Modes, Wireless Speaker Perfect for Party Home Beach Outdoor",
+      "image": "https://m.media-amazon.com/images/I/410yeEGKMcL._SL500_.jpg",
+      "price": 55.99,
+      "percentOff": 30,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HV3YYJ24?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 79.99,
+      "expires": "2027-01-05",
+      "features": [
+        "Magnetic 2-in-1 Split Design & TWS Stereo Surround Sound – Two speakers magnetically attach as one or split apart for true wireless stereo surround sound. Place them on opposite sides of a room, on your fridge, or any metal surface for an immersive audio experience. The powerful magnets securely hol",
+        "Premium 24W Audio with Bluetooth 5.4 – Delivers crisp, room-filling sound with rich bass and clear highs. The latest Bluetooth 5.4 chip ensures ultra-fast pairing, stable connection and lower power consumption for seamless music streaming from any Bluetooth-enabled device."
+      ]
+    },
+    {
+      "id": "B0HGFH8LHD",
+      "title": "SHARICCA Thermal Underwear Set for Women Long Johns Fleece Lined Base Layer | 280GSM Midweight, Winter Clothing, Long Sleeve Top & Leggings, Moisture-Wicking, Cozy Warm, Lounge, Pajama, Hiking, Outdoor",
+      "image": "https://m.media-amazon.com/images/I/314WN+xqAoL._SL500_.jpg",
+      "price": 14.99,
+      "percentOff": 25,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0HGFH8LHD?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 19.99,
+      "features": [
+        "【Premium Midweight Warmth】Sharicca women’s midweight thermal set is constructed from 280 GSM fabric, perfect for cold climates. Thicker and warmer than lightweight daily base layers, this cold-weather thermal features moisture-wicking, breathable, skin-friendly material paired with a soft fleece lin",
+        "【4-Way Stretch for Effortless Comfort】Made with 4-way stretch fabric, this women’s thermal set moves seamlessly with your every motion. It gently hugs your curves to create a sleek tailored silhouette, with no bulky feel or restrictive fit. Enjoy all-day unrestricted freedom whether you stretch, res"
+      ]
+    },
+    {
+      "id": "B0FWBFPN9Y",
+      "title": "adidas Men's Adizero Impact 3.0 Baseball, SolarLemonBlackSolarTurbo, 11",
+      "image": "https://m.media-amazon.com/images/I/31G11ylP0lL._SL500_.jpg",
+      "price": 63,
+      "percentOff": 34,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0FWBFPN9Y?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 95,
+      "features": [
+        "Baseball boots with Lightstrike for next-level speed.",
+        "Regular fit"
+      ]
+    },
+    {
+      "id": "B0C6GZSWQY",
+      "title": "2-Set Boys Thermal Underwear Set Fleece Lined Compression Long Johns 2B L | Ultra-Soft Warmth, High Elasticity, Quick-Dry Fabric, Base Layer, Leggings, Shirt, Soccer, Skiing, Hockey, Campus, Youth, Kid",
+      "image": "https://m.media-amazon.com/images/I/41z8D0XFbsL._SL500_.jpg",
+      "price": 22.79,
+      "percentOff": 24,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0C6GZSWQY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 29.99,
+      "features": [
+        "Thermal Fabric and Cozy: Our thermal underwear for kids is crafted with a fleece-lined interior that locks in body heat. Whether your children are building snowmen in the snow, attending classes at school, or going on weekend outings, these boys thermal set will provide them with ample warmth and co",
+        "Moisture-Wicking: The quick-drying fabric absorbs and evaporates moisture rapidly. The moisture-wicking technology of these boys thermal underwear set reduces sweat buildup on your children's bodies during snowball fights, playground chases or workouts, keeping the thermal base layer dry and comfort"
+      ]
+    },
+    {
+      "id": "B0F26LMWLF",
+      "title": "adidas Boys Breaknet 3.0 Sneakers Shoes - Green - Size 6- M",
+      "image": "https://m.media-amazon.com/images/I/31IGNBQrZxL._SL500_.jpg",
+      "price": 46.48,
+      "percentOff": 28,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0F26LMWLF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 65,
+      "features": [
+        "Regular fit",
+        "Textile upper"
+      ]
+    },
+    {
+      "id": "B0DH8GW915",
+      "title": "Under Armour Men's Packaged Base 4.0 Leggings, 001 Black, SM",
+      "image": "https://m.media-amazon.com/images/I/31I9mdmNmIL._SL500_.jpg",
+      "price": 83.09,
+      "percentOff": 24,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0DH8GW915?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 110,
+      "features": [
+        "Tight Fit: Snug & form-fitting without the squeeze of compression.",
+        "UA Base 4.0 Extreme Baselayer is our warmest yet, delivering extreme warmth in the extreme cold"
+      ]
+    },
+    {
+      "id": "B0BHPQP6H6",
+      "title": "Adidas Mens Grand Court 2.0 White/Collegiate Green/Shadow Navy 4",
+      "image": "https://m.media-amazon.com/images/I/21i+hIq+7HL._SL500_.jpg",
+      "price": 54.96,
+      "percentOff": 21,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0BHPQP6H6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 70,
+      "features": [
+        "adidas mens Sneaker",
+        "Grand Court 2.0"
+      ]
+    },
+    {
+      "id": "B0H38X7JRH",
+      "title": "blibean Girls Leggings with Skirts School Uniform Pants Blue Size 14-15 | Teen Big Kids, High Waist Bottoms, Soft Stretch Fabric, Sporty Casual Party Athletic, Preppy Cute, School Clothes",
+      "image": "https://m.media-amazon.com/images/I/31ZNbhcfFFL._SL500_.jpg",
+      "price": 17.99,
+      "percentOff": 22,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0H38X7JRH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 22.99,
+      "features": [
+        "FEATURES: These girls leggings feature a flowy double-layer skirt overlay and a stretch elastic waistband. The simple, clean silhouette works for teen girls for back to schooll and everyday wear",
+        "MATERIAL: Made of 92% Polyester + 8% Elastane, these girls pants offer all-day stretch and gentle warmth for cool days. The smooth, flexible material moves with kids during outdoor play and sports"
+      ]
+    },
+    {
+      "id": "B0C2K67RNS",
+      "title": "adidas Unisex-Kids VL Court 3.0, Black/White/Gum, 4 | Casual Shoes, Low-Cut, T-Toe, Lace Closure, Lightweight Cushioning, Standard Fit, for Skateboarding and Everyday Wear",
+      "image": "https://m.media-amazon.com/images/I/21S4asKTPWL._SL500_.jpg",
+      "price": 44,
+      "percentOff": 20,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0C2K67RNS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 55,
+      "features": [
+        "adidas Unisex-Kids VL Court 3.0"
+      ]
+    },
+    {
+      "id": "B0FLXTZ9GS",
+      "title": "Poekuao Thermal Underwear Set for Kids Long Underwear Youth Boys Fleece Lined Leggings and Undershirts Athletic Base Layer Gray",
+      "image": "https://m.media-amazon.com/images/I/31sT+KS+GxL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 20,
+      "category": "Clothing",
+      "url": "https://www.amazon.com/dp/B0FLXTZ9GS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 24.99,
+      "features": [
+        "Practical Design: Thermal underwear for kids with thumb holes on the top for extra warmth, elastic waistband for easy on and off, and a functional fly for convenience",
+        "Stretch & Warmth: Boys thermal underwear set made from 88% polyester and 12% spandex, featuring 4-way stretch outer fabric and fleece-lined interior for lasting warmth"
+      ]
+    },
+    {
+      "id": "B0CCQQ5L71",
+      "title": "adidas Unisex-Kids VL Court 3.0 Elastic Lace, Black/White/Black, 12K",
+      "image": "https://m.media-amazon.com/images/I/31gbvCGryWL._SL500_.jpg",
+      "price": 40,
+      "percentOff": 20,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B0CCQQ5L71?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2026-12-31",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 50,
+      "features": [
+        "Children's skate-inspired easy-on sneakers for home, school and play",
+        "EASY ON AND OFF: Elastic laces with an adjustable hook-and-loop strap make dressing a breeze"
+      ]
+    },
+    {
       "id": "B0055RSXWK",
       "title": "Kellogg's Frosted Flakes Cold Breakfast Cereal Cup, 8 Vitamins and Minerals, Kids Snacks, Original, 2.1oz Cup (1 Cup)",
       "image": "https://m.media-amazon.com/images/I/51BCPXsnjQL._SL500_.jpg",
@@ -381,8 +758,7 @@
         "Immersive Anime Gaming: Step into the action with a Uzumaki-themed gaming headset with mic that combines glowing LED lights with striking artwork. The padded ear cushions and headband of this pc headset with mic keep you comfortable through every mission.",
         "Premium Comfort and Style: Level up your look with sleek gaming headphones with mic that deliver enhanced audio for competitive play. The wired design ensures consistent sound without interruptions."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      "priority": true
     },
     {
       "id": "B0FLKJW9DQ",
@@ -408,19 +784,18 @@
       "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
       "image": "https://m.media-amazon.com/images/I/31ZPUnFQUvL._SL500_.jpg",
       "price": 189.99,
-      "percentOff": 34,
+      "percentOff": 32,
       "category": "Gaming",
       "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
       "added": "2026-12-29",
       "sample": false,
       "source": "api",
       "discovered": true,
-      "originalPrice": 289.27,
+      "originalPrice": 281.29,
       "features": [
         "The Quintessential Gaming Mic: The Yeti Studio gaming microphone reinvents the traditional dynamic XLR microphone with advanced tech and a gamer-first design for a pro-quality gaming experience",
         "ClearAmp Active Preamp Inside: Built-in ClearAmp technology delivers +25dB additional gain for exceptional audio sound quality for your audience - no external mic booster required"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      ]
     },
     {
       "id": "B0FMS7CRHX",
@@ -1009,8 +1384,7 @@
       "features": [
         "Bluetooth Headphones for Kids: Connect smartphones, tablets, and computers to wirelessly stream high-quality, kid-friendly stereo sound for entertainment or education. Listen to music, audiobooks, watch movies, TV, YouTube, and more",
         "Custom Fit: Comfortable headphones feature an adjustable headband and soft ear cushions for a custom fit. These foldable, portable, and rechargeable wireless headphones are ideal for school, gaming, home, and travel"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      ]
     },
     {
       "id": "B07J6YHRMQ",
@@ -1337,8 +1711,7 @@
         "One Mic, Four Patterns: Cardioid for solo streaming and gaming voice, Omnidirectional for multi-person podcasts and meetings, Bidirectional for two-person interviews, and Stereo for ASMR and music. Pick the right pattern for podcasting, streaming, or gaming in one click — one X-4 replaces four separ",
         "Clean Sound, Controlled Sensitivity: 48kHz/16-bit studio capture with 125dB max SPL handles everything from whispers to loud guitar amps. A physical gain knob lets you dial down sensitivity to avoid keyboard clicks and desk vibration, while the cardioid pattern rejects off-axis room noise. A pop fil"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      "priority": true
     },
     {
       "id": "B07GKVBQDG",
@@ -1432,8 +1805,7 @@
       "features": [
         "BUY IT ONCE, KEEP IT FOR YEARS: AppleCare+ covers your Solo 4 for two years, with 24/7 technical support and accidental damage protection for up to two incidents every 12 months.",
         "SOUND THAT LASTS ALL DAY: The custom acoustic architecture and updated drivers deliver powerful, balanced Beats sound, refined and retuned for a wider range than earlier Solo generations."
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      ]
     },
     {
       "id": "B0GL2SQ479",
@@ -1450,8 +1822,7 @@
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      ]
     },
     {
       "id": "B00YXO5U40",
@@ -1626,198 +1997,6 @@
       "lastChecked": "2026-12-31T09:11:39.311Z"
     },
     {
-      "id": "B0CGY55GHN",
-      "title": "Martha Stewart Ryder 4.5 Gallon Mesh Metal Wastebasket, Gold | Steel Mesh, Gold Finish",
-      "image": "https://m.media-amazon.com/images/I/51uSvtEzDzL._SL500_.jpg",
-      "price": 17.48,
-      "percentOff": 28,
-      "category": "Home",
-      "url": "https://www.amazon.com/dp/B0CGY55GHN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 24.19,
-      "features": [
-        "Organization is flawlessly elegant with this Martha Stewart Wastebasket perfectly suited to help maintain a neat and tidy work space",
-        "Lightweight but durable design with non-slip feet"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
-      "id": "B0HDXCKNZ7",
-      "title": "Bedsure Super Soft Dog Blanket for Small Dogs Puppy Cat Fleece 3-Pack 23x16 | Washable Fuzzy Flannel Mini Pet Throw Blanket,Cozy Kitten Carrier & Dog Bed Crate Liner,Cute Paw Doggy Gift Accessory Pink",
-      "image": "https://m.media-amazon.com/images/I/41N7vRWcaIL._SL500_.jpg",
-      "price": 9.29,
-      "percentOff": 54,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0HDXCKNZ7?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.99,
-      "features": [
-        "Super Soft Calming Pet Blanket: Is your new pet shaking in a strange environment or having trouble sleeping? Designed specifically for emotional support, our super soft flannel fleece pet blanket is the ultimate calming solution. We focused on extreme softness—the fuzzy and butter-soft fabric mimics",
-        "Convenient 3-Pack: This bulk set is designed for busy pet owners. Keep one on your couch or furniture, toss one in the wash, and save the third as a clean backup! Thanks to our deliberately thin and lightweight fabric, these fully machine-washable puppy blanket dry incredibly fast. Perfect for trave"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
-      "id": "B0C8DJD29C",
-      "title": "VOLCANOES CLUB Oui Yogurt Jar Lids Silicone | 12 Pack Colorful Covers Fit For 5 Oz Oui Yogurt Glass Jars | Perfect For Oui Yogurt Bottle with Label | Lids Only | Food-Grade/Leakproof/Reusable",
-      "image": "https://m.media-amazon.com/images/I/41XJ1hm33KL._SL500_.jpg",
-      "price": 7.99,
-      "percentOff": 20,
-      "category": "Home",
-      "url": "https://www.amazon.com/dp/B0C8DJD29C?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.99,
-      "features": [
-        "[LIDS THAT FIT OUI YOGURT JARS]: Air-Tight Lids fit for oui jars securely with no leaking. Easy to snap on and perfect for storage liquid (Sauce/Juice) and all dry items (Spices/Snack/Office items).",
-        "[VOLCANOES CLUB COVERS FOR OUI YOGURT JARS]: Be made of Food-Grade silicone, BPA-Free. Durable & Reusable. Don't break as easily as plastic."
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
-      "id": "B09WRV6QBW",
-      "title": "Folgers Black Silk Dark Roast Coffee, 9.6 Oz. (Pack of 6) | Velvety smooth with bold & full-bodied flavor",
-      "image": "https://m.media-amazon.com/images/I/415nBCdL2YL._SL500_.jpg",
-      "price": 26.16,
-      "percentOff": 27,
-      "category": "Drinks",
-      "url": "https://www.amazon.com/dp/B09WRV6QBW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 35.98,
-      "features": [
-        "Contains six (6) 9.6 ounce AromaSeal canister of Folgers Black Silk coffee",
-        "Distinctively dark coffee with a blend of bold and smooth flavors"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
-      "id": "B0H1YLWPZS",
-      "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Lavender 2ft x 3ft",
-      "image": "https://m.media-amazon.com/images/I/51WjyCRnPpL._SL500_.jpg",
-      "price": 28.09,
-      "percentOff": 24,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0H1YLWPZS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 36.96,
-      "expires": "2027-01-02",
-      "features": [
-        "[ MUD & DIRT-FREE FLOORS ] Keep your entryway clean and clutter-free with this microfiber entrance rug from Muddy Mat — The Official Anti-Mud Mat of the American Kennel Club — the ideal welcome trapper mat essential to wipe any messy paw prints and sludge from boots and shoes. Gone are the days of g",
-        "[ SOFT and COZY TO STEP ON ] Experience the height of comfort as your feet touch our plush chenille mat — Clean Paws in One Step. Great to use not only for your bathroom and shower but also for your kitchen, patio, living room, and bedroom. You may also use this as a pet mat for your furry dogs and"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
-      "id": "B00P4WXAAG",
-      "title": "JOVAN MUSK by Jovan - After Shave/Cologne 8 oz",
-      "image": "https://m.media-amazon.com/images/I/31LkST0ScsL._SL500_.jpg",
-      "price": 25.34,
-      "percentOff": 30,
-      "category": "Fragrances",
-      "url": "https://www.amazon.com/dp/B00P4WXAAG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 35.99,
-      "features": [
-        "Packaging for this product may vary from that shown in the image above",
-        "This item is not for sale in Catalina Island"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
-      "id": "B0D458QDVN",
-      "title": "FIFINE AmpliTank K688CT Podcast Microphone Kit, USB/XLR Dynamic Vocal Mic | Streaming Mic with Boom Arm for PC/XLR Mixer, with Mute Button, Headphone Jack, Gain Knob, for Gaming Voice-Over Recording",
-      "image": "https://m.media-amazon.com/images/I/41WQG5fyf7L._SL500_.jpg",
-      "price": 63.99,
-      "percentOff": 20,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0D458QDVN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 79.99,
-      "expires": "2027-01-01",
-      "features": [
-        "[Authentic Sound Integrity] Experience natural sound reproduction with the podcast microphone with boom arm, preserving audio without distortion. The XLR dynamic microphone boasts a SPL of 120dB-handling extreme instrument sound pressure and sharp transients—delivering original and consistent record",
-        "[Flexible Connectivity Options] Equipped with both USB and XLR connections, recording studio microphone kit offers versatility to suit your streaming/gaming needs. Seamlessly transition between plug-and-play USB convenience or enhanced XLR connectivity, providing flexibility and studio-grade sound r"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
-      "id": "B0FXMMMF4J",
-      "title": "Shonmogar Glass Sticky Note Holder,2 Slots Post It Note Dispenser,Gold Desk Organizer for 3 x 3 Sticky Notes/Paper Clips/Book Clips,Stylish Post it Holder for Home Office Desk",
-      "image": "https://m.media-amazon.com/images/I/41KF+F3XI2L._SL500_.jpg",
-      "price": 15.99,
-      "percentOff": 20,
-      "category": "Home",
-      "url": "https://www.amazon.com/dp/B0FXMMMF4J?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.99,
-      "features": [
-        "High Quality - Sleek and chic sticky note holder is made from high quality glass and metal material: All glass parts are neatly enclosed within metal frames; And all metal frames are finished with gold-copper paint, combining durability with decorative.",
-        "Fit for 3 x 3 Inches Sticky Notes: Small and compact post it note dispenser is suitable for standard 3 x 3\" size post it notes, fun sticky notes, mini memo sheets, memo cube paper, memo cube pads or self-stick notes. Please make sure to measure your post it notes/sticky notes size before placing ord"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
-      "id": "B0G54HKM6X",
-      "title": "Best Friends by Sheri Comfy Crate Dog Bed Washable, Oyster, 42\" x 28\" | Dog Crate Pad & Mat, Orthopedic Support, Low-Pile Plush, Herringbone, XL & XXL Crates, Large Breeds Up to 100 lbs",
-      "image": "https://m.media-amazon.com/images/I/41nJjrMkXmL._SL500_.jpg",
-      "price": 35.99,
-      "percentOff": 20,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0G54HKM6X?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 44.99,
-      "features": [
-        "Dog Crate Sleeper Mat: Cozy 42\" x 28\" dog bed fits most XL and XXL crates; ideal for large breeds up to 100 lbs",
-        "Cushy Comfort: Soft, textured low-pile plush with premium polyfill offers year-round comfort and supportive cushioning"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
-      "id": "B003NLV6W4",
-      "title": "Lancôme Miracle Eau de Parfum - Spicy & Floral Women's Perfume - 3.4 Fl Oz | Perfume for Women - With Notes of Magnolia, Lychee, Ginger, Jasmine & Amber - Long Lasting Fragrance",
-      "image": "https://m.media-amazon.com/images/I/31dMqRdaWoL._SL500_.jpg",
-      "price": 109.6,
-      "percentOff": 20,
-      "category": "Fragrances",
-      "url": "https://www.amazon.com/dp/B003NLV6W4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-24",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 137,
-      "features": [
-        "A joyful, empowering and inspiring eau de parfum that captures the feeling that life is extraordinary. This vibrant spicy floral fragrance opens with fresh, dewy notes of lychee and freesia for a sparkling scent that feels like the dawning of a new day. It is luminous, feminine and uplifting, with a",
-        "Bursting with brilliant freesia, peppered with ginger and balanced by warm amber notes, this scent offers all day wear with a luminous floral signature. It feels vibrant, sparkling and uplifting, making everyday moments feel more joyful and extraordinary. Wear it when you want a fragrance that feels"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
-    },
-    {
       "id": "B09Q2ZZGH2",
       "title": "FIFINE AmpliGame A6T USB Gaming Microphone Kit, Condenser Mic for Streaming | Mute Button, RGB Indicator, Boom Arm, Gain Control, Pop Filter, Shock Mount, for PC PS4/5 Discord Twitch Podcasts YouTube",
       "image": "https://m.media-amazon.com/images/I/41B+stBkkiL._SL500_.jpg",
@@ -1835,8 +2014,7 @@
         "[Plug & Play for Gaming & Recording] The A6T is a complete plug-and-play USB condenser microphone kit for both gaming and vocal recording. No additional audio interface. Connect directly to your PC, Mac, or PS4/PS5. The upgraded DSP chip delivers a clean, stable digital signal directly to your compu",
         "[Original Sound Reproduction] Don't settle for muffled audio. Supporting an impressive 192kHz/24bit sampling rate and an excellent >70dB SNR, this studio recording microphone captures energetic and warm natural sound reproduction. It preserves the breath and vocal nuances, making your live streaming"
       ],
-      "priority": true,
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      "priority": true
     },
     {
       "id": "B07QLNYBG9",
@@ -1854,8 +2032,7 @@
       "features": [
         "Legendary Blue broadcast sound: Yeti Nano features 2 custom mic capsules to give your voice exceptional presence and detail for professional-level recording and streaming",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      ]
     },
     {
       "id": "B0FJFQJ57B",
@@ -1892,8 +2069,7 @@
       "features": [
         "Custom three-capsule array: This professional USB mic produces clear, powerful, broadcast-quality sound for YouTube videos, Twitch game streaming, podcasting, Zoom meetings, music recording and more",
         "Blue VO!CE software: Elevate your streamings and recordings with clear broadcast vocal sound and entertain your audience with enhanced effects, advanced modulation and HD audio samples"
-      ],
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      ]
     },
     {
       "id": "B00SAYCXWG",
@@ -1952,8 +2128,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2026-12-31T09:11:39.311Z"
+      "priority": true
     }
   ]
 }
