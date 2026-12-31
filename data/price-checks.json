@@ -1,51 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-12-01T03:56:22.379Z",
-      "checked": 149,
-      "unchanged": 146,
-      "updated": 2,
-      "removed": 0,
-      "unavailable": 1,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B08559K7CN",
-          "title": "Ninja Professional Plus Kitchen System, 1400WP, Auto-iQ, Grey, BN801 | 5 functions for smoothies, chopping & dough with Auto-iQ. 72-oz blender pitcher, 64-oz processor, (2) 24-oz cups.",
-          "url": "https://www.amazon.com/dp/B08559K7CN?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 149.98,
-          "newPrice": null,
-          "oldPercentOff": 32,
-          "newPercentOff": null,
-          "action": "unavailable",
-          "reason": "out of stock or unavailable"
-        },
-        {
-          "asin": "B0DP2PJCHR",
-          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
-          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 132.95,
-          "newPrice": 134.99,
-          "oldPercentOff": 22,
-          "newPercentOff": 21,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0BSBVPWCV",
-          "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
-          "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 277.7,
-          "newPrice": 277.01,
-          "oldPercentOff": 27,
-          "newPercentOff": 27,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 15
-    },
-    {
       "checkedAt": "2026-12-01T18:45:54.521Z",
       "checked": 149,
       "unchanged": 80,
@@ -9585,6 +9540,139 @@
           "newPercentOff": 29,
           "action": "updated",
           "reason": "price changed"
+        }
+      ],
+      "requests": 11
+    },
+    {
+      "checkedAt": "2026-12-31T09:11:39.311Z",
+      "checked": 108,
+      "unchanged": 97,
+      "updated": 5,
+      "removed": 6,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0HNSBF4V5",
+          "title": "Motast 2.4GHz Wireless Gaming Headset for PC PS5 PS4 Switch,80Hrs, BT6.0 | 7.1 Surround Sound Gaming Headphones with 50mm Drivers, ENC Noise Canceling Mic, RGB Light, 263g Lightweight Over Ear Headset",
+          "url": "https://www.amazon.com/dp/B0HNSBF4V5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 49.99,
+          "newPrice": 69.99,
+          "oldPercentOff": 29,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B01M0DQQHQ",
+          "title": "Melissa & Doug Frozen Treats Wooden Ice Cream Pretend Play Food Set | 24 Pieces, Sliceable Toy Food, 6 Cookies, Ice Cream Fillings, Ice Pops, Spoons, Cups, Lids, Preschool Toys for Kids, Ages 3+",
+          "url": "https://www.amazon.com/dp/B01M0DQQHQ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 12.83,
+          "newPrice": 12.89,
+          "oldPercentOff": 59,
+          "newPercentOff": 58,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0DMGVW66G",
+          "title": "Squishmallows Original Stackables 12in Salami the Red Dragon with Sparkle Belly Plush – Official Jazwares Plush (Medium-Sized)",
+          "url": "https://www.amazon.com/dp/B0DMGVW66G?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 12.52,
+          "newPrice": 19.99,
+          "oldPercentOff": 37,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B07XSGT6CM",
+          "title": "New Balance Men's 460 V3 Umpire Baseball Shoe, MLB Black/Black, 15 XW US",
+          "url": "https://www.amazon.com/dp/B07XSGT6CM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 93.28,
+          "newPrice": 104.49,
+          "oldPercentOff": 45,
+          "newPercentOff": 39,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 60.91,
+          "newPrice": 61.9,
+          "oldPercentOff": 45,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GR26FDMC",
+          "title": "Carter's Nouveau Khaki 12 M",
+          "url": "https://www.amazon.com/dp/B0GR26FDMC?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 28.52,
+          "newPrice": 29.57,
+          "oldPercentOff": 32,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0F3B7ZDYM",
+          "title": "Where The Wild Things Are 4 Piece Plush Set, Max, Moishe, Tzippy, Bernard | Stuffed Animals, Crinkle Feet, Bean Filled Bottom, Great Gift or Collectible",
+          "url": "https://www.amazon.com/dp/B0F3B7ZDYM?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 22.49,
+          "newPrice": 32.99,
+          "oldPercentOff": 40,
+          "newPercentOff": 11,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B00705XZ0K",
+          "title": "Wild Republic Black Bear Plush, Stuffed Animal, Plush Toy, Gifts for Kids, Cuddlekins 12 Inches",
+          "url": "https://www.amazon.com/dp/B00705XZ0K?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 17.95,
+          "newPrice": 18.74,
+          "oldPercentOff": 25,
+          "newPercentOff": 22,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D4F7XXZW",
+          "title": "Squishmallows Original Sanrio 14in Pompompurin – Official Jazwares Plush (Large)",
+          "url": "https://www.amazon.com/dp/B0D4F7XXZW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.23,
+          "newPrice": 24.99,
+          "oldPercentOff": 23,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0D7G8PTWS",
+          "title": "Germ-X Advanced Single-Use Hand Sanitizer Wipes, 20 Soft Wipes (Pack of 10), Fast-Drying & No Rinse Plant-Based Alcohol, Moisturizing Hand Sanitizer with 70% Alcohol",
+          "url": "https://www.amazon.com/dp/B0D7G8PTWS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.15,
+          "newPrice": 19.2,
+          "oldPercentOff": 20,
+          "newPercentOff": 19,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0GX5XQG45",
+          "title": "ROCOCO Easy Handle Meat Cleaver - Effort Saving Chef Knife | Unique Laser Dasmascus Texture, Kitchen, BBQ, Birthday Gifts Men Women",
+          "url": "https://www.amazon.com/dp/B0GX5XQG45?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
+          "oldPrice": 29.99,
+          "newPrice": 39.99,
+          "oldPercentOff": 6,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
         }
       ],
       "requests": 11
