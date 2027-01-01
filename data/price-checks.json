@@ -8960,6 +8960,84 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2027-01-01T03:35:25.825Z",
+      "checked": 112,
+      "unchanged": 106,
+      "updated": 6,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0FWY6RN3H",
+          "title": "adidas Women's Spiritain 2000, Black/Silver Metallic/White, 8.5",
+          "url": "https://www.amazon.com/dp/B0FWY6RN3H?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 59.17,
+          "newPrice": 59.39,
+          "oldPercentOff": 34,
+          "newPercentOff": 34,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0F26LMWLF",
+          "title": "adidas Boys Breaknet 3.0 Sneakers Shoes - Green - Size 6- M",
+          "url": "https://www.amazon.com/dp/B0F26LMWLF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 46.46,
+          "newPrice": 46.44,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GGMXM2L6",
+          "title": "REESE’S Peanut Butter Candy Variety Pack, Bulk Candy Bars, 18ct​ | 18 Individually Wrapped Full Size Candy Bars for Parties, Sharing & Movie Night Snacks​",
+          "url": "https://www.amazon.com/dp/B0GGMXM2L6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 20.5,
+          "newPrice": 20.25,
+          "oldPercentOff": 20,
+          "newPercentOff": 21,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 62.45,
+          "newPrice": 58.92,
+          "oldPercentOff": 43,
+          "newPercentOff": 46,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GR27VHPV",
+          "title": "Carter's Nouveau Khaki 5 M",
+          "url": "https://www.amazon.com/dp/B0GR27VHPV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 29.66,
+          "newPrice": 29.7,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D27JH4M1",
+          "title": "Beats Solo4 with AppleCare+ for Headphones (2 Years) - Cloud Pink",
+          "url": "https://www.amazon.com/dp/B0D27JH4M1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 123,
+          "newPrice": 123.99,
+          "oldPercentOff": 46,
+          "newPercentOff": 46,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
