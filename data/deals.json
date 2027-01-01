@@ -2,6 +2,375 @@
   "about": "Live deals. Entries with source api come from the Amazon Creators API. Hand-written deals use sample false.",
   "deals": [
     {
+      "id": "B0F1C7PJZR",
+      "title": "Sonix x Sanrio Carrying Case for Nintendo Switch 2, Switch 1, Lite, OLED, Protective Travel Case with Game Cartridge Storage | Good Morning Hello Kitty",
+      "image": "https://m.media-amazon.com/images/I/41jTpC4V8xL._SL500_.jpg",
+      "price": 24.99,
+      "percentOff": 38,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F1C7PJZR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "UNIVERSAL COMPATIBILITY: Designed for Nintendo Switch 2, with backwards compatibility for Nintendo Switch 1, Nintendo Switch Lite, and Switch OLED models—your all-in-one gaming storage case solution",
+        "STURDY & LIGHTWEIGHT PROTECTION: Soft shell exterior, handle, durable dual zipper, this sleek travel case safeguards your console, cables, and accessories"
+      ]
+    },
+    {
+      "id": "B06XS1P563",
+      "title": "Nike Women's Air Max Torch 4, White/Black, 7.5",
+      "image": "https://m.media-amazon.com/images/I/31MfDri26GL._SL500_.jpg",
+      "price": 60.97,
+      "percentOff": 39,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B06XS1P563?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 100,
+      "features": [
+        "Plush and comfortable, Max Air cushioning has just the right amount of support.",
+        "Airy mesh has a lightweight feel while TPU fingers nod to Air Max icons from the '90s and provide targeted support."
+      ]
+    },
+    {
+      "id": "B0GSJRQ91R",
+      "title": "10000mAh Portable Charger, 20W Power Bank, Built-in Cables with Handle | Charge 20% to 85% in 30 Mins, 30% Smaller, Magnetic Grip, Stays Cool, LED Display, for iPhone18-12, Samsung, Android Phones",
+      "image": "https://m.media-amazon.com/images/I/316seIq+M3L._SL500_.jpg",
+      "price": 16.99,
+      "percentOff": 60,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GSJRQ91R?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 42.99,
+      "features": [
+        "𝐀 𝐒𝐦𝐚𝐫𝐭𝐞𝐫 𝐀𝐥𝐭𝐞𝐫𝐧𝐚𝐭𝐢𝐯𝐞 𝐭𝐨 𝐖𝐢𝐫𝐞𝐥𝐞𝐬𝐬 𝐏𝐨𝐰𝐞𝐫 𝐁𝐚𝐧𝐤: The next-generation magnetic power bank solves the three biggest pain points of traditional wireless chargers:【Overheating】,【Slow 7.5W Output】, and 【Needing an Extra Cable】. This is NOT a wireless charger and does NO",
+        "𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗮𝗹 𝗖𝗼𝗺𝗽𝗮𝘁𝗶𝗯𝗶𝗹𝗶𝘁𝘆: Designed for iPhone 18/17/16/15/14/13/12 all series and all USB-C Android smartphones for Samsung Galaxy S25/S24/Google Pixel etc. The built-in dual-head cable (Type-C & Lightning) means no adapter needed — just plug and power up, whether you're an iPho"
+      ]
+    },
+    {
+      "id": "B0DRX5SZQZ",
+      "title": "daydayup Switch Carrying Case Compatible with Nintendo Switch 2 - Fits Official AC Adapter - with 24 Games Cartridges Protective Travel Carrying Pouch for Console & Accessories Playstation Vita Case",
+      "image": "https://m.media-amazon.com/images/I/51vmYA55-DL._SL500_.jpg",
+      "price": 19.99,
+      "percentOff": 31,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0DRX5SZQZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 28.99,
+      "expires": "2027-01-02",
+      "features": [
+        "【CUSTOM FIT FOR NINTENDO SWITCH 2】— Designed specifically for Nintendo Switch 2 (2025). The custom-shaped base, four support grooves and secure hook-and-loop strap help keep the console stable, while the pull tab makes it easier to lift out. Not compatible with the original Switch, Switch OLED or Sw",
+        "【FITS THE ORIGINAL NINTENDO SWITCH 2 CHARGER】— Unlike many standard carrying cases that only hold the console and accessories, our case features extra storage space designed to accommodate the original Nintendo Switch 2 AC adapter. Keep your console, charger, and essential accessories organized in o"
+      ]
+    },
+    {
+      "id": "B06XSP48YY",
+      "title": "Nike Mens Air Max Torch 4 Shoes, Cool Grey/White/Black/Pure Platinum, 6.5",
+      "image": "https://m.media-amazon.com/images/I/31jy7yf7AkL._SL500_.jpg",
+      "price": 75,
+      "percentOff": 25,
+      "category": "Shoes",
+      "url": "https://www.amazon.com/dp/B06XSP48YY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 100,
+      "features": [
+        "Max Air unit with foam midsole delivers super-soft cushioning.",
+        "Synthetic overlays provide targeted support for a snug, secure fit."
+      ]
+    },
+    {
+      "id": "B0GFCSRTRG",
+      "title": "SIXTHGU Small Portable Charger 2-Pack, 5000mAh USB-C Mini Travel Power Bank | Lipstick Size Battery Pack, 15W Fast Charge, Built in LED Flashlight, Travel Essential for iPhone and Android, TSA Friendly",
+      "image": "https://m.media-amazon.com/images/I/31Zv2nnF-lL._SL500_.jpg",
+      "price": 22.99,
+      "percentOff": 54,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GFCSRTRG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 49.99,
+      "expires": "2027-01-07",
+      "features": [
+        "Ultra-Compact Power That Goes Anywhere – At just 4.2\" x 1.0\", this cylindrical mini portable charger slips into any pocket, coin purse, or travel kit. Whether you're commuting, flying, or heading out for the night, it's the lightweight power bank for travel that keeps you charged without the bulk.",
+        "Safe & Reliable Charging You Can Trust – Each 5000mAh power bank is built with a durable plastic shell and a reinforced USB-C port for long-lasting use. Certified with FCC, CE, and RoHS, it includes built-in protection against overcharge, overcurrent, and overheating — so you can charge with confide"
+      ]
+    },
+    {
+      "id": "B0F3YXTMPF",
+      "title": "Game Traveler Deluxe Licensed Travel Case for Nintendo Switch, Nintendo Switch 2, OLED, Black Medium - R.D.S. INDUSTRIES, INC. (NS230)",
+      "image": "https://m.media-amazon.com/images/I/51NfDorQkVL._SL500_.jpg",
+      "price": 18.99,
+      "percentOff": 30,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F3YXTMPF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 26.99,
+      "features": [
+        "Travel case",
+        "Protection Library holds 12 game cards and offers full screen and analog stick protection"
+      ]
+    },
+    {
+      "id": "B0HHNCFTQF",
+      "title": "SIXTHGU Power Bank,10000mAh 45W Portable Charger,Dual Built-in USB-C Cables | Dual Built-in USB-C Cables, Travel Essential, Flight-Safe, Mini Small Battery Pack for iPhone Duo/18 Series, iPad, MacBook",
+      "image": "https://m.media-amazon.com/images/I/310DIXmGeML._SL500_.jpg",
+      "price": 27.99,
+      "percentOff": 53,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HHNCFTQF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 59.99,
+      "expires": "2027-01-07",
+      "features": [
+        "[45W Fast Charging, Double Efficiency] Equipped with advanced 45W fast charging technology, our fast charging portable charger delivers twice the charging speed of traditional 5V/3A chargers. Charge your iPhone 16 Pro Max to 50% in just 27 minutes, while conventional power banks take an hour—saving",
+        "[Dual Built-in USB-C Cables, Convenient Carry Loop] This portable charger usb c features two built-in USB-C cables for hassle-free charging without carrying extra cords. Tested to withstand over 10,000 bends, the cables are built for everyday durability. One cable doubles as a convenient carry loop,"
+      ]
+    },
+    {
+      "id": "B0GZLT2Z8S",
+      "title": "Game Traveler Deluxe Licensed Travel Case Designed for Nintendo Switch, Nintendo Switch 2, OLED, Super Mario Monogram - R.D.S. INDUSTRIES, INC. (LV17SM)",
+      "image": "https://m.media-amazon.com/images/I/41hik-FewmL._SL500_.jpg",
+      "price": 24.99,
+      "percentOff": 29,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0GZLT2Z8S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 34.99,
+      "expires": "2027-01-10",
+      "features": [
+        "Crossbody Bag",
+        "Protection Library holds 12 game cards and offers full screen and analog stick protection"
+      ]
+    },
+    {
+      "id": "B0H1HXC388",
+      "title": "Portable Charger 10000mAh Power Bank with Built-in Cables Battery Bank | 22.5W Battery Pack Fast Charging, LED Display Small Travel Power Bank for iPhone 17/16/15/14, Samsung, iPad, White",
+      "image": "https://m.media-amazon.com/images/I/41gWUhm8d9L._SL500_.jpg",
+      "price": 20.99,
+      "percentOff": 48,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0H1HXC388?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "【Ultra Compact & Mini Portable Charger】Aioneus power bank with built-in cables slips effortlessly into your pocket, gym bag, or backpack, ensuring you're always powered up during your commute, at work, or on weekend adventures. The digital LED display on the front of the small power bank for iphone",
+        "【Charge 4 Devices at Once】 Say goodbye to cable clutter! This innovative mini power bank fast charging features built-in Lightning and USB-C cables, plus two additional USB-A and USB-C ports.The iphone battery pack charger portable can power up your iPhone, Android, AirPods, and tablet all at once—i"
+      ]
+    },
+    {
+      "id": "B0F3ZQ3HTW",
+      "title": "Game Traveler Deluxe Licensed System Case for Nintendo Switch 2 and OLED, Black, Large - R.D.S. INDUSTRIES, INC. (NS262)",
+      "image": "https://m.media-amazon.com/images/I/51rzeNpkMRL._SL500_.jpg",
+      "price": 29.75,
+      "percentOff": 26,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0F3ZQ3HTW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "features": [
+        "Hard shell case protects & is compatible with Nintendo Switch 2, Nintendo Switch OLED, & Nintendo Switch",
+        "Sectioned compartments secure Charging Dock, Pro Controller or Joy-Con Grip"
+      ]
+    },
+    {
+      "id": "B0HF48TCQY",
+      "title": "Ciunedr Portable Charger, 40000mAh Power Bank with Built in Cables | Fast Charging, Charge 6 Devices Together,Travel Camping Essential,Compatible with iPhone 18,Charcoal Blue",
+      "image": "https://m.media-amazon.com/images/I/4117idtjGUL._SL500_.jpg",
+      "price": 25.98,
+      "percentOff": 38,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HF48TCQY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 41.99,
+      "expires": "2027-01-15",
+      "features": [
+        "40000mAh portable charger with 4 Built-in Cables:This 40000mAh power bank, with its 4 premium built-in cables (iOS/Type-C/USB-A), is an essential for long travel and outdoor camping.Providing multiple full charges for your devices, it eliminates the hassle of hunting for extra cables. Plus, the dura",
+        "Power bank Fast Charging:With the super fast charge technology,this phone charger ensures that your devices get charged quickly and efficiently-up to 4 times faster than ordinary chargers.No more waiting around for your phone to charge-you can get back to using this portable charger power bank in no"
+      ]
+    },
+    {
+      "id": "B0GHC723B8",
+      "title": "Skullcandy Crusher ANC 2 Headphones - Realtree Edge Colors Espresso | Multi-Sensory Crusher Bass, Over-Ear Fit, Noise Cancelling, 60 Hours Battery, Working Out, Gym, Travel, Study, Music, Gaming",
+      "image": "https://m.media-amazon.com/images/I/41HAEK9OlhL._SL500_.jpg",
+      "price": 195.5,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0GHC723B8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 259.99,
+      "features": [
+        "PATENTED MULTI-SENSORY CRUSHER BASS TECHNOLOGY. Featuring two full-range 40mm audio drivers plus additional dual bass drivers, your music and movies will come alive with a sound experience you can actually feel",
+        "ADJUSTABLE 4-MIC ACTIVE NOISE CANCELLING. Designed with adjustable 4-mic active noise canceling that allows you to hush the chaos around you"
+      ]
+    },
+    {
+      "id": "B0FQVBQLVS",
+      "title": "Coowisty Portable Charger Built-in Cables and Wall Plug, 10000mAh Slim USB C Power Bank, LED Display External Battery Pack Compatible with iPhone/Android & More (Pink)",
+      "image": "https://m.media-amazon.com/images/I/31qWnVpuIbL._SL500_.jpg",
+      "price": 26.99,
+      "percentOff": 23,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0FQVBQLVS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 34.99,
+      "expires": "2027-01-15",
+      "features": [
+        "【Foldable Wall Plug and Built-in Cables】Equipped with a foldable AC wall plug, 2 built-in cables (USB-C+Micro & for iphone devices), and 2 ports (USB-C + USB-A), it’s versatile enough to meet most of your daily charging needs. Say goodbye to tangled cables and bulky adapters.",
+        "【Slim & Light Portable Charger】Tiny size: 6×2.7×0.7 inches, lightweight: 8 oz. The foldable plug saves space in bags. Take it anywhere and pull it out whenever you need to recharge your devices."
+      ]
+    },
+    {
+      "id": "B0HD1R8JBX",
+      "title": "CORSAIR VOXARA USB RGB Gaming Streaming Condenser Microphone – Black | 192kHz/32-Bit Audio, OLED Screen, Built-In Shock Mount & Pop Filter, Plug-and-Play, Elgato Wave Link Voice Focus",
+      "image": "https://m.media-amazon.com/images/I/31vpCeiEsIL._SL500_.jpg",
+      "price": 149.99,
+      "percentOff": 25,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0HD1R8JBX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 199.99,
+      "features": [
+        "25MM CONDENSER CAPSULE: A large 25mm condenser capsule captures your voice with warmth, detail, and full-bodied character for streaming, gaming, calls, and content creation",
+        "HIGH-RESOLUTION 32-BIT/192KHZ AUDIO: Capture detailed vocals at 32-bit depth and a 192kHz sample rate, providing high-resolution audio and processing fidelity across a 20Hz–20kHz frequency response"
+      ]
+    },
+    {
+      "id": "B0DFYPVPRT",
+      "title": "Baseus Portable Charger, 10000mAh Fast Charging Power Bank, 22.5W PD3.0 QC4+ Battery Pack Built-in USB C Braided Cable, Travel Essentials Portable Phone Charger for iPhone 18 17 16 15, iPad, S26/S25",
+      "image": "https://m.media-amazon.com/images/I/31ONMo8yLgL._SL500_.jpg",
+      "price": 17.99,
+      "percentOff": 22,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0DFYPVPRT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 22.99,
+      "expires": "2027-01-10",
+      "features": [
+        "⚡【Charge Fast Anywhere】Baseus Bipow power bank delivers 22.5W Power Delivery fast charging — power your i Phone 16 to 57% in just 30min. Also supports PD 3.0, QC 3.0 and other fast-charging protocols. Both the built-in USB-C cable and the USB-C port support input and output. Unlike other devices on",
+        "⚡ 【Pocket-Friendly Power Bank】At just 4.8x2.7x0.7 inches, this compact portable phone charger slips effortlessly into your backpack, clutch purse, or gym bag without bulging. The 10,000mAh battery bank cell capacity gives you enough power to charge the iPhone 16 Pro Max 1.5 times, the S25 1.5 times,"
+      ]
+    },
+    {
+      "id": "B0GYS35MS5",
+      "title": "Switch Game Card Case, 24 Switch 2 Game Holder Cartridge Case, Lemon Tree | Cute Switch Game Card Holder, 24 Game Cards Slots, 48 Micro SD Card Slots, Magnetic Closure, Hard Shell, Soft Lining",
+      "image": "https://m.media-amazon.com/images/I/51G72kyW0GL._SL500_.jpg",
+      "price": 12.18,
+      "percentOff": 24,
+      "category": "Gaming",
+      "url": "https://www.amazon.com/dp/B0GYS35MS5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 15.99,
+      "features": [
+        "【Cute Unique Design, Eye-catching Decoration】The storage game card box for Nintendo switch 2 adopts a unique design, with lovely and cartoon attractive patterns, which gives people a cute fashion feeling. The switch game card case is stylish and eye-catching adn suitable for adults and teens,good ho",
+        "【Large Capacity - 24 Slots】 This game card holder case could store all your favorite Switch games in one case, hold up to 24 switch games cartridge and 24 micro sd cards (excluding games or other accessories )."
+      ]
+    },
+    {
+      "id": "B0HCZ1NTBH",
+      "title": "AsperX Laptop Power Bank,25000mAh 140W PD 3.1 USB C Fast Charging | Portable Charger with 3 Ports & Digital Display,External Battery Pack for MacBook/iPhone 17/Dell XPS/Galaxy S25/ipad",
+      "image": "https://m.media-amazon.com/images/I/310ys-8hMjL._SL500_.jpg",
+      "price": 69.99,
+      "percentOff": 22,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0HCZ1NTBH?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 89.99,
+      "features": [
+        "[140W PD 3.1 Single-Port Output ]:Go beyond common 65W/100W-class power bank for laptop, this power bank supports PD 3.1 28V/5A fast‑charging standard and delivers up to 140W sustained output (not peak). Paired with the included 5A E‑Marker USB‑C cable, it charges a 16‑inch MacBook Pro from 0% to 59",
+        "[100W Max Recharge,Two-way Fast Charging]:Unlike many portable chargers that recharge slowly,this portable laptop charger supports up to 100W USB-C input. When used with a 65W or higher‑power wall adapter (such as AX70) and the included 5A Type‑C cable, the type c portable charger recharges in about"
+      ]
+    },
+    {
+      "id": "B0H6M5YQFZ",
+      "title": "LISEN Small Power Bank, Mighty 45W 10000mAh Compact Power Bank, Fast Charge | Mini Portable Charger, iPhone Duo Battery Pack, Travel & Commuting, Pocket-Size, for iPhone 15/16/17/18 Series, Samsung, iPad",
+      "image": "https://m.media-amazon.com/images/I/416D-3bk+rL._SL500_.jpg",
+      "price": 31.59,
+      "percentOff": 21,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0H6M5YQFZ?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.98,
+      "expires": "2027-01-08",
+      "features": [
+        "Small size. Big power | LISEN small power bank uses stacking tech and high-density cells to maximize internal space, achieving a credit card-sized body of just 3.2 × 2.2 × 1.0 in. It slips into your mini bag, slides into your jeans, and weighs 7.2oz—like an iPhone 18 Pro, yet packs 10,000mAh to keep",
+        "Stays cool. 45W Fast | LISEN CoolCore actively cools while charging and protects battery health. In 30 min (from 20%), this 45W PD mini charger charges iPhone 18 Duo to 75%, S26 Ultra to 92%, and iPad Pro (M5) to 55%. It outputs 45W via USB-C and 27W via USB-A, plus low-current for earbuds & watches"
+      ]
+    },
+    {
+      "id": "B0GL1HQTL6",
+      "title": "VRURC Portable Charger 4-Built-in-Cable 20000mAh Power Bank Fast Charging | Battery Protection,Flight-Approved,USB-C Cable,22.5W PD,Slim,Travel Essentials,Battery Pack for iPhone,iPad,Galaxy,Sky-Blue",
+      "image": "https://m.media-amazon.com/images/I/318lp+bpDyL._SL500_.jpg",
+      "price": 31.99,
+      "percentOff": 20,
+      "category": "Tech",
+      "url": "https://www.amazon.com/dp/B0GL1HQTL6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+      "added": "2027-01-01",
+      "sample": false,
+      "source": "api",
+      "discovered": true,
+      "originalPrice": 39.99,
+      "expires": "2027-01-05",
+      "features": [
+        "【All Devices. One Power.】No more digging through tangled cords in your bag or juggling multiple chargers. With all essential connectors built in—Type-C, Phone, Micro USB, and USB Type-A—plus two extra ports (one USB, one Type-C) for added convenience, this all-in-one power bank keeps your devices or",
+        "【Fast. Safe. Balanced.】Tired of chargers that promise 20000mAh but barely reach 10000mAh? Our innovative dual premium cells deliver the full 20000mAh, providing stable, long-lasting power. Combined with smart 22.5W low-temperature fast charging, it’s fast enough to efficiently power your devices but"
+      ]
+    },
+    {
       "id": "B09XF23WY2",
       "title": "Lepro Clip on Desk Lamp, LED Reading Light with Clamp, 460LM 5W, Black | 3 Color Modes 10 Brightness, Dimmable, USB Small Desk Light with Gooseneck Swing Arm for Nail, Home Office and Dorm",
       "image": "https://m.media-amazon.com/images/I/31n1Qsepg+L._SL500_.jpg",
@@ -16,8 +385,7 @@
       "features": [
         "【Room-Saving】Comes with C-Clamp, this desk lamp is designed for limited space, like a small table, drawing board or workbench, leaving you a much cleaner space. ❌ USB Adaptor is NOT Included! ❌ Non-Rechargeable!",
         "【Multiple Light Modes】 3 Colour modes together with 10 brightness levels, this desk lamp is suitable for different needs, like bright white light for home office and soft warm light for bedside reading."
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
+      ]
     },
     {
       "id": "B0HLL8FK69",
@@ -36,8 +404,7 @@
         "4-in-1 Connection Ways & Multi-platform Compatibility: Enjoy wireless gaming through 2.4GHz, USB, Bluetooth, or 3.5mm wired connection. Leveraging a 2.4GHz connection through its USB dongle, this gaming headsets ensures consistent gameplay for PCs and many consoles. Support PC, Nintendo Switch, PS4/",
         "Clear Calls: Featuring an ENC (Environmental Noise Cancellation) microphone, the noise-cancelling headphones ensure your voice comes through clearly on calls, even in loud surroundings. The closed-back earcups with plush memory foam cushions create a tight seal around your ears, providing excellent"
       ],
-      "priority": true,
-      "lastChecked": "2027-01-01T09:35:47.266Z"
+      "priority": true
     },
     {
       "id": "B0FBWSF4DM",
@@ -722,8 +1089,7 @@
         "Immersive Anime Gaming: Step into the action with a Uzumaki-themed gaming headset with mic that combines glowing LED lights with striking artwork. The padded ear cushions and headband of this pc headset with mic keep you comfortable through every mission.",
         "Premium Comfort and Style: Level up your look with sleek gaming headphones with mic that deliver enhanced audio for competitive play. The wired design ensures consistent sound without interruptions."
       ],
-      "priority": true,
-      "lastChecked": "2027-01-01T09:35:47.266Z"
+      "priority": true
     },
     {
       "id": "B0FLKJW9DQ",
@@ -741,25 +1107,6 @@
       "features": [
         "No. 2 Pencil Print: A fun allover pencil design with an eraser-pink waistband, golden barrel and graphite-tip details, in Yellow and Black colorways with the BL101 logo - a standout back-to-school look.",
         "Cool, Breathable Mesh: A soft, lightweight 100% polyester mesh keeps young players cool and comfortable, on the field, at the gym or lounging at home."
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B0BSBVPWCV",
-      "title": "Logitech G Yeti Studio Active Dynamic XLR Broadcast Microphone - Off White | Active Dynamic, ClearAmp Active Preamp, Dual-Diaphragm Capsule, Internal Shockmount, for gaming",
-      "image": "https://m.media-amazon.com/images/I/31ZPUnFQUvL._SL500_.jpg",
-      "price": 189.99,
-      "percentOff": 32,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B0BSBVPWCV?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-29",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 281.29,
-      "features": [
-        "The Quintessential Gaming Mic: The Yeti Studio gaming microphone reinvents the traditional dynamic XLR microphone with advanced tech and a gamer-first design for a pro-quality gaming experience",
-        "ClearAmp Active Preamp Inside: Built-in ClearAmp technology delivers +25dB additional gain for exceptional audio sound quality for your audience - no external mic booster required"
       ],
       "lastChecked": "2027-01-01T09:35:47.266Z"
     },
@@ -1659,8 +2006,7 @@
         "One Mic, Four Patterns: Cardioid for solo streaming and gaming voice, Omnidirectional for multi-person podcasts and meetings, Bidirectional for two-person interviews, and Stereo for ASMR and music. Pick the right pattern for podcasting, streaming, or gaming in one click — one X-4 replaces four separ",
         "Clean Sound, Controlled Sensitivity: 48kHz/16-bit studio capture with 125dB max SPL handles everything from whispers to loud guitar amps. A physical gain knob lets you dial down sensitivity to avoid keyboard clicks and desk vibration, while the cardioid pattern rejects off-axis room noise. A pop fil"
       ],
-      "priority": true,
-      "lastChecked": "2027-01-01T09:35:47.266Z"
+      "priority": true
     },
     {
       "id": "B07GKVBQDG",
@@ -1766,186 +2112,13 @@
       "percentOff": 5,
       "category": "Tech",
       "url": "https://www.amazon.com/dp/B0GL2SQ479?tag=eddie060-20&linkCode=ogi&th=1&psc=1",
-      "added": "2026-12-25",
+      "added": "2027-01-01",
       "sample": false,
       "source": "api",
       "features": [
         "【Professional Video Editing Control】This ULANZI D100H video editing keyboard features a premium aluminum alloy knob with an anti-slip texture and motor vibration feedback, delivering precise parameter adjustment for video color grading, timeline editing, and photo retouching—perfect video editing eq",
         "【Wide Software Compatibility】The ULANZI D100H video editing keyboard fully supports mainstream video & photo editing software, compatible with CapCut, DaVinci Resolve, Final Cut Pro, Adobe Photoshop/Lightroom Classic; ideal video editing equipment compatible with macOS 12+ and Windows 10+, no extra"
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B00YXO5U40",
-      "title": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for Xbox, PS5, PC | Xbox Series X|S, Xbox One, PlayStation, PS4, Mobile, Removable Mic, 40mm Speakers, In-Line Controls, Lightweight, Black Green",
-      "image": "https://m.media-amazon.com/images/I/41BQeaqGBjL._SL500_.jpg",
-      "price": 19.99,
-      "percentOff": 29,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B00YXO5U40?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 27.99,
-      "features": [
-        "Comfortable Lightweight Headset Design",
-        "Adjustable High Sensitivity Mic"
-      ],
-      "priority": true,
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B0HB5PVL52",
-      "title": "Sanwuta 30 Pcs Halloween Crayon Dog Bandanas Bulk, Pet Costume Scarves | Colorful Crayon-Shaped Pet Scarves for Halloween Parties, Groomers, Shelters, Classroom Events, Photos and Group Giveaways.",
-      "image": "https://m.media-amazon.com/images/I/51XnMvK3GiL._SL500_.jpg",
-      "price": 4.99,
-      "percentOff": 31,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0HB5PVL52?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 7.19,
-      "features": [
-        "30 Pack Halloween Crayon Dog Bandanas: includes 30 triangle dog bandanas in 6 bright crayon colors, with 5 pieces of each color; The bulk pack is ideal for multiple dogs, pet grooming salons, animal shelters, classrooms, pet boutiques, Halloween events and family celebrations",
-        "Fun Halloween Crayon Theme: designed to resemble oversized colorful crayons, these colorful bandanas feature six classic crayon-inspired colors that create a playful Halloween costume look; Perfectly for classroom Halloween parties, pet parades and themed photo shoots"
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B00BK80T9I",
-      "title": "Barry's Tea Bags, Gold Blend, 40 Count (COMINHKG048557) | COMINHKG048557",
-      "image": "https://m.media-amazon.com/images/I/51MlUqLQ5kL._SL500_.jpg",
-      "price": 5.9,
-      "percentOff": 41,
-      "category": "Drinks",
-      "url": "https://www.amazon.com/dp/B00BK80T9I?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 9.99,
-      "features": [
-        "Teas are sourced from the Assam Valley of India and Kenya and Rwanda",
-        "Barry's Gold Blend Tea is the company's flagship brand. Barry's Tea are leaders in the Gold blend sector of the market."
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B0CN86DV9L",
-      "title": "Finish Quantum Dishwasher Pods, Dish Detergent, Fresh Scent, 84ct | Dishwasher Detergent Dish Soap, Dishwasher Tabs, Dish Detergent Pods, Removes 24HR Dried-On Stains & Grease",
-      "image": "https://m.media-amazon.com/images/I/51f+0jnhR4L._SL500_.jpg",
-      "price": 12.57,
-      "percentOff": 45,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B0CN86DV9L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 22.94,
-      "features": [
-        "QUANTUM DISHWASHER PODS: Finish Quantum delivers an effortless clean for tough loads, from the #1 Auto Dishwashing Global Brand1.",
-        "ADVANCED DISHWASHER PODS: Unleash the Quantum Leap with Finish Quantum dishwasher tabs that deliver 2X GREASE FIGHTING POWER*, making them powerful dishwasher detergent pods."
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B0BQD62YDY",
-      "title": "hand2mind Numberblocks One and Two Bike Adventure, 5 Pieces, Ages 3+ | Cartoon Action Figure Set, Toy Figures, Toy Vehicle Playsets, Small Figurines for Kids, Number Toys, Math Toys for Kids 3-5",
-      "image": "https://m.media-amazon.com/images/I/516ZvT+fBtL._SL500_.jpg",
-      "price": 7.51,
-      "percentOff": 42,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0BQD62YDY?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 12.99,
-      "features": [
-        "OFFICIALLY LICENSED NUMBERBLOCKS TOYS: From the friendly TV series Numberblocks, an award-winning show from BBC, the Numberblocks crew brings math learning to life with these officially licensed Numberblocks One and Two Bike Adventure Figures!",
-        "COUNTING TOYS FOR KIDS AGES 3-5: Imagine all the fun things we can do with two. Riding in tandem, playing soccer, exploring numbers, counting birds, and even dancing to a tune- everything is better with Numberblocks One and Two."
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B00PKHLR96",
-      "title": "Finish Jet-Dry Rinse Aid, Dishwasher Rinse Agent & Drying Agent 8.45 oz ( pack of 8)",
-      "image": "https://m.media-amazon.com/images/I/51dVB2qszGL._SL500_.jpg",
-      "price": 32.89,
-      "percentOff": 34,
-      "category": "Household",
-      "url": "https://www.amazon.com/dp/B00PKHLR96?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 49.81,
-      "features": [
-        "100% better Drying vs Detergent Alone",
-        "Dries Dishes Prevents Spots"
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B0HKF7BVX5",
-      "title": "Huhumy 100 Pcs Christmas Plaid Dog Bandanas Bulk Plaid Bandanas for Dogs | Red and Green Christmas Dog Bandanas Bulk, Plaid Xmas Grooming Bandanas for Medium Large Dogs, Plaid Pet Triangle Scarf Decor",
-      "image": "https://m.media-amazon.com/images/I/61jiQwXzP2L._SL500_.jpg",
-      "price": 23.99,
-      "percentOff": 40,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0HKF7BVX5?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 39.99,
-      "features": [
-        "Value Pack: you will receive 100 pieces Christmas plaid dog bandanas, constructed with adequate quantity and styles, each style comes with 1 piece, can meet your various demands or replacements of your lovely pet dogs, making it easy to dress up your furry friend in style, or can be applied as a gif",
-        "Xmas Dog Bandana: our plaid bandanas for dog are featured with classic color of red and green, printed on classic plaid elements, eye catching and attractive, adding a tough of mystery of Xmas party; A wonderful Christmas themed accessory for your dogs, which can make your puppy rock a trendy and ad"
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B0D9MKS66L",
-      "title": "Little People Collector Will and Grace TV Series Special Edition Set for Adults & Fans, 4 Figures in a Display Package",
-      "image": "https://m.media-amazon.com/images/I/51776RMdg7L._SL500_.jpg",
-      "price": 14.99,
-      "percentOff": 25,
-      "category": "Toys",
-      "url": "https://www.amazon.com/dp/B0D9MKS66L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 19.95,
-      "features": [
-        "Special edition Little People Collector set celebrating the Emmy award-winning TV show, Will & Grace",
-        "Includes BFFs Will Truman and Grace Adler, plus Will’s campy friend, Jack McFarland, and Grace’s sassy assistant, Karen Walker"
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B0B72Q41SB",
-      "title": "Maitys 80 Pcs Thanksgiving Dog Bows Halloween Bow Ties for Dogs Collar | Pet Bow Ties, Orange Turkey Pattern, for Small Medium Dogs and Cats, Holiday Party Grooming Accessories",
-      "image": "https://m.media-amazon.com/images/I/61Dus8wtSLL._SL500_.jpg",
-      "price": 25.99,
-      "percentOff": 21,
-      "category": "Pets",
-      "url": "https://www.amazon.com/dp/B0B72Q41SB?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 32.99,
-      "features": [
-        "You Will Get: the package contains 80 pieces of fall dog bows in different patterns and orange colors, sufficient quantity and various styles can meet your pet's dressing needs, you can give your pet different wearings in fall, autumn, or thanksgiving",
-        "Fall Elements: the dog grooming bows bulk fall are designed with various fall&thanksgiving elements, including maple leaf, turkey, pumpkin, flowers, etc., creating a strong fall&thanksgiving atmosphere"
-      ],
-      "lastChecked": "2027-01-01T09:35:47.266Z"
+      ]
     },
     {
       "id": "B07QLNYBG9",
@@ -1986,46 +2159,6 @@
       "lastChecked": "2027-01-01T09:35:47.266Z"
     },
     {
-      "id": "B00SAYCXWG",
-      "title": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series | Wired Connectivity | 7.1 Surround Sound | Detachable Mic | Memory Foam",
-      "image": "https://m.media-amazon.com/images/I/41SkA5j2l-L._SL500_.jpg",
-      "price": 59.99,
-      "percentOff": 25,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B00SAYCXWG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 79.99,
-      "features": [
-        "15-25kKhz Frequency Response.Headphones fit type:Over-Ear.Note : If the size of the earbud tips does not match the size of your ear canals or the headset is not worn properly in your ears, you may not obtain the correct sound qualities or call performance. Change the earbud tips to ones that fit mor",
-        "Designed for comfort – Exceptionally comfortable memory foam ear cushions and padded leatherette headband help keep you focused on gaming.Supreme audio quality – Large 53mm drivers provide high-quality audio. Hear in-game details better and get the in-game advantage on your opponents"
-      ],
-      "priority": true,
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
-      "id": "B081415GCS",
-      "title": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Switch Compatible",
-      "image": "https://m.media-amazon.com/images/I/410QZvnpIxL._SL500_.jpg",
-      "price": 99.99,
-      "percentOff": 23,
-      "category": "Gaming",
-      "url": "https://www.amazon.com/dp/B081415GCS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-      "added": "2026-12-25",
-      "sample": false,
-      "source": "api",
-      "discovered": true,
-      "originalPrice": 129.99,
-      "features": [
-        "Personalize your Logitech wireless gaming headset lighting with 16.8M vibrant colors. Enjoy front-facing, dual-zone Lightsync RGB with preset animations—or create your own using G HUB software.",
-        "Total freedom - 20 meter range and Lightspeed wireless audio transmission. Keep playing for up to 29 hours. Play in stereo on PS4. Note: Change earbud tips for optimal sound quality. Uses: Gaming, Personal, Streaming, gaming headphones wireless."
-      ],
-      "priority": true,
-      "lastChecked": "2027-01-01T09:35:47.266Z"
-    },
-    {
       "id": "B0FLKJ7FH7",
       "title": "HyperX SoloCast 2 USB Condenser Gaming Microphone | 24-bit | 96kHz | Cardioid | USB-C | Tap-to-Mute | PC Compatible",
       "image": "https://m.media-amazon.com/images/I/31PWz6pDdjL._SL500_.jpg",
@@ -2042,8 +2175,7 @@
         "Designed to capture less unwanted noise: Engineered from the inside to reduce vibrations from the outside, with a built-in suspension system that delivers shock mount benefits in a compact, no-fuss design.",
         "An All-In-One mic that doesn’t ask for more: Everything you need is built in — foam pop filter, tiltable stand, and mic arm threads. No extras required. Just clear sound and a smart design for a setup that keeps things simple."
       ],
-      "priority": true,
-      "lastChecked": "2027-01-01T09:35:47.266Z"
+      "priority": true
     }
   ]
 }
