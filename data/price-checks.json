@@ -1,40 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-12-02T04:15:49.742Z",
-      "checked": 92,
-      "unchanged": 90,
-      "updated": 2,
-      "removed": 0,
-      "unavailable": 0,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B0B3Y28N87",
-          "title": "Prada Paradoxe by Prada for Women 3.0 oz Eau de Parfum Spray Rechargeable",
-          "url": "https://www.amazon.com/dp/B0B3Y28N87?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 122.96,
-          "newPrice": 118.4,
-          "oldPercentOff": 32,
-          "newPercentOff": 34,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0BSBXLYXW",
-          "title": "Logitech G Yeti Orb Condenser RGB USB Gaming Microphone - Black | LIGHTSYNC, Cardioid, for streaming, plug and play for PC/Mac",
-          "url": "https://www.amazon.com/dp/B0BSBXLYXW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 39.99,
-          "newPrice": 54.99,
-          "oldPercentOff": 43,
-          "newPercentOff": 21,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 10
-    },
-    {
       "checkedAt": "2026-12-02T18:44:38.747Z",
       "checked": 91,
       "unchanged": 81,
@@ -9035,6 +9001,183 @@
           "newPercentOff": 46,
           "action": "updated",
           "reason": "price changed"
+        }
+      ],
+      "requests": 12
+    },
+    {
+      "checkedAt": "2027-01-01T09:35:47.266Z",
+      "checked": 112,
+      "unchanged": 97,
+      "updated": 10,
+      "removed": 5,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0FWY6RN3H",
+          "title": "adidas Women's Spiritain 2000, Black/Silver Metallic/White, 8.5",
+          "url": "https://www.amazon.com/dp/B0FWY6RN3H?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 59.39,
+          "newPrice": 64.85,
+          "oldPercentOff": 34,
+          "newPercentOff": 28,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0F26LMWLF",
+          "title": "adidas Boys Breaknet 3.0 Sneakers Shoes - Green - Size 6- M",
+          "url": "https://www.amazon.com/dp/B0F26LMWLF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 46.44,
+          "newPrice": 46.4,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0FLXTZ9GS",
+          "title": "Poekuao Thermal Underwear Set for Kids Long Underwear Youth Boys Fleece Lined Leggings and Undershirts Athletic Base Layer Gray",
+          "url": "https://www.amazon.com/dp/B0FLXTZ9GS?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 19.99,
+          "newPrice": 24.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0055RSXWK",
+          "title": "Kellogg's Frosted Flakes Cold Breakfast Cereal Cup, 8 Vitamins and Minerals, Kids Snacks, Original, 2.1oz Cup (1 Cup)",
+          "url": "https://www.amazon.com/dp/B0055RSXWK?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 0.79,
+          "newPrice": 1,
+          "oldPercentOff": 21,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0G33ZDRCT",
+          "title": "Nike Big Kid's Court Borough Print, White/Black, 6.5Y",
+          "url": "https://www.amazon.com/dp/B0G33ZDRCT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 34.97,
+          "newPrice": 69,
+          "oldPercentOff": 49,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0F7X7JK3Q",
+          "title": "MechLands Aula F108 100% Wireless Gaming Keyboard, Full Size Custom Gasket Mechanical Keyboard, 4000mAh Battery, Programmable 108 Keys, Hot-Swappable, for Win/Mac (Black Gradient)",
+          "url": "https://www.amazon.com/dp/B0F7X7JK3Q?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 64.99,
+          "newPrice": 59.99,
+          "oldPercentOff": 35,
+          "newPercentOff": 40,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D95YVWB4",
+          "title": "MechLands Aula F99 PRO 96% Mechanical Gaming Keyboard, BT5.0/USB-C/2.4GHz | Wireless Custom Keyboard w/ 8000mAH Battery, Creamy Gasket, Hot Swappable, Rotary Knob, RGB Backlit for Win/Mac (Grey)",
+          "url": "https://www.amazon.com/dp/B0D95YVWB4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 67.49,
+          "newPrice": 71.99,
+          "oldPercentOff": 25,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0GGMXM2L6",
+          "title": "REESE’S Peanut Butter Candy Variety Pack, Bulk Candy Bars, 18ct​ | 18 Individually Wrapped Full Size Candy Bars for Parties, Sharing & Movie Night Snacks​",
+          "url": "https://www.amazon.com/dp/B0GGMXM2L6?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 20.25,
+          "newPrice": 20.5,
+          "oldPercentOff": 21,
+          "newPercentOff": 20,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 58.92,
+          "newPrice": 61.91,
+          "oldPercentOff": 46,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0013OWAB4",
+          "title": "Now Sports, Whey Protein Isolate 24 g with BCAAs, Unflavored Powder, 1.2 lb",
+          "url": "https://www.amazon.com/dp/B0013OWAB4?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 43.23,
+          "newPrice": 42.49,
+          "oldPercentOff": 30,
+          "newPercentOff": 31,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D8MBS6XX",
+          "title": "Atkins Strong High Protein Shake, Milk Chocolate, 30g Protein, 7g Prebiotic Fiber, 1g Sugar, GLP-1 Support, Muscle & Gut Health Support Complex, 12 Count",
+          "url": "https://www.amazon.com/dp/B0D8MBS6XX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 23.14,
+          "newPrice": 22.06,
+          "oldPercentOff": 25,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00QIT9NDW",
+          "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+          "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.48,
+          "newPrice": 4.39,
+          "oldPercentOff": 25,
+          "newPercentOff": 27,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D27JH4M1",
+          "title": "Beats Solo4 with AppleCare+ for Headphones (2 Years) - Cloud Pink",
+          "url": "https://www.amazon.com/dp/B0D27JH4M1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 123.99,
+          "newPrice": 123,
+          "oldPercentOff": 46,
+          "newPercentOff": 46,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09Q2ZZGH2",
+          "title": "FIFINE AmpliGame A6T USB Gaming Microphone Kit, Condenser Mic for Streaming | Mute Button, RGB Indicator, Boom Arm, Gain Control, Pop Filter, Shock Mount, for PC PS4/5 Discord Twitch Podcasts YouTube",
+          "url": "https://www.amazon.com/dp/B09Q2ZZGH2?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 39.99,
+          "newPrice": 49.99,
+          "oldPercentOff": 20,
+          "newPercentOff": 0,
+          "action": "removed",
+          "reason": "discount below the minimum"
+        },
+        {
+          "asin": "B0FJFQJ57B",
+          "title": "FIFINE AmpliTank TANK6 USB/XLR Dynamic Podcast Microphone for Vocal | Home Studio Streaming Mic, Mute Button, Monitoring Headphone Jack, Gain Knob, Metal Material, for Broadcast Recording",
+          "url": "https://www.amazon.com/dp/B0FJFQJ57B?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 79.99,
+          "newPrice": 99.99,
+          "oldPercentOff": 30,
+          "newPercentOff": 13,
+          "action": "removed",
+          "reason": "discount below the minimum"
         }
       ],
       "requests": 12
