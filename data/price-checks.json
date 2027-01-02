@@ -9136,6 +9136,73 @@
         }
       ],
       "requests": 12
+    },
+    {
+      "checkedAt": "2027-01-02T03:10:00.475Z",
+      "checked": 111,
+      "unchanged": 106,
+      "updated": 5,
+      "removed": 0,
+      "unavailable": 0,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0FWY6RN3H",
+          "title": "adidas Women's Spiritain 2000, Black/Silver Metallic/White, 8.5",
+          "url": "https://www.amazon.com/dp/B0FWY6RN3H?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 57.97,
+          "newPrice": 62.91,
+          "oldPercentOff": 36,
+          "newPercentOff": 30,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0F26LMWLF",
+          "title": "adidas Boys Breaknet 3.0 Sneakers Shoes - Green - Size 6- M",
+          "url": "https://www.amazon.com/dp/B0F26LMWLF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 46.23,
+          "newPrice": 46.21,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D8MBS6XX",
+          "title": "Atkins Strong High Protein Shake, Milk Chocolate, 30g Protein, 7g Prebiotic Fiber, 1g Sugar, GLP-1 Support, Muscle & Gut Health Support Complex, 12 Count",
+          "url": "https://www.amazon.com/dp/B0D8MBS6XX?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 22.06,
+          "newPrice": 23.14,
+          "oldPercentOff": 29,
+          "newPercentOff": 25,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00QIT9NDW",
+          "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+          "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.48,
+          "newPrice": 4.27,
+          "oldPercentOff": 25,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D27JH4M1",
+          "title": "Beats Solo4 with AppleCare+ for Headphones (2 Years) - Cloud Pink",
+          "url": "https://www.amazon.com/dp/B0D27JH4M1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 123.99,
+          "newPrice": 123,
+          "oldPercentOff": 46,
+          "newPercentOff": 46,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
     }
   ]
 }
