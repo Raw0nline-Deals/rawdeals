@@ -1,84 +1,6 @@
 {
   "runs": [
     {
-      "checkedAt": "2026-12-03T04:31:12.649Z",
-      "checked": 83,
-      "unchanged": 77,
-      "updated": 4,
-      "removed": 1,
-      "unavailable": 1,
-      "skipped": 0,
-      "changes": [
-        {
-          "asin": "B07K1FVM4S",
-          "title": "Versace Eros Flame for Men 3.4 oz Eau de Parfum Spray",
-          "url": "https://www.amazon.com/dp/B07K1FVM4S?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 69.99,
-          "newPrice": 69.98,
-          "oldPercentOff": 53,
-          "newPercentOff": 53,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B08RTFMJQ9",
-          "title": "ELEMIS Pro-Collagen Marine Moisture Essence, Hydrates & Plumps Skin, 100ml | Pro-Collagen marine moisture essence. Hydrating essence for smoother plumper skin and a youthful glow.",
-          "url": "https://www.amazon.com/dp/B08RTFMJQ9?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 71.25,
-          "newPrice": 95,
-          "oldPercentOff": 28,
-          "newPercentOff": 0,
-          "action": "removed",
-          "reason": "discount below the minimum"
-        },
-        {
-          "asin": "B0B3Y28N87",
-          "title": "Prada Paradoxe by Prada for Women 3.0 oz Eau de Parfum Spray Rechargeable",
-          "url": "https://www.amazon.com/dp/B0B3Y28N87?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 129.8,
-          "newPrice": 130.59,
-          "oldPercentOff": 28,
-          "newPercentOff": 27,
-          "action": "unavailable",
-          "reason": "out of stock or unavailable"
-        },
-        {
-          "asin": "B0BV32YNQT",
-          "title": "Resident Evil 6 HD PS4 (PS4) [video game]",
-          "url": "https://www.amazon.com/dp/B0BV32YNQT?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 21.48,
-          "newPrice": 21.4,
-          "oldPercentOff": 28,
-          "newPercentOff": 29,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0772KK55L",
-          "title": "Nike Women's Air Max Torch 4, Pure Platinum/Black-Cool Grey-Wolf Grey, 8",
-          "url": "https://www.amazon.com/dp/B0772KK55L?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 68.88,
-          "newPrice": 69.01,
-          "oldPercentOff": 31,
-          "newPercentOff": 31,
-          "action": "updated",
-          "reason": "price changed"
-        },
-        {
-          "asin": "B0DP2PJCHR",
-          "title": "Nike W Zoom Fly 6 Running ShoesWomen, Bright Crimson Cave Purple Lime Blast, 7.5 US",
-          "url": "https://www.amazon.com/dp/B0DP2PJCHR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
-          "oldPrice": 134.99,
-          "newPrice": 130.96,
-          "oldPercentOff": 21,
-          "newPercentOff": 23,
-          "action": "updated",
-          "reason": "price changed"
-        }
-      ],
-      "requests": 9
-    },
-    {
       "checkedAt": "2026-12-03T18:46:56.893Z",
       "checked": 95,
       "unchanged": 81,
@@ -9196,6 +9118,95 @@
           "url": "https://www.amazon.com/dp/B0D27JH4M1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
           "oldPrice": 123.99,
           "newPrice": 123,
+          "oldPercentOff": 46,
+          "newPercentOff": 46,
+          "action": "updated",
+          "reason": "price changed"
+        }
+      ],
+      "requests": 12
+    },
+    {
+      "checkedAt": "2027-01-02T08:57:50.218Z",
+      "checked": 111,
+      "unchanged": 104,
+      "updated": 6,
+      "removed": 0,
+      "unavailable": 1,
+      "skipped": 0,
+      "changes": [
+        {
+          "asin": "B0GHC723B8",
+          "title": "Skullcandy Crusher ANC 2 Headphones - Realtree Edge Colors Espresso | Multi-Sensory Crusher Bass, Over-Ear Fit, Noise Cancelling, 60 Hours Battery, Working Out, Gym, Travel, Study, Music, Gaming",
+          "url": "https://www.amazon.com/dp/B0GHC723B8?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 195.5,
+          "newPrice": 155,
+          "oldPercentOff": 25,
+          "newPercentOff": 40,
+          "action": "unavailable",
+          "reason": "out of stock or unavailable"
+        },
+        {
+          "asin": "B0FWY6RN3H",
+          "title": "adidas Women's Spiritain 2000, Black/Silver Metallic/White, 8.5",
+          "url": "https://www.amazon.com/dp/B0FWY6RN3H?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 62.91,
+          "newPrice": 65.34,
+          "oldPercentOff": 30,
+          "newPercentOff": 27,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0F26LMWLF",
+          "title": "adidas Boys Breaknet 3.0 Sneakers Shoes - Green - Size 6- M",
+          "url": "https://www.amazon.com/dp/B0F26LMWLF?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 46.21,
+          "newPrice": 46.15,
+          "oldPercentOff": 29,
+          "newPercentOff": 29,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B09YG2KDSR",
+          "title": "New Balance Men's Fresh Foam X 3000 V6 Metal Baseball Shoe, Red/White, 13 M",
+          "url": "https://www.amazon.com/dp/B09YG2KDSR?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 61.89,
+          "newPrice": 61.9,
+          "oldPercentOff": 44,
+          "newPercentOff": 44,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0G22HTXCG",
+          "title": "Viva Signature Cloth Paper Towels, 2 Family Triple, 141 Sheets per Roll | Task Size, Cloth-Like Towels, Soft, Absorbent, Durable",
+          "url": "https://www.amazon.com/dp/B0G22HTXCG?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 5.43,
+          "newPrice": 5.45,
+          "oldPercentOff": 27,
+          "newPercentOff": 26,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B00QIT9NDW",
+          "title": "Lysol All Purpose Cleaner Spray, Disinfectant, Lemon, 32oz | Multipurpose Cleaner, Sanitizer & Disinfectant Spray, Degreaser, Multi-Surface Kitchen & Bathroom Cleaner, Cleaning Supplies",
+          "url": "https://www.amazon.com/dp/B00QIT9NDW?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 4.27,
+          "newPrice": 4.39,
+          "oldPercentOff": 29,
+          "newPercentOff": 27,
+          "action": "updated",
+          "reason": "price changed"
+        },
+        {
+          "asin": "B0D27JH4M1",
+          "title": "Beats Solo4 with AppleCare+ for Headphones (2 Years) - Cloud Pink",
+          "url": "https://www.amazon.com/dp/B0D27JH4M1?tag=eddie060-20&linkCode=osi&th=1&psc=1",
+          "oldPrice": 123,
+          "newPrice": 123.99,
           "oldPercentOff": 46,
           "newPercentOff": 46,
           "action": "updated",
